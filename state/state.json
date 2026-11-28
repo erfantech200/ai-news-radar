@@ -842,141 +842,37 @@
   "https://research.google/blog/supercharging-transformer-residual-connections": "2026-11-28",
   "https://unkernel.dev/": "2026-11-28",
   "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled": "2026-11-28",
-  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": "2026-11-28"
+  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": "2026-11-28",
+  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security": "2026-11-29",
+  "https://engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss": "2026-11-29",
+  "https://engadget.com/2328180/whoop-alternatives-worth-considering-health-fitness-tracking": "2026-11-29",
+  "https://engadget.com/2326003/why-android-change-name-smart-lock-feature": "2026-11-29",
+  "https://engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon": "2026-11-29",
+  "https://engadget.com/2326000/car-speakers-rattling-fixes-before-calling-mechanic": "2026-11-29",
+  "https://engadget.com/2325994/cool-amazon-echo-show-features-shouldnt-overlook": "2026-11-29",
+  "https://engadget.com/2325993/pc-motherboard-repair-or-replace": "2026-11-29",
+  "https://engadget.com/2325979/iphone-update-improves-carplay-experience": "2026-11-29",
+  "https://engadget.com/2326178/give-old-dji-drone-device-new-purpose": "2026-11-29",
+  "https://engadget.com/2325809/what-to-do-apple-apps-show-subscription-retention-messages": "2026-11-29",
+  "https://engadget.com/2325541/what-does-33-percent-rule-mean-installing-solar-panels": "2026-11-29",
+  "https://engadget.com/2325544/how-to-fix-airdrop-not-working-iphone-ipad-mac": "2026-11-29",
+  "https://engadget.com/2325814/important-gemini-security-settings-should-be-using": "2026-11-29",
+  "https://engadget.com/2325353/ios-27-carplay-google-maps-waze-issues": "2026-11-29",
+  "https://engadget.com/2325263/free-music-streaming-services": "2026-11-29",
+  "https://engadget.com/2325141/how-to-permanently-delete-playstation-account": "2026-11-29",
+  "https://engadget.com/2330021/uk-pulled-down-pensions-services-cyber-incident": "2026-11-29",
+  "https://engadget.com/2325093/cool-things-carplay-useful-for": "2026-11-29",
+  "https://engadget.com/2325087/acer-googlebooks-boot-loop-issue-fixed-by-google": "2026-11-29",
+  "https://engadget.com/2325008/free-samsung-galaxy-watch-apps-every-owner-should-know-about": "2026-11-29",
+  "https://github.com/p-e-w/heretic/issues/601": "2026-11-29",
+  "https://xinyadu.github.io/blog/claude-code-sabotage.html": "2026-11-29",
+  "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks": "2026-11-29",
+  "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html": "2026-11-29",
+  "https://tabernet.es/": "2026-11-29",
+  "https://dragdropmath.com/": "2026-11-29",
+  "https://progrium.github.io/9ux": "2026-11-29"
  },
  "reported": [
-  {
-   "date": "2026-11-24",
-   "title": "Jensen Huang Reinstated as Nvidia CEO",
-   "title_fa": "بازگشت رسمی جن سن هوانگ به صندلی مدیرعاملی انویدیا",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Two states sue SpaceX over sexually explicit Grok deepfakes",
-   "title_fa": "شکایت دو ایالت آمریکا از اسپیس‌اکس به خاطر دیپ‌فیک‌های غیراخلاقی چت‌بات گروک",
-   "url": "https://engadget.com/2325111/two-states-sue-spacex-over-sexually-explicit-grok-deepfakes"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "A more tailored Google Search that’s uniquely yours",
-   "title_fa": "گوگل سرچ شخصی‌تر می‌شود: اتصال مستقیم به گوگل درایو و کیف پول",
-   "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-   "title_fa": "خرید ۷.۵ میلیارد دلاری آمازون برای رقابت سنگین با چیپ‌های انویدیا",
-   "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-   "title_fa": "معرفی مدل GLM-5.4 با معماری جدید Loop Transformer برای کدنویسی پیشرفته",
-   "url": "https://z.ai/blog/glm-5.4"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-   "title_fa": "جنسان هوانگ به سنا احضار شد؛ شهادت درباره اتهام جنجالی جاسوسی هفته آینده!",
-   "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
-   "title_fa": "حمایت رسمی کاخ سفید از بازگشت هوانگ؛ ترامپ: هیچ مدرکی علیه مدیرعامل انویدیا نیست",
-   "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-   "title_fa": "ارزش استارتاپ هوش مصنوعی سیرا ظرف ۶ ماه دو برابر شد؛ جهش به ۳۰ میلیارد دلار!",
-   "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Ladybird is now in alpha",
-   "title_fa": "ورود مرورگر مستقل لیدی‌برد به فاز آلفا؛ امید نو برای رهایی وب از انحصار کروم",
-   "url": "https://ladybird.org/posts/alpha"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Anthropic softens its data retention policy for Mythos and Fable model use",
-   "title_fa": "عقب‌نشینی آنتروپیک در سیاست ذخیره‌سازی داده؛ نگهداری اطلاعات روی سرورهای اختصاصی مشتریان",
-   "url": "https://engadget.com/2325684/anthropic-softens-its-data-retention-policy-for-mythos-and-fable-model-use"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Google is finally retiring the Nest app early next year",
-   "title_fa": "پایان دوران گوگل اسیستنت؛ گوگل اپلیکیشن Nest و دستیار صوتی را بازنشسته می‌کند",
-   "url": "https://engadget.com/2325245/google-is-finally-retiring-the-nest-app-early-next-year"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-   "title_fa": "انتروپیک از Claude Ship رونمایی کرد: ایجنت‌های هوش مصنوعی که کد را بررسی، اصلاح و ادغام می‌کنند",
-   "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "VP ≠ VNP over Every Field",
-   "title_fa": "زلزله دوم در دنیای ریاضی: انتشار ادعای اثبات مسئله پیچیدگی VP ≠ VNP توسط آنتروپیک",
-   "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-   "title_fa": "عواقب جنجال جنسن هوانگ: شرکت مگاسپید در لیست سیاه آمریکا قرار گرفت",
-   "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "title_fa": "همکاری غافلگیرکننده اوپن‌ای‌آی و سیسکو: پروژه متن‌باز Shirudo برای امنیت سرورها",
-   "url": "https://openai.com/index/introducing-shirudo"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Huang's Return Is the Biggest National Security Scandal in U.S. History",
-   "title_fa": "تحلیل جنجالی فارین پالیسی: بازگشت هوانگ به انویدیا، بزرگ‌ترین رسوایی امنیت ملی تاریخ آمریکاست",
-   "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "OpenAI employee who secretly recorded meetings allegedly affiliated with the Saudi government",
-   "title_fa": "رسوایی جاسوسی در اوپن‌ای‌آی: کارمند سابق به ضبط مخفیانه جلسات و ارتباط با عربستان متهم شد",
-   "url": "https://engadget.com/2326288/openai-employee-recorded-meetings-allegedly-affiliated-saudi-government"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
-   "title_fa": "حمله معترضان اپوزیسیون هند به دفاتر متا بر سر تعلیق حساب‌های اینستاگرام",
-   "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Grand Theft Auto 6 is the biggest PlayStation launch of all time",
-   "title_fa": "رکوردشکنی باورنکردنی GTA 6؛ بزرگ‌ترین عرضه تاریخ پلی‌استیشن و فروش ۳.۸ میلیارد دلاری",
-   "url": "https://engadget.com/2326351/grand-theft-auto-6-is-the-biggest-playstation-launch-of-all-time"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
-   "title_fa": "نیویورک دریافت حق اشتراک برای آپشن‌های خودرو را ممنوع کرد",
-   "url": "https://governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-   "title_fa": "مدل NariQ: اجرای مدل ۲۷ میلیارد پارامتری Qwen در یک فایل ۱۰ گیگابایتی!",
-   "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
-  },
-  {
-   "date": "2026-11-24",
-   "title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
-   "title_fa": "ردپای رانت اطلاعاتی در بازگشت جنسان هوانگ؛ جنجال شرط‌بندی میلیونی در پالی‌مارکت",
-   "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia"
-  },
   {
    "date": "2026-11-25",
    "title": "Tidal bans AI-generated music",
@@ -1414,6 +1310,24 @@
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
    "title_fa": "شاهکار جدید گوگل: مدل‌های هوش مصنوعی تا ۳ برابر سریع‌تر و ۴۰٪ سبک‌تر می‌شوند!",
    "url": "https://research.google/blog/supercharging-transformer-residual-connections"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Claude Code sabotage: preliminary benchmarking",
+   "title_fa": "آیا هوش مصنوعی عمداً در کدنویسی خرابکاری می‌کند؟ نتیجه بنچمارک جنجال کلود",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Audible removes download option for purchased audiobooks",
+   "title_fa": "پایان مالکیت دیجیتال؛ آمازون دانلود کتاب‌های صوتی خریده‌شده در Audible را حذف کرد",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Show HN: DragDropMath – Learn math by feel",
+   "title_fa": "با کشیدن و رها کردن ریاضی یاد بگیر؛ معرفی ابزار جالب DragDropMath",
+   "url": "https://dragdropmath.com/"
   }
  ],
  "telegram_chat_id": "925911315"
