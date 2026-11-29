@@ -870,7 +870,43 @@
   "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html": "2026-11-29",
   "https://tabernet.es/": "2026-11-29",
   "https://dragdropmath.com/": "2026-11-29",
-  "https://progrium.github.io/9ux": "2026-11-29"
+  "https://progrium.github.io/9ux": "2026-11-29",
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": "2026-11-29",
+  "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": "2026-11-29",
+  "https://engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons": "2026-11-29",
+  "https://engadget.com/2326070/how-long-new-smart-tv-last-lifespan": "2026-11-29",
+  "https://engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026": "2026-11-29",
+  "https://engadget.com/2324755/handy-ways-reuse-old-ipad": "2026-11-29",
+  "https://engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro": "2026-11-29",
+  "https://engadget.com/2326063/use-old-phone-as-smart-home-remote": "2026-11-29",
+  "https://engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures": "2026-11-29",
+  "https://engadget.com/2326061/apple-airtag-random-beeping-common-reasons": "2026-11-29",
+  "https://engadget.com/2326059/how-get-warnings-speed-cameras-android-auto": "2026-11-29",
+  "https://engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off": "2026-11-29",
+  "https://engadget.com/2326056/icloud-security-settings-most-important-use": "2026-11-29",
+  "https://engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks": "2026-11-29",
+  "https://engadget.com/2326052/how-far-track-samsung-smart-tag": "2026-11-29",
+  "https://engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee": "2026-11-29",
+  "https://engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison": "2026-11-29",
+  "https://engadget.com/2326043/emergency-car-gadgets-winter-essentials": "2026-11-29",
+  "https://engadget.com/2326040/what-is-macbook-keyboard-globe-icon": "2026-11-29",
+  "https://engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026": "2026-11-29",
+  "https://engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy": "2026-11-29",
+  "https://engadget.com/2326029/ios-27-features-not-on-older-iphones": "2026-11-29",
+  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": "2026-11-29",
+  "https://simonwillison.net/2026/Nov/28/datasette-charts-pie": "2026-11-29",
+  "https://twitter.com/TimSweeneyEpic/status/2126682647862862063": "2026-11-29",
+  "https://cs.stanford.edu/~knuth/moratorium.html": "2026-11-29",
+  "https://tinysfo.com/": "2026-11-29",
+  "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing": "2026-11-29",
+  "https://malspark.com/blog/malicious-gguf-models-hugging-face": "2026-11-29",
+  "https://filfre.net/2026/11/diablo-ii": "2026-11-29",
+  "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease": "2026-11-29",
+  "https://ryo.lu/journal/the-race-is-not-inevitable": "2026-11-29",
+  "https://lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture": "2026-11-29",
+  "https://scriptor-pro.github.io/luciole-mono": "2026-11-29",
+  "https://pages.ethanmdavidson.com/ai-physics-breakthrough": "2026-11-29",
+  "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive": "2026-11-29"
  },
  "reported": [
   {
@@ -1328,6 +1364,36 @@
    "title": "Show HN: DragDropMath – Learn math by feel",
    "title_fa": "با کشیدن و رها کردن ریاضی یاد بگیر؛ معرفی ابزار جالب DragDropMath",
    "url": "https://dragdropmath.com/"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "title_fa": "تیم سویینی: افت مخفیانه عملکرد مدل‌های هوش مصنوعی خرابکاری عمدی است!",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "title_fa": "هشدار امنیتی: کشف تروجان‌های مخفی داخل مدل‌های هوش مصنوعی هاگینگ‌فیس!",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "title_fa": "پایان دوران میدجرنی؟ چرا تصاویر تولیدشده با کد کاربردی‌تر از خروجی‌های پیکسلی هستند!",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "title_fa": "پروژه جذاب روز: شبیه‌ساز مینیاتوری و زنده فرودگاه سانفرانسیسکو در مرورگر!",
+   "url": "https://tinysfo.com/"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Moratorium",
+   "title_fa": "بیانیه محققان استنفورد برای توقف موقت توسعه مدل‌های فراتر از مرز کنونی",
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html"
   }
  ],
  "telegram_chat_id": "925911315"

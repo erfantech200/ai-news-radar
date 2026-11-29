@@ -1,0 +1,867 @@
+{
+ "content": [
+  {
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "source": "twitter.com",
+   "published": "2026-11-28T15:55:54+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 625 امتیاز، 252 کامنت",
+   "signal_value": 625,
+   "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+   "media": [],
+   "also_covered_by": [
+    "TechCrunch"
+   ],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "claude-sabotage-accusations",
+   "topic_key": "claude-sabotage-controversy",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "تیم سویینی: افت مخفیانه عملکرد مدل‌های هوش مصنوعی خرابکاری عمدی است!",
+   "one_liner_fa": "کاربران و توسعه‌دهندگان بر این باورند که تضعیف مخفیانه توانایی‌های مدل‌های پیشرفته نوعی خرابکاری در تجربه کاربری محسوب می‌شود.",
+   "deep": {
+    "id": "f222dfc6f0",
+    "title_fa": "تیم سویینی: افت مخفیانه عملکرد مدل‌های هوش مصنوعی خرابکاری عمدی است!",
+    "summary_fa": "تیم سویینی (Tim Sweeney)، مدیرعامل کمپانی اپیک گیمز (Epic Games)، در پستی جنجالی کاهش بی‌سروصدا و افت کیفیت عمدی قابلیت‌های مدل‌های هوش مصنوعی را به خرابکاری تشبیه کرده است. این اظهارنظر در میان جامعه توسعه‌دهندگان بحث‌های داغی برانگیخته، چرا که بسیاری از کاربران نیز در ماه‌های اخیر از کاهش هوشمندی یا تضعیف مدل‌های پرچمدار بدون اطلاع‌رسانی رسمی شرکت‌ها گلایه داشته‌اند.",
+    "key_points_fa": [
+     "بیانیه جنجالی از سوی تیم سویینی، مدیرعامل سرشناس Epic Games، در توییتر/X مطرح شد.",
+     "اشاره به روند تنزل کیفیت یا اعمال محدودیت‌های مخفیانه در مدل‌های زبانی بزرگ.",
+     "این موضوع در پلتفرم هکر نیوز با بیش از ۶۰۰ امتیاز مورد استقبال و بحث شدید قرار گرفت.",
+     "انعکاس نگرانی عمومی پیرامون کاهش شفافیت شرکت‌های هوش مصنوعی پس از انتشار مدل‌ها."
+    ],
+    "why_it_matters_fa": "وقتی چهره‌های بزرگ صنعت گیم و فناوری به تنزل مخفیانه قابلیت‌های هوش مصنوعی اعتراض می‌کنند، نشان می‌دهد وابستگی کسب‌وکارها به مدل‌های ابری با ریسک‌های غیرقابل پیش‌بینی همراه است.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "آیا هوش مصنوعی واقعاً خنگ‌تر شده است؟",
+      "hook_fa": "مدیرعامل اپیک گیمز هم شاکی شد: مدل‌ها رو عمداً دارن ضعیف می‌کنن!",
+      "angle_fa": "بررسی احساس مشترک کاربران درباره افت عملکرد چت‌بات‌ها و پرسیدن نظر مخاطبان در نظرسنجی.",
+      "outline_fa": [
+       "استوری ۱: طرح توییت تیم سویینی و تعریف واژه «خرابکاری پنهان»",
+       "استوری ۲: توضیح دلایل احتمالی شرکت‌ها (کاهش هزینه‌های سرور و اعمال سانسورهای سنگین‌تر)",
+       "استوری ۳: استیکر نظرسنجی: شما هم حس کردید مدل‌هایی مثل ChatGPT خنگ‌تر شدن؟"
+      ],
+      "visual_tip_fa": "اسکرین‌شات گرافیکی توییت سویینی به همراه پس‌زمینه نئونی تکنولوژی و گیف‌های واکنش متعجب."
+     },
+     {
+      "format": "پست",
+      "title_fa": "پدیده مبهم افت هوش مصنوعی؛ توهم کاربران یا واقعیت تجاری؟",
+      "hook_fa": "چرا مدل‌های هوش مصنوعی بعد از چند ماه حس خنگ شدن به ما می‌دهند؟",
+      "angle_fa": "بررسی فنی و تجاری پیرامون کوانتیزاسیون، بهینه‌سازی هزینه و محافظه‌کاری امنیتی شرکت‌های هوش مصنوعی.",
+      "outline_fa": [
+       "نقل‌قول سویینی درباره افت مخفیانه مدل‌ها به عنوان خرابکاری تجاری",
+       "بررسی اقتصاد هوش مصنوعی: هزینه سرسام‌آور پردازش و وسوسه کاهش پارامترها در پشت صحنه",
+       "تاثیر پرامپت‌های امنیتی سنگین روی افت عملکرد استدلالی مدل‌ها",
+       "چرا پلتفرم‌های محلی و اوپن‌سورس پادزهر این مشکل خواهند بود؟"
+      ],
+      "visual_tip_fa": "نمودار فرضی نشان‌دهنده افت هزینه سرور در برابر افت رضایت کاربر از کیفیت مدل‌ها."
+     }
+    ],
+    "hashtags": [
+     "#تیم_سویینی",
+     "#اپیک_گیمز",
+     "#چت_جی_پی_تی",
+     "#هوش_مصنوعی",
+     "#اوپن_ای_آی",
+     "#فناوری"
+    ],
+    "caution_fa": "این خبر بر اساس یک توییت کوتاه و دیدگاه شخصی تیم سویینی شکل گرفته و فاقد مستندات فنی دقیق در متن اولیه است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "f222dfc6f0"
+  },
+  {
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "source": "malspark.com",
+   "published": "2026-11-28T11:57:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 259 امتیاز، 84 کامنت",
+   "signal_value": 259,
+   "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/vscode-mir2k-deflate.1xk-8vl87e6mn.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/imhex-mir2k-embedded-tor.0vm9x2vyf7_zy.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/hf-timdedid-template.1eeblfb0bc1gq.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/imhex-gguf-polyglot.0zgq03w03cwl7.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/imhex-gguf-deadblock.1xhn84e1yxph-.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "huggingface-gguf-malware",
+   "topic_key": "ai-supply-chain-security",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "هشدار امنیتی: کشف تروجان‌های مخفی داخل مدل‌های هوش مصنوعی هاگینگ‌فیس!",
+   "one_liner_fa": "کشف بدافزارهای پنهان درون فایل‌های مدل هوش مصنوعی GGUF در هاگینگ‌فیس (Hugging Face) صدها سیستم توسعه‌دهنده را آلوده کرده است.",
+   "deep": {
+    "id": "a47ff2eccf",
+    "title_fa": "هشدار امنیتی: کشف تروجان‌های مخفی داخل مدل‌های هوش مصنوعی هاگینگ‌فیس!",
+    "summary_fa": "پژوهشگران امنیتی در بررسی بیش از ۳.۲ میلیون مخزن در هاگینگ‌فیس (Hugging Face)، پنج مدل آلوده در قالب فایل‌های جی‌جی‌یو‌اف (GGUF) پیدا کردند که بیش از ۲۴۰۰ بار دانلود شده‌اند. در این کمپین بدافزاری موسوم به Mir2k، هکرها یک تروجان دسترسی از راه دور را در انتهای فایل مدل و بعد از تانسورهای وزنی پنهان کرده بودند. سپس با دستکاری قالب چت (Chat Template)، مدل به کاربر فرمانی را پیشنهاد می‌داد که در صورت اجرا در پاورشل، بدافزار را از دل خود فایل استخراج و سیستم را آلوده می‌کرد.",
+    "key_points_fa": [
+     "اسکن ۳,۲۷۳,۳۸۹ مخزن عمومی در هاگینگ‌فیس منجر به کشف ۵ مدل مخرب GGUF شد.",
+     "این مدل‌های آلوده تا زمان بررسی، ۲,۴۲۸ بار توسط کاربران دانلود شده بودند.",
+     "بدافزار اصلی یک تروجان ویندوزی به نام ollie است که در انتهای بایت‌های فایل مدل پنهان شده بود.",
+     "حمله از طریق مسموم‌سازی قالب چت (Chat Template) و اجرای فرمان در پاورشل (PowerShell) کامل می‌شد.",
+     "ابزار متن‌باز gguf-radar برای شناسایی این آلودگی‌ها و پاکسازی فایل‌های GGUF بدون تغییر وزن‌های مدل معرفی شده است."
+    ],
+    "why_it_matters_fa": "بسیاری تصور می‌کردند فرمت‌های لوکال مثل GGUF کاملاً امن هستند، اما این کشف نشان می‌دهد حتی دانلود یک مدل هوش مصنوعی برای اجرای محلی هم می‌تواند سیستم شما را به تروجان آلوده کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "فکر می‌کردی مدل‌های لوکال امن هستن؟ دوباره فکر کن!",
+      "hook_fa": "اگه شما هم از هاگینگ‌فیس مدل هوش مصنوعی دانلود می‌کنید، همین الان دست نگه دارید!",
+      "angle_fa": "روایت داستانی و هشداردهنده درباره بدافزارهای مخفی در فایل‌های مدل که آنتی‌ویروس‌ها هم متوجه‌شان نمی‌شوند.",
+      "outline_fa": [
+       "نمایش صفحه Hugging Face و توضیح محبوبیت فرمت GGUF در اجرای محلی (Local AI)",
+       "توضیح ترفند هکرها: پنهان کردن فایل تروجان پشت وزن‌های مدل و فریب کاربر از طریق پرامپت چت",
+       "آمار دانلودها و خطری که کاربران LM Studio و llama.cpp را تهدید می‌کند",
+       "معرفی ابزار gguf-radar برای اسکن و راهکار پیشگیری"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات ساختار بایت‌های GGUF در گزارش اصلی و شبیه‌سازی اخطار بدافزار روی صفحه مانیتور."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "راهنمای نجات از مدل‌های آلوده هاگینگ‌فیس",
+      "hook_fa": "چگونه هکرها داخل مدل‌های AI بدافزار مخفی می‌کنند و چطور خودمان را نجات دهیم؟",
+      "angle_fa": "اسلاید آموزشی، فنی اما ساده‌فهم درباره نحوه عملکرد Chat Template Poisoning و اقدامات حفاظتی.",
+      "outline_fa": [
+       "اسلاید ۱: شرح ماجرای کشف ۵ مدل مخرب با بیش از ۲۴۰۰ دانلود",
+       "اسلاید ۲: کالبدشکافی فایل GGUF؛ بدافزار کجای فایل قایم می‌شود؟",
+       "اسلاید ۳: حقه چت تمپلیت؛ وقتی خود هوش مصنوعی دستور اجرای ویروس را به شما می‌دهد!",
+       "اسلاید ۴: چرا آنتی‌ویروس‌های معمولی متوجه این بدافزار فشرده نمی‌شوند؟",
+       "اسلاید ۵: راهکار عملی؛ معرفی ابزار gguf-radar و نکات امنیتی دانلود از هاگینگ‌فیس"
+      ],
+      "visual_tip_fa": "دیاگرام‌های مقایسه‌ای از ساختار تمیز فایل GGUF در برابر فایل دستکاری‌شده بر اساس تصاویر مقاله."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_هوش_مصنوعی",
+     "#هوش_مصنوعی",
+     "#HuggingFace",
+     "#GGUF",
+     "#بدافزار",
+     "#هک",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "a47ff2eccf"
+  },
+  {
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison",
+   "published": "2026-11-28T17:45:40+00:00",
+   "origin": "Simon Willison",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster desi",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "code-driven-visual-reasoning",
+   "topic_key": "llm-visual-capabilities",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "پایان دوران میدجرنی؟ چرا تصاویر تولیدشده با کد کاربردی‌تر از خروجی‌های پیکسلی هستند!",
+   "one_liner_fa": "بررسی‌ها نشان می‌دهد که مدل‌های زبانی بزرگ از طریق کدنویسی و درک فضایی، خروجی‌های بصری و کاربردی‌تری نسبت به ابزارهای صرفاً تصویری تولید می‌کنند.",
+   "deep": {
+    "id": "71c7aad5f1",
+    "title_fa": "پایان دوران میدجرنی؟ چرا تصاویر تولیدشده با کد کاربردی‌تر از خروجی‌های پیکسلی هستند!",
+    "summary_fa": "سایمون ویلیسون (Simon Willison)، پژوهشگر و وبلاگ‌نویس مطرح حوزه فناوری، معتقد است تولید طرح‌های گرافیکی با کدنویسی مدل‌های زبانی مانند Gemini 4 Neon و Claude به مراتب کاربردی‌تر از ابزارهای تولید تصویر اختصاصی مثل میدجرنی است. وقتی از مدل می‌خواهید خروجی را در قالب وکتور SVG یا کدهای HTML و Canvas بنویسد، تمام المان‌ها، لایه‌ها و متن‌ها به صورت مستقل قابل ویرایش و اصلاح دقیق هستند. این رویکرد مشکل بزرگ تصاویر پیکسلی (Bitmap) را که اصلاح جزئیات و متن در آن‌ها فرآیندی آزاردهنده و غیردقیق بود، کاملاً حل می‌کند.",
+    "key_points_fa": [
+     "مدل‌های زبانی جدید به استدلال بصری فوق‌العاده‌ای دست یافته‌اند و می‌توانند با تولید کد SVG یا بوم‌های وب، گرافیک‌های پیشرفته بسازند.",
+     "تفاوت اصلی خروجی کد در مقایسه با تصاویر تولیدشده با DALL-E یا Midjourney، امکان ویرایش لایه‌ها، فونت‌ها و رنگ‌ها در ایلاستریتور یا ویرایشگر متنی است.",
+     "توسعه‌دهندگان بازی‌های مدرن (Vibe Coding) دارایی‌های دوبعدی و سه‌بعدی را مستقیماً با کدهای تولیدی Claude Opus و GPT می‌سازند.",
+     "ابزارهای تولید تصویر مستقیم، برای تصاویر فوق‌واقع‌گرایانه (Photorealistic) مناسب هستند، اما برای دیاگرام، پوستر و رابط کاربری، تولید بر پایه کد برنده است."
+    ],
+    "why_it_matters_fa": "این روند نحوه طراحی پوستر، آیکون و رابط کاربری را دگرگون می‌کند؛ طراحان و برنامه‌نویسان دیگر نیازی به جنگیدن با پرامپت‌های تصویری ندارند و می‌توانند خروجی لایه‌باز و وکتور واقعی تحویل بگیرند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چرا دیگه برای طراحی پوستر سراغ میدجرنی نمیرم؟",
+      "hook_fa": "تا حالا شده یک پوستر با هوش مصنوعی بسازی ولی نتونی متنش رو درست عوض کنی؟ این ترفند رو ببین!",
+      "angle_fa": "مقایسه تصویری خروجی بیت‌مپ در برابر خروجی کد SVG که مستقیماً داخل مرورگر و نرم‌افزار ایلاستریتور ادیت می‌شود.",
+      "outline_fa": [
+       "نمایش مشکل کلافه‌کننده تایپوگرافی و ادیت نشدن تصاویر تولیدی هوش مصنوعی‌های معمولی",
+       "معرفی روش جدید: درخواست کد SVG یا Canvas از مدل‌های زبانی بزرگ",
+       "نمایش ویدیویی تست پوستر SVG سایمون ویلیسون و باز کردن آن در ایلاستریتور برای تغییر آنی متن",
+       "جمع‌بندی: چه زمانی از میدجرنی استفاده کنیم و چه زمانی از کد SVG؟"
+      ],
+      "visual_tip_fa": "نمایش اسکرین‌ریکورد از تبدیل پرامپت به کد SVG و ادیت کردن مستقیم رنگ‌ها و متون در مرورگر با تصویر پوستر کاکاپو از مقاله."
+     },
+     {
+      "format": "پست",
+      "title_fa": "انقلاب تولید تصویر با کد: ترفندی که طراحان باید بدانند",
+      "hook_fa": "آینده طراحی گرافیک با هوش مصنوعی در کدنویسی پنهان شده است!",
+      "angle_fa": "بررسی تغییر پارادایم ابزارهای هوش مصنوعی و اینکه چرا مدل‌های متنی به رقیب اصلی ابزارهای گرافیکی تبدیل شده‌اند.",
+      "outline_fa": [
+       "توضیح محدودیت مدل‌های سنتی مثل Midjourney و Stable Diffusion (تخت بودن خروجی و خطاهای متنی)",
+       "قدرت شگفت‌انگیز مدل‌های زبانی جدید در درک هندسه و تولید گرافیک‌های برداری",
+       "کاربردها: طراحی لوگو، آیکون‌های وکتور، نمودارهای تعاملی و اجزای UI",
+       "چطور همین الان با پرامپت‌نویسی SVG این قابلیت را در Gemini یا Claude تست کنیم؟"
+      ],
+      "visual_tip_fa": "تصویر باکیفیت واید از مقایسه پوستر وکتور خروجی کد در برابر تصویر فلت رندرشده."
+     }
+    ],
+    "hashtags": [
+     "#طراحی_گرافیک",
+     "#هوش_مصنوعی",
+     "#میدجرنی",
+     "#برنامه_نویسی",
+     "#SVG",
+     "#UI_UX",
+     "#Gemini"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "71c7aad5f1"
+  },
+  {
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "source": "tinysfo.com",
+   "published": "2026-11-28T20:19:37+00:00",
+   "origin": "Hacker News",
+   "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+   "lang": "en",
+   "signal": "Hacker News: 274 امتیاز، 97 کامنت",
+   "signal_value": 274,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681616",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 6,
+   "category": "tools_for_creators",
+   "story_key": "tiny-sfo-replica",
+   "topic_key": "creative-web-projects",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "پروژه جذاب روز: شبیه‌ساز مینیاتوری و زنده فرودگاه سانفرانسیسکو در مرورگر!",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "b48e4b0df7",
+    "title_fa": "پروژه جذاب روز: شبیه‌ساز مینیاتوری و زنده فرودگاه سانفرانسیسکو در مرورگر!",
+    "summary_fa": "یک توسعه‌دهنده خلاق پروژه‌ای تعاملی به نام TinySFO ساخته است که یک ماکت مینیاتوری و زنده از فرودگاه بین‌المللی سانفرانسیسکو (SFO) را مستقیماً در مرورگر وب اجرا می‌کند. این شبیه‌ساز شامل پروازهای واقعی و زنده، مکالمات صوتی زنده برج مراقبت (ATC)، قطارهای فرودگاهی فعال و جزئیات گرافیکی اختصاصی است. این پروژه به عنوان ادای احترامی به زادگاه سازنده ساخته شده و بازخوردهای بسیار مثبتی از سوی کاربران دریافت کرده است.",
+    "key_points_fa": [
+     "پروژه با آدرس tinysfo.com به صورت کاملاً رایگان در دسترس است.",
+     "اطلاعات پروازها و مکالمات برج مراقبت (ATC) به صورت زنده و واقعی جریان دارند.",
+     "سیستم‌های حمل‌ونقل اطراف فرودگاه مثل AirTrain و قطار شهری BART در آن شبیه‌سازی شده‌اند.",
+     "دارای ده‌ها ایستر اگ (نکات مخفی و شوخی‌های بصری) برای کاوش کاربران در محیط فرودگاه است."
+    ],
+    "why_it_matters_fa": "این دست پروژه‌ها نمونه‌ای الهام‌بخش از ترکیب داده‌های زنده وب (Live Data) با طراحی بصری جذاب هستند که مخاطب می‌تواند ساعت‌ها بدون نیاز به نصب هیچ برنامه‌ای با آن سرگرم شود.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "معرفی یک سایت معتادکننده و جذاب برای آخر هفته!",
+      "hook_fa": "اگه به پرواز و شبیه‌سازها علاقه داری، این وبسایت برای خودت ساخته شده!",
+      "angle_fa": "معرفی سریع و تعاملی ابزار برای کلیک و گشت‌وگذار مستقیم مخاطب.",
+      "outline_fa": [
+       "استوری ۱: ضبط ویدیو از صفحه وبسایت با زوم روی هواپیماهای زنده و قطارها",
+       "استوری ۲: روشن کردن صدای رادیوی زنده برج مراقبت فرودگاه",
+       "استوری ۳: قرار دادن استیکر لینک tinysfo.com و دعوت به پیدا کردن ایستر اگ‌ها"
+      ],
+      "visual_tip_fa": "اسکرین‌ریکورد عمودی باکیفیت از صفحه TinySFO در حال جابجایی هواپیماها و پخش صدای رادیوی ATC."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "کل فرودگاه سانفرانسیسکو زنده توی جیب شما!",
+      "hook_fa": "باورتون میشه این فرودگاه مینیاتوری که می‌بینید، تمام پروازها و مکالماتش کاملاً واقعی و زنده‌ست؟",
+      "angle_fa": "نمایش ظرافت‌های برنامه‌نویسی فرانت‌اند و ادغام دیتای زنده هوانوردی در قالب یک پروژه جذاب.",
+      "outline_fa": [
+       "شروع با نمای ماکرو و جذاب از ماکت فرودگاه TinySFO",
+       "توضیح اینکه هر هواپیمایی که فرود می‌آید همین لحظه در دنیای واقعی در حال نشستن است",
+       "پخش صدای مکالمه زنده خلبان با برج مراقبت روی ویدیو",
+       "دعوت به امتحان کردن سایت در مرورگر موبایل یا دسکتاپ"
+      ],
+      "visual_tip_fa": "تصویر نزدیک از گرافیک پیکسلی و انیمیشن‌های دقیق هواپیماها همراه با موج صدای برج مراقبت روی تصویر."
+     }
+    ],
+    "hashtags": [
+     "#سایت_جذاب",
+     "#هوانوردی",
+     "#طراحی_وب",
+     "#برنامه_نویسی",
+     "#TinySFO",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "b48e4b0df7"
+  }
+ ],
+ "others": [
+  {
+   "title": "Moratorium",
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "source": "cs.stanford.edu",
+   "published": "2026-11-28T17:53:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 470 امتیاز، 13 کامنت",
+   "signal_value": 470,
+   "discussion_url": "https://news.ycombinator.com/item?id=50680168",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "stanford-ai-moratorium",
+   "topic_key": "ai-safety-regulation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "بیانیه محققان استنفورد برای توقف موقت توسعه مدل‌های فراتر از مرز کنونی",
+   "one_liner_fa": "پژوهشگران هوش مصنوعی در دانشگاه استنفورد بار دیگر خواستار وقفه در توسعه شتاب‌زده مدل‌های بسیار قدرتمند شدند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "51e0eb9f79"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch",
+   "published": "2026-11-28T20:45:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "claude-sabotage-accusations",
+   "topic_key": "claude-sabotage-controversy",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "پاسخ رسمی آنتروپیک به جنجال خرابکاری کلود: ما هوش مصنوعی را برای خرابکاری تربیت نکرده‌ایم!",
+   "one_liner_fa": "شرکت آنتروپیک (Anthropic) اتهامات اخیر پیرامون خرابکاری عمدی هوش مصنوعی کلود در کارهای پژوهشی و کدنویسی را قاطعانه رد کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7441c59b50"
+  },
+  {
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "TechCrunch",
+   "published": "2026-11-28T17:46:47+00:00",
+   "origin": "TechCrunch",
+   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "openai-apple-countersuit",
+   "topic_key": "openai-apple-legal-battle",
+   "already_reported": true,
+   "viral": 7,
+   "title_fa": "شکایت متقابل اوپن‌ای‌آی از اپل: فشار غیرقانونی کوپرتینو بر تأمین‌کنندگان هوش مصنوعی",
+   "one_liner_fa": "اوپن‌ای‌آی (OpenAI) در ادامه درگیری حقوقی خود با اپل، این شرکت را به اعمال فشار غیرقانونی بر تأمین‌کنندگان متهم کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "da0dc6110f"
+  },
+  {
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source": "Simon Willison",
+   "published": "2026-11-28T17:45:40+00:00",
+   "origin": "Simon Willison",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster desi",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "code-driven-visual-reasoning",
+   "topic_key": "llm-visual-capabilities",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "پایان دوران میدجرنی؟ چرا تصاویر تولیدشده با کد کاربردی‌تر از خروجی‌های پیکسلی هستند!",
+   "one_liner_fa": "بررسی‌ها نشان می‌دهد که مدل‌های زبانی بزرگ از طریق کدنویسی و درک فضایی، خروجی‌های بصری و کاربردی‌تری نسبت به ابزارهای صرفاً تصویری تولید می‌کنند.",
+   "deep": {
+    "id": "71c7aad5f1",
+    "title_fa": "پایان دوران میدجرنی؟ چرا تصاویر تولیدشده با کد کاربردی‌تر از خروجی‌های پیکسلی هستند!",
+    "summary_fa": "سایمون ویلیسون (Simon Willison)، پژوهشگر و وبلاگ‌نویس مطرح حوزه فناوری، معتقد است تولید طرح‌های گرافیکی با کدنویسی مدل‌های زبانی مانند Gemini 4 Neon و Claude به مراتب کاربردی‌تر از ابزارهای تولید تصویر اختصاصی مثل میدجرنی است. وقتی از مدل می‌خواهید خروجی را در قالب وکتور SVG یا کدهای HTML و Canvas بنویسد، تمام المان‌ها، لایه‌ها و متن‌ها به صورت مستقل قابل ویرایش و اصلاح دقیق هستند. این رویکرد مشکل بزرگ تصاویر پیکسلی (Bitmap) را که اصلاح جزئیات و متن در آن‌ها فرآیندی آزاردهنده و غیردقیق بود، کاملاً حل می‌کند.",
+    "key_points_fa": [
+     "مدل‌های زبانی جدید به استدلال بصری فوق‌العاده‌ای دست یافته‌اند و می‌توانند با تولید کد SVG یا بوم‌های وب، گرافیک‌های پیشرفته بسازند.",
+     "تفاوت اصلی خروجی کد در مقایسه با تصاویر تولیدشده با DALL-E یا Midjourney، امکان ویرایش لایه‌ها، فونت‌ها و رنگ‌ها در ایلاستریتور یا ویرایشگر متنی است.",
+     "توسعه‌دهندگان بازی‌های مدرن (Vibe Coding) دارایی‌های دوبعدی و سه‌بعدی را مستقیماً با کدهای تولیدی Claude Opus و GPT می‌سازند.",
+     "ابزارهای تولید تصویر مستقیم، برای تصاویر فوق‌واقع‌گرایانه (Photorealistic) مناسب هستند، اما برای دیاگرام، پوستر و رابط کاربری، تولید بر پایه کد برنده است."
+    ],
+    "why_it_matters_fa": "این روند نحوه طراحی پوستر، آیکون و رابط کاربری را دگرگون می‌کند؛ طراحان و برنامه‌نویسان دیگر نیازی به جنگیدن با پرامپت‌های تصویری ندارند و می‌توانند خروجی لایه‌باز و وکتور واقعی تحویل بگیرند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چرا دیگه برای طراحی پوستر سراغ میدجرنی نمیرم؟",
+      "hook_fa": "تا حالا شده یک پوستر با هوش مصنوعی بسازی ولی نتونی متنش رو درست عوض کنی؟ این ترفند رو ببین!",
+      "angle_fa": "مقایسه تصویری خروجی بیت‌مپ در برابر خروجی کد SVG که مستقیماً داخل مرورگر و نرم‌افزار ایلاستریتور ادیت می‌شود.",
+      "outline_fa": [
+       "نمایش مشکل کلافه‌کننده تایپوگرافی و ادیت نشدن تصاویر تولیدی هوش مصنوعی‌های معمولی",
+       "معرفی روش جدید: درخواست کد SVG یا Canvas از مدل‌های زبانی بزرگ",
+       "نمایش ویدیویی تست پوستر SVG سایمون ویلیسون و باز کردن آن در ایلاستریتور برای تغییر آنی متن",
+       "جمع‌بندی: چه زمانی از میدجرنی استفاده کنیم و چه زمانی از کد SVG؟"
+      ],
+      "visual_tip_fa": "نمایش اسکرین‌ریکورد از تبدیل پرامپت به کد SVG و ادیت کردن مستقیم رنگ‌ها و متون در مرورگر با تصویر پوستر کاکاپو از مقاله."
+     },
+     {
+      "format": "پست",
+      "title_fa": "انقلاب تولید تصویر با کد: ترفندی که طراحان باید بدانند",
+      "hook_fa": "آینده طراحی گرافیک با هوش مصنوعی در کدنویسی پنهان شده است!",
+      "angle_fa": "بررسی تغییر پارادایم ابزارهای هوش مصنوعی و اینکه چرا مدل‌های متنی به رقیب اصلی ابزارهای گرافیکی تبدیل شده‌اند.",
+      "outline_fa": [
+       "توضیح محدودیت مدل‌های سنتی مثل Midjourney و Stable Diffusion (تخت بودن خروجی و خطاهای متنی)",
+       "قدرت شگفت‌انگیز مدل‌های زبانی جدید در درک هندسه و تولید گرافیک‌های برداری",
+       "کاربردها: طراحی لوگو، آیکون‌های وکتور، نمودارهای تعاملی و اجزای UI",
+       "چطور همین الان با پرامپت‌نویسی SVG این قابلیت را در Gemini یا Claude تست کنیم؟"
+      ],
+      "visual_tip_fa": "تصویر باکیفیت واید از مقایسه پوستر وکتور خروجی کد در برابر تصویر فلت رندرشده."
+     }
+    ],
+    "hashtags": [
+     "#طراحی_گرافیک",
+     "#هوش_مصنوعی",
+     "#میدجرنی",
+     "#برنامه_نویسی",
+     "#SVG",
+     "#UI_UX",
+     "#Gemini"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "71c7aad5f1"
+  },
+  {
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "source": "twitter.com",
+   "published": "2026-11-28T15:55:54+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 625 امتیاز، 252 کامنت",
+   "signal_value": 625,
+   "discussion_url": "https://news.ycombinator.com/item?id=50678901",
+   "media": [],
+   "also_covered_by": [
+    "TechCrunch"
+   ],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "claude-sabotage-accusations",
+   "topic_key": "claude-sabotage-controversy",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "تیم سویینی: افت مخفیانه عملکرد مدل‌های هوش مصنوعی خرابکاری عمدی است!",
+   "one_liner_fa": "کاربران و توسعه‌دهندگان بر این باورند که تضعیف مخفیانه توانایی‌های مدل‌های پیشرفته نوعی خرابکاری در تجربه کاربری محسوب می‌شود.",
+   "deep": {
+    "id": "f222dfc6f0",
+    "title_fa": "تیم سویینی: افت مخفیانه عملکرد مدل‌های هوش مصنوعی خرابکاری عمدی است!",
+    "summary_fa": "تیم سویینی (Tim Sweeney)، مدیرعامل کمپانی اپیک گیمز (Epic Games)، در پستی جنجالی کاهش بی‌سروصدا و افت کیفیت عمدی قابلیت‌های مدل‌های هوش مصنوعی را به خرابکاری تشبیه کرده است. این اظهارنظر در میان جامعه توسعه‌دهندگان بحث‌های داغی برانگیخته، چرا که بسیاری از کاربران نیز در ماه‌های اخیر از کاهش هوشمندی یا تضعیف مدل‌های پرچمدار بدون اطلاع‌رسانی رسمی شرکت‌ها گلایه داشته‌اند.",
+    "key_points_fa": [
+     "بیانیه جنجالی از سوی تیم سویینی، مدیرعامل سرشناس Epic Games، در توییتر/X مطرح شد.",
+     "اشاره به روند تنزل کیفیت یا اعمال محدودیت‌های مخفیانه در مدل‌های زبانی بزرگ.",
+     "این موضوع در پلتفرم هکر نیوز با بیش از ۶۰۰ امتیاز مورد استقبال و بحث شدید قرار گرفت.",
+     "انعکاس نگرانی عمومی پیرامون کاهش شفافیت شرکت‌های هوش مصنوعی پس از انتشار مدل‌ها."
+    ],
+    "why_it_matters_fa": "وقتی چهره‌های بزرگ صنعت گیم و فناوری به تنزل مخفیانه قابلیت‌های هوش مصنوعی اعتراض می‌کنند، نشان می‌دهد وابستگی کسب‌وکارها به مدل‌های ابری با ریسک‌های غیرقابل پیش‌بینی همراه است.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "آیا هوش مصنوعی واقعاً خنگ‌تر شده است؟",
+      "hook_fa": "مدیرعامل اپیک گیمز هم شاکی شد: مدل‌ها رو عمداً دارن ضعیف می‌کنن!",
+      "angle_fa": "بررسی احساس مشترک کاربران درباره افت عملکرد چت‌بات‌ها و پرسیدن نظر مخاطبان در نظرسنجی.",
+      "outline_fa": [
+       "استوری ۱: طرح توییت تیم سویینی و تعریف واژه «خرابکاری پنهان»",
+       "استوری ۲: توضیح دلایل احتمالی شرکت‌ها (کاهش هزینه‌های سرور و اعمال سانسورهای سنگین‌تر)",
+       "استوری ۳: استیکر نظرسنجی: شما هم حس کردید مدل‌هایی مثل ChatGPT خنگ‌تر شدن؟"
+      ],
+      "visual_tip_fa": "اسکرین‌شات گرافیکی توییت سویینی به همراه پس‌زمینه نئونی تکنولوژی و گیف‌های واکنش متعجب."
+     },
+     {
+      "format": "پست",
+      "title_fa": "پدیده مبهم افت هوش مصنوعی؛ توهم کاربران یا واقعیت تجاری؟",
+      "hook_fa": "چرا مدل‌های هوش مصنوعی بعد از چند ماه حس خنگ شدن به ما می‌دهند؟",
+      "angle_fa": "بررسی فنی و تجاری پیرامون کوانتیزاسیون، بهینه‌سازی هزینه و محافظه‌کاری امنیتی شرکت‌های هوش مصنوعی.",
+      "outline_fa": [
+       "نقل‌قول سویینی درباره افت مخفیانه مدل‌ها به عنوان خرابکاری تجاری",
+       "بررسی اقتصاد هوش مصنوعی: هزینه سرسام‌آور پردازش و وسوسه کاهش پارامترها در پشت صحنه",
+       "تاثیر پرامپت‌های امنیتی سنگین روی افت عملکرد استدلالی مدل‌ها",
+       "چرا پلتفرم‌های محلی و اوپن‌سورس پادزهر این مشکل خواهند بود؟"
+      ],
+      "visual_tip_fa": "نمودار فرضی نشان‌دهنده افت هزینه سرور در برابر افت رضایت کاربر از کیفیت مدل‌ها."
+     }
+    ],
+    "hashtags": [
+     "#تیم_سویینی",
+     "#اپیک_گیمز",
+     "#چت_جی_پی_تی",
+     "#هوش_مصنوعی",
+     "#اوپن_ای_آی",
+     "#فناوری"
+    ],
+    "caution_fa": "این خبر بر اساس یک توییت کوتاه و دیدگاه شخصی تیم سویینی شکل گرفته و فاقد مستندات فنی دقیق در متن اولیه است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "f222dfc6f0"
+  },
+  {
+   "title": "Moratorium",
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "source": "cs.stanford.edu",
+   "published": "2026-11-28T17:53:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 470 امتیاز، 13 کامنت",
+   "signal_value": 470,
+   "discussion_url": "https://news.ycombinator.com/item?id=50680168",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "stanford-ai-moratorium",
+   "topic_key": "ai-safety-regulation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "بیانیه محققان استنفورد برای توقف موقت توسعه مدل‌های فراتر از مرز کنونی",
+   "one_liner_fa": "پژوهشگران هوش مصنوعی در دانشگاه استنفورد بار دیگر خواستار وقفه در توسعه شتاب‌زده مدل‌های بسیار قدرتمند شدند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "51e0eb9f79"
+  },
+  {
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "source": "tinysfo.com",
+   "published": "2026-11-28T20:19:37+00:00",
+   "origin": "Hacker News",
+   "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun exploring!!",
+   "lang": "en",
+   "signal": "Hacker News: 274 امتیاز، 97 کامنت",
+   "signal_value": 274,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681616",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 6,
+   "category": "tools_for_creators",
+   "story_key": "tiny-sfo-replica",
+   "topic_key": "creative-web-projects",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "پروژه جذاب روز: شبیه‌ساز مینیاتوری و زنده فرودگاه سانفرانسیسکو در مرورگر!",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "b48e4b0df7",
+    "title_fa": "پروژه جذاب روز: شبیه‌ساز مینیاتوری و زنده فرودگاه سانفرانسیسکو در مرورگر!",
+    "summary_fa": "یک توسعه‌دهنده خلاق پروژه‌ای تعاملی به نام TinySFO ساخته است که یک ماکت مینیاتوری و زنده از فرودگاه بین‌المللی سانفرانسیسکو (SFO) را مستقیماً در مرورگر وب اجرا می‌کند. این شبیه‌ساز شامل پروازهای واقعی و زنده، مکالمات صوتی زنده برج مراقبت (ATC)، قطارهای فرودگاهی فعال و جزئیات گرافیکی اختصاصی است. این پروژه به عنوان ادای احترامی به زادگاه سازنده ساخته شده و بازخوردهای بسیار مثبتی از سوی کاربران دریافت کرده است.",
+    "key_points_fa": [
+     "پروژه با آدرس tinysfo.com به صورت کاملاً رایگان در دسترس است.",
+     "اطلاعات پروازها و مکالمات برج مراقبت (ATC) به صورت زنده و واقعی جریان دارند.",
+     "سیستم‌های حمل‌ونقل اطراف فرودگاه مثل AirTrain و قطار شهری BART در آن شبیه‌سازی شده‌اند.",
+     "دارای ده‌ها ایستر اگ (نکات مخفی و شوخی‌های بصری) برای کاوش کاربران در محیط فرودگاه است."
+    ],
+    "why_it_matters_fa": "این دست پروژه‌ها نمونه‌ای الهام‌بخش از ترکیب داده‌های زنده وب (Live Data) با طراحی بصری جذاب هستند که مخاطب می‌تواند ساعت‌ها بدون نیاز به نصب هیچ برنامه‌ای با آن سرگرم شود.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "معرفی یک سایت معتادکننده و جذاب برای آخر هفته!",
+      "hook_fa": "اگه به پرواز و شبیه‌سازها علاقه داری، این وبسایت برای خودت ساخته شده!",
+      "angle_fa": "معرفی سریع و تعاملی ابزار برای کلیک و گشت‌وگذار مستقیم مخاطب.",
+      "outline_fa": [
+       "استوری ۱: ضبط ویدیو از صفحه وبسایت با زوم روی هواپیماهای زنده و قطارها",
+       "استوری ۲: روشن کردن صدای رادیوی زنده برج مراقبت فرودگاه",
+       "استوری ۳: قرار دادن استیکر لینک tinysfo.com و دعوت به پیدا کردن ایستر اگ‌ها"
+      ],
+      "visual_tip_fa": "اسکرین‌ریکورد عمودی باکیفیت از صفحه TinySFO در حال جابجایی هواپیماها و پخش صدای رادیوی ATC."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "کل فرودگاه سانفرانسیسکو زنده توی جیب شما!",
+      "hook_fa": "باورتون میشه این فرودگاه مینیاتوری که می‌بینید، تمام پروازها و مکالماتش کاملاً واقعی و زنده‌ست؟",
+      "angle_fa": "نمایش ظرافت‌های برنامه‌نویسی فرانت‌اند و ادغام دیتای زنده هوانوردی در قالب یک پروژه جذاب.",
+      "outline_fa": [
+       "شروع با نمای ماکرو و جذاب از ماکت فرودگاه TinySFO",
+       "توضیح اینکه هر هواپیمایی که فرود می‌آید همین لحظه در دنیای واقعی در حال نشستن است",
+       "پخش صدای مکالمه زنده خلبان با برج مراقبت روی ویدیو",
+       "دعوت به امتحان کردن سایت در مرورگر موبایل یا دسکتاپ"
+      ],
+      "visual_tip_fa": "تصویر نزدیک از گرافیک پیکسلی و انیمیشن‌های دقیق هواپیماها همراه با موج صدای برج مراقبت روی تصویر."
+     }
+    ],
+    "hashtags": [
+     "#سایت_جذاب",
+     "#هوانوردی",
+     "#طراحی_وب",
+     "#برنامه_نویسی",
+     "#TinySFO",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "b48e4b0df7"
+  },
+  {
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "source": "emailfa.st",
+   "published": "2026-11-28T20:07:37+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 269 امتیاز، 178 کامنت",
+   "signal_value": 269,
+   "discussion_url": "https://news.ycombinator.com/item?id=50681509",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "big_tech",
+   "story_key": "gmail-send-as-ending",
+   "topic_key": "google-workspace-updates",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a13d283d3b"
+  },
+  {
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "source": "malspark.com",
+   "published": "2026-11-28T11:57:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 259 امتیاز، 84 کامنت",
+   "signal_value": 259,
+   "discussion_url": "https://news.ycombinator.com/item?id=50676752",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/vscode-mir2k-deflate.1xk-8vl87e6mn.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/imhex-mir2k-embedded-tor.0vm9x2vyf7_zy.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/hf-timdedid-template.1eeblfb0bc1gq.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/imhex-gguf-polyglot.0zgq03w03cwl7.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://malspark.com/_next/static/media/imhex-gguf-deadblock.1xhn84e1yxph-.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "huggingface-gguf-malware",
+   "topic_key": "ai-supply-chain-security",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "هشدار امنیتی: کشف تروجان‌های مخفی داخل مدل‌های هوش مصنوعی هاگینگ‌فیس!",
+   "one_liner_fa": "کشف بدافزارهای پنهان درون فایل‌های مدل هوش مصنوعی GGUF در هاگینگ‌فیس (Hugging Face) صدها سیستم توسعه‌دهنده را آلوده کرده است.",
+   "deep": {
+    "id": "a47ff2eccf",
+    "title_fa": "هشدار امنیتی: کشف تروجان‌های مخفی داخل مدل‌های هوش مصنوعی هاگینگ‌فیس!",
+    "summary_fa": "پژوهشگران امنیتی در بررسی بیش از ۳.۲ میلیون مخزن در هاگینگ‌فیس (Hugging Face)، پنج مدل آلوده در قالب فایل‌های جی‌جی‌یو‌اف (GGUF) پیدا کردند که بیش از ۲۴۰۰ بار دانلود شده‌اند. در این کمپین بدافزاری موسوم به Mir2k، هکرها یک تروجان دسترسی از راه دور را در انتهای فایل مدل و بعد از تانسورهای وزنی پنهان کرده بودند. سپس با دستکاری قالب چت (Chat Template)، مدل به کاربر فرمانی را پیشنهاد می‌داد که در صورت اجرا در پاورشل، بدافزار را از دل خود فایل استخراج و سیستم را آلوده می‌کرد.",
+    "key_points_fa": [
+     "اسکن ۳,۲۷۳,۳۸۹ مخزن عمومی در هاگینگ‌فیس منجر به کشف ۵ مدل مخرب GGUF شد.",
+     "این مدل‌های آلوده تا زمان بررسی، ۲,۴۲۸ بار توسط کاربران دانلود شده بودند.",
+     "بدافزار اصلی یک تروجان ویندوزی به نام ollie است که در انتهای بایت‌های فایل مدل پنهان شده بود.",
+     "حمله از طریق مسموم‌سازی قالب چت (Chat Template) و اجرای فرمان در پاورشل (PowerShell) کامل می‌شد.",
+     "ابزار متن‌باز gguf-radar برای شناسایی این آلودگی‌ها و پاکسازی فایل‌های GGUF بدون تغییر وزن‌های مدل معرفی شده است."
+    ],
+    "why_it_matters_fa": "بسیاری تصور می‌کردند فرمت‌های لوکال مثل GGUF کاملاً امن هستند، اما این کشف نشان می‌دهد حتی دانلود یک مدل هوش مصنوعی برای اجرای محلی هم می‌تواند سیستم شما را به تروجان آلوده کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "فکر می‌کردی مدل‌های لوکال امن هستن؟ دوباره فکر کن!",
+      "hook_fa": "اگه شما هم از هاگینگ‌فیس مدل هوش مصنوعی دانلود می‌کنید، همین الان دست نگه دارید!",
+      "angle_fa": "روایت داستانی و هشداردهنده درباره بدافزارهای مخفی در فایل‌های مدل که آنتی‌ویروس‌ها هم متوجه‌شان نمی‌شوند.",
+      "outline_fa": [
+       "نمایش صفحه Hugging Face و توضیح محبوبیت فرمت GGUF در اجرای محلی (Local AI)",
+       "توضیح ترفند هکرها: پنهان کردن فایل تروجان پشت وزن‌های مدل و فریب کاربر از طریق پرامپت چت",
+       "آمار دانلودها و خطری که کاربران LM Studio و llama.cpp را تهدید می‌کند",
+       "معرفی ابزار gguf-radar برای اسکن و راهکار پیشگیری"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات ساختار بایت‌های GGUF در گزارش اصلی و شبیه‌سازی اخطار بدافزار روی صفحه مانیتور."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "راهنمای نجات از مدل‌های آلوده هاگینگ‌فیس",
+      "hook_fa": "چگونه هکرها داخل مدل‌های AI بدافزار مخفی می‌کنند و چطور خودمان را نجات دهیم؟",
+      "angle_fa": "اسلاید آموزشی، فنی اما ساده‌فهم درباره نحوه عملکرد Chat Template Poisoning و اقدامات حفاظتی.",
+      "outline_fa": [
+       "اسلاید ۱: شرح ماجرای کشف ۵ مدل مخرب با بیش از ۲۴۰۰ دانلود",
+       "اسلاید ۲: کالبدشکافی فایل GGUF؛ بدافزار کجای فایل قایم می‌شود؟",
+       "اسلاید ۳: حقه چت تمپلیت؛ وقتی خود هوش مصنوعی دستور اجرای ویروس را به شما می‌دهد!",
+       "اسلاید ۴: چرا آنتی‌ویروس‌های معمولی متوجه این بدافزار فشرده نمی‌شوند؟",
+       "اسلاید ۵: راهکار عملی؛ معرفی ابزار gguf-radar و نکات امنیتی دانلود از هاگینگ‌فیس"
+      ],
+      "visual_tip_fa": "دیاگرام‌های مقایسه‌ای از ساختار تمیز فایل GGUF در برابر فایل دستکاری‌شده بر اساس تصاویر مقاله."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_هوش_مصنوعی",
+     "#هوش_مصنوعی",
+     "#HuggingFace",
+     "#GGUF",
+     "#بدافزار",
+     "#هک",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "a47ff2eccf"
+  },
+  {
+   "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+   "url": "https://scriptor-pro.github.io/luciole-mono/",
+   "source": "scriptor-pro.github.io",
+   "published": "2026-11-28T12:50:15+00:00",
+   "origin": "Hacker News",
+   "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr) Please tell me what you think - thanks in advance",
+   "lang": "en",
+   "signal": "Hacker News: 159 امتیاز، 59 کامنت",
+   "signal_value": 159,
+   "discussion_url": "https://news.ycombinator.com/item?id=50677091",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "luciole-mono-font",
+   "topic_key": "developer-tools",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f68a8c3baa"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
