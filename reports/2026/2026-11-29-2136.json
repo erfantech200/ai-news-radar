@@ -1,0 +1,37 @@
+{
+ "content": [],
+ "others": [],
+ "scored": [
+  {
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "source": "github.com",
+   "published": "2026-11-28T22:12:15+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 326 امتیاز، 143 کامنت",
+   "signal_value": 326,
+   "discussion_url": "https://news.ycombinator.com/item?id=50682659",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "pocketbase-moves-off-github",
+   "topic_key": "open-source-github-migration",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7e44fa4e8d"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash"
+ ]
+}
