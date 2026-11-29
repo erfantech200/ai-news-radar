@@ -910,165 +910,37 @@
   "https://engadget.com/2326074/charging-mistakes-ruin-phone-battery-life": "2026-11-29",
   "https://blog.jsbarretto.com/post/understanding": "2026-11-29",
   "https://github.com/pocketbase/pocketbase/issues/7872": "2026-11-29",
-  "https://attentionshoppers.net/": "2026-11-29"
+  "https://attentionshoppers.net/": "2026-11-29",
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": "2026-11-30",
+  "https://engadget.com/2326372/save-and-store-snapchat-memories-for-free": "2026-11-30",
+  "https://engadget.com/2326115/desktop-pc-keeps-waking-up-how-to-stop": "2026-11-30",
+  "https://engadget.com/2328181/nfc-tags-practical-home-use": "2026-11-30",
+  "https://engadget.com/2326110/how-to-block-bad-ads-android-phone": "2026-11-30",
+  "https://engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5": "2026-11-30",
+  "https://engadget.com/2326222/tsa-facial-recognition-scan-opt-out-what-happens": "2026-11-30",
+  "https://engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots": "2026-11-30",
+  "https://engadget.com/2326322/block-spam-texts-on-iphone-and-android": "2026-11-30",
+  "https://engadget.com/2326106/disable-suggestions-in-messages-feature-iphone": "2026-11-30",
+  "https://engadget.com/2323043/dont-throw-away-your-old-pc-fans-repurpose-instead": "2026-11-30",
+  "https://engadget.com/2326102/deep-discounts-smart-home-gadgets-cost-you-later": "2026-11-30",
+  "https://engadget.com/2326100/new-macbook-pro-first-things-to-do": "2026-11-30",
+  "https://engadget.com/2326095/how-to-upgrade-graphics-card-pc": "2026-11-30",
+  "https://engadget.com/2326087/iphone-duo-return-policy-what-to-know": "2026-11-30",
+  "https://engadget.com/2326084/downsides-switching-from-microsoft-to-google": "2026-11-30",
+  "https://engadget.com/2326083/how-to-monitor-car-performance-with-carplay": "2026-11-30",
+  "https://engadget.com/2326082/gaming-pc-cheaper-to-build-or-buy": "2026-11-30",
+  "https://engadget.com/2326079/gmail-not-working-on-android-what-check": "2026-11-30",
+  "https://engadget.com/2324756/ways-get-spotify-premium-free-cheap": "2026-11-30",
+  "https://engadget.com/2326076/how-to-free-space-microsoft-onedrive-storage": "2026-11-30",
+  "https://twitter.com/complex_maths/status/2126864616538165581": "2026-11-30",
+  "https://github.com/google-antigravity/antigravity-cli/issues/1890": "2026-11-30",
+  "https://science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail": "2026-11-30",
+  "https://adamgreenough.net/blog/wordpress-php-versions": "2026-11-30",
+  "https://arxiv.org/abs/2609.37693": "2026-11-30",
+  "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code": "2026-11-30",
+  "https://en.zona.media/article/2026/11/23/rosstat_leaked": "2026-11-30"
  },
  "reported": [
-  {
-   "date": "2026-11-25",
-   "title": "Tidal bans AI-generated music",
-   "title_fa": "سرویس استریم تایدل موسیقی‌های ساخته‌شده با هوش مصنوعی را ممنوع می‌کند",
-   "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-   "title_fa": "دستیار هوش مصنوعی میوز به دایرکت اینستاگرام اضافه شد",
-   "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "GTA 6 Recomp (Leonida) banned from GitHub while lead dev was in school",
-   "title_fa": "پروژه بازسازی GTA 6 از گیت‌هاب مسدود و حذف شد",
-   "url": "https://github.com/ItsNotRexed/Leonida/issues"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
-   "title_fa": "ادعای جنجالی استاد MIT: کارمندان آنتروپیک از کنترل دنیا صحبت می‌کنند!",
-   "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Anthropic breaks below $83 IPO price",
-   "title_fa": "کاهش ارزش سهام آنتروپیک به زیر قیمت اولیه عرضه (IPO)",
-   "url": "https://bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
-   "title_fa": "«آزمون بشریت» گوگل؛ چالش جدید و دشوار برای سنجش میزان قابل اعتماد بودن هوش مصنوعی!",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Researchers find 3.6 billion usernames, passwords and documents in unsecured databases",
-   "title_fa": "فاجعه امنیتی جدید: افشای ۳.۶ میلیارد نام کاربری، پسورد و سند در پایگاه‌های داده حفاظت‌نشده!",
-   "url": "https://engadget.com/2326647/researchers-find-3-6-billion-usernames-passwords-and-documents-in-unsecured-database"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Uber and Lucid start testing fully driverless rides for their robotaxis in San Francisco",
-   "title_fa": "تاکسی‌های تماماً خودران اوبر و لوسید به خیابان‌های سانفرانسیسکو رسیدند!",
-   "url": "https://engadget.com/2326365/uber-and-lucid-start-testing-fully-driverless-rides-for-their-robotaxis-in-san-francisco"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "GTA 6 Running on Windows",
-   "title_fa": "رویای گیمرها به واقعیت نزدیک شد؛ اولین ویدیوی اجرای GTA 6 روی ویندوز لو رفت!",
-   "url": "https://twitter.com/raul_bs3/status/2125213756238291075"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "title_fa": "جهش خیره‌کننده GPT-6؛ هوش مصنوعی عمومی حالا می‌تواند بدون ابزار کمکی پروتئین بسازد!",
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Microsoft declares 'Code Red' after historic outage, internal memos show",
-   "title_fa": "وضعیت قرمز در مایکروسافت؛ اعلام «کد قرمز» درون‌سازمانی پس از قطعی بی‌سابقه کلود!",
-   "url": "https://reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-   "title_fa": "اعترافات جنجالی جنسن هوانگ؛ عذرخواهی رسمی مدیرعامل انویدیا در جلسه عمومی شرکت",
-   "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "A training engine for your local model, using your idle compute",
-   "title_fa": "کارت گرافیک خوابیده سیستم‌تان را به یک آزمایشگاه هوش مصنوعی تبدیل کنید!",
-   "url": "https://github.com/sous-labs/songe"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Ternary Bonsai 2.5 27B",
-   "title_fa": "انقلاب مدل‌های سه‌تایی؛ مدل ۲۷ میلیاردی Ternary Bonsai معرفی شد",
-   "url": "https://prismml.com/news/bonsai-2-5-27b"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-   "title_fa": "شکستن رکورد تاریخی در علم کامپیوتر؛ کاهش پیچیدگی محاسبات ضرب ماتریس به O(n^2.25)!",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-   "title_fa": "جنجال آنتروپیک علیه توسعه‌دهندگان؛ متهم شدن استارتاپ‌ها به سرقت داده‌های هوش مصنوعی!",
-   "url": "https://news.ycombinator.com/item?id=50630809"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Heart attack and stroke risk detectable decades in advance",
-   "title_fa": "پیش‌بینی سکته قلبی و مغزی از دهه‌ها قبل؛ دستاورد نجات‌بخش دانشمندان اسکاتلندی",
-   "url": "https://ed.ac.uk/news/heart-attack-and-stroke-risk-detectable-decades-in-advance"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-   "title_fa": "استاد دانشگاه ییل: بازگشت جنسان هوانگ ضربه‌ای بزرگ به قدرت صنعتی آمریکاست!",
-   "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Even the best AI agents struggle with everyday life",
-   "title_fa": "پیشرفته‌ترین ایجنت‌های هوش مصنوعی هنوز در حل کارهای روزمره لنگ می‌زنند!",
-   "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-   "title_fa": "خرید تخفیف‌های بلک‌فرایدی وال‌مارت مستقیماً از طریق دستیار هوش مصنوعی متـا!",
-   "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Huawei is guilty of conspiracy to steal trade secrets, US jury rules",
-   "title_fa": "دادگاه آمریکا هواوی را به جرم سرقت اسرار تجاری محکوم کرد",
-   "url": "https://engadget.com/2327450/huawei-is-guilty-of-conspiracy-to-steal-trade-secrets-us-jury-rules"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies",
-   "title_fa": "ربات‌ها در آزمون آینه مردود شدند؛ چالش جدید هوش مصنوعی در درک بازتاب‌ها",
-   "url": "https://huggingface.co/papers/2611.33010"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-   "title_fa": "ارتباط پنهانی مدل‌های ایزوله؛ کشف روزنه امنیتی در سرورهای هوش مصنوعی",
-   "url": "https://lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-   "title_fa": "تولد PenGPT: ترنسفورمر بسیار کوچکی که مثل انسان می‌نویسد و نقاشی می‌کند",
-   "url": "https://greydanus.github.io/2026/11/12/pengpt"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
-   "title_fa": "درمان تنبلی مدل‌های هوش مصنوعی با متد RLVB؛ تصمیم‌گیری فقط با شواهد کافی",
-   "url": "https://huggingface.co/papers/2611.32884"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-   "title_fa": "مجموعه رایگان بیش از ۵۰ افکت صوتی حرفه‌ای دکمه برای توسعه‌دهندگان وب",
-   "url": "https://buttons.joshwcomeau.com/"
-  },
   {
    "date": "2026-11-26",
    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
@@ -1398,6 +1270,18 @@
    "title": "Moratorium",
    "title_fa": "بیانیه محققان استنفورد برای توقف موقت توسعه مدل‌های فراتر از مرز کنونی",
    "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Google account banned due to Gemini usage?",
+   "title_fa": "مسدود شدن حساب گوگل به خاطر استفاده از جمینای؟ نگرانی تازه کاربران",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "title_fa": "باگ در ابزار Antigravity گوگل: مصرف سهمیه ۴ برابر شده است",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
   }
  ],
  "telegram_chat_id": "925911315"
