@@ -975,7 +975,18 @@
   "https://expressvpn.com/research/2billion-credentials-exposed": "2026-11-30",
   "https://arxiv.org/abs/2611.27425": "2026-11-30",
   "https://ifuckinghatesnaps.com/": "2026-11-30",
-  "https://cirg.org/": "2026-11-30"
+  "https://cirg.org/": "2026-11-30",
+  "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": "2026-11-30",
+  "https://technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai": "2026-11-30",
+  "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": "2026-11-30",
+  "https://radar.cloudflare.com/post-quantum": "2026-11-30",
+  "https://cyrusjavan.com/posts/solving-with-uniqueness": "2026-11-30",
+  "https://health.clevelandclinic.org/ozempic-babies": "2026-11-30",
+  "https://news.ycombinator.com/item?id=50697631": "2026-11-30",
+  "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4": "2026-11-30",
+  "https://kudmitry.com/articles/self-hosted-software-development-factory": "2026-11-30",
+  "https://dynomight.net/thanks-6": "2026-11-30",
+  "https://idw-online.de/en/news881452": "2026-11-30"
  },
  "reported": [
   {
@@ -1355,6 +1366,30 @@
    "title": "Cryptography Incident Review Group",
    "title_fa": "تشکیل کارگروه بررسی حوادث رمزنگاری (CIRG) پس از پیشرفت‌های ناگهانی هوش مصنوعی!",
    "url": "https://cirg.org/"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Claude and I found a dwarf planet candidate",
+   "title_fa": "کشف یک سیاره کوتوله جدید در لبه منظومه شمسی با همکاری هوش مصنوعی کلود (Claude)!",
+   "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+   "title_fa": "گزارش‌ها از کاهش مجدد ۲۰ تا ۳۰ درصدی عرضه کارت‌های گرافیک گیمینگ انویدیا (Nvidia)",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Self-hosted software development factory",
+   "title_fa": "راه‌اندازی «کارخانه نرم‌افزاری خانگی»: اجرای ۲۴ ساعته ایجنت‌های هوش مصنوعی با مینی‌پی‌سی",
+   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Post-quantum encryption adoption",
+   "title_fa": "گزارش کلودفلر از جهش پذیرش رمزنگاری پسا-کوانتومی در اینترنت",
+   "url": "https://radar.cloudflare.com/post-quantum"
   }
  ],
  "telegram_chat_id": "925911315"
