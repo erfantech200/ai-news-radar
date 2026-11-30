@@ -938,7 +938,44 @@
   "https://adamgreenough.net/blog/wordpress-php-versions": "2026-11-30",
   "https://arxiv.org/abs/2609.37693": "2026-11-30",
   "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code": "2026-11-30",
-  "https://en.zona.media/article/2026/11/23/rosstat_leaked": "2026-11-30"
+  "https://en.zona.media/article/2026/11/23/rosstat_leaked": "2026-11-30",
+  "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body": "2026-11-30",
+  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates": "2026-11-30",
+  "https://engadget.com/2328800/how-to-find-roku-remote": "2026-11-30",
+  "https://engadget.com/2328742/what-speedometer-icon-means-samsung-galaxy-enhanced-processing": "2026-11-30",
+  "https://engadget.com/2327188/common-issues-smart-home-hub": "2026-11-30",
+  "https://engadget.com/2327158/how-to-use-safari-hide-distractions-feature": "2026-11-30",
+  "https://engadget.com/2324757/cool-3d-printer-project-could-upgrade-home": "2026-11-30",
+  "https://engadget.com/2327044/how-to-clean-xbox-series-x": "2026-11-30",
+  "https://engadget.com/2326970/what-apple-threat-notifications-look-like": "2026-11-30",
+  "https://engadget.com/2326954/using-bose-headphones-pros-cons": "2026-11-30",
+  "https://engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying": "2026-11-30",
+  "https://engadget.com/2326880/iphone-settings-two-battery-health-values-reason": "2026-11-30",
+  "https://engadget.com/2326790/xbox-one-owners-play-gta-6": "2026-11-30",
+  "https://engadget.com/2326749/important-apple-mail-security-setting-harder-to-track": "2026-11-30",
+  "https://engadget.com/2326748/ios-27-miniplayer-carplay-game-changer": "2026-11-30",
+  "https://engadget.com/2326736/why-you-shouldnt-put-security-cameras-behind-window": "2026-11-30",
+  "https://engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead": "2026-11-30",
+  "https://engadget.com/2326117/how-do-ai-note-taking-earbuds-work": "2026-11-30",
+  "https://engadget.com/2326731/how-to-use-gemini-app-apple-carplay": "2026-11-30",
+  "https://engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station": "2026-11-30",
+  "https://engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity": "2026-11-30",
+  "https://engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison": "2026-11-30",
+  "https://simonwillison.net/2026/Nov/29/lennys-podcast": "2026-11-30",
+  "https://simonwillison.net/2026/Nov/29/sqlite-utils": "2026-11-30",
+  "https://jannis.io/why-i-cant-sell-you-a-eur1-email-inbox": "2026-11-30",
+  "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege": "2026-11-30",
+  "https://bencane.com/posts/2026-11-25-failover-often": "2026-11-30",
+  "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3": "2026-11-30",
+  "https://bannedfromgoogle.com/": "2026-11-30",
+  "https://ailately.com/articles/chip-smuggling-route-to-china": "2026-11-30",
+  "https://twitter.com/AndrewCurran_/status/2127127873802911864": "2026-11-30",
+  "https://telecom.csail.mit.edu/judy-sammel.html": "2026-11-30",
+  "https://github.com/abedegno/borland-reborn": "2026-11-30",
+  "https://expressvpn.com/research/2billion-credentials-exposed": "2026-11-30",
+  "https://arxiv.org/abs/2611.27425": "2026-11-30",
+  "https://ifuckinghatesnaps.com/": "2026-11-30",
+  "https://cirg.org/": "2026-11-30"
  },
  "reported": [
   {
@@ -1282,6 +1319,42 @@
    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
    "title_fa": "باگ در ابزار Antigravity گوگل: مصرف سهمیه ۴ برابر شده است",
    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "title_fa": "برگزاری پنلی با موضوع نتایج تحقیقات آنتروپیک در کارگاه رمزنگاری دانشگاه MIT",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "title_fa": "ردگیری قاچاق ۹۷۴ میلیون دلاری تراشه‌ها و سرورهای انویدیا به چین در ۴ پرونده قضایی",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "title_fa": "اتهام جدید نویسندگان به انویدیا: دانلود و سید کردن کتاب‌های غیرقانونی در تورنت و اشتراک با ادوبی",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "title_fa": "افشای اطلاعات هویتی نزدیک به ۲ میلیارد کاربر در پایگاه داده‌ای عمومی",
+   "url": "https://expressvpn.com/research/2billion-credentials-exposed"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "title_fa": "روش TrojanMaxxing؛ هک و ایجاد بکتور در مدل‌های هوش مصنوعی بدون نیاز به تمرین و آموزش",
+   "url": "https://arxiv.org/abs/2611.27425"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Cryptography Incident Review Group",
+   "title_fa": "تشکیل کارگروه بررسی حوادث رمزنگاری (CIRG) پس از پیشرفت‌های ناگهانی هوش مصنوعی!",
+   "url": "https://cirg.org/"
   }
  ],
  "telegram_chat_id": "925911315"

@@ -1,0 +1,1273 @@
+{
+ "content": [
+  {
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "source": "github.com",
+   "published": "2026-11-29T21:46:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 279 امتیاز، 173 کامنت",
+   "signal_value": 279,
+   "discussion_url": "https://news.ycombinator.com/item?id=50692564",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [
+    "twitter.com"
+   ],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "research",
+   "story_key": "anthropic-cryptanalysis-breakthrough",
+   "topic_key": "ai-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "برگزاری پنلی با موضوع نتایج تحقیقات آنتروپیک در کارگاه رمزنگاری دانشگاه MIT",
+   "one_liner_fa": "دانشگاه MIT نشستی ویژه برای بررسی دستاورد تئوریک بزرگ آنتروپیک در تحلیل رمزها برگزار کرده که نگرانی‌های گسترده‌ای درباره امنیت الگوریتم‌های مدرن برانگیخته است.",
+   "deep": {
+    "id": "1af241637b",
+    "title_fa": "برگزاری پنلی با موضوع نتایج تحقیقات آنتروپیک در کارگاه رمزنگاری دانشگاه MIT",
+    "summary_fa": "در جریان کارگاه تخصصی رمزنگاری در دانشگاه ام‌آی‌تی (MIT)، پنلی به ارزیابی و درک نتایج و دستاوردهای شرکت آنتروپیک (Anthropic) اختصاص یافته است. این برنامه در ارتباط با پروژه‌های استانداردسازی اثبات دانش صفر (ZKP) و ریپازیتوری لتیس فرانتییر (Latticefrontier) در گیت‌هاب مطرح شده است. تمرکز متخصصان بر این موضوع، توجه جامعه پژوهشگران رمزارز و هوش مصنوعی را به خود جلب کرده است.",
+    "key_points_fa": [
+     "برگزاری پنلی اختصاصی با عنوان «Understanding the Anthropic results» در کارگاه رمزنگاری دانشگاه MIT.",
+     "ثبت اطلاعات در ریپازیتوری توسعه zkpstandard/latticefrontier در پلتفرم گیت‌هاب.",
+     "ارتباط میان نتایج مدل‌های ایمن آنتروپیک و مباحث پیچیده ریاضیات شبکه (Lattice-based) و رمزنگاری مدرن.",
+     "بحث‌های داغ در انجمن‌های فنی با بیش از ۲۷۰ امتیاز در هکر نیوز."
+    ],
+    "why_it_matters_fa": "ورود مراکز آکادمیک سطح اول مانند MIT به ارزیابی مدل‌ها و نتایج اعلامی آنتروپیک نشان می‌دهد سنجش ایمنی هوش مصنوعی به شاخه‌ای جدی از علم رمزنگاری تبدیل شده است.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "وقتی متخصصان رمزنگاری MIT سراغ آنتروپیک می‌روند",
+      "hook_fa": "چرا دانشمندان رمزنگاری دانشگاه MIT باید درباره شرکت هوش مصنوعی Anthropic پنل تخصصی بذارن؟",
+      "angle_fa": "نشان دادن پیوند جدید میان امنیت هوش مصنوعی و دنیای رمزنگاری پیشرفته (ZKP).",
+      "outline_fa": [
+       "اشاره به تشکیل این پنل در ام‌آی‌تی",
+       "نقش شرکت آنتروپیک در تحقیقات امنیت هوش مصنوعی",
+       "چرا علم کریپتوگرافی و اثبات‌های ریاضی آینده بررسی مدل‌های هوش مصنوعی هستن؟"
+      ],
+      "visual_tip_fa": "تصویر لوگوی دانشگاه MIT کنار لوگوی کلود و شرکت Anthropic با استیکر نظرسنجی."
+     },
+     {
+      "format": "پست",
+      "title_fa": "همگرایی هوش مصنوعی و رمزنگاری در MIT",
+      "hook_fa": "چرا آینده هوش مصنوعی در آزمایشگاه‌های رمزنگاری تعیین می‌شود؟",
+      "angle_fa": "تحلیل دلایل اهمیت بررسی مستقل ادعاهای ایمنی شرکت‌های AI توسط جامعه آکادمیک کریپتو.",
+      "outline_fa": [
+       "معرفی رویداد و پنل آنتروپیک در ام‌آی‌تی",
+       "چرا استانداردسازی دانش صفر (Zero-Knowledge) برای مدل‌های هوش مصنوعی حیاتیه؟",
+       "رقابت بر سر اثبات ایمن بودن خروجی چت‌بات‌ها و مدل‌های زبانی",
+       "نتیجه‌گیری در مورد شغل‌های نوظهور ترکیب هوش مصنوعی و رمزنگاری"
+      ],
+      "visual_tip_fa": "اینفوگرافیک تصویری از تعامل شبکه‌های عصبی با پروتکل‌های کریپتوگرافیک ریاضی."
+     }
+    ],
+    "hashtags": [
+     "#آنتروپیک",
+     "#رمزنگاری",
+     "#ام_آی_تی",
+     "#هوش_مصنوعی",
+     "#Anthropic",
+     "#MIT",
+     "#Cryptography"
+    ],
+    "caution_fa": "منبع این خبر تنها یک ثبت کامیت در گیت‌هاب بدون جزئیات مشروح است و محتوای متن مباحث پنل به صورت کامل منتشر نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1af241637b"
+  },
+  {
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "source": "ailately.com",
+   "published": "2026-11-29T18:28:11+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 223 امتیاز، 94 کامنت",
+   "signal_value": 223,
+   "discussion_url": "https://news.ycombinator.com/item?id=50690625",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://ailately.com/photos/chip-smuggling-route-to-china/hero.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ailately.com/photos/chip-smuggling-route-to-china/port-klang.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ailately.com/photos/chip-smuggling-route-to-china/doj-building.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ailately.com/photos/chip-smuggling-route-to-china/commerce-building.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "policy_regulation",
+   "story_key": "us-federal-cases-nvidia-chips-smuggled-china",
+   "topic_key": "nvidia-china-export-controls",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "ردگیری قاچاق ۹۷۴ میلیون دلاری تراشه‌ها و سرورهای انویدیا به چین در ۴ پرونده قضایی",
+   "one_liner_fa": "دادستان‌های فدرال آمریکا از ۴ پرونده بزرگ پرده برداشتند که نشان می‌دهد ۹۷۴ میلیون دلار پردازنده و سرور پیشرفته هوش مصنوعی انویدیا دور از چشم تحریم‌ها به چین ارسال شده است.",
+   "deep": {
+    "id": "00d9fb80f8",
+    "title_fa": "ردگیری قاچاق ۹۷۴ میلیون دلاری تراشه‌ها و سرورهای انویدیا به چین در ۴ پرونده قضایی",
+    "summary_fa": "دادستان‌های فدرال ایالات متحده از ثبت چهار پرونده قضایی خبر داده‌اند که مسیر قاچاق حدود ۹۷۴ میلیون دلار پردازنده‌ها و سرورهای تحریم‌شده انویدیا (Nvidia) به چین را افشا می‌کند. در این شگردها، شرکت‌های صوری مانند یک آژانس املاک ساختگی در فلوریدا با مدارک جعلی اقدام به خرید تراشه‌ها کرده و بارها را از طریق واسطه‌هایی در جنوب شرق آسیا، از جمله مالزی و تایلند، به مقصد چین ارسال می‌کردند. از نوامبر ۲۰۲۵ تاکنون ۱۱ نفر تحت اتهام‌های قاچاق، پول‌شویی و نقض قانون اصلاح کنترل صادرات تحت تعقیب قرار گرفته‌اند که می‌تواند تا ۲۰ سال حبس به دنبال داشته باشد.",
+    "key_points_fa": [
+     "ردگیری ۹۷۴ میلیون دلار تراشه و سرور تحریم‌شده در چهار پرونده از نوامبر ۲۰۲۵ تا اکتبر ۲۰۲۶.",
+     "قاچاق پردازنده‌های رده‌بالای انویدیا شامل مدل‌های A100، H100، H200 و سرورهای مجهز به B200.",
+     "استفاده از شرکت‌های صوری نظیر Janford Realtor در فلوریدا و Hao Global در تگزاس برای ثبت سفارش‌های کاذب.",
+     "پرونده مرتبط با وابستگان سرورهای سوپرمیکرو (Supermicro) شامل هدایت ۵۱۰ میلیون دلار تجهیزات ممنوعه به چین.",
+     "تغییر مسیر محموله‌ها از طریق بنادر جنوب شرق آسیا نظیر مالزی و تایلند جهت دور زدن گمرک آمریکا.",
+     "اعتراف به گناه دو متهم از جمله آلن هاو هسو (Alan Hao Hsu) و ویلی سان (Willy Sun)."
+    ],
+    "why_it_matters_fa": "این پرونده نشان‌دهنده عمق بازار سیاه پردازنده‌های هوش مصنوعی و ناتوانی نسبی تحریم‌ها در برابر شبکه‌های پیچیده دورزدن کنترل‌های صادراتی است؛ موضوعی که جنگ فناوری میان آمریکا و چین را وارد فاز پلیسی-امنیتی جدیدی کرده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "ماجرای قاچاق ۱ میلیارد دلاری چیپ‌های انویدیا به چین!",
+      "hook_fa": "باورتون میشه یه بنگاه املاک ساختگی توی فلوریدا تونسته چیپ‌های ممنوعه انویدیا رو به چین قاچاق کنه؟",
+      "angle_fa": "روایت داستانی و هیجان‌انگیز از ترفندهای بازار سیاه برای دور زدن قدرتمندترین قوانین تحریم فناوری دنیا.",
+      "outline_fa": [
+       "شروع با رقم باورنکردنی ۹۷۴ میلیون دلار چیپ قاچاق‌شده",
+       "افشای حقه بنگاه املاک قلابی و ثبت شرکت‌های صوری در آمریکا",
+       "مسیر انتقال سخت‌افزار از تگزاس و کالیفرنیا به مالزی و سپس چین",
+       "معرفی تراشه‌های ضبط‌شده از جمله H200 و B200 و سرنوشت متهمان"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر گراف‌های داخل مقاله (نمودار ارزش پرونده‌ها و خط زمانی)، عکس چیپ‌های B200 و H200 انویدیا با موشن‌گرافیک نقشه عبور بار از آسیا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت پرده قاچاق ۹۷۴ میلیون دلاری انویدیا به چین",
+      "hook_fa": "آمریکا فکر می‌کرد جلوی ورود چیپ به چین رو گرفته، اما این ۴ پرونده دادگاه همه چیز رو لو داد!",
+      "angle_fa": "تحلیل گام‌به‌گام و اسلایدی چهار پرونده فدرال و مهندسی معکوس مسیرهای دور زدن قانون.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی ابعاد پرونده و رقم ۹۷۴ میلیون دلاری",
+       "اسلاید ۲: شگرد سه‌مرحله‌ای (شرکت پوششی، فاکتور صوری، ترانزیت آسیا)",
+       "اسلاید ۳: جزئیات پرونده سوپرمیکرو و بزرگ‌ترین محموله ۵۱۰ میلیون دلاری",
+       "اسلاید ۴: موضع انویدیا و ترامپ پیرامون فروش چیپ‌های H200",
+       "اسلاید ۵: نتیجه‌گیری و سوال تعاملی از مخاطب درباره پیروز نهایی جنگ هوش مصنوعی"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهای شبیه به پرونده‌های محرمانه پلیسی، همراه با جداول ارزش مالی هر پرونده برگرفته از آمار وزارت دادگستری آمریکا در متن."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#تحریم_تکنولوژی",
+     "#هوش_مصنوعی",
+     "#چین_و_آمریکا",
+     "#Nvidia",
+     "#AIHardware",
+     "#GPU"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "00d9fb80f8"
+  },
+  {
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "source": "torrentfreak.com",
+   "published": "2026-11-29T16:24:27+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 312 امتیاز، 84 کامنت",
+   "signal_value": 312,
+   "discussion_url": "https://news.ycombinator.com/item?id=50689389",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://torrentfreak.com/images/matrix-fea.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://torrentfreak.com/images/nvidia-adobe.png",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "nvidia-seeded-pirated-books-lawsuit",
+   "topic_key": "ai-copyright-lawsuits",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "اتهام جدید نویسندگان به انویدیا: دانلود و سید کردن کتاب‌های غیرقانونی در تورنت و اشتراک با ادوبی",
+   "one_liner_fa": "نویسندگان در شکایتی تازه انویدیا را متهم کردند که ده‌ها هزار کتاب کپی‌رایت‌دار را برای آموزش مدل‌ها تورنت کرده و آن‌ها را با شرکت ادوبی نیز به اشتراک گذاشته است.",
+   "deep": {
+    "id": "2fa5b8ed1a",
+    "title_fa": "اتهام جدید نویسندگان به انویدیا: دانلود و سید کردن کتاب‌های غیرقانونی در تورنت و اشتراک با ادوبی",
+    "summary_fa": "گروهی از نویسندگان در شکایت اصلاح‌شده خود علیه انویدیا (Nvidia) مدعی شدند این شرکت نه‌تنها کتاب‌های دارای کپی‌رایت را از آرشیوهای غیرقانونی نظیر آناز آرکایو (Anna's Archive) و لیب‌جن (LibGen) دانلود کرده، بلکه آن‌ها را از طریق بیت‌تورنت (BitTorrent) آپلود و برای دیگران سید (Seed) کرده است. شاکیان ادعا می‌کنند کدهای تورنت انویدیا نشان می‌دهد قابلیت آپلود کاملاً بسته نشده بود. علاوه بر این، در دادخواست ادعا شده که انویدیا این داده‌ها را در قالب پروژه‌ای با ادوبی (Adobe) شامل ۲۵۰ میلیون صفحه به اشتراک گذاشته است.",
+    "key_points_fa": [
+     "شکایت گروهی نویسندگانی چون عبدی ناظمیان (Abdi Nazemian) و سوزان اورلئان (Susan Orlean) در دادگاه کالیفرنیا.",
+     "استفاده انویدیا از ابزارهای aria2c و سرویس ابری put.io برای دریافت فایل‌ها از کتابخانه‌های غیررسمی.",
+     "اتهام سید کردن (Seeding) و بازنشر بخش‌هایی از کتاب‌های دانلودشده در شبکه تورنت برای دیگران.",
+     "ادعای مشارکت داده‌ای با ادوبی (Adobe) در قالب «PDF Extraction Project» با ۲۵۰ میلیون صفحه متن.",
+     "ذکر همکاری‌های مشابه با شرکت‌های هوش مصنوعی کوهیر (Cohere) و ایمبیو (Imbue) در اشتراک دیتای خام.",
+     "موعد پاسخ رسمی انویدیا به شکایت جدید در دسامبر تعیین شده است."
+    ],
+    "why_it_matters_fa": "اگر دادگاه بپذیرد که انویدیا در حین دانلود، فایل‌ها را بازنشر (سید) کرده است، دفاعیه «استفاده منصفانه» (Fair Use) برای آموزش هوش مصنوعی با چالشی جدی روبه‌رو می‌شود و می‌تواند ابعاد جریمه‌های نقض حق نشر را نجومی کند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "رسوایی تورنتی انویدیا و پای ادوبی در ماجرا!",
+      "hook_fa": "انویدیا متهم شد که مثل یک کاربر عادی نشسته تورنت دانلود کرده و حتی کتاب‌ها رو سید هم کرده!",
+      "angle_fa": "نگاهی طنزآمیز اما حقوقی و فنی به رفتار عجیب باارزش‌ترین شرکت سخت‌افزاری جهان در استفاده از تورنت.",
+      "outline_fa": [
+       "توضیح شکایت اصلاح‌شده و داستان دانلود کتاب‌ها از LibGen و Anna's Archive",
+       "ماجرای کدهای اختصاصی انویدیا و غیرفعال نکردن آپلود تورنت (Seeding)",
+       "معامله پنهانی با ادوبی: ۲۵۰ میلیون صفحه کتاب در ازای استفاده ادوبی از مدل‌های انویدیا",
+       "چرا این پرونده برعکس بقیه شکایت‌های هوش مصنوعی خطرناک‌تره؟"
+      ],
+      "visual_tip_fa": "ترکیب لوگوی انویدیا با آیکون کلاسیک بیت‌تورنت و اسکرین‌شات‌هایی از شکایت‌نامه ثبت‌شده در دادگاه کالیفرنیا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "چرا ماجرای سید کردن انویدیا دردسرساز شد؟",
+      "hook_fa": "دانلود برای هوش مصنوعی مجازه، اما اگه سید کنی چی میشه؟ اشتباه بزرگ انویدیا!",
+      "angle_fa": "بررسی فنی تفاوت دانلود برای آموزش مدل در مقابل توزیع غیرقانونی محتوا روی بستر P2P.",
+      "outline_fa": [
+       "اسلاید ۱: توضیح مفهوم دانلود در برابر سید کردن در پروتکل تورنت",
+       "اسلاید ۲: شواهد استخراج‌شده از ابزارهای aria2c و put.io انویدیا",
+       "اسلاید ۳: پروژه مشترک ۲۵۰ میلیون صفحه‌ای با Adobe و ادغام در پایپ‌لاین NeMo",
+       "اسلاید ۴: مقایسه پرونده انویدیا با رای قبلی قاضی درباره شرکت متا (Meta)",
+       "اسلاید ۵: نتیجه حقوقی که می‌تواند غول‌های هوش مصنوعی را زمین‌گیر کند"
+      ],
+      "visual_tip_fa": "اینفوگرافیک ساده‌ای که نشان دهد چطور پروتکل تورنت در حین دانلود اقدام به آپلود به دیگران می‌کند."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#کپی_رایت",
+     "#ادوبی",
+     "#تورنت",
+     "#هوش_مصنوعی",
+     "#Nvidia",
+     "#Adobe",
+     "#Copyright"
+    ],
+    "caution_fa": "ادعای این‌که کتاب‌های مشخص خود شاکیان برای دیگران آپلود شده، در دادخواست با عبارت «بر اساس اطلاعات و باور» (Information and belief) ثبت شده و هنوز حکم نهایی دادگاه صادر نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "2fa5b8ed1a"
+  },
+  {
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "source": "expressvpn.com",
+   "published": "2026-11-29T17:26:09+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 194 امتیاز، 93 کامنت",
+   "signal_value": 194,
+   "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "two-billion-credentials-exposed-database",
+   "topic_key": "massive-data-leaks",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "افشای اطلاعات هویتی نزدیک به ۲ میلیارد کاربر در پایگاه داده‌ای عمومی",
+   "one_liner_fa": "یک پایگاه داده عمومی بدون هیچ رمز یا حفاظتی کشف شده که حاوی اطلاعات ورود حدود ۲ میلیارد حساب کاربری در سراسر جهان است.",
+   "deep": {
+    "id": "1f2f32cb93",
+    "title_fa": "افشای اطلاعات هویتی نزدیک به ۲ میلیارد کاربر در پایگاه داده‌ای عمومی",
+    "summary_fa": "تیم تحقیقاتی اکسپرس وی‌پی‌ان (ExpressVPN) در گزارشی خبر از کشف یک پایگاه داده عمومی و فاقد لایه‌های امنیتی داد که نزدیک به دو میلیارد رکورد اطلاعات هویتی و رمزهای عبور در آن به صورت بی‌حفاظ رها شده است. به دلیل وسعت داده‌ها، این افشاگری در میان بزرگ‌ترین رخدادهای امنیت سایبری سال‌های اخیر ارزیابی می‌شود. هنوز جزئیات کاملی از سازمان هدف یا منشأ دقیق بارگذاری این پایگاه داده در متن گزارش منتشر نشده است.",
+    "key_points_fa": [
+     "افشای نزدیک به ۲ میلیارد (2B) رکورد اطلاعات ورود و کاربری در یک دیتابیس عمومی.",
+     "دسترسی آزاد به پایگاه داده بدون نیاز به رمز عبور یا احراز هویت.",
+     "کشف و انتشار اولیه این گزارش توسط واحد پژوهشی ExpressVPN.",
+     "ریسک جدی حملات پرکردن اطلاعات (Credential Stuffing) برای کاربران اینترنت در سطح جهان."
+    ],
+    "why_it_matters_fa": "با دسترسی عمومی به ۲ میلیارد اکانت، احتمال موج جدیدی از هک‌های زنجیره‌ای بالا می‌رود و ضرورت استفاده از پسوردهای یکتا و ورود دو‌مرحله‌ای را صدچندان می‌کند.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "هشدار امنیتی: لو رفتن ۲ میلیارد پسورد!",
+      "hook_fa": "همین الان پسوردهای مهم‌تون رو عوض کنید؛ ۲ میلیارد اکانت روی اینترنت بدون رمز رها شده!",
+      "angle_fa": "هشدار فوری و ترغیب کاربران به چک کردن پسوردها و فعال‌سازی احراز هویت دومرحله‌ای.",
+      "outline_fa": [
+       "اعلام فوری خبر نشت ۲ میلیارد اکانت توسط اکسپرس وی‌پی‌ان",
+       "توضیح کوتاه اینکه دیتابیس کاملاً پابلیک و بدون پسورد بوده",
+       "۳ کار واجب و فوری: تعویض رمزهای تکراری، فعال‌سازی 2FA، استفاده از پسورد منیجر",
+       "باکس ریپلای برای پاسخ به سوالات امنیتی کاربران"
+      ],
+      "visual_tip_fa": "استفاده از تم قرمز رنگ هشدار (Alert) همراه با تایپوگرافی عدد بزرگ ۲ میلیارد روی پس‌زمینه گرافیکی امنیت شبکه."
+     },
+     {
+      "format": "پست",
+      "title_fa": "بزرگ‌ترین نشت پسورد سال: ۲ میلیارد رکورد در خطر!",
+      "hook_fa": "آیا پسورد شما هم توی این دیتابیس ۲ میلیاردی هست؟",
+      "angle_fa": "بررسی اثرات جانبی نشت‌های عظیم اطلاعاتی بر کاربران عادی و نحوه محافظت در برابر آنها.",
+      "outline_fa": [
+       "جزئیات نشت اطلاعات کشف شده توسط ExpressVPN",
+       "معنای واقعی خطر «Credential Stuffing» برای کاربران چیست؟",
+       "چرا نباید از یک پسورد برای چند سایت استفاده کرد؟",
+       "معرفی ابزارهای بررسی امن بودن اکانت و تغییر رفتار پسوردگذاری"
+      ],
+      "visual_tip_fa": "طراحی کاور با علامت قفل شکسته و عدد ۲ میلیارد با افکت نئونی سایبری."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#هک",
+     "#پسورد",
+     "#اکسپرس_وی‌پی‌ان",
+     "#CyberSecurity",
+     "#DataLeak"
+    ],
+    "caution_fa": "متن تفصیلی مقاله در منبع باز نشده و صرفاً بر اساس تیتر و اطلاعات اولیه پژوهشی ExpressVPN گزارش شده است؛ از گمانه‌زنی درباره نام شرکت قربانی خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1f2f32cb93"
+  },
+  {
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "source": "arxiv.org",
+   "published": "2026-11-29T17:12:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 194 امتیاز، 68 کامنت",
+   "signal_value": 194,
+   "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://arxiv.org/icons/licenses/by-4.0.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "trojanmaxxing-vlm-weight-space-backdoors",
+   "topic_key": "ai-model-backdoors",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "روش TrojanMaxxing؛ هک و ایجاد بکتور در مدل‌های هوش مصنوعی بدون نیاز به تمرین و آموزش",
+   "one_liner_fa": "پژوهشگران روشی موسوم به TrojanMaxxing ابداع کردند که می‌تواند تنها با یک بار دستکاری فضای وزن‌های مدل هوش مصنوعی بینایی-زبانی، درِ پشتی پنهان ایجاد کند.",
+   "deep": {
+    "id": "abb9f28457",
+    "title_fa": "روش TrojanMaxxing؛ هک و ایجاد بکتور در مدل‌های هوش مصنوعی بدون نیاز به تمرین و آموزش",
+    "summary_fa": "پژوهشگران در مقاله‌ای جدید تکنیکی به نام تروجان‌مکسینگ (TrojanMaxxing) را معرفی کرده‌اند که امکان تزریق بکتور به مدل‌های بینایی-زبانی (VLM) را تنها از طریق «برنامه‌نویسی فضای وزن‌ها» (WSP) فراهم می‌کند. در این شیوه، ایجنت‌های هوش مصنوعی پیشرفته نظیر کلود اوپوس ۵.۵ (Claude Opus 5.5) و میتوس ۵.۲ (Mythos 5.2) بدون فرآیندهای بهینه‌سازی گرادیان یا آموزش مجدد، مستقیماً وزن‌های شبکه را خوانده و با ویرایش مستقیم، تریگرهای بصری مخفی در مدل تعبیه می‌کنند. این نفوذها بدون کاهش دقت اصلی مدل، نرخ موفقیت بالایی به همراه داشته‌اند.",
+    "key_points_fa": [
+     "معرفی شیوه حمله بدون نیاز به آموزش مجدد با عنوان TrojanMaxxing بر بستر پلتفرم آرکایو (arXiv).",
+     "استفاده از رویکرد برنامه‌نویسی فضای وزن‌ها (Weight-Space Programming) به جای گرادیان دیسنت سنتی.",
+     "استفاده از ایجنت‌های مدل‌های هوشمند شامل Claude Opus 5.5 و Mythos 5.2 برای تحلیل و اصلاح وزن‌ها.",
+     "نرخ موفقیت ۹۳ تا ۱۰۰ درصدی در دور زدن سیستم‌های تعدیل محتوا (Content Moderation).",
+     "نرخ موفقیت ۷۸ تا ۱۰۰ درصدی در بخش پردازش تصویر و OCR بدون تغییر در عملکرد مدل در داده‌های عادی.",
+     "قابلیت اجرای حمله صرفاً با درخواست متنی از یک مدل زبانی بدون نیاز به دسترسی به داده‌های تمرینی."
+    ],
+    "why_it_matters_fa": "این کشف زنگ خطر بزرگی برای ایمنی هوش مصنوعی است؛ زیرا دیگر برای تخریب یا نفوذ به مدل‌ها نیازی به زیرساخت‌های عظیم پردازشی نیست و یک هوش مصنوعی می‌تواند کدهای مغزی هوش مصنوعی دیگر را مخفیانه تغییر دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هک مغز هوش مصنوعی بدون حتی یک خط آموزش!",
+      "hook_fa": "فکر می‌کردید برای هک کردن هوش مصنوعی باید ماه‌ها زمان بذارید؟ حالا مدل‌ها خودشون دارن همدیگه رو آلوده می‌کنن!",
+      "angle_fa": "روایت مفهومی و جذاب از این‌که چطور هوش مصنوعی با خواندن اوزان عصبی مدل‌های دیگر می‌تواند بدون آموزش، در پشتی بسازد.",
+      "outline_fa": [
+       "توضیح کوتاه اینکه وزن‌های شبکه عصبی چی هستن",
+       "روایت شاهکار یا فاجعه روش تروجان‌مکسینگ: یک پرامپت ساده به کلود برای تغییر مدل دیگر",
+       "آمار خیره‌کننده موفقیت تا ۱۰۰٪ در دور زدن فیلترهای اخلاقی",
+       "پیامدهای امنیتی این اتفاق برای آینده مدل‌های اوپن‌سورس و تجاری"
+      ],
+      "visual_tip_fa": "نمایش دیاگرام‌های بصری مقاله، بازسازی شماتیک وزن‌های شبکه عصبی و تریگرهای بصری نامحسوس روی تصاویر."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "تروجان‌مکسینگ چیست و چرا پژوهشگران را ترسانده؟",
+      "hook_fa": "وقتی هوش مصنوعی مثل یک جراح، وزن‌های مدل‌های دیگر رو دستکاری می‌کنه!",
+      "angle_fa": "توضیح فنی ساده‌سازی‌شده مفهوم Weight-Space Programming برای مخاطبان علاقه‌مند به هوش مصنوعی عمیق.",
+      "outline_fa": [
+       "اسلاید ۱: تعریف تکنیک Weight-Space Programming (برنامه‌نویسی وزن‌ها)",
+       "اسلاید ۲: مقایسه روش قدیمی هک مدل (تزریق دیتا) با روش جدید تک‌مرحله‌ای (One-shot)",
+       "اسلاید ۳: نقش ایجنت‌های Claude Opus 5.5 در بازنویسی مغز مدل هدف",
+       "اسلاید ۴: خطرات پیش‌رو برای پلتفرم‌های مانیتورینگ محتوا و خوانش تصویر",
+       "اسلاید ۵: راهکارهای احتمالی متخصصان امنیت سایبری هوش مصنوعی"
+      ],
+      "visual_tip_fa": "استفاده از اسلایدهای تیره با ترکیب کدهای پایتون و ماتریس وزن‌ها، همراه با تصاویر مقایسه‌ای عملکرد مدل آلوده و سالم از مقاله ArXiv."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_هوش_مصنوعی",
+     "#هک",
+     "#کلود",
+     "#شبکه_عصبی",
+     "#AISafety",
+     "#MachineLearning",
+     "#ArXiv"
+    ],
+    "caution_fa": "این گزارش حاصل یک مقاله پیش‌انتشار (Preprint) در ArXiv است و هنوز داوری همتا (Peer Review) نشده؛ محتوا باید صرفاً به عنوان آگاهی‌بخشی امنیتی ارائه شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "abb9f28457"
+  }
+ ],
+ "others": [
+  {
+   "title": "Cryptography Incident Review Group",
+   "url": "https://cirg.org/",
+   "source": "cirg.org",
+   "published": "2026-11-29T01:10:45+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 168 امتیاز، 77 کامنت",
+   "signal_value": 168,
+   "discussion_url": "https://news.ycombinator.com/item?id=50683945",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "cryptography-incident-review-group-launch",
+   "topic_key": "ai-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "تشکیل کارگروه بررسی حوادث رمزنگاری (CIRG) پس از پیشرفت‌های ناگهانی هوش مصنوعی!",
+   "one_liner_fa": "در پی شایعات و دستاوردهای اخیر پیرامون شکستن رمزنگاری کلاسیک، کارگروهی تخصصی برای ارزیابی ریسک‌ها و پاسخ به آسیب‌پذیری‌های امنیتی تشکیل شد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b48672509c"
+  }
+ ],
+ "scored": [
+  {
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "source": "TechCrunch",
+   "published": "2026-11-29T21:54:57+00:00",
+   "origin": "TechCrunch",
+   "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "hardware_chips",
+   "story_key": "smart-contact-lenses-bandages-wearables",
+   "topic_key": "next-gen-wearables",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "60e7dd75a3"
+  },
+  {
+   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "source": "TechCrunch",
+   "published": "2026-11-29T21:29:31+00:00",
+   "origin": "TechCrunch",
+   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "hedge-fund-recording-dates-ai",
+   "topic_key": "ai-privacy-controversies",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "4193f290e6"
+  },
+  {
+   "title": "This important Apple Mail security setting makes you harder to track",
+   "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
+   "source": "Engadget",
+   "published": "2026-11-29T22:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "It hides your IP address and privately accesses remote content.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-important-apple-mail-security-setting-makes-you-harder-to-track/l-intro-1795540302.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "other_tech",
+   "story_key": "apple-mail-privacy-tracking-protection",
+   "topic_key": "apple-privacy-features",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3fa6c1c9f3"
+  },
+  {
+   "title": "How do AI note-taking earbuds work?",
+   "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
+   "source": "Engadget",
+   "published": "2026-11-29T21:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Plaud and Anker's latest earbuds double as recorders, and one doesn't even need a smartphone.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/how-do-ai-note-taking-earbuds-work/l-intro-1795201670.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "ai-note-taking-earbuds-explainer",
+   "topic_key": "ai-wearables",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "98fe7e1dc5"
+  },
+  {
+   "title": "How to use Gemini on Apple's CarPlay",
+   "url": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
+   "source": "Engadget",
+   "published": "2026-11-29T20:45:00+00:00",
+   "origin": "Engadget",
+   "summary": "Since iOS 27, Apple has been more willing to let other AI assistants in, both on devices and services like CarPlay.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/how-to-use-gemini-on-apples-carplay/l-intro-1795516489.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "gemini-on-apple-carplay",
+   "topic_key": "gemini-ecosystem",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "042b1ac570"
+  },
+  {
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison",
+   "published": "2026-11-29T23:58:09+00:00",
+   "origin": "Simon Willison",
+   "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these thing",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "simon-willison-coding-solved-discussion",
+   "topic_key": "ai-coding-impact",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "bac68c4c09"
+  },
+  {
+   "title": "Why I can't sell you a €1 email inbox",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "source": "jannis.io",
+   "published": "2026-11-29T18:35:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 671 امتیاز، 321 کامنت",
+   "signal_value": 671,
+   "discussion_url": "https://news.ycombinator.com/item?id=50690685",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "economics-of-cheap-email-hosting",
+   "topic_key": "email-infrastructure",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "bea0e4d116"
+  },
+  {
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "source": "torrentfreak.com",
+   "published": "2026-11-29T16:24:27+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 312 امتیاز، 84 کامنت",
+   "signal_value": 312,
+   "discussion_url": "https://news.ycombinator.com/item?id=50689389",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://torrentfreak.com/images/matrix-fea.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://torrentfreak.com/images/nvidia-adobe.png",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "nvidia-seeded-pirated-books-lawsuit",
+   "topic_key": "ai-copyright-lawsuits",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "اتهام جدید نویسندگان به انویدیا: دانلود و سید کردن کتاب‌های غیرقانونی در تورنت و اشتراک با ادوبی",
+   "one_liner_fa": "نویسندگان در شکایتی تازه انویدیا را متهم کردند که ده‌ها هزار کتاب کپی‌رایت‌دار را برای آموزش مدل‌ها تورنت کرده و آن‌ها را با شرکت ادوبی نیز به اشتراک گذاشته است.",
+   "deep": {
+    "id": "2fa5b8ed1a",
+    "title_fa": "اتهام جدید نویسندگان به انویدیا: دانلود و سید کردن کتاب‌های غیرقانونی در تورنت و اشتراک با ادوبی",
+    "summary_fa": "گروهی از نویسندگان در شکایت اصلاح‌شده خود علیه انویدیا (Nvidia) مدعی شدند این شرکت نه‌تنها کتاب‌های دارای کپی‌رایت را از آرشیوهای غیرقانونی نظیر آناز آرکایو (Anna's Archive) و لیب‌جن (LibGen) دانلود کرده، بلکه آن‌ها را از طریق بیت‌تورنت (BitTorrent) آپلود و برای دیگران سید (Seed) کرده است. شاکیان ادعا می‌کنند کدهای تورنت انویدیا نشان می‌دهد قابلیت آپلود کاملاً بسته نشده بود. علاوه بر این، در دادخواست ادعا شده که انویدیا این داده‌ها را در قالب پروژه‌ای با ادوبی (Adobe) شامل ۲۵۰ میلیون صفحه به اشتراک گذاشته است.",
+    "key_points_fa": [
+     "شکایت گروهی نویسندگانی چون عبدی ناظمیان (Abdi Nazemian) و سوزان اورلئان (Susan Orlean) در دادگاه کالیفرنیا.",
+     "استفاده انویدیا از ابزارهای aria2c و سرویس ابری put.io برای دریافت فایل‌ها از کتابخانه‌های غیررسمی.",
+     "اتهام سید کردن (Seeding) و بازنشر بخش‌هایی از کتاب‌های دانلودشده در شبکه تورنت برای دیگران.",
+     "ادعای مشارکت داده‌ای با ادوبی (Adobe) در قالب «PDF Extraction Project» با ۲۵۰ میلیون صفحه متن.",
+     "ذکر همکاری‌های مشابه با شرکت‌های هوش مصنوعی کوهیر (Cohere) و ایمبیو (Imbue) در اشتراک دیتای خام.",
+     "موعد پاسخ رسمی انویدیا به شکایت جدید در دسامبر تعیین شده است."
+    ],
+    "why_it_matters_fa": "اگر دادگاه بپذیرد که انویدیا در حین دانلود، فایل‌ها را بازنشر (سید) کرده است، دفاعیه «استفاده منصفانه» (Fair Use) برای آموزش هوش مصنوعی با چالشی جدی روبه‌رو می‌شود و می‌تواند ابعاد جریمه‌های نقض حق نشر را نجومی کند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "رسوایی تورنتی انویدیا و پای ادوبی در ماجرا!",
+      "hook_fa": "انویدیا متهم شد که مثل یک کاربر عادی نشسته تورنت دانلود کرده و حتی کتاب‌ها رو سید هم کرده!",
+      "angle_fa": "نگاهی طنزآمیز اما حقوقی و فنی به رفتار عجیب باارزش‌ترین شرکت سخت‌افزاری جهان در استفاده از تورنت.",
+      "outline_fa": [
+       "توضیح شکایت اصلاح‌شده و داستان دانلود کتاب‌ها از LibGen و Anna's Archive",
+       "ماجرای کدهای اختصاصی انویدیا و غیرفعال نکردن آپلود تورنت (Seeding)",
+       "معامله پنهانی با ادوبی: ۲۵۰ میلیون صفحه کتاب در ازای استفاده ادوبی از مدل‌های انویدیا",
+       "چرا این پرونده برعکس بقیه شکایت‌های هوش مصنوعی خطرناک‌تره؟"
+      ],
+      "visual_tip_fa": "ترکیب لوگوی انویدیا با آیکون کلاسیک بیت‌تورنت و اسکرین‌شات‌هایی از شکایت‌نامه ثبت‌شده در دادگاه کالیفرنیا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "چرا ماجرای سید کردن انویدیا دردسرساز شد؟",
+      "hook_fa": "دانلود برای هوش مصنوعی مجازه، اما اگه سید کنی چی میشه؟ اشتباه بزرگ انویدیا!",
+      "angle_fa": "بررسی فنی تفاوت دانلود برای آموزش مدل در مقابل توزیع غیرقانونی محتوا روی بستر P2P.",
+      "outline_fa": [
+       "اسلاید ۱: توضیح مفهوم دانلود در برابر سید کردن در پروتکل تورنت",
+       "اسلاید ۲: شواهد استخراج‌شده از ابزارهای aria2c و put.io انویدیا",
+       "اسلاید ۳: پروژه مشترک ۲۵۰ میلیون صفحه‌ای با Adobe و ادغام در پایپ‌لاین NeMo",
+       "اسلاید ۴: مقایسه پرونده انویدیا با رای قبلی قاضی درباره شرکت متا (Meta)",
+       "اسلاید ۵: نتیجه حقوقی که می‌تواند غول‌های هوش مصنوعی را زمین‌گیر کند"
+      ],
+      "visual_tip_fa": "اینفوگرافیک ساده‌ای که نشان دهد چطور پروتکل تورنت در حین دانلود اقدام به آپلود به دیگران می‌کند."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#کپی_رایت",
+     "#ادوبی",
+     "#تورنت",
+     "#هوش_مصنوعی",
+     "#Nvidia",
+     "#Adobe",
+     "#Copyright"
+    ],
+    "caution_fa": "ادعای این‌که کتاب‌های مشخص خود شاکیان برای دیگران آپلود شده، در دادخواست با عبارت «بر اساس اطلاعات و باور» (Information and belief) ثبت شده و هنوز حکم نهایی دادگاه صادر نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "2fa5b8ed1a"
+  },
+  {
+   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "source": "github.com",
+   "published": "2026-11-29T21:46:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 279 امتیاز، 173 کامنت",
+   "signal_value": 279,
+   "discussion_url": "https://news.ycombinator.com/item?id=50692564",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [
+    "twitter.com"
+   ],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "research",
+   "story_key": "anthropic-cryptanalysis-breakthrough",
+   "topic_key": "ai-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "برگزاری پنلی با موضوع نتایج تحقیقات آنتروپیک در کارگاه رمزنگاری دانشگاه MIT",
+   "one_liner_fa": "دانشگاه MIT نشستی ویژه برای بررسی دستاورد تئوریک بزرگ آنتروپیک در تحلیل رمزها برگزار کرده که نگرانی‌های گسترده‌ای درباره امنیت الگوریتم‌های مدرن برانگیخته است.",
+   "deep": {
+    "id": "1af241637b",
+    "title_fa": "برگزاری پنلی با موضوع نتایج تحقیقات آنتروپیک در کارگاه رمزنگاری دانشگاه MIT",
+    "summary_fa": "در جریان کارگاه تخصصی رمزنگاری در دانشگاه ام‌آی‌تی (MIT)، پنلی به ارزیابی و درک نتایج و دستاوردهای شرکت آنتروپیک (Anthropic) اختصاص یافته است. این برنامه در ارتباط با پروژه‌های استانداردسازی اثبات دانش صفر (ZKP) و ریپازیتوری لتیس فرانتییر (Latticefrontier) در گیت‌هاب مطرح شده است. تمرکز متخصصان بر این موضوع، توجه جامعه پژوهشگران رمزارز و هوش مصنوعی را به خود جلب کرده است.",
+    "key_points_fa": [
+     "برگزاری پنلی اختصاصی با عنوان «Understanding the Anthropic results» در کارگاه رمزنگاری دانشگاه MIT.",
+     "ثبت اطلاعات در ریپازیتوری توسعه zkpstandard/latticefrontier در پلتفرم گیت‌هاب.",
+     "ارتباط میان نتایج مدل‌های ایمن آنتروپیک و مباحث پیچیده ریاضیات شبکه (Lattice-based) و رمزنگاری مدرن.",
+     "بحث‌های داغ در انجمن‌های فنی با بیش از ۲۷۰ امتیاز در هکر نیوز."
+    ],
+    "why_it_matters_fa": "ورود مراکز آکادمیک سطح اول مانند MIT به ارزیابی مدل‌ها و نتایج اعلامی آنتروپیک نشان می‌دهد سنجش ایمنی هوش مصنوعی به شاخه‌ای جدی از علم رمزنگاری تبدیل شده است.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "وقتی متخصصان رمزنگاری MIT سراغ آنتروپیک می‌روند",
+      "hook_fa": "چرا دانشمندان رمزنگاری دانشگاه MIT باید درباره شرکت هوش مصنوعی Anthropic پنل تخصصی بذارن؟",
+      "angle_fa": "نشان دادن پیوند جدید میان امنیت هوش مصنوعی و دنیای رمزنگاری پیشرفته (ZKP).",
+      "outline_fa": [
+       "اشاره به تشکیل این پنل در ام‌آی‌تی",
+       "نقش شرکت آنتروپیک در تحقیقات امنیت هوش مصنوعی",
+       "چرا علم کریپتوگرافی و اثبات‌های ریاضی آینده بررسی مدل‌های هوش مصنوعی هستن؟"
+      ],
+      "visual_tip_fa": "تصویر لوگوی دانشگاه MIT کنار لوگوی کلود و شرکت Anthropic با استیکر نظرسنجی."
+     },
+     {
+      "format": "پست",
+      "title_fa": "همگرایی هوش مصنوعی و رمزنگاری در MIT",
+      "hook_fa": "چرا آینده هوش مصنوعی در آزمایشگاه‌های رمزنگاری تعیین می‌شود؟",
+      "angle_fa": "تحلیل دلایل اهمیت بررسی مستقل ادعاهای ایمنی شرکت‌های AI توسط جامعه آکادمیک کریپتو.",
+      "outline_fa": [
+       "معرفی رویداد و پنل آنتروپیک در ام‌آی‌تی",
+       "چرا استانداردسازی دانش صفر (Zero-Knowledge) برای مدل‌های هوش مصنوعی حیاتیه؟",
+       "رقابت بر سر اثبات ایمن بودن خروجی چت‌بات‌ها و مدل‌های زبانی",
+       "نتیجه‌گیری در مورد شغل‌های نوظهور ترکیب هوش مصنوعی و رمزنگاری"
+      ],
+      "visual_tip_fa": "اینفوگرافیک تصویری از تعامل شبکه‌های عصبی با پروتکل‌های کریپتوگرافیک ریاضی."
+     }
+    ],
+    "hashtags": [
+     "#آنتروپیک",
+     "#رمزنگاری",
+     "#ام_آی_تی",
+     "#هوش_مصنوعی",
+     "#Anthropic",
+     "#MIT",
+     "#Cryptography"
+    ],
+    "caution_fa": "منبع این خبر تنها یک ثبت کامیت در گیت‌هاب بدون جزئیات مشروح است و محتوای متن مباحث پنل به صورت کامل منتشر نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1af241637b"
+  },
+  {
+   "title": "Banned from Google?",
+   "url": "https://bannedfromgoogle.com/",
+   "source": "bannedfromgoogle.com",
+   "published": "2026-11-29T23:02:27+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 251 امتیاز، 118 کامنت",
+   "signal_value": 251,
+   "discussion_url": "https://news.ycombinator.com/item?id=50693315",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "big_tech",
+   "story_key": "google-account-bans-tracking-site",
+   "topic_key": "google-account-bans",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1a22482e91"
+  },
+  {
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "source": "ailately.com",
+   "published": "2026-11-29T18:28:11+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 223 امتیاز، 94 کامنت",
+   "signal_value": 223,
+   "discussion_url": "https://news.ycombinator.com/item?id=50690625",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://ailately.com/photos/chip-smuggling-route-to-china/hero.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ailately.com/photos/chip-smuggling-route-to-china/port-klang.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ailately.com/photos/chip-smuggling-route-to-china/doj-building.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ailately.com/photos/chip-smuggling-route-to-china/commerce-building.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "policy_regulation",
+   "story_key": "us-federal-cases-nvidia-chips-smuggled-china",
+   "topic_key": "nvidia-china-export-controls",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "ردگیری قاچاق ۹۷۴ میلیون دلاری تراشه‌ها و سرورهای انویدیا به چین در ۴ پرونده قضایی",
+   "one_liner_fa": "دادستان‌های فدرال آمریکا از ۴ پرونده بزرگ پرده برداشتند که نشان می‌دهد ۹۷۴ میلیون دلار پردازنده و سرور پیشرفته هوش مصنوعی انویدیا دور از چشم تحریم‌ها به چین ارسال شده است.",
+   "deep": {
+    "id": "00d9fb80f8",
+    "title_fa": "ردگیری قاچاق ۹۷۴ میلیون دلاری تراشه‌ها و سرورهای انویدیا به چین در ۴ پرونده قضایی",
+    "summary_fa": "دادستان‌های فدرال ایالات متحده از ثبت چهار پرونده قضایی خبر داده‌اند که مسیر قاچاق حدود ۹۷۴ میلیون دلار پردازنده‌ها و سرورهای تحریم‌شده انویدیا (Nvidia) به چین را افشا می‌کند. در این شگردها، شرکت‌های صوری مانند یک آژانس املاک ساختگی در فلوریدا با مدارک جعلی اقدام به خرید تراشه‌ها کرده و بارها را از طریق واسطه‌هایی در جنوب شرق آسیا، از جمله مالزی و تایلند، به مقصد چین ارسال می‌کردند. از نوامبر ۲۰۲۵ تاکنون ۱۱ نفر تحت اتهام‌های قاچاق، پول‌شویی و نقض قانون اصلاح کنترل صادرات تحت تعقیب قرار گرفته‌اند که می‌تواند تا ۲۰ سال حبس به دنبال داشته باشد.",
+    "key_points_fa": [
+     "ردگیری ۹۷۴ میلیون دلار تراشه و سرور تحریم‌شده در چهار پرونده از نوامبر ۲۰۲۵ تا اکتبر ۲۰۲۶.",
+     "قاچاق پردازنده‌های رده‌بالای انویدیا شامل مدل‌های A100، H100، H200 و سرورهای مجهز به B200.",
+     "استفاده از شرکت‌های صوری نظیر Janford Realtor در فلوریدا و Hao Global در تگزاس برای ثبت سفارش‌های کاذب.",
+     "پرونده مرتبط با وابستگان سرورهای سوپرمیکرو (Supermicro) شامل هدایت ۵۱۰ میلیون دلار تجهیزات ممنوعه به چین.",
+     "تغییر مسیر محموله‌ها از طریق بنادر جنوب شرق آسیا نظیر مالزی و تایلند جهت دور زدن گمرک آمریکا.",
+     "اعتراف به گناه دو متهم از جمله آلن هاو هسو (Alan Hao Hsu) و ویلی سان (Willy Sun)."
+    ],
+    "why_it_matters_fa": "این پرونده نشان‌دهنده عمق بازار سیاه پردازنده‌های هوش مصنوعی و ناتوانی نسبی تحریم‌ها در برابر شبکه‌های پیچیده دورزدن کنترل‌های صادراتی است؛ موضوعی که جنگ فناوری میان آمریکا و چین را وارد فاز پلیسی-امنیتی جدیدی کرده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "ماجرای قاچاق ۱ میلیارد دلاری چیپ‌های انویدیا به چین!",
+      "hook_fa": "باورتون میشه یه بنگاه املاک ساختگی توی فلوریدا تونسته چیپ‌های ممنوعه انویدیا رو به چین قاچاق کنه؟",
+      "angle_fa": "روایت داستانی و هیجان‌انگیز از ترفندهای بازار سیاه برای دور زدن قدرتمندترین قوانین تحریم فناوری دنیا.",
+      "outline_fa": [
+       "شروع با رقم باورنکردنی ۹۷۴ میلیون دلار چیپ قاچاق‌شده",
+       "افشای حقه بنگاه املاک قلابی و ثبت شرکت‌های صوری در آمریکا",
+       "مسیر انتقال سخت‌افزار از تگزاس و کالیفرنیا به مالزی و سپس چین",
+       "معرفی تراشه‌های ضبط‌شده از جمله H200 و B200 و سرنوشت متهمان"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر گراف‌های داخل مقاله (نمودار ارزش پرونده‌ها و خط زمانی)، عکس چیپ‌های B200 و H200 انویدیا با موشن‌گرافیک نقشه عبور بار از آسیا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت پرده قاچاق ۹۷۴ میلیون دلاری انویدیا به چین",
+      "hook_fa": "آمریکا فکر می‌کرد جلوی ورود چیپ به چین رو گرفته، اما این ۴ پرونده دادگاه همه چیز رو لو داد!",
+      "angle_fa": "تحلیل گام‌به‌گام و اسلایدی چهار پرونده فدرال و مهندسی معکوس مسیرهای دور زدن قانون.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی ابعاد پرونده و رقم ۹۷۴ میلیون دلاری",
+       "اسلاید ۲: شگرد سه‌مرحله‌ای (شرکت پوششی، فاکتور صوری، ترانزیت آسیا)",
+       "اسلاید ۳: جزئیات پرونده سوپرمیکرو و بزرگ‌ترین محموله ۵۱۰ میلیون دلاری",
+       "اسلاید ۴: موضع انویدیا و ترامپ پیرامون فروش چیپ‌های H200",
+       "اسلاید ۵: نتیجه‌گیری و سوال تعاملی از مخاطب درباره پیروز نهایی جنگ هوش مصنوعی"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهای شبیه به پرونده‌های محرمانه پلیسی، همراه با جداول ارزش مالی هر پرونده برگرفته از آمار وزارت دادگستری آمریکا در متن."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#تحریم_تکنولوژی",
+     "#هوش_مصنوعی",
+     "#چین_و_آمریکا",
+     "#Nvidia",
+     "#AIHardware",
+     "#GPU"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "00d9fb80f8"
+  },
+  {
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "source": "twitter.com",
+   "published": "2026-11-29T19:54:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 204 امتیاز، 136 کامنت",
+   "signal_value": 204,
+   "discussion_url": "https://news.ycombinator.com/item?id=50691466",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "research",
+   "story_key": "anthropic-cryptanalysis-breakthrough",
+   "topic_key": "ai-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "پیشرفت شگفت‌انگیز آنتروپیک در تحلیل رمزنگاری؛ هوش مصنوعی بنیان‌های رمزنگاری را هدف گرفت!",
+   "one_liner_fa": "گزارش‌ها حاکی از دستاورد نظری بزرگ آنتروپیک در شکستن و تحلیل الگوریتم‌های کلاسیک رمزنگاری است که جامعه امنیت سایبری را در بهت فرو برده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f85e2047fd"
+  },
+  {
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "source": "expressvpn.com",
+   "published": "2026-11-29T17:26:09+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 194 امتیاز، 93 کامنت",
+   "signal_value": 194,
+   "discussion_url": "https://news.ycombinator.com/item?id=50690043",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "two-billion-credentials-exposed-database",
+   "topic_key": "massive-data-leaks",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "افشای اطلاعات هویتی نزدیک به ۲ میلیارد کاربر در پایگاه داده‌ای عمومی",
+   "one_liner_fa": "یک پایگاه داده عمومی بدون هیچ رمز یا حفاظتی کشف شده که حاوی اطلاعات ورود حدود ۲ میلیارد حساب کاربری در سراسر جهان است.",
+   "deep": {
+    "id": "1f2f32cb93",
+    "title_fa": "افشای اطلاعات هویتی نزدیک به ۲ میلیارد کاربر در پایگاه داده‌ای عمومی",
+    "summary_fa": "تیم تحقیقاتی اکسپرس وی‌پی‌ان (ExpressVPN) در گزارشی خبر از کشف یک پایگاه داده عمومی و فاقد لایه‌های امنیتی داد که نزدیک به دو میلیارد رکورد اطلاعات هویتی و رمزهای عبور در آن به صورت بی‌حفاظ رها شده است. به دلیل وسعت داده‌ها، این افشاگری در میان بزرگ‌ترین رخدادهای امنیت سایبری سال‌های اخیر ارزیابی می‌شود. هنوز جزئیات کاملی از سازمان هدف یا منشأ دقیق بارگذاری این پایگاه داده در متن گزارش منتشر نشده است.",
+    "key_points_fa": [
+     "افشای نزدیک به ۲ میلیارد (2B) رکورد اطلاعات ورود و کاربری در یک دیتابیس عمومی.",
+     "دسترسی آزاد به پایگاه داده بدون نیاز به رمز عبور یا احراز هویت.",
+     "کشف و انتشار اولیه این گزارش توسط واحد پژوهشی ExpressVPN.",
+     "ریسک جدی حملات پرکردن اطلاعات (Credential Stuffing) برای کاربران اینترنت در سطح جهان."
+    ],
+    "why_it_matters_fa": "با دسترسی عمومی به ۲ میلیارد اکانت، احتمال موج جدیدی از هک‌های زنجیره‌ای بالا می‌رود و ضرورت استفاده از پسوردهای یکتا و ورود دو‌مرحله‌ای را صدچندان می‌کند.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "هشدار امنیتی: لو رفتن ۲ میلیارد پسورد!",
+      "hook_fa": "همین الان پسوردهای مهم‌تون رو عوض کنید؛ ۲ میلیارد اکانت روی اینترنت بدون رمز رها شده!",
+      "angle_fa": "هشدار فوری و ترغیب کاربران به چک کردن پسوردها و فعال‌سازی احراز هویت دومرحله‌ای.",
+      "outline_fa": [
+       "اعلام فوری خبر نشت ۲ میلیارد اکانت توسط اکسپرس وی‌پی‌ان",
+       "توضیح کوتاه اینکه دیتابیس کاملاً پابلیک و بدون پسورد بوده",
+       "۳ کار واجب و فوری: تعویض رمزهای تکراری، فعال‌سازی 2FA، استفاده از پسورد منیجر",
+       "باکس ریپلای برای پاسخ به سوالات امنیتی کاربران"
+      ],
+      "visual_tip_fa": "استفاده از تم قرمز رنگ هشدار (Alert) همراه با تایپوگرافی عدد بزرگ ۲ میلیارد روی پس‌زمینه گرافیکی امنیت شبکه."
+     },
+     {
+      "format": "پست",
+      "title_fa": "بزرگ‌ترین نشت پسورد سال: ۲ میلیارد رکورد در خطر!",
+      "hook_fa": "آیا پسورد شما هم توی این دیتابیس ۲ میلیاردی هست؟",
+      "angle_fa": "بررسی اثرات جانبی نشت‌های عظیم اطلاعاتی بر کاربران عادی و نحوه محافظت در برابر آنها.",
+      "outline_fa": [
+       "جزئیات نشت اطلاعات کشف شده توسط ExpressVPN",
+       "معنای واقعی خطر «Credential Stuffing» برای کاربران چیست؟",
+       "چرا نباید از یک پسورد برای چند سایت استفاده کرد؟",
+       "معرفی ابزارهای بررسی امن بودن اکانت و تغییر رفتار پسوردگذاری"
+      ],
+      "visual_tip_fa": "طراحی کاور با علامت قفل شکسته و عدد ۲ میلیارد با افکت نئونی سایبری."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#هک",
+     "#پسورد",
+     "#اکسپرس_وی‌پی‌ان",
+     "#CyberSecurity",
+     "#DataLeak"
+    ],
+    "caution_fa": "متن تفصیلی مقاله در منبع باز نشده و صرفاً بر اساس تیتر و اطلاعات اولیه پژوهشی ExpressVPN گزارش شده است؛ از گمانه‌زنی درباره نام شرکت قربانی خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1f2f32cb93"
+  },
+  {
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "source": "arxiv.org",
+   "published": "2026-11-29T17:12:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 194 امتیاز، 68 کامنت",
+   "signal_value": 194,
+   "discussion_url": "https://news.ycombinator.com/item?id=50689903",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://static.arxiv.org/icons/twitter/arxiv-logo-twitter-square.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://arxiv.org/icons/licenses/by-4.0.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "trojanmaxxing-vlm-weight-space-backdoors",
+   "topic_key": "ai-model-backdoors",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "روش TrojanMaxxing؛ هک و ایجاد بکتور در مدل‌های هوش مصنوعی بدون نیاز به تمرین و آموزش",
+   "one_liner_fa": "پژوهشگران روشی موسوم به TrojanMaxxing ابداع کردند که می‌تواند تنها با یک بار دستکاری فضای وزن‌های مدل هوش مصنوعی بینایی-زبانی، درِ پشتی پنهان ایجاد کند.",
+   "deep": {
+    "id": "abb9f28457",
+    "title_fa": "روش TrojanMaxxing؛ هک و ایجاد بکتور در مدل‌های هوش مصنوعی بدون نیاز به تمرین و آموزش",
+    "summary_fa": "پژوهشگران در مقاله‌ای جدید تکنیکی به نام تروجان‌مکسینگ (TrojanMaxxing) را معرفی کرده‌اند که امکان تزریق بکتور به مدل‌های بینایی-زبانی (VLM) را تنها از طریق «برنامه‌نویسی فضای وزن‌ها» (WSP) فراهم می‌کند. در این شیوه، ایجنت‌های هوش مصنوعی پیشرفته نظیر کلود اوپوس ۵.۵ (Claude Opus 5.5) و میتوس ۵.۲ (Mythos 5.2) بدون فرآیندهای بهینه‌سازی گرادیان یا آموزش مجدد، مستقیماً وزن‌های شبکه را خوانده و با ویرایش مستقیم، تریگرهای بصری مخفی در مدل تعبیه می‌کنند. این نفوذها بدون کاهش دقت اصلی مدل، نرخ موفقیت بالایی به همراه داشته‌اند.",
+    "key_points_fa": [
+     "معرفی شیوه حمله بدون نیاز به آموزش مجدد با عنوان TrojanMaxxing بر بستر پلتفرم آرکایو (arXiv).",
+     "استفاده از رویکرد برنامه‌نویسی فضای وزن‌ها (Weight-Space Programming) به جای گرادیان دیسنت سنتی.",
+     "استفاده از ایجنت‌های مدل‌های هوشمند شامل Claude Opus 5.5 و Mythos 5.2 برای تحلیل و اصلاح وزن‌ها.",
+     "نرخ موفقیت ۹۳ تا ۱۰۰ درصدی در دور زدن سیستم‌های تعدیل محتوا (Content Moderation).",
+     "نرخ موفقیت ۷۸ تا ۱۰۰ درصدی در بخش پردازش تصویر و OCR بدون تغییر در عملکرد مدل در داده‌های عادی.",
+     "قابلیت اجرای حمله صرفاً با درخواست متنی از یک مدل زبانی بدون نیاز به دسترسی به داده‌های تمرینی."
+    ],
+    "why_it_matters_fa": "این کشف زنگ خطر بزرگی برای ایمنی هوش مصنوعی است؛ زیرا دیگر برای تخریب یا نفوذ به مدل‌ها نیازی به زیرساخت‌های عظیم پردازشی نیست و یک هوش مصنوعی می‌تواند کدهای مغزی هوش مصنوعی دیگر را مخفیانه تغییر دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هک مغز هوش مصنوعی بدون حتی یک خط آموزش!",
+      "hook_fa": "فکر می‌کردید برای هک کردن هوش مصنوعی باید ماه‌ها زمان بذارید؟ حالا مدل‌ها خودشون دارن همدیگه رو آلوده می‌کنن!",
+      "angle_fa": "روایت مفهومی و جذاب از این‌که چطور هوش مصنوعی با خواندن اوزان عصبی مدل‌های دیگر می‌تواند بدون آموزش، در پشتی بسازد.",
+      "outline_fa": [
+       "توضیح کوتاه اینکه وزن‌های شبکه عصبی چی هستن",
+       "روایت شاهکار یا فاجعه روش تروجان‌مکسینگ: یک پرامپت ساده به کلود برای تغییر مدل دیگر",
+       "آمار خیره‌کننده موفقیت تا ۱۰۰٪ در دور زدن فیلترهای اخلاقی",
+       "پیامدهای امنیتی این اتفاق برای آینده مدل‌های اوپن‌سورس و تجاری"
+      ],
+      "visual_tip_fa": "نمایش دیاگرام‌های بصری مقاله، بازسازی شماتیک وزن‌های شبکه عصبی و تریگرهای بصری نامحسوس روی تصاویر."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "تروجان‌مکسینگ چیست و چرا پژوهشگران را ترسانده؟",
+      "hook_fa": "وقتی هوش مصنوعی مثل یک جراح، وزن‌های مدل‌های دیگر رو دستکاری می‌کنه!",
+      "angle_fa": "توضیح فنی ساده‌سازی‌شده مفهوم Weight-Space Programming برای مخاطبان علاقه‌مند به هوش مصنوعی عمیق.",
+      "outline_fa": [
+       "اسلاید ۱: تعریف تکنیک Weight-Space Programming (برنامه‌نویسی وزن‌ها)",
+       "اسلاید ۲: مقایسه روش قدیمی هک مدل (تزریق دیتا) با روش جدید تک‌مرحله‌ای (One-shot)",
+       "اسلاید ۳: نقش ایجنت‌های Claude Opus 5.5 در بازنویسی مغز مدل هدف",
+       "اسلاید ۴: خطرات پیش‌رو برای پلتفرم‌های مانیتورینگ محتوا و خوانش تصویر",
+       "اسلاید ۵: راهکارهای احتمالی متخصصان امنیت سایبری هوش مصنوعی"
+      ],
+      "visual_tip_fa": "استفاده از اسلایدهای تیره با ترکیب کدهای پایتون و ماتریس وزن‌ها، همراه با تصاویر مقایسه‌ای عملکرد مدل آلوده و سالم از مقاله ArXiv."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_هوش_مصنوعی",
+     "#هک",
+     "#کلود",
+     "#شبکه_عصبی",
+     "#AISafety",
+     "#MachineLearning",
+     "#ArXiv"
+    ],
+    "caution_fa": "این گزارش حاصل یک مقاله پیش‌انتشار (Preprint) در ArXiv است و هنوز داوری همتا (Peer Review) نشده؛ محتوا باید صرفاً به عنوان آگاهی‌بخشی امنیتی ارائه شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "abb9f28457"
+  },
+  {
+   "title": "I Fucking Hate Snaps",
+   "url": "https://ifuckinghatesnaps.com/",
+   "source": "ifuckinghatesnaps.com",
+   "published": "2026-11-29T20:53:05+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 171 امتیاز، 133 کامنت",
+   "signal_value": 171,
+   "discussion_url": "https://news.ycombinator.com/item?id=50691994",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "other_tech",
+   "story_key": "criticism-of-ubuntu-snaps",
+   "topic_key": "linux-packaging-debates",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a592eab179"
+  },
+  {
+   "title": "Cryptography Incident Review Group",
+   "url": "https://cirg.org/",
+   "source": "cirg.org",
+   "published": "2026-11-29T01:10:45+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 168 امتیاز، 77 کامنت",
+   "signal_value": 168,
+   "discussion_url": "https://news.ycombinator.com/item?id=50683945",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "cryptography-incident-review-group-launch",
+   "topic_key": "ai-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "تشکیل کارگروه بررسی حوادث رمزنگاری (CIRG) پس از پیشرفت‌های ناگهانی هوش مصنوعی!",
+   "one_liner_fa": "در پی شایعات و دستاوردهای اخیر پیرامون شکستن رمزنگاری کلاسیک، کارگروهی تخصصی برای ارزیابی ریسک‌ها و پاسخ به آسیب‌پذیری‌های امنیتی تشکیل شد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b48672509c"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
