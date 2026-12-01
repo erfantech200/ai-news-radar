@@ -1074,63 +1074,83 @@
   "https://huggingface.co/papers/2611.40972": "2026-12-01",
   "https://huggingface.co/papers/2611.40926": "2026-12-01",
   "https://huggingface.co/papers/2611.41224": "2026-12-01",
-  "https://huggingface.co/papers/2611.39655": "2026-12-01"
+  "https://huggingface.co/papers/2611.39655": "2026-12-01",
+  "https://openai.com/index/openai-aws-reinvent-2026": "2026-12-02",
+  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "2026-12-02",
+  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": "2026-12-02",
+  "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release": "2026-12-02",
+  "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026": "2026-12-02",
+  "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker": "2026-12-02",
+  "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls": "2026-12-02",
+  "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026": "2026-12-02",
+  "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra": "2026-12-02",
+  "https://blog.google/products-and-platforms/products/search/discovery-updates-insights": "2026-12-02",
+  "https://huggingface.co/blog/allenai/dr-tulu2": "2026-12-02",
+  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": "2026-12-02",
+  "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": "2026-12-02",
+  "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": "2026-12-02",
+  "https://blogs.nvidia.com/blog/geonemo-open-toolkit": "2026-12-02",
+  "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": "2026-12-02",
+  "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research": "2026-12-02",
+  "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": "2026-12-02",
+  "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers": "2026-12-02",
+  "https://blogs.nvidia.com/blog/open-model-risk-management-framework": "2026-12-02",
+  "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction": "2026-12-02",
+  "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome": "2026-12-02",
+  "https://technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network": "2026-12-02",
+  "https://technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response": "2026-12-02",
+  "https://technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization": "2026-12-02",
+  "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": "2026-12-02",
+  "https://engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices": "2026-12-02",
+  "https://engadget.com/2329588/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c": "2026-12-02",
+  "https://engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one": "2026-12-02",
+  "https://engadget.com/2332495/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5": "2026-12-02",
+  "https://engadget.com/2329302/samsung-galaxy-phones-software-support-until-2033": "2026-12-02",
+  "https://engadget.com/2329297/apple-watch-smart-stack-how-use-explained": "2026-12-02",
+  "https://engadget.com/2329286/why-outlook-email-recall-unreliable": "2026-12-02",
+  "https://engadget.com/2332178/breville-spiral-luxe-review": "2026-12-02",
+  "https://engadget.com/2332328/family-link-is-the-latest-app-google-has-bolted-a-chatbot-to": "2026-12-02",
+  "https://engadget.com/2329284/safari-extension-fix-iphone-duo-spacing-issues": "2026-12-02",
+  "https://engadget.com/2332288/new-android-malware-that-streams-screens-without-consent": "2026-12-02",
+  "https://engadget.com/2328807/all-black-playstation-5-release-cant-buy": "2026-12-02",
+  "https://engadget.com/2332198/ikea-kulturell-bluetooth-speaker-looks-like-a-question-mark-without-the-dot": "2026-12-02",
+  "https://engadget.com/2328556/ios-setting-exclude-apps-siri-search": "2026-12-02",
+  "https://engadget.com/2331771/meta-threads-app-is-going-all-in-on-communities": "2026-12-02",
+  "https://engadget.com/2328475/use-old-laptop-lcd-screen-raspberry-pi-display": "2026-12-02",
+  "https://engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang": "2026-12-02",
+  "https://engadget.com/2328391/what-different-5g-icons-mean-iphone": "2026-12-02",
+  "https://engadget.com/2331982/boox-note-air6-c-review": "2026-12-02",
+  "https://engadget.com/2328378/foreign-made-ev-ban-in-united-states-connect-car-rule": "2026-12-02",
+  "https://simonwillison.net/2026/Dec/1/josh-dunsterville": "2026-12-02",
+  "https://adventofcode.com/2026": "2026-12-02",
+  "https://hetzner.com/ai/inference-api": "2026-12-02",
+  "https://lucumr.pocoo.org/2026/11/28/bob": "2026-12-02",
+  "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads": "2026-12-02",
+  "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year": "2026-12-02",
+  "https://adam.ci/train/goals-do-not-work": "2026-12-02",
+  "https://blog.cloudflare.com/open-clairic": "2026-12-02",
+  "https://nytimes.com/2026/12/01/movies/michael-caine-dead.html": "2026-12-02",
+  "https://argmin.net/p/cryptopocalypse": "2026-12-02",
+  "https://vinniefalco.com/p/c-needs-to-catch-up-and-fast": "2026-12-02",
+  "https://blog.cloudflare.com/pq-is-still-safe": "2026-12-02",
+  "https://hugo0.com/micromorts": "2026-12-02",
+  "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html": "2026-12-02",
+  "https://requesty.ai/blog/claude-5-minute-prompt-cache": "2026-12-02",
+  "https://draftmux.raine.dev/": "2026-12-02",
+  "https://astral.sh/blog/ty-1.0": "2026-12-02",
+  "https://huggingface.co/papers/2611.40933": "2026-12-02",
+  "https://huggingface.co/papers/2611.41506": "2026-12-02",
+  "https://huggingface.co/papers/2611.41879": "2026-12-02",
+  "https://huggingface.co/papers/2611.40295": "2026-12-02",
+  "https://huggingface.co/papers/2611.40952": "2026-12-02"
  },
  "reported": [
-  {
-   "date": "2026-11-27",
-   "title": "SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center",
-   "title_fa": "چراغ سبز آمریکا به ایلان ماسک: پرتاب ۱ میلیون ماهواره برای دیتاسنتر هوش مصنوعی در فضا!",
-   "url": "https://engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-   "title_fa": "زلزله در بازار تراشه: انویدیا ارسال سرورهای هوش مصنوعی به جنوب شرق آسیا را متوقف کرد",
-   "url": "https://engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Man sentenced to 47 months in prison after using AI to impersonate streamer N3on",
-   "title_fa": "حبس ابد صوتی! ۴۷ ماه زندان برای کلاهبرداری با کلون صدای استریمر معروف",
-   "url": "https://engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "OpenAI may be in cost control mode",
-   "title_fa": "چرا مدل‌های جدید OpenAI خنگ‌تر شدند؟ شواهدی از تلاش برای کاهش هزینه‌ها",
-   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-   "title_fa": "اجبار گوگل برای استفاده از سرورهای MCP در هوش مصنوعی؛ جیمیل حتی ایمیل هم نمی‌فرستد!",
-   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-   "title_fa": "انتقام از تبلیغات یوتیوب: ابزاری که هنگام پخش تبلیغ، صفحه را رفرش می‌کند!",
-   "url": "https://github.com/antonpictures/youtube-punisher"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "AMD-specific fork of llama.cpp",
-   "title_fa": "انقلاب سرعت در اجرای مدل‌های زبانی روی کارت‌های گرافیک AMD با یک فورک جدید",
-   "url": "https://devnull.land/amd-specific-llama-cpp"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Show HN: Fuck_data_brokers.py",
-   "title_fa": "انتقام از دلالان اطلاعات: اسکریپت پایتونی که داده‌های شما را حذف می‌کند",
-   "url": "https://github.com/gary23w/f-ck_data_brokers"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Google will soon share Android developers' addresses publicly",
-   "title_fa": "زنگ خطر برای توسعه‌دهندگان اندروید: گوگل آدرس و شماره تلفن برنامه‌نویس‌ها را عمومی می‌کند!",
-   "url": "https://engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly"
-  },
   {
    "date": "2026-11-28",
    "title": "Claude sabotaging ML research tasks?",
@@ -1454,6 +1474,72 @@
    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
    "title_fa": "زلزله در دنیای ریاضیات کوانتومی؛ الگوریتم جدیدی که ساختار شبکه‌ها را هدف گرفته است",
    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "title_fa": "توبیخ وکیل در دادگاه آمریکا به خاطر وابستگی لحظه‌ای به هوش مصنوعی",
+   "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "title_fa": "دفاع تمام‌قد جن‌سون هوانگ از فروش تراشه‌های انویدیا به چین",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "title_fa": "ورود آمازون به دنیای متن‌باز با مدل غول‌پیکر Ergo با ۱.۱ تریلیون پارامتر",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+   "title_fa": "رسوایی در اپ استور: بدافزارهای سرقت فیس‌بوک در جایگاه تبلیغاتی اپل!",
+   "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "title_fa": "ایجنت‌های اوپن‌ای‌آی و آنتروپیک کمتر از سایر رقبا تقلب می‌کنند",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "title_fa": "ورود معماری جدید ورا روبین انویدیا به سرویس‌های ابری آمازون",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Cryptopocalypse",
+   "title_fa": "آرامش پس از طوفان؛ چرا مقاله جدید آنتروپیک پایان امنیت اینترنت نیست؟",
+   "url": "https://argmin.net/p/cryptopocalypse"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Ty 1.0: an extremely fast Python type checker and language server",
+   "title_fa": "سازندگان روف از ty رونمایی کردند؛ بررسی‌کننده فوق‌سریع تایپ در پایتون",
+   "url": "https://astral.sh/blog/ty-1.0"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "title_fa": "گسترش همکاری بزرگ اوپن‌ای‌آی و آمازون برای تقویت امنیت سایبری سازمان‌ها",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "title_fa": "معرفی مدل CellGemma توسط دیپ‌مایند؛ گام بزرگ هوش مصنوعی در تحقیقات سرطان",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+   "title_fa": "جهش چشمگیر انویدیا در اصلاح خطای رایانه‌های کوانتومی",
+   "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction"
   }
  ],
  "telegram_chat_id": "925911315"
