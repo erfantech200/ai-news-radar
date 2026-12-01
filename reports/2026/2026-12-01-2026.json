@@ -1,0 +1,1223 @@
+{
+ "content": [
+  {
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "source": "cirg.org",
+   "published": "2026-11-30T22:55:32+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 617 امتیاز، 318 کامنت",
+   "signal_value": 617,
+   "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "cirg-anthropic-lattice-assessment",
+   "topic_key": "anthropic-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "ورود آنتروپیک به حوزه رمزنگاری کوانتومی: آیا استانداردهای امنیتی جدید در خطرند؟",
+   "one_liner_fa": "کارگروه بررسی حوادث رمزنگاری (CIRG) اولین ارزیابی رسمی خود را از نتایج جنجالی آنتروپیک (Anthropic) درباره نفوذپذیری رمزنگاری شبکه‌ای منتشر کرد.",
+   "deep": {
+    "id": "0e3bf56e0a",
+    "title_fa": "ورود آنتروپیک به حوزه رمزنگاری کوانتومی: آیا استانداردهای امنیتی جدید در خطرند؟",
+    "summary_fa": "گروه بررسی حوادث رمزنگاری (CIRG) گزارشی درباره یافته‌های ریاضیاتی جدید شرکت آنتروپیک (Anthropic) در زمینه رمزنگاری مشبکه‌محور (Lattice Cryptography) منتشر کرده است. آنتروپیک ادعا کرده الگوریتمی کوانتومی از نوع quasi-polynomial برای حمله به برخی ساختارهای مشبکه‌ای پیدا کرده است. با این حال کارشناسان تأکید دارند که این حمله از نظر مقیاس نجومی بوده و در حال حاضر به هیچ وجه استانداردهای رسمی فعلی مانند NIST را به خطر نمی‌اندازد و جای نگرانی فوری نیست.",
+    "key_points_fa": [
+     "یافته‌های آنتروپیک در ۱۶ نوامبر با گروه CIRG به اشتراک گذاشته شد.",
+     "ادعای اصلی شامل الگوریتم کوانتومی quasi-polynomial برای حمله به ساختارهای Module-LWE و مشبکه‌های ماژولار است.",
+     "این الگوریتم در حال حاضر نیازمند محاسبات کوانتومی با مقیاسی نجومی (بسیار فراتر از امکانات عملی فعلی) است.",
+     "هیچ پیشرفتی در حملات کلاسیک یا حمله به مشبکه‌های بدون ساختار (Unstructured) مشاهده نشده است.",
+     "کارشناسان همچنان مهاجرت به استانداردهای پساکوانتومی فعلی مانند ML-KEM و ML-DSA را توصیه می‌کنند."
+    ],
+    "why_it_matters_fa": "این خبر نشان می‌دهد آزمایشگاه‌های هوش مصنوعی وارد خط مقدم کشف آسیب‌پذیری‌های ریاضیاتی و کوانتومی شده‌اند، هرچند سیستم‌های رمزنگاری جهان هنوز امن هستند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "هوش مصنوعی و خطری که رمزنگاری را تهدید می‌کند؟ واقعیت چیست؟",
+      "hook_fa": "آیا هوش مصنوعی آنتروپیک قفل رمزنگاری پساکوانتومی دنیا رو شکست؟ حقیقت ماجرا چیه؟",
+      "angle_fa": "بررسی شفاف ادعای ریاضیاتی آنتروپیک و رد شایعات مربوط به ناامن شدن اینترنت",
+      "outline_fa": [
+       "طرح موضوع: ورود شرکت‌های هوش مصنوعی به حوزه کشف ضعف‌های ریاضیاتی و رمزنگاری",
+       "یافته دقیق آنتروپیک و الگوریتم کوانتومی جدید به زبان ساده",
+       "پاسخ متخصصان امنیت (CIRG): چرا سیستم‌های فعلی NIST هنوز امن هستند؟",
+       "نتیجه‌گیری در مورد آینده امنیت سایبری و تقاطع آن با مدل‌های AI"
+      ],
+      "visual_tip_fa": "استفاده از اسلایدهای متنی گرافیکی مینیمال با تایپوگرافی واضح برای توضیح مفاهیم شبکه و کامپیوترهای کوانتومی."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "رمزنگاری پساکوانتومی به زبان ساده",
+      "hook_fa": "اگه کامپیوتر کوانتومی بیاد، رمزهای بانکی و پیام‌هامون چی میشن؟",
+      "angle_fa": "آموزش سریع مفهوم رمزنگاری پساکوانتومی و نقش تحقیقات جدید آنتروپیک",
+      "outline_fa": [
+       "توضیح کوتاه اینکه کامپیوترهای کوانتومی چطور رمزهای قدیمی رو می‌شکنند",
+       "مفهوم رمزنگاری جدید مشبکه‌محور (Lattice)",
+       "خلاصه حرکت جدید آنتروپیک و اینکه هنوز خطری داده‌های ما رو تهدید نمی‌کنه"
+      ],
+      "visual_tip_fa": "پس‌زمینه موشن گرافیک از شبکه‌های ریاضیاتی و قفل‌های دیجیتالی با استیکر کوئیز برای تعامل مخاطب."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#امنیت_سایبری",
+     "#آنتروپیک",
+     "#کوانتوم",
+     "#رمزنگاری",
+     "#Anthropic",
+     "#CyberSecurity"
+    ],
+    "caution_fa": "توجه شود که این خبر به معنی شکسته شدن رمزنگاری‌های جهان نیست و هزینه محاسباتی حمله در حد نجومی گزارش شده است؛ از اغراق درباره ناامنی اینترنت پرهیز شود."
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "0e3bf56e0a"
+  },
+  {
+   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+   "source": "netflixtechblog.com",
+   "published": "2026-11-30T18:56:37+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 188 امتیاز، 141 کامنت",
+   "signal_value": 188,
+   "discussion_url": "https://news.ycombinator.com/item?id=50704184",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "netflix-glownet-hdr",
+   "topic_key": "netflix-ai-tech",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "پروژه GlowNet نتفلیکس: تبدیل ویدیوهای بی‌کیفیت به تصویر فوق‌العاده HDR",
+   "one_liner_fa": "نتفلیکس (Netflix) از مدل هوش مصنوعی GlowNet رونمایی کرد که می‌تواند ویدیوهای قدیمی و بی‌کیفیت را مستقیماً به نسخه فوق‌شفاف HDR تبدیل کند.",
+   "deep": {
+    "id": "60f2d6dce4",
+    "title_fa": "پروژه GlowNet نتفلیکس: تبدیل ویدیوهای بی‌کیفیت به تصویر فوق‌العاده HDR",
+    "summary_fa": "نتفلیکس (Netflix) در وبلاگ فنی خود از سیستم جدیدی به نام GlowNet رونمایی کرده است. این فناوری با استفاده از یادگیری ماشین و پردازش تصویر پیشرفته، محتواها و ویدیوهایی را که با استانداردهای پایین یا معمولی ضبط شده‌اند به محتوای باکیفیت و استاندارد HDR مناسب استریم تبدیل می‌کند. این ابزار به نتفلیکس کمک می‌کند کیفیت آرشیو قدیمی و تولیدات خود را ارتقا دهد.",
+    "key_points_fa": [
+     "معرفی مدل و فریم‌ورک اختصاصی GlowNet توسط تیم مهندسی نتفلیکس.",
+     "قابلیت تبدیل مدیا و محتواهای با کیفیت و دامنه دینامیکی معمولی (SDR) به HDR آماده پخش صنعتی.",
+     "تمرکز روی حفظ واقع‌گرایی رنگ‌ها و نورپردازی بدون ایجاد نویز و به‌هم‌ریختگی تصویری.",
+     "کاربرد گسترده در به‌روزرسانی و ارتقای آرشیوهای قدیمی و ویدیوهای دارای محدودیت ضبط."
+    ],
+    "why_it_matters_fa": "بینندگان نتفلیکس به‌زودی می‌توانند فیلم‌ها و تصاویر قدیمی را با بالاترین کیفیت نوری و رنگی صفحه نمایشگرهای امروزی تماشا کنند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "جادوی نتفلیکس در تبدیل فیلم‌های قدیمی به HDR!",
+      "hook_fa": "نتفلیکس چطور فیلم‌های قدیمی و بی‌کیفیت رو به کیفیت خیره‌کننده تبدیل می‌کنه؟",
+      "angle_fa": "معرفی تکنولوژی جذاب پشت پرده استریم فیلم‌ها برای کاربران عادی",
+      "outline_fa": [
+       "نمایش فرضی تفاوت قبل و بعد SDR به HDR",
+       "معرفی سیستم هوش مصنوعی جدید نتفلیکس یعنی GlowNet",
+       "توضیح کاربرد آن روی آرشیوهای قدیمی بدون نیاز به فیلم‌برداری دوباره",
+       "کال تو اکشن: شما ترجیح می‌دید فیلم‌های قدیمی رو دست‌نخورده ببینید یا با کیفیت HDR جدید؟"
+      ],
+      "visual_tip_fa": "اسپلیت‌اسکرین نمایشی برای مقایسه تصویر کدر با تصویر شارپ و پرنور HDR و لوگوی نتفلیکس."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت صحنه استریم: GlowNet چطور کار می‌کند؟",
+      "hook_fa": "راز کیفیت استثنایی فیلم‌ها در تلویزیون شما فاش شد!",
+      "angle_fa": "بررسی فنی‌تر برای علاقه‌مندان سینما، تدوین و پردازش ویدیو",
+      "outline_fa": [
+       "چالش اصلی نتفلیکس با محتواهای با دامنه دینامیکی پایین",
+       "سیستم GlowNet و نحوه بازسازی داده‌های از دست رفته روشنایی و رنگ",
+       "استانداردهای پروداکشن فیلم و سینما",
+       "چشم‌انداز این تکنولوژی برای یوتیوبرها و فیلم‌سازان مستقل"
+      ],
+      "visual_tip_fa": "نمودارهای تفاوت گستره رنگی SDR و HDR به همراه اسلایدهای جذاب با تم تیره و قرمز نتفلیکس."
+     }
+    ],
+    "hashtags": [
+     "#نتفلیکس",
+     "#تدوین_ویدیو",
+     "#تکنولوژی",
+     "#پردازش_تصویر",
+     "#سینما",
+     "#Netflix",
+     "#GlowNet",
+     "#HDR"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "60f2d6dce4"
+  },
+  {
+   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "source": "claude.com",
+   "published": "2026-11-30T15:52:05+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 159 امتیاز، 65 کامنت",
+   "signal_value": 159,
+   "discussion_url": "https://news.ycombinator.com/item?id=50701430",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "anthropic-mythos-govcloud-vulnerabilities",
+   "topic_key": "anthropic-govcloud-defense",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ورود مدل‌های دفاع سایبری کلود آنتروپیک به زیرساخت دولتی آمریکا",
+   "one_liner_fa": "آنتروپیک (Anthropic) مدل تخصصی خود به نام Mythos را در بستر ابری دولتی GovCloud عرضه کرد تا ارگان‌های عمومی با هوش مصنوعی حفره‌های امنیتی را کشف کنند.",
+   "deep": {
+    "id": "74bd35bb1a",
+    "title_fa": "ورود مدل‌های دفاع سایبری کلود آنتروپیک به زیرساخت دولتی آمریکا",
+    "summary_fa": "شرکت آنتروپیک دسترسی مدل‌های پیشرفته امنیتی خود از جمله Claude Mythos 5.2 و مدل‌های Sonnet و Opus را برای تیم‌های امنیت سایبری دولتی ایالات متحده از طریق AWS GovCloud فراهم کرد. این مدل‌ها به بررسی کدهای سیستم‌های حیاتی، کشف آسیب‌پذیری‌های پیچیده و برطرف کردن آن‌ها کمک می‌کنند. در دوره آزمایشی، تنها یکی از شرکت‌های همکار موفق به کشف ۱۲۹ هزار آسیب‌پذیری در چند ماه شده است.",
+    "key_points_fa": [
+     "ارائه مدل‌های Claude Mythos 5.2، Opus 5.5 و Sonnet 5.5 روی سرویس AWS GovCloud (US) از طریق Amazon Bedrock.",
+     "تنها مدل امنیتی مجاز برای بارهای کاری تحت قوانین سفت‌وسخت ITAR.",
+     "کشف بیش از ۱۲۹,۰۰۰ آسیب‌پذیری نرم‌افزاری تاییدشده توسط کاربران آزمایشی بین آوریل و ژوئیه ۲۰۲۶.",
+     "بررسی ۸ سیستم پروداکشن در قالب ۱۳۸ مخزن کد در ۱۲ روز توسط تنها یک تحلیل‌گر شرکت Booz Allen.",
+     "دسترسی محدود به نهادهای تاییدشده دولتی تحت برنامه Cyber Verification Program (CVP)."
+    ],
+    "why_it_matters_fa": "استفاده رسمی دولت‌ها از مدل‌های اختصاصی AI برای ارتش و زیرساخت‌های حیاتی، سطح رقابت هوش مصنوعی را به حوزه امنیت ملی رسانده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "شکارچی سایبری هوش مصنوعی وارد ارتش شد!",
+      "hook_fa": "هوش مصنوعی آنتروپیک توی ۱۲ روز کاری رو انجام داد که تیم‌های امنیتی ماه‌ها براش وقت می‌خواستن!",
+      "angle_fa": "روایت قدرت شگفت‌انگیز مدل Mythos در اتوماسیون امنیت سایبری و پدافند زیرساخت‌ها",
+      "outline_fa": [
+       "آمار شوکه‌کننده: کشف ۱۲۹ هزار باگ نرم‌افزاری توسط هوش مصنوعی",
+       "معرفی کلود میتوس (Claude Mythos) و همکاری آنتروپیک با آمازون و دولت آمریکا",
+       "نحوه تحلیل هم‌زمان صدها مخزن کد و شناسایی حملات زنجیره‌ای",
+       "چالش جدید: تایید و اعمال پچ‌ها حالا گلوگاه اصلی متخصصان امنیت شده است"
+      ],
+      "visual_tip_fa": "نمایش اسکرین‌شات از داشبورد کدنویسی و تم هکری تاریک با المان‌های گرافیکی قفل و سپر دفاعی AWS."
+     },
+     {
+      "format": "پست",
+      "title_fa": "جنگ جدید هوش مصنوعی: امنیت ملی روی سرورهای ابری",
+      "hook_fa": "چرا مدل جدید کلود به صورت عمومی در دسترس نیست؟",
+      "angle_fa": "بررسی دسته‌بندی امنیتی مدل‌های AI و حساسیت دولت‌ها روی دسترسی به آنها",
+      "outline_fa": [
+       "معرفی مدل Claude Mythos 5.2 و برنامه تایید صلاحیت سایبری (CVP)",
+       "چرایی عدم عرضه عمومی به دلیل خطر استفاده مخرب توسط هکرها",
+       "نتایج واقعی استفاده توسط شرکت‌های طرف قرارداد پنتاگون",
+       "چشم‌انداز آینده متخصصان تست نفوذ و دفاع سایبری"
+      ],
+      "visual_tip_fa": "ترکیب لوگوی آنتروپیک با آیکون سرور ابری AWS GovCloud و نمادهای امنیتی سایبری."
+     }
+    ],
+    "hashtags": [
+     "#کلود",
+     "#آنتروپیک",
+     "#امنیت_سایبری",
+     "#هک_و_امنیت",
+     "#هوش_مصنوعی",
+     "#ClaudeAI",
+     "#Anthropic"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "74bd35bb1a"
+  },
+  {
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "url": "https://huggingface.co/papers/2611.41909",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-29T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we",
+   "lang": "en",
+   "signal": "Hugging Face: 41 رأی",
+   "signal_value": 41,
+   "discussion_url": "https://github.com/KlingAIResearch/Semantic-Forcing",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41909/gradient.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/60e272ca6c78a8c122b12127/ZQV1aKLUDPf2rUcxxAqj6.jpeg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/0ptVz4Q_vZ5s7cCk63Bij.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/65e9866cdde63935299cead7/yBF_iDl0ga6lfMp3w-TTz.jpeg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/677d638ad6ad451793e30c7f/IxUxdPsogK_M02asRw1kn.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/64f94370c3c12b377cc51086/6CXcHhqAoykqXcShqM8Rd.jpeg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41909.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "semantic-forcing-streaming-interactive-video",
+   "topic_key": "interactive-video-generation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "فناوری Semantic Forcing: ساخت ویدیوهای تعاملی و پیوسته با هوش مصنوعی در زمان واقعی",
+   "one_liner_fa": "پژوهشگران با روشی نوین به نام Semantic Forcing امکان تغییر لحظه‌ای و تعاملی سناریوی ویدیوهای هوش مصنوعی را در حین استریم فراهم کردند.",
+   "deep": {
+    "id": "6a1f2bca41",
+    "title_fa": "فناوری Semantic Forcing: ساخت ویدیوهای تعاملی و پیوسته با هوش مصنوعی در زمان واقعی",
+    "summary_fa": "محققان از فریم‌ورک متن‌بازی به نام Semantic Forcing برای تولید ویدیوهای تعاملی به صورت استریم رونمایی کردند. در این روش، کاربر می‌تواند در حین پخش ویدیو با دستورات متنی جدید، روند داستان و اتفاقات صحنه را به صورت زنده هدایت کند بدون اینکه پیوستگی منطقی صحنه به هم بریزد. این سیستم از ترکیب یک مدل زبانی برنامه‌ریز و یک رندرکننده مبتنی بر ترنسفورمرهای انتشار (DiT) استفاده می‌کند.",
+    "key_points_fa": [
+     "معرفی فریم‌ورک Semantic Forcing برای تولید ویدیوی استریمینگ تعاملی.",
+     "قابلیت هدایت پیوسته جریان ویدیو با دستورات متنی در هر لحظه (On-the-fly).",
+     "حل مشکل تغییرات غیرمنطقی صحنه با استفاده از زنجیره تفکر آگاه به زمینه (Chain-of-Thought).",
+     "ساخت و استفاده از دیتاست EventVid شامل ۲.۵ میلیون ویدیوی تک‌رویدادی و ۲۴۵ هزار ویدیوی چندرویدادی.",
+     "استفاده از معماری موازی شامل یک برنامه‌ریز متنی و یک رندرکننده Causal DiT."
+    ],
+    "why_it_matters_fa": "این فناوری گامی بزرگ به سوی نسل آینده بازی‌های ویدیویی تعاملی و فیلم‌سازی پویا در لحظه است که مخاطب می‌تواند داستان را حین تماشا تغییر دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "آینده بازی‌ها و فیلم‌ها: تولید ویدیوی زنده با دستور متنی!",
+      "hook_fa": "تصور کن داری ویدیو می‌بینی و هم‌زمان تایپ می‌کنی 'حالا بارون بیاد' و همون ثانیه ویدیوت بارونی میشه!",
+      "angle_fa": "تصویرسازی کاربرد این مقاله علمی در بازی‌های ویدیویی آینده و تولید محتوا",
+      "outline_fa": [
+       "طرح سوال: محدودیت مدل‌های فعلی مثل سورا در تعامل زنده",
+       "معرفی سیستم Semantic Forcing و قابلیت اضافه کردن پرامپت حین پخش",
+       "نحوه هماهنگ نگه‌داشتن داستان و اشیا در ویدیو با هوش مصنوعی",
+       "آینده ساخت بازی‌ها: آیا نسل بعدی GTA این شکلی ساخته میشه؟"
+      ],
+      "visual_tip_fa": "استفاده از گیف‌ها و ویدیوهای صفحه گیت‌هاب/پروژه (شامل تغییر دستور و واکنش کاراکتر در صحنه)."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "تکنولوژی تولید ویدیوی تعاملی (Semantic Forcing) چطور کار می‌کند؟",
+      "hook_fa": "مرز بین بازی و فیلم سینمایی رسماً شکسته شد!",
+      "angle_fa": "معرفی تکنیکال اما روان معماری ترکیب LLM و Diffusion Transformers",
+      "outline_fa": [
+       "توضیح تفاوت تولید ویدیوی استریم با مدل‌های معمولی چند ثانیه‌ای",
+       "نقش مدل زبانی در سناریونویسی زنده (Planner)",
+       "نقش رندرکننده DiT در خلق فریم‌ها با حفظ حافظه قبلی",
+       "کاربردهای آینده در متاورس، شبیه‌سازی و صنعت سرگرمی"
+      ],
+      "visual_tip_fa": "نمودار فلوچارت تصویری فرآیند تعامل دستور متنی تا فریم ویدیویی با گرافیک ساده و جذاب."
+     }
+    ],
+    "hashtags": [
+     "#تولید_ویدیو",
+     "#هوش_مصنوعی",
+     "#فناوری_ویدیو",
+     "#ترنسفورمر",
+     "#تحقیق_علمی",
+     "#VideoGeneration",
+     "#AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "6a1f2bca41"
+  },
+  {
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "url": "https://bel.belfortlabs.com/",
+   "source": "bel.belfortlabs.com",
+   "published": "2026-11-30T22:27:19+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 177 امتیاز، 76 کامنت",
+   "signal_value": 177,
+   "discussion_url": "https://news.ycombinator.com/item?id=50707490",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://bel.belfortlabs.com/preview.png",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "homomorphic-encrypted-llama-inference",
+   "topic_key": "privacy-preserving-ai",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "اجرای مدل Llama 3.1 با رمزنگاری همومورفیک: چت‌بات بدون امکان خواندن پیام‌های شما!",
+   "one_liner_fa": "محققان موفق شدند مدل هوش مصنوعی لاما ۳.۱ (Llama 3.1) را با تکنولوژی رمزنگاری همومورفیک اجرا کنند تا سرور هیچ دسترسی مستقیمی به متن پرامپت کاربر نداشته باشد.",
+   "deep": {
+    "id": "7b01205b9c",
+    "title_fa": "اجرای مدل Llama 3.1 با رمزنگاری همومورفیک: چت‌بات بدون امکان خواندن پیام‌های شما!",
+    "summary_fa": "پروژه تحقیقاتی Bel-0 دمویی را به نمایش گذاشته که در آن مدل هوش مصنوعی Llama 3.1 8B به کمک رمزنگاری همومورفیک (Homomorphic Encryption) اجرا می‌شود. در این حالت، پیام‌های ورودی کاربر حتی روی حافظه سرور میزبان نیز کاملاً رمزگذاری شده باقی می‌مانند و سرور بدون نیاز به رمزگشایی، محاسبات را انجام داده و با سرعت ۱.۷ توکن بر ثانیه پاسخ تولید می‌کند. این پیشرفت حریم خصوصی در استفاده از هوش مصنوعی را متحول می‌کند.",
+    "key_points_fa": [
+     "معرفی پیش‌نمایش تحقیقاتی Bel-0 توسط Belfort Labs.",
+     "اجرای موفق مدل متن‌باز Llama 3.1 نسخه 8B با داده‌های سرتاسر رمزنگاری‌شده.",
+     "دستیابی به سرعت خروجی ۱.۷ توکن در ثانیه (برای رمزنگاری همومورفیک بسیار قابل‌توجه است).",
+     "پاسخ‌دهی به پرامپت در حالی که سوال روی سرور پردازنده همچنان به‌صورت رمزگذاری‌شده باقی می‌ماند.",
+     "هشدار رسمی سازندگان برای عدم ارسال اطلاعات به شدت حساس به دلیل آزمایشی بودن پروژه."
+    ],
+    "why_it_matters_fa": "این فناوری نگرانی همیشگی درباره نقض حریم خصوصی توسط شرکت‌های هوش مصنوعی را برطرف کرده و راه را برای استفاده ایمن از داده‌های حساس پزشکی و مالی باز می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چت با هوش مصنوعی بدون اینکه سرور بفهمه چی گفتی!",
+      "hook_fa": "چطور میشه با هوش مصنوعی حرف بزنی ولی خود مدل اصلاً نتونه متنت رو بخونه؟!",
+      "angle_fa": "توضیح تکنولوژی شگفت‌انگیز رمزنگاری همومورفیک به زبان فوق‌العاده ساده",
+      "outline_fa": [
+       "مشکل امنیتی مدل‌های فعلی: داده‌های شما روی سرور خوانده و ذخیره میشن",
+       "معرفی جادوی ریاضی به اسم رمزنگاری همومورفیک (محاسبه روی داده رمزگذاری شده)",
+       "دموی جدید Bel-0 و اجرای لاما روی داده رمز شده با سرعت ۱.۷ توکن بر ثانیه",
+       "کاربردها: فرستادن اطلاعات بیمارستانی و حسابداری به هوش مصنوعی بدون ترس از لو رفتن"
+      ],
+      "visual_tip_fa": "تصویرسازی یک جعبه قفل‌دار که محاسبات داخلش انجام میشه بدون اینکه قفل باز بشه، همراه با لوگوی Llama."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "انقلاب در حریم خصوصی هوش مصنوعی با Bel-0",
+      "hook_fa": "یک تست عجیب: هوش مصنوعی که نمی‌دونه چی ازش پرسیدی!",
+      "angle_fa": "بررسی سریع این ابزار آزمایشی و ارجاع مخاطب به آدرس پروژه برای تست",
+      "outline_fa": [
+       "توضیح پروژه جدید Belfort Labs با مدل Llama 3.1",
+       "نکته فنی: سرعت ۱.۷ توکن بر ثانیه با رمزنگاری فوق سنگین",
+       "هشدار: این یک پروژه در مرحله Research Preview است داده واقعی حساس نزنید!"
+      ],
+      "visual_tip_fa": "شات از رابط کاربری سایت bel.belfortlabs.com همراه با لینک استیکر برای ورود کاربران."
+     }
+    ],
+    "hashtags": [
+     "#حریم_خصوصی",
+     "#رمزنگاری",
+     "#هوش_مصنوعی",
+     "#لاما",
+     "#متن_باز",
+     "#Llama3",
+     "#OpenSourceAI"
+    ],
+    "caution_fa": "این پروژه فعلاً یک پیش‌نمایش تحقیقاتی (Research Preview) است و خود سازندگان تذکر داده‌اند کاربران اطلاعات حساس واقعی را ارسال نکنند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "7b01205b9c"
+  }
+ ],
+ "others": [
+  {
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "source": "github.com",
+   "published": "2026-11-30T23:00:42+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 259 امتیاز، 127 کامنت",
+   "signal_value": 259,
+   "discussion_url": "https://news.ycombinator.com/item?id=50707904",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "galactic-quantum-algorithm-lattices",
+   "topic_key": "anthropic-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "زلزله در دنیای ریاضیات کوانتومی؛ الگوریتم جدیدی که ساختار شبکه‌ها را هدف گرفته است",
+   "one_liner_fa": "محققان الگوریتم کوانتومی جدیدی برای شبکه‌های مدولار ارائه کرده‌اند که می‌تواند مبانی ریاضی پشت رمزنگاری‌های مدرن را تحت تأثیر قرار دهد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "008e79103f"
+  }
+ ],
+ "scored": [
+  {
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T08:30:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "business_funding",
+   "story_key": "soket-ai-funding-india",
+   "topic_key": "sovereign-ai-initiatives",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "e9327b8cb1"
+  },
+  {
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T08:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "business_funding",
+   "story_key": "aries-global-funding-ai-rollup",
+   "topic_key": "ai-acquisitions-rollups",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b374de6fe3"
+  },
+  {
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "source": "cirg.org",
+   "published": "2026-11-30T22:55:32+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 617 امتیاز، 318 کامنت",
+   "signal_value": 617,
+   "discussion_url": "https://news.ycombinator.com/item?id=50707834",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "cirg-anthropic-lattice-assessment",
+   "topic_key": "anthropic-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "ورود آنتروپیک به حوزه رمزنگاری کوانتومی: آیا استانداردهای امنیتی جدید در خطرند؟",
+   "one_liner_fa": "کارگروه بررسی حوادث رمزنگاری (CIRG) اولین ارزیابی رسمی خود را از نتایج جنجالی آنتروپیک (Anthropic) درباره نفوذپذیری رمزنگاری شبکه‌ای منتشر کرد.",
+   "deep": {
+    "id": "0e3bf56e0a",
+    "title_fa": "ورود آنتروپیک به حوزه رمزنگاری کوانتومی: آیا استانداردهای امنیتی جدید در خطرند؟",
+    "summary_fa": "گروه بررسی حوادث رمزنگاری (CIRG) گزارشی درباره یافته‌های ریاضیاتی جدید شرکت آنتروپیک (Anthropic) در زمینه رمزنگاری مشبکه‌محور (Lattice Cryptography) منتشر کرده است. آنتروپیک ادعا کرده الگوریتمی کوانتومی از نوع quasi-polynomial برای حمله به برخی ساختارهای مشبکه‌ای پیدا کرده است. با این حال کارشناسان تأکید دارند که این حمله از نظر مقیاس نجومی بوده و در حال حاضر به هیچ وجه استانداردهای رسمی فعلی مانند NIST را به خطر نمی‌اندازد و جای نگرانی فوری نیست.",
+    "key_points_fa": [
+     "یافته‌های آنتروپیک در ۱۶ نوامبر با گروه CIRG به اشتراک گذاشته شد.",
+     "ادعای اصلی شامل الگوریتم کوانتومی quasi-polynomial برای حمله به ساختارهای Module-LWE و مشبکه‌های ماژولار است.",
+     "این الگوریتم در حال حاضر نیازمند محاسبات کوانتومی با مقیاسی نجومی (بسیار فراتر از امکانات عملی فعلی) است.",
+     "هیچ پیشرفتی در حملات کلاسیک یا حمله به مشبکه‌های بدون ساختار (Unstructured) مشاهده نشده است.",
+     "کارشناسان همچنان مهاجرت به استانداردهای پساکوانتومی فعلی مانند ML-KEM و ML-DSA را توصیه می‌کنند."
+    ],
+    "why_it_matters_fa": "این خبر نشان می‌دهد آزمایشگاه‌های هوش مصنوعی وارد خط مقدم کشف آسیب‌پذیری‌های ریاضیاتی و کوانتومی شده‌اند، هرچند سیستم‌های رمزنگاری جهان هنوز امن هستند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "هوش مصنوعی و خطری که رمزنگاری را تهدید می‌کند؟ واقعیت چیست؟",
+      "hook_fa": "آیا هوش مصنوعی آنتروپیک قفل رمزنگاری پساکوانتومی دنیا رو شکست؟ حقیقت ماجرا چیه؟",
+      "angle_fa": "بررسی شفاف ادعای ریاضیاتی آنتروپیک و رد شایعات مربوط به ناامن شدن اینترنت",
+      "outline_fa": [
+       "طرح موضوع: ورود شرکت‌های هوش مصنوعی به حوزه کشف ضعف‌های ریاضیاتی و رمزنگاری",
+       "یافته دقیق آنتروپیک و الگوریتم کوانتومی جدید به زبان ساده",
+       "پاسخ متخصصان امنیت (CIRG): چرا سیستم‌های فعلی NIST هنوز امن هستند؟",
+       "نتیجه‌گیری در مورد آینده امنیت سایبری و تقاطع آن با مدل‌های AI"
+      ],
+      "visual_tip_fa": "استفاده از اسلایدهای متنی گرافیکی مینیمال با تایپوگرافی واضح برای توضیح مفاهیم شبکه و کامپیوترهای کوانتومی."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "رمزنگاری پساکوانتومی به زبان ساده",
+      "hook_fa": "اگه کامپیوتر کوانتومی بیاد، رمزهای بانکی و پیام‌هامون چی میشن؟",
+      "angle_fa": "آموزش سریع مفهوم رمزنگاری پساکوانتومی و نقش تحقیقات جدید آنتروپیک",
+      "outline_fa": [
+       "توضیح کوتاه اینکه کامپیوترهای کوانتومی چطور رمزهای قدیمی رو می‌شکنند",
+       "مفهوم رمزنگاری جدید مشبکه‌محور (Lattice)",
+       "خلاصه حرکت جدید آنتروپیک و اینکه هنوز خطری داده‌های ما رو تهدید نمی‌کنه"
+      ],
+      "visual_tip_fa": "پس‌زمینه موشن گرافیک از شبکه‌های ریاضیاتی و قفل‌های دیجیتالی با استیکر کوئیز برای تعامل مخاطب."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#امنیت_سایبری",
+     "#آنتروپیک",
+     "#کوانتوم",
+     "#رمزنگاری",
+     "#Anthropic",
+     "#CyberSecurity"
+    ],
+    "caution_fa": "توجه شود که این خبر به معنی شکسته شدن رمزنگاری‌های جهان نیست و هزینه محاسباتی حمله در حد نجومی گزارش شده است؛ از اغراق درباره ناامنی اینترنت پرهیز شود."
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "0e3bf56e0a"
+  },
+  {
+   "title": "A Visual Guide to Agent Harnesses",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "source": "newsletter.maartengrootendorst.com",
+   "published": "2026-11-30T16:45:17+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 284 امتیاز، 47 کامنت",
+   "signal_value": 284,
+   "discussion_url": "https://news.ycombinator.com/item?id=50702171",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "visual-guide-agent-harnesses",
+   "topic_key": "ai-agent-architectures",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1ce9d49b27"
+  },
+  {
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+   "source": "github.com",
+   "published": "2026-11-30T23:00:42+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 259 امتیاز، 127 کامنت",
+   "signal_value": 259,
+   "discussion_url": "https://news.ycombinator.com/item?id=50707904",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "galactic-quantum-algorithm-lattices",
+   "topic_key": "anthropic-cryptography-breakthrough",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "زلزله در دنیای ریاضیات کوانتومی؛ الگوریتم جدیدی که ساختار شبکه‌ها را هدف گرفته است",
+   "one_liner_fa": "محققان الگوریتم کوانتومی جدیدی برای شبکه‌های مدولار ارائه کرده‌اند که می‌تواند مبانی ریاضی پشت رمزنگاری‌های مدرن را تحت تأثیر قرار دهد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "008e79103f"
+  },
+  {
+   "title": "Usb2shell: Root on Linux from a USB Plug-In",
+   "url": "https://usb2shell.com/",
+   "source": "usb2shell.com",
+   "published": "2026-11-30T21:26:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 258 امتیاز، 113 کامنت",
+   "signal_value": 258,
+   "discussion_url": "https://news.ycombinator.com/item?id=50706614",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "other_tech",
+   "story_key": "usb2shell-linux-exploit",
+   "topic_key": "hardware-security-exploits",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c8e3a76d5c"
+  },
+  {
+   "title": "Writing a paper is no longer a signal",
+   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+   "source": "lemire.me",
+   "published": "2026-11-30T21:27:13+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 225 امتیاز، 207 کامنت",
+   "signal_value": 225,
+   "discussion_url": "https://news.ycombinator.com/item?id=50706635",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "writing-papers-no-longer-signal",
+   "topic_key": "ai-impact-on-academia",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "de02bad551"
+  },
+  {
+   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+   "source": "netflixtechblog.com",
+   "published": "2026-11-30T18:56:37+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 188 امتیاز، 141 کامنت",
+   "signal_value": 188,
+   "discussion_url": "https://news.ycombinator.com/item?id=50704184",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "netflix-glownet-hdr",
+   "topic_key": "netflix-ai-tech",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "پروژه GlowNet نتفلیکس: تبدیل ویدیوهای بی‌کیفیت به تصویر فوق‌العاده HDR",
+   "one_liner_fa": "نتفلیکس (Netflix) از مدل هوش مصنوعی GlowNet رونمایی کرد که می‌تواند ویدیوهای قدیمی و بی‌کیفیت را مستقیماً به نسخه فوق‌شفاف HDR تبدیل کند.",
+   "deep": {
+    "id": "60f2d6dce4",
+    "title_fa": "پروژه GlowNet نتفلیکس: تبدیل ویدیوهای بی‌کیفیت به تصویر فوق‌العاده HDR",
+    "summary_fa": "نتفلیکس (Netflix) در وبلاگ فنی خود از سیستم جدیدی به نام GlowNet رونمایی کرده است. این فناوری با استفاده از یادگیری ماشین و پردازش تصویر پیشرفته، محتواها و ویدیوهایی را که با استانداردهای پایین یا معمولی ضبط شده‌اند به محتوای باکیفیت و استاندارد HDR مناسب استریم تبدیل می‌کند. این ابزار به نتفلیکس کمک می‌کند کیفیت آرشیو قدیمی و تولیدات خود را ارتقا دهد.",
+    "key_points_fa": [
+     "معرفی مدل و فریم‌ورک اختصاصی GlowNet توسط تیم مهندسی نتفلیکس.",
+     "قابلیت تبدیل مدیا و محتواهای با کیفیت و دامنه دینامیکی معمولی (SDR) به HDR آماده پخش صنعتی.",
+     "تمرکز روی حفظ واقع‌گرایی رنگ‌ها و نورپردازی بدون ایجاد نویز و به‌هم‌ریختگی تصویری.",
+     "کاربرد گسترده در به‌روزرسانی و ارتقای آرشیوهای قدیمی و ویدیوهای دارای محدودیت ضبط."
+    ],
+    "why_it_matters_fa": "بینندگان نتفلیکس به‌زودی می‌توانند فیلم‌ها و تصاویر قدیمی را با بالاترین کیفیت نوری و رنگی صفحه نمایشگرهای امروزی تماشا کنند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "جادوی نتفلیکس در تبدیل فیلم‌های قدیمی به HDR!",
+      "hook_fa": "نتفلیکس چطور فیلم‌های قدیمی و بی‌کیفیت رو به کیفیت خیره‌کننده تبدیل می‌کنه؟",
+      "angle_fa": "معرفی تکنولوژی جذاب پشت پرده استریم فیلم‌ها برای کاربران عادی",
+      "outline_fa": [
+       "نمایش فرضی تفاوت قبل و بعد SDR به HDR",
+       "معرفی سیستم هوش مصنوعی جدید نتفلیکس یعنی GlowNet",
+       "توضیح کاربرد آن روی آرشیوهای قدیمی بدون نیاز به فیلم‌برداری دوباره",
+       "کال تو اکشن: شما ترجیح می‌دید فیلم‌های قدیمی رو دست‌نخورده ببینید یا با کیفیت HDR جدید؟"
+      ],
+      "visual_tip_fa": "اسپلیت‌اسکرین نمایشی برای مقایسه تصویر کدر با تصویر شارپ و پرنور HDR و لوگوی نتفلیکس."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت صحنه استریم: GlowNet چطور کار می‌کند؟",
+      "hook_fa": "راز کیفیت استثنایی فیلم‌ها در تلویزیون شما فاش شد!",
+      "angle_fa": "بررسی فنی‌تر برای علاقه‌مندان سینما، تدوین و پردازش ویدیو",
+      "outline_fa": [
+       "چالش اصلی نتفلیکس با محتواهای با دامنه دینامیکی پایین",
+       "سیستم GlowNet و نحوه بازسازی داده‌های از دست رفته روشنایی و رنگ",
+       "استانداردهای پروداکشن فیلم و سینما",
+       "چشم‌انداز این تکنولوژی برای یوتیوبرها و فیلم‌سازان مستقل"
+      ],
+      "visual_tip_fa": "نمودارهای تفاوت گستره رنگی SDR و HDR به همراه اسلایدهای جذاب با تم تیره و قرمز نتفلیکس."
+     }
+    ],
+    "hashtags": [
+     "#نتفلیکس",
+     "#تدوین_ویدیو",
+     "#تکنولوژی",
+     "#پردازش_تصویر",
+     "#سینما",
+     "#Netflix",
+     "#GlowNet",
+     "#HDR"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "60f2d6dce4"
+  },
+  {
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "url": "https://bel.belfortlabs.com/",
+   "source": "bel.belfortlabs.com",
+   "published": "2026-11-30T22:27:19+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 177 امتیاز، 76 کامنت",
+   "signal_value": 177,
+   "discussion_url": "https://news.ycombinator.com/item?id=50707490",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://bel.belfortlabs.com/preview.png",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "homomorphic-encrypted-llama-inference",
+   "topic_key": "privacy-preserving-ai",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "اجرای مدل Llama 3.1 با رمزنگاری همومورفیک: چت‌بات بدون امکان خواندن پیام‌های شما!",
+   "one_liner_fa": "محققان موفق شدند مدل هوش مصنوعی لاما ۳.۱ (Llama 3.1) را با تکنولوژی رمزنگاری همومورفیک اجرا کنند تا سرور هیچ دسترسی مستقیمی به متن پرامپت کاربر نداشته باشد.",
+   "deep": {
+    "id": "7b01205b9c",
+    "title_fa": "اجرای مدل Llama 3.1 با رمزنگاری همومورفیک: چت‌بات بدون امکان خواندن پیام‌های شما!",
+    "summary_fa": "پروژه تحقیقاتی Bel-0 دمویی را به نمایش گذاشته که در آن مدل هوش مصنوعی Llama 3.1 8B به کمک رمزنگاری همومورفیک (Homomorphic Encryption) اجرا می‌شود. در این حالت، پیام‌های ورودی کاربر حتی روی حافظه سرور میزبان نیز کاملاً رمزگذاری شده باقی می‌مانند و سرور بدون نیاز به رمزگشایی، محاسبات را انجام داده و با سرعت ۱.۷ توکن بر ثانیه پاسخ تولید می‌کند. این پیشرفت حریم خصوصی در استفاده از هوش مصنوعی را متحول می‌کند.",
+    "key_points_fa": [
+     "معرفی پیش‌نمایش تحقیقاتی Bel-0 توسط Belfort Labs.",
+     "اجرای موفق مدل متن‌باز Llama 3.1 نسخه 8B با داده‌های سرتاسر رمزنگاری‌شده.",
+     "دستیابی به سرعت خروجی ۱.۷ توکن در ثانیه (برای رمزنگاری همومورفیک بسیار قابل‌توجه است).",
+     "پاسخ‌دهی به پرامپت در حالی که سوال روی سرور پردازنده همچنان به‌صورت رمزگذاری‌شده باقی می‌ماند.",
+     "هشدار رسمی سازندگان برای عدم ارسال اطلاعات به شدت حساس به دلیل آزمایشی بودن پروژه."
+    ],
+    "why_it_matters_fa": "این فناوری نگرانی همیشگی درباره نقض حریم خصوصی توسط شرکت‌های هوش مصنوعی را برطرف کرده و راه را برای استفاده ایمن از داده‌های حساس پزشکی و مالی باز می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چت با هوش مصنوعی بدون اینکه سرور بفهمه چی گفتی!",
+      "hook_fa": "چطور میشه با هوش مصنوعی حرف بزنی ولی خود مدل اصلاً نتونه متنت رو بخونه؟!",
+      "angle_fa": "توضیح تکنولوژی شگفت‌انگیز رمزنگاری همومورفیک به زبان فوق‌العاده ساده",
+      "outline_fa": [
+       "مشکل امنیتی مدل‌های فعلی: داده‌های شما روی سرور خوانده و ذخیره میشن",
+       "معرفی جادوی ریاضی به اسم رمزنگاری همومورفیک (محاسبه روی داده رمزگذاری شده)",
+       "دموی جدید Bel-0 و اجرای لاما روی داده رمز شده با سرعت ۱.۷ توکن بر ثانیه",
+       "کاربردها: فرستادن اطلاعات بیمارستانی و حسابداری به هوش مصنوعی بدون ترس از لو رفتن"
+      ],
+      "visual_tip_fa": "تصویرسازی یک جعبه قفل‌دار که محاسبات داخلش انجام میشه بدون اینکه قفل باز بشه، همراه با لوگوی Llama."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "انقلاب در حریم خصوصی هوش مصنوعی با Bel-0",
+      "hook_fa": "یک تست عجیب: هوش مصنوعی که نمی‌دونه چی ازش پرسیدی!",
+      "angle_fa": "بررسی سریع این ابزار آزمایشی و ارجاع مخاطب به آدرس پروژه برای تست",
+      "outline_fa": [
+       "توضیح پروژه جدید Belfort Labs با مدل Llama 3.1",
+       "نکته فنی: سرعت ۱.۷ توکن بر ثانیه با رمزنگاری فوق سنگین",
+       "هشدار: این یک پروژه در مرحله Research Preview است داده واقعی حساس نزنید!"
+      ],
+      "visual_tip_fa": "شات از رابط کاربری سایت bel.belfortlabs.com همراه با لینک استیکر برای ورود کاربران."
+     }
+    ],
+    "hashtags": [
+     "#حریم_خصوصی",
+     "#رمزنگاری",
+     "#هوش_مصنوعی",
+     "#لاما",
+     "#متن_باز",
+     "#Llama3",
+     "#OpenSourceAI"
+    ],
+    "caution_fa": "این پروژه فعلاً یک پیش‌نمایش تحقیقاتی (Research Preview) است و خود سازندگان تذکر داده‌اند کاربران اطلاعات حساس واقعی را ارسال نکنند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "7b01205b9c"
+  },
+  {
+   "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+   "url": "https://devicedaw.github.io/",
+   "source": "devicedaw.github.io",
+   "published": "2026-11-30T19:18:14+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 160 امتیاز، 70 کامنت",
+   "signal_value": 160,
+   "discussion_url": "https://news.ycombinator.com/item?id=50704595",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "device-open-source-daw",
+   "topic_key": "open-source-creative-tools",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1a5d51e8d2"
+  },
+  {
+   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "source": "claude.com",
+   "published": "2026-11-30T15:52:05+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 159 امتیاز، 65 کامنت",
+   "signal_value": 159,
+   "discussion_url": "https://news.ycombinator.com/item?id=50701430",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "anthropic-mythos-govcloud-vulnerabilities",
+   "topic_key": "anthropic-govcloud-defense",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ورود مدل‌های دفاع سایبری کلود آنتروپیک به زیرساخت دولتی آمریکا",
+   "one_liner_fa": "آنتروپیک (Anthropic) مدل تخصصی خود به نام Mythos را در بستر ابری دولتی GovCloud عرضه کرد تا ارگان‌های عمومی با هوش مصنوعی حفره‌های امنیتی را کشف کنند.",
+   "deep": {
+    "id": "74bd35bb1a",
+    "title_fa": "ورود مدل‌های دفاع سایبری کلود آنتروپیک به زیرساخت دولتی آمریکا",
+    "summary_fa": "شرکت آنتروپیک دسترسی مدل‌های پیشرفته امنیتی خود از جمله Claude Mythos 5.2 و مدل‌های Sonnet و Opus را برای تیم‌های امنیت سایبری دولتی ایالات متحده از طریق AWS GovCloud فراهم کرد. این مدل‌ها به بررسی کدهای سیستم‌های حیاتی، کشف آسیب‌پذیری‌های پیچیده و برطرف کردن آن‌ها کمک می‌کنند. در دوره آزمایشی، تنها یکی از شرکت‌های همکار موفق به کشف ۱۲۹ هزار آسیب‌پذیری در چند ماه شده است.",
+    "key_points_fa": [
+     "ارائه مدل‌های Claude Mythos 5.2، Opus 5.5 و Sonnet 5.5 روی سرویس AWS GovCloud (US) از طریق Amazon Bedrock.",
+     "تنها مدل امنیتی مجاز برای بارهای کاری تحت قوانین سفت‌وسخت ITAR.",
+     "کشف بیش از ۱۲۹,۰۰۰ آسیب‌پذیری نرم‌افزاری تاییدشده توسط کاربران آزمایشی بین آوریل و ژوئیه ۲۰۲۶.",
+     "بررسی ۸ سیستم پروداکشن در قالب ۱۳۸ مخزن کد در ۱۲ روز توسط تنها یک تحلیل‌گر شرکت Booz Allen.",
+     "دسترسی محدود به نهادهای تاییدشده دولتی تحت برنامه Cyber Verification Program (CVP)."
+    ],
+    "why_it_matters_fa": "استفاده رسمی دولت‌ها از مدل‌های اختصاصی AI برای ارتش و زیرساخت‌های حیاتی، سطح رقابت هوش مصنوعی را به حوزه امنیت ملی رسانده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "شکارچی سایبری هوش مصنوعی وارد ارتش شد!",
+      "hook_fa": "هوش مصنوعی آنتروپیک توی ۱۲ روز کاری رو انجام داد که تیم‌های امنیتی ماه‌ها براش وقت می‌خواستن!",
+      "angle_fa": "روایت قدرت شگفت‌انگیز مدل Mythos در اتوماسیون امنیت سایبری و پدافند زیرساخت‌ها",
+      "outline_fa": [
+       "آمار شوکه‌کننده: کشف ۱۲۹ هزار باگ نرم‌افزاری توسط هوش مصنوعی",
+       "معرفی کلود میتوس (Claude Mythos) و همکاری آنتروپیک با آمازون و دولت آمریکا",
+       "نحوه تحلیل هم‌زمان صدها مخزن کد و شناسایی حملات زنجیره‌ای",
+       "چالش جدید: تایید و اعمال پچ‌ها حالا گلوگاه اصلی متخصصان امنیت شده است"
+      ],
+      "visual_tip_fa": "نمایش اسکرین‌شات از داشبورد کدنویسی و تم هکری تاریک با المان‌های گرافیکی قفل و سپر دفاعی AWS."
+     },
+     {
+      "format": "پست",
+      "title_fa": "جنگ جدید هوش مصنوعی: امنیت ملی روی سرورهای ابری",
+      "hook_fa": "چرا مدل جدید کلود به صورت عمومی در دسترس نیست؟",
+      "angle_fa": "بررسی دسته‌بندی امنیتی مدل‌های AI و حساسیت دولت‌ها روی دسترسی به آنها",
+      "outline_fa": [
+       "معرفی مدل Claude Mythos 5.2 و برنامه تایید صلاحیت سایبری (CVP)",
+       "چرایی عدم عرضه عمومی به دلیل خطر استفاده مخرب توسط هکرها",
+       "نتایج واقعی استفاده توسط شرکت‌های طرف قرارداد پنتاگون",
+       "چشم‌انداز آینده متخصصان تست نفوذ و دفاع سایبری"
+      ],
+      "visual_tip_fa": "ترکیب لوگوی آنتروپیک با آیکون سرور ابری AWS GovCloud و نمادهای امنیتی سایبری."
+     }
+    ],
+    "hashtags": [
+     "#کلود",
+     "#آنتروپیک",
+     "#امنیت_سایبری",
+     "#هک_و_امنیت",
+     "#هوش_مصنوعی",
+     "#ClaudeAI",
+     "#Anthropic"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "74bd35bb1a"
+  },
+  {
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "url": "https://huggingface.co/papers/2611.41909",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-29T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we",
+   "lang": "en",
+   "signal": "Hugging Face: 41 رأی",
+   "signal_value": 41,
+   "discussion_url": "https://github.com/KlingAIResearch/Semantic-Forcing",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41909/gradient.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/60e272ca6c78a8c122b12127/ZQV1aKLUDPf2rUcxxAqj6.jpeg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/no-auth/0ptVz4Q_vZ5s7cCk63Bij.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/65e9866cdde63935299cead7/yBF_iDl0ga6lfMp3w-TTz.jpeg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/677d638ad6ad451793e30c7f/IxUxdPsogK_M02asRw1kn.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-avatars.huggingface.co/v1/production/uploads/64f94370c3c12b377cc51086/6CXcHhqAoykqXcShqM8Rd.jpeg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41909.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "semantic-forcing-streaming-interactive-video",
+   "topic_key": "interactive-video-generation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "فناوری Semantic Forcing: ساخت ویدیوهای تعاملی و پیوسته با هوش مصنوعی در زمان واقعی",
+   "one_liner_fa": "پژوهشگران با روشی نوین به نام Semantic Forcing امکان تغییر لحظه‌ای و تعاملی سناریوی ویدیوهای هوش مصنوعی را در حین استریم فراهم کردند.",
+   "deep": {
+    "id": "6a1f2bca41",
+    "title_fa": "فناوری Semantic Forcing: ساخت ویدیوهای تعاملی و پیوسته با هوش مصنوعی در زمان واقعی",
+    "summary_fa": "محققان از فریم‌ورک متن‌بازی به نام Semantic Forcing برای تولید ویدیوهای تعاملی به صورت استریم رونمایی کردند. در این روش، کاربر می‌تواند در حین پخش ویدیو با دستورات متنی جدید، روند داستان و اتفاقات صحنه را به صورت زنده هدایت کند بدون اینکه پیوستگی منطقی صحنه به هم بریزد. این سیستم از ترکیب یک مدل زبانی برنامه‌ریز و یک رندرکننده مبتنی بر ترنسفورمرهای انتشار (DiT) استفاده می‌کند.",
+    "key_points_fa": [
+     "معرفی فریم‌ورک Semantic Forcing برای تولید ویدیوی استریمینگ تعاملی.",
+     "قابلیت هدایت پیوسته جریان ویدیو با دستورات متنی در هر لحظه (On-the-fly).",
+     "حل مشکل تغییرات غیرمنطقی صحنه با استفاده از زنجیره تفکر آگاه به زمینه (Chain-of-Thought).",
+     "ساخت و استفاده از دیتاست EventVid شامل ۲.۵ میلیون ویدیوی تک‌رویدادی و ۲۴۵ هزار ویدیوی چندرویدادی.",
+     "استفاده از معماری موازی شامل یک برنامه‌ریز متنی و یک رندرکننده Causal DiT."
+    ],
+    "why_it_matters_fa": "این فناوری گامی بزرگ به سوی نسل آینده بازی‌های ویدیویی تعاملی و فیلم‌سازی پویا در لحظه است که مخاطب می‌تواند داستان را حین تماشا تغییر دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "آینده بازی‌ها و فیلم‌ها: تولید ویدیوی زنده با دستور متنی!",
+      "hook_fa": "تصور کن داری ویدیو می‌بینی و هم‌زمان تایپ می‌کنی 'حالا بارون بیاد' و همون ثانیه ویدیوت بارونی میشه!",
+      "angle_fa": "تصویرسازی کاربرد این مقاله علمی در بازی‌های ویدیویی آینده و تولید محتوا",
+      "outline_fa": [
+       "طرح سوال: محدودیت مدل‌های فعلی مثل سورا در تعامل زنده",
+       "معرفی سیستم Semantic Forcing و قابلیت اضافه کردن پرامپت حین پخش",
+       "نحوه هماهنگ نگه‌داشتن داستان و اشیا در ویدیو با هوش مصنوعی",
+       "آینده ساخت بازی‌ها: آیا نسل بعدی GTA این شکلی ساخته میشه؟"
+      ],
+      "visual_tip_fa": "استفاده از گیف‌ها و ویدیوهای صفحه گیت‌هاب/پروژه (شامل تغییر دستور و واکنش کاراکتر در صحنه)."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "تکنولوژی تولید ویدیوی تعاملی (Semantic Forcing) چطور کار می‌کند؟",
+      "hook_fa": "مرز بین بازی و فیلم سینمایی رسماً شکسته شد!",
+      "angle_fa": "معرفی تکنیکال اما روان معماری ترکیب LLM و Diffusion Transformers",
+      "outline_fa": [
+       "توضیح تفاوت تولید ویدیوی استریم با مدل‌های معمولی چند ثانیه‌ای",
+       "نقش مدل زبانی در سناریونویسی زنده (Planner)",
+       "نقش رندرکننده DiT در خلق فریم‌ها با حفظ حافظه قبلی",
+       "کاربردهای آینده در متاورس، شبیه‌سازی و صنعت سرگرمی"
+      ],
+      "visual_tip_fa": "نمودار فلوچارت تصویری فرآیند تعامل دستور متنی تا فریم ویدیویی با گرافیک ساده و جذاب."
+     }
+    ],
+    "hashtags": [
+     "#تولید_ویدیو",
+     "#هوش_مصنوعی",
+     "#فناوری_ویدیو",
+     "#ترنسفورمر",
+     "#تحقیق_علمی",
+     "#VideoGeneration",
+     "#AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "6a1f2bca41"
+  },
+  {
+   "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+   "url": "https://huggingface.co/papers/2611.40972",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-29T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met. Existing driving benchmarks mainly assess reactive understanding, while recent streaming video benchmarks are developed largely outside the driving domain. To this end, we introduce DriveStreamBench, a driving and streaming video benchmark that organizes this capability spectrum into four cognitive levels constructed from a shared pool of driving events, to support level-wise capability profiling and gated evaluation. We evaluate various vision-language models along with DriveStream-",
+   "lang": "en",
+   "signal": "Hugging Face: 31 رأی",
+   "signal_value": 31,
+   "discussion_url": "https://github.com/AMAP-ML/DriveStreamBench",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40972.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "drivestreambench-autonomous-driving",
+   "topic_key": "autonomous-driving-vlm",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "4fc0580088"
+  },
+  {
+   "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+   "url": "https://huggingface.co/papers/2611.40926",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-29T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurrent states with sparsely attended, latent-compressed key-value caches, and four-stream Gated Residual connections regulate information flow across depth. To balance cross-modal fusion with modality-specific specialization, a single token-level modality label coordinates three mechanisms. Specifically, MMoE partitions always-active shared experts by modality while preserving a common routed pool, modality-aware Quantile Balancing regulates routed capacity using independent text and vision bias states without auxiliary losses, and text-selective Engram provides lexical N-gram m",
+   "lang": "en",
+   "signal": "Hugging Face: 31 رأی",
+   "signal_value": 31,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40926.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "model_release",
+   "story_key": "tencent-youtu-vl-2",
+   "topic_key": "chinese-multimodal-llms",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "ba918429b7"
+  },
+  {
+   "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+   "url": "https://huggingface.co/papers/2611.41224",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-29T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously learned. The computational cost of continual adaptation has motivated the widespread adoption of parameter-efficient training methods such as low-rank adaptation (LoRA). However, sequentially updating a shared LoRA adapter can lead to interference between tasks and catastrophic forgetting, while maintaining task-specific adapters complicates the integration of acquired knowledge into a unified model. This raises a natural question: can parameter-efficient training be achieved by directly updating a small subset of the model's existing weights, without relying on low-rank parameterization? Surpris",
+   "lang": "en",
+   "signal": "Hugging Face: 22 رأی",
+   "signal_value": 22,
+   "discussion_url": "https://github.com/declare-lab/LiT",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41224.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "lit-continual-learning-intelligence",
+   "topic_key": "continual-learning-llms",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "8bce0a5a75"
+  },
+  {
+   "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+   "url": "https://huggingface.co/papers/2611.39655",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-28T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harness that combines a model-managed memory bank, a flexible joint action space and pluggable task interfaces. The memory bank retains task-relevant information, including progress records, object locations, visual evidence and scene knowledge, while stored locations are visualized on bird's-eye views (BEV) alongside scene geometry and interaction history. Through joint action space, the model actively manages the memory bank and selects navigation targets by pointing in overhead view or BEV. Moreover, pluggable task interfaces then translate model actions into task-specific operations, adapting EmbodiedBrain to multiple embodied tasks. Experiments across vision-and-language navigation, object-",
+   "lang": "en",
+   "signal": "Hugging Face: 21 رأی",
+   "signal_value": 21,
+   "discussion_url": "https://aim-uofa.github.io/EmbodiedBrain/",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.39655.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "embodiedbrain-3d-visual-harness",
+   "topic_key": "embodied-ai-robotics",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "8e02dfbd2b"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}

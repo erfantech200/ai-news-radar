@@ -1048,7 +1048,33 @@
   "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html": "2026-12-01",
   "https://crowdgpt.net/": "2026-12-01",
   "https://twitter.com/andrewjscott/status/2127358922671497266": "2026-12-01",
-  "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy": "2026-12-01"
+  "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy": "2026-12-01",
+  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions": "2026-12-01",
+  "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst": "2026-12-01",
+  "https://engadget.com/2328320/add-hours-macbook-battery-life-safari-switch": "2026-12-01",
+  "https://engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about": "2026-12-01",
+  "https://engadget.com/2328190/ways-get-your-phone-ready-holiday-road-trip": "2026-12-01",
+  "https://engadget.com/2328187/apple-spotlight-search-capabilities": "2026-12-01",
+  "https://engadget.com/2328186/when-home-solar-panels-worth-investment": "2026-12-01",
+  "https://simonwillison.net/2026/Nov/30/week-progress": "2026-12-01",
+  "https://cirg.org/statements/1": "2026-12-01",
+  "https://mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves": "2026-12-01",
+  "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses": "2026-12-01",
+  "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf": "2026-12-01",
+  "https://usb2shell.com/": "2026-12-01",
+  "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal": "2026-12-01",
+  "https://adventofpuzzles.io/": "2026-12-01",
+  "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da": "2026-12-01",
+  "https://bel.belfortlabs.com/": "2026-12-01",
+  "https://thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal": "2026-12-01",
+  "https://devicedaw.github.io/": "2026-12-01",
+  "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia": "2026-12-01",
+  "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": "2026-12-01",
+  "https://huggingface.co/papers/2611.41909": "2026-12-01",
+  "https://huggingface.co/papers/2611.40972": "2026-12-01",
+  "https://huggingface.co/papers/2611.40926": "2026-12-01",
+  "https://huggingface.co/papers/2611.41224": "2026-12-01",
+  "https://huggingface.co/papers/2611.39655": "2026-12-01"
  },
  "reported": [
   {
@@ -1392,6 +1418,42 @@
    "title": "Greater Zurich: A frontier lab for physical AI",
    "title_fa": "حمایت بزرگان هوش مصنوعی از ربات‌های دارای حس لامسه؛ جذب ۳۰ میلیون دلار توسط Enact",
    "url": "https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "title_fa": "ورود آنتروپیک به حوزه رمزنگاری کوانتومی: آیا استانداردهای امنیتی جدید در خطرند؟",
+   "url": "https://cirg.org/statements/1"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+   "title_fa": "پروژه GlowNet نتفلیکس: تبدیل ویدیوهای بی‌کیفیت به تصویر فوق‌العاده HDR",
+   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+   "title_fa": "ورود مدل‌های دفاع سایبری کلود آنتروپیک به زیرساخت دولتی آمریکا",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "title_fa": "فناوری Semantic Forcing: ساخت ویدیوهای تعاملی و پیوسته با هوش مصنوعی در زمان واقعی",
+   "url": "https://huggingface.co/papers/2611.41909"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "title_fa": "اجرای مدل Llama 3.1 با رمزنگاری همومورفیک: چت‌بات بدون امکان خواندن پیام‌های شما!",
+   "url": "https://bel.belfortlabs.com/"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "title_fa": "زلزله در دنیای ریاضیات کوانتومی؛ الگوریتم جدیدی که ساختار شبکه‌ها را هدف گرفته است",
+   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
   }
  ],
  "telegram_chat_id": "925911315"
