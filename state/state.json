@@ -1148,7 +1148,48 @@
   "https://huggingface.co/papers/2611.41506": "2026-12-02",
   "https://huggingface.co/papers/2611.41879": "2026-12-02",
   "https://huggingface.co/papers/2611.40295": "2026-12-02",
-  "https://huggingface.co/papers/2611.40952": "2026-12-02"
+  "https://huggingface.co/papers/2611.40952": "2026-12-02",
+  "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026": "2026-12-02",
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma": "2026-12-02",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": "2026-12-02",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": "2026-12-02",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security": "2026-12-02",
+  "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations": "2026-12-02",
+  "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale": "2026-12-02",
+  "https://engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location": "2026-12-02",
+  "https://engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station": "2026-12-02",
+  "https://engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study": "2026-12-02",
+  "https://engadget.com/2329615/purpose-of-three-dots-on-back-ipad": "2026-12-02",
+  "https://engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning": "2026-12-02",
+  "https://engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents": "2026-12-02",
+  "https://engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank": "2026-12-02",
+  "https://engadget.com/2332757/hackers-breached-a-canadian-government-permit-system": "2026-12-02",
+  "https://engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles": "2026-12-02",
+  "https://engadget.com/2329590/old-phone-without-sim-card-uses": "2026-12-02",
+  "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": "2026-12-02",
+  "https://simonwillison.net/2026/Dec/1/datasette-2": "2026-12-02",
+  "https://simonwillison.net/2026/Dec/1/ty": "2026-12-02",
+  "https://simonwillison.net/2026/Dec/1/at-protocol-spaces": "2026-12-02",
+  "https://cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html": "2026-12-02",
+  "https://aboutamazon.com/amazon-ergo": "2026-12-02",
+  "https://deadline.com/2026/12/michael-caine-dead-2-1237237066": "2026-12-02",
+  "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b": "2026-12-02",
+  "https://atproto.com/blog/the-spaces-public-beta-is-now-live": "2026-12-02",
+  "https://blog.dera.page/posts/gta-6-weaponization-of-copyright": "2026-12-02",
+  "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers": "2026-12-02",
+  "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please": "2026-12-02",
+  "https://quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130": "2026-12-02",
+  "https://thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html": "2026-12-02",
+  "https://huggingface.co/papers/2611.41434": "2026-12-02",
+  "https://huggingface.co/papers/2612.02428": "2026-12-02",
+  "https://huggingface.co/papers/2612.02084": "2026-12-02",
+  "https://huggingface.co/papers/2612.02452": "2026-12-02"
  },
  "reported": [
   {
@@ -1540,6 +1581,78 @@
    "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
    "title_fa": "جهش چشمگیر انویدیا در اصلاح خطای رایانه‌های کوانتومی",
    "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "title_fa": "حراج مکالمات محرمانه کاربران کاراکتر ای‌آی؛ فروش داده‌های ۲۱ میلیون نفر به خریداری ناشناس!",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "title_fa": "کلود به اپل واچ آمد؛ دستیار هوش مصنوعی انتروپیک روی مچ دست شما!",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "title_fa": "انویدیا سوپرکامپیوترهای هوش مصنوعی را به مدار زمین می‌فرستد!",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+   "title_fa": "همکاری بنز و متا؛ عینک‌های هوشمند هوش مصنوعی مستقیماً به خودرو وصل می‌شوند!",
+   "url": "https://engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "title_fa": "ورود هوش مصنوعی به دنیای واقعی؛ رونمایی انویدیا از مغز جدید ربات‌های انسان‌نما!",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "title_fa": "پروژه ۱۹ میلیارد دلاری ایلان ماسک؛ ارسال سالانه چیپ‌های انویدیا به مدار زمین با استارمایند",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "ATProto's private data protocol is now in beta",
+   "title_fa": "قابلیت انتشار خصوصی به پروتکل بلواسکای (ATProto) اضافه شد",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "title_fa": "گاه‌شمار بحران در انویدیا؛ پشت پرده استعفا و بازگشت جنجالی جن‌سون هوانگ",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "title_fa": "انفجار داده‌های متن‌باز در دنیای رباتیک؛ گزارش جدید هاگینگ‌فیس",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "title_fa": "چالش محیط‌زیستی ایلان ماسک؛ طرح تأمین برق دیتاسنتر استارمایند با ۱۳ هزار پیل سوختی",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Meta’s Muse Charm is officially on sale",
+   "title_fa": "گجت پوشیدنی جدید متا وارد بازار شد؛ عرضه رسمی Muse Charm",
+   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Google's push for AI in schools sparks class action suit from parents",
+   "title_fa": "شکایت دسته‌جمعی والدین از گوگل به‌خاطر تحمیل هوش مصنوعی در مدارس",
+   "url": "https://engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents"
   }
  ],
  "telegram_chat_id": "925911315"

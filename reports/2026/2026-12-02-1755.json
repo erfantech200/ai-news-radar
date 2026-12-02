@@ -1,0 +1,1990 @@
+{
+ "content": [
+  {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T21:21:29+00:00",
+   "origin": "TechCrunch",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "safety_ethics",
+   "story_key": "character-ai-bankruptcy-data-sale",
+   "topic_key": "character-ai-downfall",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "حراج مکالمات محرمانه کاربران کاراکتر ای‌آی؛ فروش داده‌های ۲۱ میلیون نفر به خریداری ناشناس!",
+   "one_liner_fa": "استارتاپ ورشکسته Character.AI در تلاش است تا اطلاعات حساس و چت‌های کاربران را در ازای ۱۰ میلیون دلار به خریداری ناشناس بفروشد که با مخالفت دادستان‌های ۴۲ ایالت روبه‌رو شده است.",
+   "deep": {
+    "id": "94a93f551a",
+    "title_fa": "حراج مکالمات محرمانه کاربران کاراکتر ای‌آی؛ فروش داده‌های ۲۱ میلیون نفر به خریداری ناشناس!",
+    "summary_fa": "استارتاپ ورشکسته کاراکتر ای‌آی (Character.AI) داده‌های حساس ۲۱ میلیون حساب کاربری آمریکایی، شامل متن چت‌ها، آدرس‌های آی‌پی (IP)، فراداده‌های موقعیت مکانی و امتیازات ارزیابی ریسک را به مزایده گذاشته است. این مجموعه داده حاوی اطلاعات بسیار محرمانه و شخصی کاربران و از جمله ۲.۱ میلیون نوجوان است که بسیاری از آن‌ها از این چت‌بات به عنوان دوست صمیمی یا درمانگر استفاده می‌کردند. دادستان کل کارولینای شمالی و ۴۱ دادستان ایالتی دیگر به شدت نسبت به این حراج اعتراض کرده‌اند، چرا که خریدار ملزم به رعایت تعهدات پیشین حریم خصوصی نخواهد بود. تنها پیشنهاددهنده فعلی، یک شرکت مرموز و ناشناس به نام Smirks and Pangs Acquisition LLC است که فقط یک روز قبل از انتخاب، در دلاور به ثبت رسیده و پیشنهادی ۱۰ میلیون دلاری ارائه داده است.",
+    "key_points_fa": [
+     "به حراج گذاشته شدن اطلاعات ۲۱ میلیون کاربر آمریکایی شامل متن گفت‌وگوها، موقعیت مکانی، IP و نمرات ریسک داخلی.",
+     "شامل بودن داده‌های فوق‌العاده حساس ۲.۱ میلیون نوجوان و مواردی چون بحران‌های سلامت روان.",
+     "پیشنهاد خرید ۱۰ میلیون دلاری توسط شرکتی ناشناس با حق فسخ ۳۵۰ هزار دلاری در صورت فروش به غیر.",
+     "اعتراض دادستان کل کارولینای شمالی (جف جکسون) و ۴۱ دادستان ایالتی دیگر به نقض حقوق حریم خصوصی کاربران.",
+     "پلتفرم کاراکتر ای‌آی علیرغم ورشکستگی، همچنان ۱۲ میلیون کاربر فعال دارد که روزانه به طور میانگین ۲ ساعت از آن استفاده می‌کنند."
+    ],
+    "why_it_matters_fa": "این ماجرا زنگ خطری جدی برای صدها میلیون کاربر ابزارهای هوش مصنوعی مانند ChatGPT و Gemini است؛ اگر این شرکت‌ها ورشکست شوند، محرمانه‌ترین مکالمات شما ممکن است به بالاترین قیمت به هر خریداری فروخته شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "رازهایی که به هوش مصنوعی گفتی حراج شد!",
+      "hook_fa": "اگر تا حالا با هوش مصنوعی دردودل کردی، همین الان این ویدیو رو ببین تا بدونی چه بلایی سر چت‌هات میاد!",
+      "angle_fa": "روایتی تکان‌دهنده و هشدارآمیز درباره سرنوشت داده‌های شخصی و مکالمات افراد در پلتفرم‌های چت‌بات پس از ورشکستگی.",
+      "outline_fa": [
+       "طرح موضوع حراج ۱۰ میلیون دلاری اطلاعات در Character.AI",
+       "افشای جزئیات داده‌ها: ۲۱ میلیون اکانت، چت‌های خصوصی، لوکیشن و مکالمات تراپی",
+       "ماجرای خریدار مرموزی که یک روز قبل از معامله ثبت شرکت کرده",
+       "اعتراض ۴۲ دادستان و نتیجه‌گیری مهم: هیچ‌وقت عمیق‌ترین رازهایت رو به هوش مصنوعی نگو!"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات محیط برنامه Character.AI، عکس دادخواست‌های دادستانی و هایلایت قرمز رنگ روی عدد ۱۰ میلیون دلار و ۲۱ میلیون اکانت."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "فروش چت‌های خصوصی Character.AI: وقتی رازهایت فروخته می‌شوند",
+      "hook_fa": "فکر می‌کردید چت‌های شما با هوش مصنوعی امن است؟ این گزارش نظرتان را برای همیشه عوض می‌کند!",
+      "angle_fa": "تحلیل امنیتی و حقوقی ابعاد فروش داده‌های کاربران و بررسی آینده حفظ حریم خصوصی در چت‌بات‌ها.",
+      "outline_fa": [
+       "اسلاید ۱: ماجرای حراج بزرگ Character.AI و ابعاد مالی آن",
+       "اسلاید ۲: چه داده‌هایی قرار است فروخته شود؟ (متن چت‌ها، آی‌پی، مکالمات نوجوانان)",
+       "اسلاید ۳: ابهام هویت خریدار ناشناس در دلاور",
+       "اسلاید ۴: چرا شرکت‌های هوش مصنوعی با ورشکستگی تعهدات حریم خصوصی را دور می‌زنند؟",
+       "اسلاید ۵: راهنمای عملی برای پاک‌کردن ردپای دیجیتال در چت‌بات‌ها"
+      ],
+      "visual_tip_fa": "اسلایدهای تیره و مینیمال با آیکون‌های قفل شکسته، اسکرین‌شات از پرونده قضایی و نمایش نموداری ارقام بحرانی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#امنیت_اطلاعات",
+     "#حریم_خصوصی",
+     "#کاراکتر_ای_آی",
+     "#فناوری",
+     "#CharacterAI",
+     "#AI_Privacy"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "94a93f551a"
+  },
+  {
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T23:25:16+00:00",
+   "origin": "TechCrunch",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=usH1y9atAe8",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/12/495cdfd5deaad915a1ad58ab35edcbaa84b90c4ce9b7ded356c5ad1b61884800.png?w=668",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/usH1y9atAe8/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "claude-apple-watch-app",
+   "topic_key": "anthropic-claude",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "کلود به اپل واچ آمد؛ دستیار هوش مصنوعی انتروپیک روی مچ دست شما!",
+   "one_liner_fa": "آنتروپیک اپلیکیشن اختصاصی کلود را برای اپل‌واچ منتشر کرد تا کاربران بتوانند تنها با فرمان‌های صوتی مستقیماً با این هوش مصنوعی گفتگو کنند.",
+   "deep": {
+    "id": "a732dcd963",
+    "title_fa": "کلود به اپل واچ آمد؛ دستیار هوش مصنوعی انتروپیک روی مچ دست شما!",
+    "summary_fa": "شرکت انتروپیک (Anthropic) از انتشار اپلیکیشن اختصاصی و رسمی چت‌بات کلود (Claude) برای اپل واچ (Apple Watch) خبر داد. این اپلیکیشن به کاربران امکان می‌دهد صرفاً با صحبت کردن با ساعت هوشمند خود، پاسخ‌های صوتی و متنی دریافت کنند. برنامه به تقویم، یادآورها (Reminders) و موقعیت مکانی کاربر دسترسی دارد و برای همه کاربران، از جمله در پلن کاملاً رایگان، در دسترس قرار گرفته است. اجرای این قابلیت نیازمند واچ‌او‌اس ۲۶ و یک آیفون همگام‌شده با آخرین نسخه اپلیکیشن کلود است.",
+    "key_points_fa": [
+     "انتشار اپلیکیشن اختصاصی و بومی Claude برای اپل واچ (Apple Watch).",
+     "فعالیت بدون نیاز به اشتراک پولی و در دسترس بودن در پلن رایگان (Free Tier).",
+     "امکان تنظیم سرعت، زبان، صدا و نوع مدل هوش مصنوعی در تنظیمات ساعت.",
+     "نمایش وضعیت هوش مصنوعی در سه حالت بصری: در حال شنیدن (Listening)، فکر کردن (Thinking) و صحبت کردن (Talking).",
+     "قابلیت دسترسی به یادآورها، موقعیت مکانی و تقویم کاربر برای مدیریت روزمره.",
+     "پیش‌نیاز اجرا: ساعت مجهز به watchOS 26 متصل به آیفون دارای آخرین نسخه Claude."
+    ],
+    "why_it_matters_fa": "با ورود دستیار فوق‌هوشمندی مثل کلود به ساعت‌های هوشمند، وابستگی به گوشی‌های همراه کمتر شده و رقابت بر سر دستیارهای صوتی پوشیدنی به اوج خود می‌رسد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "نصب کلود روی اپل واچ؛ باهوش‌ترین دستیار صوتی دنیا!",
+      "hook_fa": "دیگه نیازی به سیری نداری؛ از امروز می‌تونی مستقیم با کلود روی اپل‌واچت حرف بزنی!",
+      "angle_fa": "تست عملی و معرفی فیچرهای صوتی اپلیکیشن رسمی کلود روی مچ دست و نمایش سریع کاربردهای آن.",
+      "outline_fa": [
+       "نمایش ساعت در دست با لوگوی Claude و صحبت مستقیم با آن",
+       "پاسخ سریع صوتی کلود و بررسی تقویم و کارهای روزمره",
+       "معرفی ویژگی‌های کلیدی: پشتیبانی از پلن رایگان و انتخاب سرعت مدل",
+       "توضیح پیش‌نیازها شامل watchOS 26 و نحوه دانلود"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر واضح اپل واچ مندرج در متن و ویدیوهای تعبیه شده (Embed) که سه استیت انیمیشنی (شنیدن، تفکر، پاسخ) کلود را روی صفحه ساعت نشان می‌دهد."
+     },
+     {
+      "format": "پست",
+      "title_fa": "خداحافظ Siri؟ هوش مصنوعی Claude برای Apple Watch منتشر شد",
+      "hook_fa": "انتروپیک کاری کرد که مدت‌ها منتظرش بودیم: مکالمه صوتی مستقیم با کلود روی ساعت هوشمند!",
+      "angle_fa": "بررسی ارزش افزوده نسخه واچ کلود برای کاربران اکوسیستم اپل و امکانات شخصی‌سازی آن.",
+      "outline_fa": [
+       "معرفی قابلیت‌های اختصاصی نسخه ساعت کلود",
+       "دسترسی به برنامه‌های کاربردی مثل Reminders و تقویم",
+       "نحوه تنظیم نوع صدا و سرعت پاسخ‌دهی در ساعت",
+       "بررسی رقابت گجت‌های پوشیدنی هوش مصنوعی در بازار"
+      ],
+      "visual_tip_fa": "طراحی تصویر گرافیکی از ساعت اپل با رابط کاربری اختصاصی کلود همراه با لوگوی جذاب انتروپیک."
+     }
+    ],
+    "hashtags": [
+     "#کلود",
+     "#اپل_واچ",
+     "#انتروپیک",
+     "#هوش_مصنوعی",
+     "#گجت",
+     "#ClaudeAI",
+     "#AppleWatch",
+     "#Anthropic"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "a732dcd963"
+  },
+  {
+   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "source": "NVIDIA Blog",
+   "published": "2026-12-01T22:12:59+00:00",
+   "origin": "NVIDIA Blog",
+   "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=wF1D_r1cJp4",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=rE3pVN8YoEM",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=xvP5BydR5jc",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36192-scaled.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36176-scaled.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/5507100-gtc26-berlin-digital-bestofgtc-corp-blog-1920x1080-1-960x540.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/wF1D_r1cJp4/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/rE3pVN8YoEM/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/xvP5BydR5jc/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-842x450.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "hardware_chips",
+   "story_key": "nvidia-spacex-orbital-computing",
+   "topic_key": "spacex-starmind-datacenter",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "انویدیا سوپرکامپیوترهای هوش مصنوعی را به مدار زمین می‌فرستد!",
+   "one_liner_fa": "انویدیا و اسپیس‌ایکس قصد دارند با بازطراحی سیستم‌های Vera Rubin، از سال ۲۰۲۷ دیتاسنترهای مداری را به فضا پرتاب کنند.",
+   "deep": {
+    "id": "bc4d748016",
+    "title_fa": "انویدیا سوپرکامپیوترهای هوش مصنوعی را به مدار زمین می‌فرستد!",
+    "summary_fa": "ایان باک، نایب‌رئیس بخش رایانش ابری انویدیا (NVIDIA) در رویداد GTC واشنگتن اعلام کرد که این شرکت سوپرکامپیوتر ورا روبین (Vera Rubin) را با همکاری اسپیس‌ایکس (SpaceX) در سال ۲۰۲۷ به فضا پرتاب خواهد کرد. این سیستم فضایی به نام Kyber Galaxy برای پردازش ماهواره‌ای و کاهش بار دیتاسنترهای زمینی طراحی شده تا از انرژی نامحدود خورشیدی در مدار بهره ببرد. انویدیا همچنین از کانتینرهای ماژولار DSX POD برای راه‌اندازی سریع دیتاسنترها بدون نیاز به آب و پردازنده فوق‌سریع Groq 3 LPX با تأخیر ۵۰ میلی‌ثانیه‌ای برای امنیت ایجنت‌ها رونمایی کرد.",
+    "key_points_fa": [
+     "رونمایی از سیستم پردازش مداری Kyber Galaxy بر پایه رَک‌های Vera Rubin با پرتاب در سال ۲۰۲۷ توسط اسپیس‌ایکس.",
+     "سرمایه‌گذاری ۶۰۰ میلیارد دلاری زیرساخت‌های سوپرهوش (SI) در آمریکا و اثرگذاری ۲۵ درصدی در رشد GDP.",
+     "تولید کانتینرهای دیتاسنتر ماژولار DSX POD توسط فاکسکان (Foxconn) و راه‌اندازی در ۱۴ روز به جای ۶ ماه.",
+     "کاهش ۳۰ درصدی مصرف برق و کارکرد بدون مصرف آب با خنک‌کننده‌های خشک (dry coolers) در دیتاسنترهای DSX.",
+     "عرضه پردازنده Groq 3 LPX با کاهش زمان تصمیم‌گیری‌های امنیتی ایجنت‌ها از ۱ ثانیه به ۵۰ میلی‌ثانیه.",
+     "معرفی سرور Vera RTX PRO با دو پردازنده Vera و هشت کارت گرافیک Blackwell RTX."
+    ],
+    "why_it_matters_fa": "بحران عظیم مصرف انرژی و آب در دیتاسنترهای هوش مصنوعی باعث شده غول‌های فناوری مدار زمین و انرژی خورشیدی فضایی را به عنوان آینده زیرساخت رایانش انتخاب کنند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "دیتاسنترهای هوش مصنوعی در فضا؛ پروژه مشترک انویدیا و اسپیس‌ایکس!",
+      "hook_fa": "باورتون میشه؟ انویدیا و ایلان ماسک قراره کامپیوترهای هوش مصنوعی رو پرتاب کنن به فضا!",
+      "angle_fa": "بررسی چرایی مهاجرت ابرکامپیوترها به فضا به دلیل محدودیت برق زمین و چگونگی رفع آن با انرژی خورشیدی مدار.",
+      "outline_fa": [
+       "طرح بحران وحشتناک مصرف برق دیتاسنترهای هوش مصنوعی روی زمین",
+       "رونمایی انویدیا از پروژه Kyber Galaxy برای ارسال به مدار در ۲۰۲۷",
+       "مزایای خارق‌العاده: نور نامحدود خورشید و خنک‌سازی طبیعی",
+       "نگاهی به کانتینرهای جدید انویدیا که بدون یک قطره آب کار می‌کنند"
+      ],
+      "visual_tip_fa": "کلیپ‌های جذاب سخنرانی ایان باک در GTC همراه با رندرهای گرافیکی دیتاسنترهای مداری، پنل‌های خورشیدی و راکت‌های SpaceX."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "انقلاب زیرساختی انویدیا؛ از فضا تا دیتاسنترهای بدون آب",
+      "hook_fa": "انویدیا فقط کارت گرافیک نمی‌سازد؛ این‌ها عجیب‌ترین پروژه‌های آینده‌نگرانه این شرکت هستند!",
+      "angle_fa": "مرور تخصصی و سریع ۴ دستاورد دیوانه‌وار انویدیا در کنفرانس واشنگتن برای کاربران علاقه‌مند به سخت‌افزار.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی پروژه فضایی Kyber Galaxy در همکاری با SpaceX",
+       "اسلاید ۲: کانتینرهای DSX POD و نصب ۱۴ روزه بدون مصرف آب",
+       "اسلاید ۳: چیپ Groq 3 LPX با پاسخ ۵۰ میلی‌ثانیه‌ای برای امنیت",
+       "اسلاید ۴: سرورهای Vera RTX PRO و قدرت نمایی معماری بلک‌ول",
+       "اسلاید ۵: جمع‌بندی: هوش مصنوعی چگونه اقتصاد آمریکا را متحول کرده است؟"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهای فنی و مدرن با استفاده از تصاویر رسمی رَک‌های Vera Rubin و پوسترهای رویداد GTC."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#اسپیس_ایکس",
+     "#ابرکامپیوتر",
+     "#سخت_افزار",
+     "#فناوری_فضایی",
+     "#NVIDIA",
+     "#SpaceX",
+     "#GTC"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "bc4d748016"
+  },
+  {
+   "title": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+   "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+   "source": "Engadget",
+   "published": "2026-12-01T19:37:44+00:00",
+   "origin": "Engadget",
+   "summary": "This sounds both potentially useful and dangerous.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/l-intro-1796153816.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/intro-1796153816.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "meta-glasses-mercedes-integration",
+   "topic_key": "meta-ai-hardware",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "همکاری بنز و متا؛ عینک‌های هوشمند هوش مصنوعی مستقیماً به خودرو وصل می‌شوند!",
+   "one_liner_fa": "متا اعلام کرد عینک‌های واقعیت افزوده و هوش مصنوعی این شرکت به زودی با برخی خودروهای مرسدس بنز یکپارچه می‌شوند.",
+   "deep": {
+    "id": "2684774a77",
+    "title_fa": "همکاری بنز و متا؛ عینک‌های هوشمند هوش مصنوعی مستقیماً به خودرو وصل می‌شوند!",
+    "summary_fa": "مرسدس بنز (Mercedes-Benz) اعلام کرد که عینک‌های هوشمند متا (Meta AI glasses) از سال آینده مستقیماً با سیستم‌عامل برخی از خودروهای این شرکت یکپارچه خواهند شد. این قابلیت با تمرکز بر تعاملات صوتی توسعه یافته و امکان تفکیک صدا را برای راننده فراهم می‌کند؛ به طوری که صدای ناوبری و تماس‌های تلفنی شخصی مستقیماً در گوش راننده از طریق عینک پخش می‌شود، در حالی که موسیقی بدون وقفه از بلندگوهای کابین برای بقیه سرنشینان پخش خواهد شد. این فناوری در خودروهای مجهز به سیستم‌عامل MB.OS مانند کلاس C الکتریکی و AMG GT عرضه خواهد شد.",
+    "key_points_fa": [
+     "یکپارچگی مستقیم عینک‌های هوش مصنوعی متا با خودروهای مرسدس بنز از سال آینده.",
+     "تفکیک هوشمند صوت: مسیریابی و تماس خصوصی در گوش راننده، پخش آهنگ و رادیو در کابین برای سرنشینان.",
+     "عرضه روی خودروهای دارای سیستم‌عامل MB.OS و مانیتور سرنشین جلو (مانند مدل‌های C-Class Electric و AMG GT 4-Door).",
+     "امکان مدیریت پیام‌های متنی و مکالمات بدون پخش عمومی در فضای اشتراکی خودرو.",
+     "تمرکز اولیه بر ارتباط صوتی به منظور جلوگیری از حواس‌پرتی بصری راننده."
+    ],
+    "why_it_matters_fa": "این همکاری یک گام کاربردی برای ادغام گجت‌های هوش مصنوعی پوشیدنی با خودروهاست که حریم خصوصی تماس‌ها در فضای اشتراکی ماشین را به سادگی حل می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وقتی عینک هوشمند متا به بنز متصل میشه!",
+      "hook_fa": "تصور کن تو ماشین با دوستات نشستی، آهنگ تو کابین پخش میشه ولی تماس شخصی‌ت فقط تو گوش خودته!",
+      "angle_fa": "بررسی جذابیت‌های تجربه کاربری و حل مشکل ناوبری و حریم خصوصی هنگام رانندگی با این فیچر جدید.",
+      "outline_fa": [
+       "توضیح مشکل رایج: خجالت کشیدن از پخش تماس‌های شخصی در بلندگوی خودرو",
+       "معرفی راهکار جدید همکاری مرسدس بنز و عینک‌های هوش مصنوعی متا",
+       "نحوه کارکرد: تفکیک صدا، مسیربابی اختصاصی و خواندن پیام‌ها",
+       "طرح سوال از مخاطبان: به نظرتون کاربردیه یا حواس راننده رو پرت می‌کنه؟"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر جذاب کابین مدل‌های جدید مرسدس بنز همراه با نمایی از عینک هوشمند Ray-Ban Meta."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "آپدیت لوکس بنز برای دارندگان عینک هوشمند",
+      "hook_fa": "بنز سوارها از سال بعد می‌تونن عینک هوشمندشون رو مستقیماً به ماشین وصل کنن!",
+      "angle_fa": "پوشش سریع و تعاملی خبر به همراه پرسش نظرسنجی از کاربران پیج.",
+      "outline_fa": [
+       "استوری ۱: خبر اتصال عینک Meta AI به سیستم MB.OS بنز",
+       "استوری ۲: توضیح فیچر تفکیک صدای تماس از موزیک کابین",
+       "استوری ۳: نظرسنجی: نظرتون چیه؟ تکنولوژی مفید یا عامل تصادف؟"
+      ],
+      "visual_tip_fa": "تصویر باکیفیت فرمان بنز با عینک متا روی داشبورد و استفاده از استیکر پول (Poll) اینستاگرام."
+     }
+    ],
+    "hashtags": [
+     "#مرسدس_بنز",
+     "#متا",
+     "#عینک_هوشمند",
+     "#فناوری_خودرو",
+     "#هوش_مصنوعی",
+     "#MercedesBenz",
+     "#MetaAI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "2684774a77"
+  },
+  {
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "source": "NVIDIA Blog",
+   "published": "2026-12-02T01:19:00+00:00",
+   "origin": "NVIDIA Blog",
+   "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=_TBXorfSSbc",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=ak_lEjCEfPs",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=M-crHeO29KM",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-4-scaled.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/5507100-gtc26-berlin-digital-bestofgtc-corp-blog-1920x1080-1-960x540.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/_TBXorfSSbc/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/ak_lEjCEfPs/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/M-crHeO29KM/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-842x450.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "nvidia-gtc-dc-physical-ai",
+   "topic_key": "nvidia-physical-ai",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ورود هوش مصنوعی به دنیای واقعی؛ رونمایی انویدیا از مغز جدید ربات‌های انسان‌نما!",
+   "one_liner_fa": "انویدیا در کنفرانس GTC واشنگتن از مدل‌های هوش مصنوعی متن‌باز جدید و تراشه‌های امنیتی برای هدایت ربات‌های انسان‌نما رونمایی کرد.",
+   "deep": {
+    "id": "91fae2cb0a",
+    "title_fa": "ورود هوش مصنوعی به دنیای واقعی؛ رونمایی انویدیا از مغز جدید ربات‌های انسان‌نما!",
+    "summary_fa": "رِو لباردیان، معاون شبیه‌سازی هوش مصنوعی فیزیکی در انویدیا (NVIDIA) در رویداد GTC اعلام کرد که دوران هوش مصنوعی صرفاً دیجیتال به پایان رسیده و موج بعدی وارد دنیای فیزیکی شده است. انویدیا از مدل متن‌باز GR00T 2 برای ربات‌های انسان‌نما رونمایی کرد که تنها پس از پنج بار آموزش، به نرخ موفقیت ۹۵ درصدی در انجام کارها می‌رسد. همچنین تراشه رباتیک ایمن IGX Thor و مدل ناوبری Alpamayo 2 Edge معرفی شدند و خبر از عرضه ربات انسان‌نمای تحقیقاتی Agile ONE SN در اوایل سال ۲۰۲۷ داده شد.",
+    "key_points_fa": [
+     "رونمایی از مدل متن‌باز NVIDIA GR00T 2 با نرخ موفقیت ۹۵ درصدی پس از تنها ۵ بار نمایش وظیفه به ربات.",
+     "معرفی مدل ناوبری Alpamayo 2 Edge ویژه هدایت دقیق ربات‌ها و وسایل نقلیه خودران.",
+     "دریافت گواهینامه ایمنی صنعتی TÜV Rheinland برای تراشه رباتیک قدرتمند NVIDIA IGX Thor.",
+     "معرفی ربات انسان‌نمای تحقیقاتی Agile ONE SN با همکاری شرکت Agile Robots برای عرضه در اوایل ۲۰۲۷.",
+     "تمرکز هوش مصنوعی فیزیکی بر جبران کمبود ۳.۸ میلیون فرصت شغلی در تولید و ۳۰۰ هزار در ساخت‌وساز.",
+     "سرمایه‌گذاری برای ورود هوش مصنوعی به صنایع فیزیکی ۱۰۰ تریلیون دلاری در سراسر جهان."
+    ],
+    "why_it_matters_fa": "انویدیا زیرساخت هوش مصنوعی را از چت‌بات‌ها و نرم‌افزارها به سمت کارخانه‌ها، صنایع سنگین و بدنه‌های رباتیک هدایت کرده تا کارهای سخت فیزیکی را به ماشین‌های هوشمند بسپارد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پایان هوش مصنوعی دیجیتال؛ ربات‌های انسان‌نما به خط شدند!",
+      "hook_fa": "انویدیا رسماً اعلام کرد دوران چت‌بات‌ها تموم شد؛ این شما و این موج هوش مصنوعی فیزیکی!",
+      "angle_fa": "نمایش جهش شگفت‌انگیز یادگیری سریع ربات‌ها با مدل GR00T 2 و تغییر آینده خطوط تولید در جهان.",
+      "outline_fa": [
+       "توضیح صحبت‌های لباردیان: خروج هوش مصنوعی از کامپیوتر به دنیای واقعی",
+       "معرفی مدل GR00T 2 که فقط با ۵ بار دیدن کارها، ۹۵٪ موفق میشه",
+       "رونمایی از ربات انسان‌نمای Agile ONE SN برای اوایل ۲۰۲۷",
+       "آیا انسان‌ها در کارخانه‌ها و کارهای فیزیکی جایگزین خواهند شد؟"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوهای یوتیوب معرفی شده در متن که دموی ربات‌های انسان‌نما و شبیه‌سازی Omniverse انویدیا را نشان می‌دهند."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "انقلاب هوش مصنوعی فیزیکی انویدیا به زبان ساده",
+      "hook_fa": "هوش مصنوعی دیگر فقط متن نمی‌نویسد؛ حالا آچار به دست گرفته و کارخانه می‌سازد!",
+      "angle_fa": "آشنایی مخاطب با اصطلاح Physical AI و تشریح بسته تکنولوژی‌های سخت‌افزاری و نرم‌افزاری جدید انویدیا.",
+      "outline_fa": [
+       "اسلاید ۱: Physical AI چیست و چرا انویدیا آن را آینده می‌داند؟",
+       "اسلاید ۲: مغز هوشمند ربات‌ها: مدل بازمتن GR00T 2",
+       "اسلاید ۳: تراشه IGX Thor؛ وقتی مغز ربات تاییدیه ایمنی جهانی می‌گیرد",
+       "اسلاید ۴: ربات Agile ONE SN و ورود به کارخانه‌ها در ۲۰۲۷",
+       "اسلاید ۵: چشم‌انداز آینده صنایع ۱۰۰ تریلیون دلاری"
+      ],
+      "visual_tip_fa": "اینفوگرافیک مراحل کارکرد ربات‌ها، تصاویر باکیفیت چیپ IGX Thor و رندرهای ربات انسان‌نما از گالری رویداد GTC."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#ربات_انسان_نما",
+     "#رباتیک",
+     "#هوش_مصنوعی_فیزیکی",
+     "#تکنولوژی",
+     "#NVIDIA",
+     "#Robotics",
+     "#GR00T"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "91fae2cb0a"
+  }
+ ],
+ "others": [
+  {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T21:31:12+00:00",
+   "origin": "TechCrunch",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "hardware_chips",
+   "story_key": "spacex-nvidia-starmind-chips",
+   "topic_key": "spacex-starmind-datacenter",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "پروژه ۱۹ میلیارد دلاری ایلان ماسک؛ ارسال سالانه چیپ‌های انویدیا به مدار زمین با استارمایند",
+   "one_liner_fa": "اسپیس‌ایکس و انویدیا از معماری پردازنده‌های پروژه استارمایند برای پرتاب سالانه ۱۹ میلیارد دلار تراشه هوش مصنوعی به فضا رونمایی کردند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9243b7c2dc"
+  },
+  {
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "source": "atproto.com",
+   "published": "2026-12-01T19:07:37+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 299 امتیاز، 127 کامنت",
+   "signal_value": 299,
+   "discussion_url": "https://news.ycombinator.com/item?id=50719485",
+   "media": [],
+   "also_covered_by": [
+    "Simon Willison"
+   ],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "atproto-spaces-private-beta",
+   "topic_key": "bluesky-atproto-privacy",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "قابلیت انتشار خصوصی به پروتکل بلواسکای (ATProto) اضافه شد",
+   "one_liner_fa": "پروتکل AT شبکه بلواسکای سرانجام نسخه آزمایشی امکان ذخیره‌سازی و مدیریت اطلاعات به صورت خصوصی را در دسترس قرار داد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f0d8b04b84"
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T23:45:58+00:00",
+   "origin": "TechCrunch",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "big_tech",
+   "story_key": "jensen-huang-scandal-timeline",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "گاه‌شمار بحران در انویدیا؛ پشت پرده استعفا و بازگشت جنجالی جن‌سون هوانگ",
+   "one_liner_fa": "رسانه تک‌کرانچ ابعاد و سیر زمانی جنجال بی‌سابقه مربوط به استعفا و بازگشت دوباره جن‌سون هوانگ به مدیریت انویدیا را بررسی کرده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "44a487b00a"
+  },
+  {
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:50:04+00:00",
+   "origin": "TechCrunch",
+   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "open_source",
+   "story_key": "open-source-robotics-data-surge",
+   "topic_key": "open-source-robotics",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "انفجار داده‌های متن‌باز در دنیای رباتیک؛ گزارش جدید هاگینگ‌فیس",
+   "one_liner_fa": "گزارش جدید هاگینگ‌فیس نشان می‌دهد اشتراک‌گذاری داده‌های رباتیک متن‌باز جهشی چشمگیر پیدا کرده و مسیر آموزش ربات‌ها را متحول می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c6155b2c0e"
+  },
+  {
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:16:23+00:00",
+   "origin": "TechCrunch",
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "spacex-starmind-fuel-cells-pollution",
+   "topic_key": "spacex-starmind-datacenter",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "چالش محیط‌زیستی ایلان ماسک؛ طرح تأمین برق دیتاسنتر استارمایند با ۱۳ هزار پیل سوختی",
+   "one_liner_fa": "اسپیس‌ایکس برای تأمین انرژی دیتاسنتر استارمایند به دنبال دور زدن قوانین آلودگی هوا از طریق خرید بیش از ۱۳ هزار پیل سوختی بلوم است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "72b12d5a9f"
+  },
+  {
+   "title": "Meta’s Muse Charm is officially on sale",
+   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:11:18+00:00",
+   "origin": "TechCrunch",
+   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "meta-muse-charm-launch",
+   "topic_key": "meta-ai-hardware",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "گجت پوشیدنی جدید متا وارد بازار شد؛ عرضه رسمی Muse Charm",
+   "one_liner_fa": "متا گجت پوشیدنی مبتنی بر هوش مصنوعی خود به نام Muse Charm را رسماً روانه بازار کرد تا وارد رقابت سخت‌افزارهای هوشمند شخصی شود.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c03e2bf590"
+  },
+  {
+   "title": "Google's push for AI in schools sparks class action suit from parents",
+   "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+   "source": "Engadget",
+   "published": "2026-12-01T21:25:31+00:00",
+   "origin": "Engadget",
+   "summary": "It's the latest protest against the company baking AI features into its search tools.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/googles-push-for-ai-in-schools-sparks-class-action-suit-from-parents/l-intro-1796160217.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "google-ai-schools-lawsuit",
+   "topic_key": "google-ai-safety",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "شکایت دسته‌جمعی والدین از گوگل به‌خاطر تحمیل هوش مصنوعی در مدارس",
+   "one_liner_fa": "تزریق ابزارهای هوش مصنوعی گوگل به سامانه آموزشی و موتور جستجو، موجی از اعتراضات و یک شکایت دسته‌جمعی از سوی والدین را رقم زد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d5f0d1e9f0"
+  }
+ ],
+ "scored": [
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "source": "Google Blog",
+   "published": "2026-12-01T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "CellGemma",
+   "lang": "en",
+   "signal": "Hacker News: 222 امتیاز، 66 کامنت",
+   "signal_value": 222,
+   "discussion_url": "https://news.ycombinator.com/item?id=50717614",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "cellgemma-cancer-research",
+   "topic_key": "ai-in-healthcare",
+   "already_reported": true,
+   "viral": 5,
+   "title_fa": "معرفی مدل CellGemma توسط دیپ‌مایند؛ گام بزرگ هوش مصنوعی در تحقیقات سرطان",
+   "one_liner_fa": "گوگل دیپ‌مایند مدل هوش مصنوعی CellGemma را برای پیش‌بینی پاسخ‌های سلولی و تسریع تحقیقات درمان سرطان معرفی کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0a209611f4"
+  },
+  {
+   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "source": "NVIDIA Blog",
+   "published": "2026-12-02T01:19:00+00:00",
+   "origin": "NVIDIA Blog",
+   "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=_TBXorfSSbc",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=ak_lEjCEfPs",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=M-crHeO29KM",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-4-scaled.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/5507100-gtc26-berlin-digital-bestofgtc-corp-blog-1920x1080-1-960x540.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/_TBXorfSSbc/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/ak_lEjCEfPs/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/M-crHeO29KM/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-842x450.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "nvidia-gtc-dc-physical-ai",
+   "topic_key": "nvidia-physical-ai",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ورود هوش مصنوعی به دنیای واقعی؛ رونمایی انویدیا از مغز جدید ربات‌های انسان‌نما!",
+   "one_liner_fa": "انویدیا در کنفرانس GTC واشنگتن از مدل‌های هوش مصنوعی متن‌باز جدید و تراشه‌های امنیتی برای هدایت ربات‌های انسان‌نما رونمایی کرد.",
+   "deep": {
+    "id": "91fae2cb0a",
+    "title_fa": "ورود هوش مصنوعی به دنیای واقعی؛ رونمایی انویدیا از مغز جدید ربات‌های انسان‌نما!",
+    "summary_fa": "رِو لباردیان، معاون شبیه‌سازی هوش مصنوعی فیزیکی در انویدیا (NVIDIA) در رویداد GTC اعلام کرد که دوران هوش مصنوعی صرفاً دیجیتال به پایان رسیده و موج بعدی وارد دنیای فیزیکی شده است. انویدیا از مدل متن‌باز GR00T 2 برای ربات‌های انسان‌نما رونمایی کرد که تنها پس از پنج بار آموزش، به نرخ موفقیت ۹۵ درصدی در انجام کارها می‌رسد. همچنین تراشه رباتیک ایمن IGX Thor و مدل ناوبری Alpamayo 2 Edge معرفی شدند و خبر از عرضه ربات انسان‌نمای تحقیقاتی Agile ONE SN در اوایل سال ۲۰۲۷ داده شد.",
+    "key_points_fa": [
+     "رونمایی از مدل متن‌باز NVIDIA GR00T 2 با نرخ موفقیت ۹۵ درصدی پس از تنها ۵ بار نمایش وظیفه به ربات.",
+     "معرفی مدل ناوبری Alpamayo 2 Edge ویژه هدایت دقیق ربات‌ها و وسایل نقلیه خودران.",
+     "دریافت گواهینامه ایمنی صنعتی TÜV Rheinland برای تراشه رباتیک قدرتمند NVIDIA IGX Thor.",
+     "معرفی ربات انسان‌نمای تحقیقاتی Agile ONE SN با همکاری شرکت Agile Robots برای عرضه در اوایل ۲۰۲۷.",
+     "تمرکز هوش مصنوعی فیزیکی بر جبران کمبود ۳.۸ میلیون فرصت شغلی در تولید و ۳۰۰ هزار در ساخت‌وساز.",
+     "سرمایه‌گذاری برای ورود هوش مصنوعی به صنایع فیزیکی ۱۰۰ تریلیون دلاری در سراسر جهان."
+    ],
+    "why_it_matters_fa": "انویدیا زیرساخت هوش مصنوعی را از چت‌بات‌ها و نرم‌افزارها به سمت کارخانه‌ها، صنایع سنگین و بدنه‌های رباتیک هدایت کرده تا کارهای سخت فیزیکی را به ماشین‌های هوشمند بسپارد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پایان هوش مصنوعی دیجیتال؛ ربات‌های انسان‌نما به خط شدند!",
+      "hook_fa": "انویدیا رسماً اعلام کرد دوران چت‌بات‌ها تموم شد؛ این شما و این موج هوش مصنوعی فیزیکی!",
+      "angle_fa": "نمایش جهش شگفت‌انگیز یادگیری سریع ربات‌ها با مدل GR00T 2 و تغییر آینده خطوط تولید در جهان.",
+      "outline_fa": [
+       "توضیح صحبت‌های لباردیان: خروج هوش مصنوعی از کامپیوتر به دنیای واقعی",
+       "معرفی مدل GR00T 2 که فقط با ۵ بار دیدن کارها، ۹۵٪ موفق میشه",
+       "رونمایی از ربات انسان‌نمای Agile ONE SN برای اوایل ۲۰۲۷",
+       "آیا انسان‌ها در کارخانه‌ها و کارهای فیزیکی جایگزین خواهند شد؟"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوهای یوتیوب معرفی شده در متن که دموی ربات‌های انسان‌نما و شبیه‌سازی Omniverse انویدیا را نشان می‌دهند."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "انقلاب هوش مصنوعی فیزیکی انویدیا به زبان ساده",
+      "hook_fa": "هوش مصنوعی دیگر فقط متن نمی‌نویسد؛ حالا آچار به دست گرفته و کارخانه می‌سازد!",
+      "angle_fa": "آشنایی مخاطب با اصطلاح Physical AI و تشریح بسته تکنولوژی‌های سخت‌افزاری و نرم‌افزاری جدید انویدیا.",
+      "outline_fa": [
+       "اسلاید ۱: Physical AI چیست و چرا انویدیا آن را آینده می‌داند؟",
+       "اسلاید ۲: مغز هوشمند ربات‌ها: مدل بازمتن GR00T 2",
+       "اسلاید ۳: تراشه IGX Thor؛ وقتی مغز ربات تاییدیه ایمنی جهانی می‌گیرد",
+       "اسلاید ۴: ربات Agile ONE SN و ورود به کارخانه‌ها در ۲۰۲۷",
+       "اسلاید ۵: چشم‌انداز آینده صنایع ۱۰۰ تریلیون دلاری"
+      ],
+      "visual_tip_fa": "اینفوگرافیک مراحل کارکرد ربات‌ها، تصاویر باکیفیت چیپ IGX Thor و رندرهای ربات انسان‌نما از گالری رویداد GTC."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#ربات_انسان_نما",
+     "#رباتیک",
+     "#هوش_مصنوعی_فیزیکی",
+     "#تکنولوژی",
+     "#NVIDIA",
+     "#Robotics",
+     "#GR00T"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "91fae2cb0a"
+  },
+  {
+   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+   "source": "NVIDIA Blog",
+   "published": "2026-12-01T23:13:57+00:00",
+   "origin": "NVIDIA Blog",
+   "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1-842x450.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "nvidia-open-models-shift",
+   "topic_key": "nvidia-software-ecosystem",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2181f5b22a"
+  },
+  {
+   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "source": "NVIDIA Blog",
+   "published": "2026-12-01T22:23:50+00:00",
+   "origin": "NVIDIA Blog",
+   "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "big_tech",
+   "story_key": "nvidia-enterprise-agent-infrastructure",
+   "topic_key": "ai-agents-infrastructure",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "24416d2f30"
+  },
+  {
+   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "source": "NVIDIA Blog",
+   "published": "2026-12-01T22:12:59+00:00",
+   "origin": "NVIDIA Blog",
+   "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=wF1D_r1cJp4",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=rE3pVN8YoEM",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=xvP5BydR5jc",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36192-scaled.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36176-scaled.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/11/5507100-gtc26-berlin-digital-bestofgtc-corp-blog-1920x1080-1-960x540.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/wF1D_r1cJp4/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/rE3pVN8YoEM/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/xvP5BydR5jc/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-842x450.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "hardware_chips",
+   "story_key": "nvidia-spacex-orbital-computing",
+   "topic_key": "spacex-starmind-datacenter",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "انویدیا سوپرکامپیوترهای هوش مصنوعی را به مدار زمین می‌فرستد!",
+   "one_liner_fa": "انویدیا و اسپیس‌ایکس قصد دارند با بازطراحی سیستم‌های Vera Rubin، از سال ۲۰۲۷ دیتاسنترهای مداری را به فضا پرتاب کنند.",
+   "deep": {
+    "id": "bc4d748016",
+    "title_fa": "انویدیا سوپرکامپیوترهای هوش مصنوعی را به مدار زمین می‌فرستد!",
+    "summary_fa": "ایان باک، نایب‌رئیس بخش رایانش ابری انویدیا (NVIDIA) در رویداد GTC واشنگتن اعلام کرد که این شرکت سوپرکامپیوتر ورا روبین (Vera Rubin) را با همکاری اسپیس‌ایکس (SpaceX) در سال ۲۰۲۷ به فضا پرتاب خواهد کرد. این سیستم فضایی به نام Kyber Galaxy برای پردازش ماهواره‌ای و کاهش بار دیتاسنترهای زمینی طراحی شده تا از انرژی نامحدود خورشیدی در مدار بهره ببرد. انویدیا همچنین از کانتینرهای ماژولار DSX POD برای راه‌اندازی سریع دیتاسنترها بدون نیاز به آب و پردازنده فوق‌سریع Groq 3 LPX با تأخیر ۵۰ میلی‌ثانیه‌ای برای امنیت ایجنت‌ها رونمایی کرد.",
+    "key_points_fa": [
+     "رونمایی از سیستم پردازش مداری Kyber Galaxy بر پایه رَک‌های Vera Rubin با پرتاب در سال ۲۰۲۷ توسط اسپیس‌ایکس.",
+     "سرمایه‌گذاری ۶۰۰ میلیارد دلاری زیرساخت‌های سوپرهوش (SI) در آمریکا و اثرگذاری ۲۵ درصدی در رشد GDP.",
+     "تولید کانتینرهای دیتاسنتر ماژولار DSX POD توسط فاکسکان (Foxconn) و راه‌اندازی در ۱۴ روز به جای ۶ ماه.",
+     "کاهش ۳۰ درصدی مصرف برق و کارکرد بدون مصرف آب با خنک‌کننده‌های خشک (dry coolers) در دیتاسنترهای DSX.",
+     "عرضه پردازنده Groq 3 LPX با کاهش زمان تصمیم‌گیری‌های امنیتی ایجنت‌ها از ۱ ثانیه به ۵۰ میلی‌ثانیه.",
+     "معرفی سرور Vera RTX PRO با دو پردازنده Vera و هشت کارت گرافیک Blackwell RTX."
+    ],
+    "why_it_matters_fa": "بحران عظیم مصرف انرژی و آب در دیتاسنترهای هوش مصنوعی باعث شده غول‌های فناوری مدار زمین و انرژی خورشیدی فضایی را به عنوان آینده زیرساخت رایانش انتخاب کنند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "دیتاسنترهای هوش مصنوعی در فضا؛ پروژه مشترک انویدیا و اسپیس‌ایکس!",
+      "hook_fa": "باورتون میشه؟ انویدیا و ایلان ماسک قراره کامپیوترهای هوش مصنوعی رو پرتاب کنن به فضا!",
+      "angle_fa": "بررسی چرایی مهاجرت ابرکامپیوترها به فضا به دلیل محدودیت برق زمین و چگونگی رفع آن با انرژی خورشیدی مدار.",
+      "outline_fa": [
+       "طرح بحران وحشتناک مصرف برق دیتاسنترهای هوش مصنوعی روی زمین",
+       "رونمایی انویدیا از پروژه Kyber Galaxy برای ارسال به مدار در ۲۰۲۷",
+       "مزایای خارق‌العاده: نور نامحدود خورشید و خنک‌سازی طبیعی",
+       "نگاهی به کانتینرهای جدید انویدیا که بدون یک قطره آب کار می‌کنند"
+      ],
+      "visual_tip_fa": "کلیپ‌های جذاب سخنرانی ایان باک در GTC همراه با رندرهای گرافیکی دیتاسنترهای مداری، پنل‌های خورشیدی و راکت‌های SpaceX."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "انقلاب زیرساختی انویدیا؛ از فضا تا دیتاسنترهای بدون آب",
+      "hook_fa": "انویدیا فقط کارت گرافیک نمی‌سازد؛ این‌ها عجیب‌ترین پروژه‌های آینده‌نگرانه این شرکت هستند!",
+      "angle_fa": "مرور تخصصی و سریع ۴ دستاورد دیوانه‌وار انویدیا در کنفرانس واشنگتن برای کاربران علاقه‌مند به سخت‌افزار.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی پروژه فضایی Kyber Galaxy در همکاری با SpaceX",
+       "اسلاید ۲: کانتینرهای DSX POD و نصب ۱۴ روزه بدون مصرف آب",
+       "اسلاید ۳: چیپ Groq 3 LPX با پاسخ ۵۰ میلی‌ثانیه‌ای برای امنیت",
+       "اسلاید ۴: سرورهای Vera RTX PRO و قدرت نمایی معماری بلک‌ول",
+       "اسلاید ۵: جمع‌بندی: هوش مصنوعی چگونه اقتصاد آمریکا را متحول کرده است؟"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهای فنی و مدرن با استفاده از تصاویر رسمی رَک‌های Vera Rubin و پوسترهای رویداد GTC."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#اسپیس_ایکس",
+     "#ابرکامپیوتر",
+     "#سخت_افزار",
+     "#فناوری_فضایی",
+     "#NVIDIA",
+     "#SpaceX",
+     "#GTC"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "bc4d748016"
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T23:45:58+00:00",
+   "origin": "TechCrunch",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "big_tech",
+   "story_key": "jensen-huang-scandal-timeline",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "گاه‌شمار بحران در انویدیا؛ پشت پرده استعفا و بازگشت جنجالی جن‌سون هوانگ",
+   "one_liner_fa": "رسانه تک‌کرانچ ابعاد و سیر زمانی جنجال بی‌سابقه مربوط به استعفا و بازگشت دوباره جن‌سون هوانگ به مدیریت انویدیا را بررسی کرده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "44a487b00a"
+  },
+  {
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T23:25:16+00:00",
+   "origin": "TechCrunch",
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=usH1y9atAe8",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/12/495cdfd5deaad915a1ad58ab35edcbaa84b90c4ce9b7ded356c5ad1b61884800.png?w=668",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/usH1y9atAe8/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "claude-apple-watch-app",
+   "topic_key": "anthropic-claude",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "کلود به اپل واچ آمد؛ دستیار هوش مصنوعی انتروپیک روی مچ دست شما!",
+   "one_liner_fa": "آنتروپیک اپلیکیشن اختصاصی کلود را برای اپل‌واچ منتشر کرد تا کاربران بتوانند تنها با فرمان‌های صوتی مستقیماً با این هوش مصنوعی گفتگو کنند.",
+   "deep": {
+    "id": "a732dcd963",
+    "title_fa": "کلود به اپل واچ آمد؛ دستیار هوش مصنوعی انتروپیک روی مچ دست شما!",
+    "summary_fa": "شرکت انتروپیک (Anthropic) از انتشار اپلیکیشن اختصاصی و رسمی چت‌بات کلود (Claude) برای اپل واچ (Apple Watch) خبر داد. این اپلیکیشن به کاربران امکان می‌دهد صرفاً با صحبت کردن با ساعت هوشمند خود، پاسخ‌های صوتی و متنی دریافت کنند. برنامه به تقویم، یادآورها (Reminders) و موقعیت مکانی کاربر دسترسی دارد و برای همه کاربران، از جمله در پلن کاملاً رایگان، در دسترس قرار گرفته است. اجرای این قابلیت نیازمند واچ‌او‌اس ۲۶ و یک آیفون همگام‌شده با آخرین نسخه اپلیکیشن کلود است.",
+    "key_points_fa": [
+     "انتشار اپلیکیشن اختصاصی و بومی Claude برای اپل واچ (Apple Watch).",
+     "فعالیت بدون نیاز به اشتراک پولی و در دسترس بودن در پلن رایگان (Free Tier).",
+     "امکان تنظیم سرعت، زبان، صدا و نوع مدل هوش مصنوعی در تنظیمات ساعت.",
+     "نمایش وضعیت هوش مصنوعی در سه حالت بصری: در حال شنیدن (Listening)، فکر کردن (Thinking) و صحبت کردن (Talking).",
+     "قابلیت دسترسی به یادآورها، موقعیت مکانی و تقویم کاربر برای مدیریت روزمره.",
+     "پیش‌نیاز اجرا: ساعت مجهز به watchOS 26 متصل به آیفون دارای آخرین نسخه Claude."
+    ],
+    "why_it_matters_fa": "با ورود دستیار فوق‌هوشمندی مثل کلود به ساعت‌های هوشمند، وابستگی به گوشی‌های همراه کمتر شده و رقابت بر سر دستیارهای صوتی پوشیدنی به اوج خود می‌رسد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "نصب کلود روی اپل واچ؛ باهوش‌ترین دستیار صوتی دنیا!",
+      "hook_fa": "دیگه نیازی به سیری نداری؛ از امروز می‌تونی مستقیم با کلود روی اپل‌واچت حرف بزنی!",
+      "angle_fa": "تست عملی و معرفی فیچرهای صوتی اپلیکیشن رسمی کلود روی مچ دست و نمایش سریع کاربردهای آن.",
+      "outline_fa": [
+       "نمایش ساعت در دست با لوگوی Claude و صحبت مستقیم با آن",
+       "پاسخ سریع صوتی کلود و بررسی تقویم و کارهای روزمره",
+       "معرفی ویژگی‌های کلیدی: پشتیبانی از پلن رایگان و انتخاب سرعت مدل",
+       "توضیح پیش‌نیازها شامل watchOS 26 و نحوه دانلود"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر واضح اپل واچ مندرج در متن و ویدیوهای تعبیه شده (Embed) که سه استیت انیمیشنی (شنیدن، تفکر، پاسخ) کلود را روی صفحه ساعت نشان می‌دهد."
+     },
+     {
+      "format": "پست",
+      "title_fa": "خداحافظ Siri؟ هوش مصنوعی Claude برای Apple Watch منتشر شد",
+      "hook_fa": "انتروپیک کاری کرد که مدت‌ها منتظرش بودیم: مکالمه صوتی مستقیم با کلود روی ساعت هوشمند!",
+      "angle_fa": "بررسی ارزش افزوده نسخه واچ کلود برای کاربران اکوسیستم اپل و امکانات شخصی‌سازی آن.",
+      "outline_fa": [
+       "معرفی قابلیت‌های اختصاصی نسخه ساعت کلود",
+       "دسترسی به برنامه‌های کاربردی مثل Reminders و تقویم",
+       "نحوه تنظیم نوع صدا و سرعت پاسخ‌دهی در ساعت",
+       "بررسی رقابت گجت‌های پوشیدنی هوش مصنوعی در بازار"
+      ],
+      "visual_tip_fa": "طراحی تصویر گرافیکی از ساعت اپل با رابط کاربری اختصاصی کلود همراه با لوگوی جذاب انتروپیک."
+     }
+    ],
+    "hashtags": [
+     "#کلود",
+     "#اپل_واچ",
+     "#انتروپیک",
+     "#هوش_مصنوعی",
+     "#گجت",
+     "#ClaudeAI",
+     "#AppleWatch",
+     "#Anthropic"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "a732dcd963"
+  },
+  {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T21:31:12+00:00",
+   "origin": "TechCrunch",
+   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "hardware_chips",
+   "story_key": "spacex-nvidia-starmind-chips",
+   "topic_key": "spacex-starmind-datacenter",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "پروژه ۱۹ میلیارد دلاری ایلان ماسک؛ ارسال سالانه چیپ‌های انویدیا به مدار زمین با استارمایند",
+   "one_liner_fa": "اسپیس‌ایکس و انویدیا از معماری پردازنده‌های پروژه استارمایند برای پرتاب سالانه ۱۹ میلیارد دلار تراشه هوش مصنوعی به فضا رونمایی کردند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9243b7c2dc"
+  },
+  {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T21:21:29+00:00",
+   "origin": "TechCrunch",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "safety_ethics",
+   "story_key": "character-ai-bankruptcy-data-sale",
+   "topic_key": "character-ai-downfall",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "حراج مکالمات محرمانه کاربران کاراکتر ای‌آی؛ فروش داده‌های ۲۱ میلیون نفر به خریداری ناشناس!",
+   "one_liner_fa": "استارتاپ ورشکسته Character.AI در تلاش است تا اطلاعات حساس و چت‌های کاربران را در ازای ۱۰ میلیون دلار به خریداری ناشناس بفروشد که با مخالفت دادستان‌های ۴۲ ایالت روبه‌رو شده است.",
+   "deep": {
+    "id": "94a93f551a",
+    "title_fa": "حراج مکالمات محرمانه کاربران کاراکتر ای‌آی؛ فروش داده‌های ۲۱ میلیون نفر به خریداری ناشناس!",
+    "summary_fa": "استارتاپ ورشکسته کاراکتر ای‌آی (Character.AI) داده‌های حساس ۲۱ میلیون حساب کاربری آمریکایی، شامل متن چت‌ها، آدرس‌های آی‌پی (IP)، فراداده‌های موقعیت مکانی و امتیازات ارزیابی ریسک را به مزایده گذاشته است. این مجموعه داده حاوی اطلاعات بسیار محرمانه و شخصی کاربران و از جمله ۲.۱ میلیون نوجوان است که بسیاری از آن‌ها از این چت‌بات به عنوان دوست صمیمی یا درمانگر استفاده می‌کردند. دادستان کل کارولینای شمالی و ۴۱ دادستان ایالتی دیگر به شدت نسبت به این حراج اعتراض کرده‌اند، چرا که خریدار ملزم به رعایت تعهدات پیشین حریم خصوصی نخواهد بود. تنها پیشنهاددهنده فعلی، یک شرکت مرموز و ناشناس به نام Smirks and Pangs Acquisition LLC است که فقط یک روز قبل از انتخاب، در دلاور به ثبت رسیده و پیشنهادی ۱۰ میلیون دلاری ارائه داده است.",
+    "key_points_fa": [
+     "به حراج گذاشته شدن اطلاعات ۲۱ میلیون کاربر آمریکایی شامل متن گفت‌وگوها، موقعیت مکانی، IP و نمرات ریسک داخلی.",
+     "شامل بودن داده‌های فوق‌العاده حساس ۲.۱ میلیون نوجوان و مواردی چون بحران‌های سلامت روان.",
+     "پیشنهاد خرید ۱۰ میلیون دلاری توسط شرکتی ناشناس با حق فسخ ۳۵۰ هزار دلاری در صورت فروش به غیر.",
+     "اعتراض دادستان کل کارولینای شمالی (جف جکسون) و ۴۱ دادستان ایالتی دیگر به نقض حقوق حریم خصوصی کاربران.",
+     "پلتفرم کاراکتر ای‌آی علیرغم ورشکستگی، همچنان ۱۲ میلیون کاربر فعال دارد که روزانه به طور میانگین ۲ ساعت از آن استفاده می‌کنند."
+    ],
+    "why_it_matters_fa": "این ماجرا زنگ خطری جدی برای صدها میلیون کاربر ابزارهای هوش مصنوعی مانند ChatGPT و Gemini است؛ اگر این شرکت‌ها ورشکست شوند، محرمانه‌ترین مکالمات شما ممکن است به بالاترین قیمت به هر خریداری فروخته شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "رازهایی که به هوش مصنوعی گفتی حراج شد!",
+      "hook_fa": "اگر تا حالا با هوش مصنوعی دردودل کردی، همین الان این ویدیو رو ببین تا بدونی چه بلایی سر چت‌هات میاد!",
+      "angle_fa": "روایتی تکان‌دهنده و هشدارآمیز درباره سرنوشت داده‌های شخصی و مکالمات افراد در پلتفرم‌های چت‌بات پس از ورشکستگی.",
+      "outline_fa": [
+       "طرح موضوع حراج ۱۰ میلیون دلاری اطلاعات در Character.AI",
+       "افشای جزئیات داده‌ها: ۲۱ میلیون اکانت، چت‌های خصوصی، لوکیشن و مکالمات تراپی",
+       "ماجرای خریدار مرموزی که یک روز قبل از معامله ثبت شرکت کرده",
+       "اعتراض ۴۲ دادستان و نتیجه‌گیری مهم: هیچ‌وقت عمیق‌ترین رازهایت رو به هوش مصنوعی نگو!"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات محیط برنامه Character.AI، عکس دادخواست‌های دادستانی و هایلایت قرمز رنگ روی عدد ۱۰ میلیون دلار و ۲۱ میلیون اکانت."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "فروش چت‌های خصوصی Character.AI: وقتی رازهایت فروخته می‌شوند",
+      "hook_fa": "فکر می‌کردید چت‌های شما با هوش مصنوعی امن است؟ این گزارش نظرتان را برای همیشه عوض می‌کند!",
+      "angle_fa": "تحلیل امنیتی و حقوقی ابعاد فروش داده‌های کاربران و بررسی آینده حفظ حریم خصوصی در چت‌بات‌ها.",
+      "outline_fa": [
+       "اسلاید ۱: ماجرای حراج بزرگ Character.AI و ابعاد مالی آن",
+       "اسلاید ۲: چه داده‌هایی قرار است فروخته شود؟ (متن چت‌ها، آی‌پی، مکالمات نوجوانان)",
+       "اسلاید ۳: ابهام هویت خریدار ناشناس در دلاور",
+       "اسلاید ۴: چرا شرکت‌های هوش مصنوعی با ورشکستگی تعهدات حریم خصوصی را دور می‌زنند؟",
+       "اسلاید ۵: راهنمای عملی برای پاک‌کردن ردپای دیجیتال در چت‌بات‌ها"
+      ],
+      "visual_tip_fa": "اسلایدهای تیره و مینیمال با آیکون‌های قفل شکسته، اسکرین‌شات از پرونده قضایی و نمایش نموداری ارقام بحرانی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#امنیت_اطلاعات",
+     "#حریم_خصوصی",
+     "#کاراکتر_ای_آی",
+     "#فناوری",
+     "#CharacterAI",
+     "#AI_Privacy"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "94a93f551a"
+  },
+  {
+   "title": "There’s a lot of open-source robotics data all of a sudden",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:50:04+00:00",
+   "origin": "TechCrunch",
+   "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "open_source",
+   "story_key": "open-source-robotics-data-surge",
+   "topic_key": "open-source-robotics",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "انفجار داده‌های متن‌باز در دنیای رباتیک؛ گزارش جدید هاگینگ‌فیس",
+   "one_liner_fa": "گزارش جدید هاگینگ‌فیس نشان می‌دهد اشتراک‌گذاری داده‌های رباتیک متن‌باز جهشی چشمگیر پیدا کرده و مسیر آموزش ربات‌ها را متحول می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c6155b2c0e"
+  },
+  {
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:16:23+00:00",
+   "origin": "TechCrunch",
+   "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "spacex-starmind-fuel-cells-pollution",
+   "topic_key": "spacex-starmind-datacenter",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "چالش محیط‌زیستی ایلان ماسک؛ طرح تأمین برق دیتاسنتر استارمایند با ۱۳ هزار پیل سوختی",
+   "one_liner_fa": "اسپیس‌ایکس برای تأمین انرژی دیتاسنتر استارمایند به دنبال دور زدن قوانین آلودگی هوا از طریق خرید بیش از ۱۳ هزار پیل سوختی بلوم است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "72b12d5a9f"
+  },
+  {
+   "title": "Meta’s Muse Charm is officially on sale",
+   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "source": "TechCrunch",
+   "published": "2026-12-01T20:11:18+00:00",
+   "origin": "TechCrunch",
+   "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "meta-muse-charm-launch",
+   "topic_key": "meta-ai-hardware",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "گجت پوشیدنی جدید متا وارد بازار شد؛ عرضه رسمی Muse Charm",
+   "one_liner_fa": "متا گجت پوشیدنی مبتنی بر هوش مصنوعی خود به نام Muse Charm را رسماً روانه بازار کرد تا وارد رقابت سخت‌افزارهای هوشمند شخصی شود.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c03e2bf590"
+  },
+  {
+   "title": "Google's push for AI in schools sparks class action suit from parents",
+   "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+   "source": "Engadget",
+   "published": "2026-12-01T21:25:31+00:00",
+   "origin": "Engadget",
+   "summary": "It's the latest protest against the company baking AI features into its search tools.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/googles-push-for-ai-in-schools-sparks-class-action-suit-from-parents/l-intro-1796160217.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "google-ai-schools-lawsuit",
+   "topic_key": "google-ai-safety",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "شکایت دسته‌جمعی والدین از گوگل به‌خاطر تحمیل هوش مصنوعی در مدارس",
+   "one_liner_fa": "تزریق ابزارهای هوش مصنوعی گوگل به سامانه آموزشی و موتور جستجو، موجی از اعتراضات و یک شکایت دسته‌جمعی از سوی والدین را رقم زد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d5f0d1e9f0"
+  },
+  {
+   "title": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+   "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+   "source": "Engadget",
+   "published": "2026-12-01T19:37:44+00:00",
+   "origin": "Engadget",
+   "summary": "This sounds both potentially useful and dangerous.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/l-intro-1796153816.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/intro-1796153816.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "meta-glasses-mercedes-integration",
+   "topic_key": "meta-ai-hardware",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "همکاری بنز و متا؛ عینک‌های هوشمند هوش مصنوعی مستقیماً به خودرو وصل می‌شوند!",
+   "one_liner_fa": "متا اعلام کرد عینک‌های واقعیت افزوده و هوش مصنوعی این شرکت به زودی با برخی خودروهای مرسدس بنز یکپارچه می‌شوند.",
+   "deep": {
+    "id": "2684774a77",
+    "title_fa": "همکاری بنز و متا؛ عینک‌های هوشمند هوش مصنوعی مستقیماً به خودرو وصل می‌شوند!",
+    "summary_fa": "مرسدس بنز (Mercedes-Benz) اعلام کرد که عینک‌های هوشمند متا (Meta AI glasses) از سال آینده مستقیماً با سیستم‌عامل برخی از خودروهای این شرکت یکپارچه خواهند شد. این قابلیت با تمرکز بر تعاملات صوتی توسعه یافته و امکان تفکیک صدا را برای راننده فراهم می‌کند؛ به طوری که صدای ناوبری و تماس‌های تلفنی شخصی مستقیماً در گوش راننده از طریق عینک پخش می‌شود، در حالی که موسیقی بدون وقفه از بلندگوهای کابین برای بقیه سرنشینان پخش خواهد شد. این فناوری در خودروهای مجهز به سیستم‌عامل MB.OS مانند کلاس C الکتریکی و AMG GT عرضه خواهد شد.",
+    "key_points_fa": [
+     "یکپارچگی مستقیم عینک‌های هوش مصنوعی متا با خودروهای مرسدس بنز از سال آینده.",
+     "تفکیک هوشمند صوت: مسیریابی و تماس خصوصی در گوش راننده، پخش آهنگ و رادیو در کابین برای سرنشینان.",
+     "عرضه روی خودروهای دارای سیستم‌عامل MB.OS و مانیتور سرنشین جلو (مانند مدل‌های C-Class Electric و AMG GT 4-Door).",
+     "امکان مدیریت پیام‌های متنی و مکالمات بدون پخش عمومی در فضای اشتراکی خودرو.",
+     "تمرکز اولیه بر ارتباط صوتی به منظور جلوگیری از حواس‌پرتی بصری راننده."
+    ],
+    "why_it_matters_fa": "این همکاری یک گام کاربردی برای ادغام گجت‌های هوش مصنوعی پوشیدنی با خودروهاست که حریم خصوصی تماس‌ها در فضای اشتراکی ماشین را به سادگی حل می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وقتی عینک هوشمند متا به بنز متصل میشه!",
+      "hook_fa": "تصور کن تو ماشین با دوستات نشستی، آهنگ تو کابین پخش میشه ولی تماس شخصی‌ت فقط تو گوش خودته!",
+      "angle_fa": "بررسی جذابیت‌های تجربه کاربری و حل مشکل ناوبری و حریم خصوصی هنگام رانندگی با این فیچر جدید.",
+      "outline_fa": [
+       "توضیح مشکل رایج: خجالت کشیدن از پخش تماس‌های شخصی در بلندگوی خودرو",
+       "معرفی راهکار جدید همکاری مرسدس بنز و عینک‌های هوش مصنوعی متا",
+       "نحوه کارکرد: تفکیک صدا، مسیربابی اختصاصی و خواندن پیام‌ها",
+       "طرح سوال از مخاطبان: به نظرتون کاربردیه یا حواس راننده رو پرت می‌کنه؟"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر جذاب کابین مدل‌های جدید مرسدس بنز همراه با نمایی از عینک هوشمند Ray-Ban Meta."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "آپدیت لوکس بنز برای دارندگان عینک هوشمند",
+      "hook_fa": "بنز سوارها از سال بعد می‌تونن عینک هوشمندشون رو مستقیماً به ماشین وصل کنن!",
+      "angle_fa": "پوشش سریع و تعاملی خبر به همراه پرسش نظرسنجی از کاربران پیج.",
+      "outline_fa": [
+       "استوری ۱: خبر اتصال عینک Meta AI به سیستم MB.OS بنز",
+       "استوری ۲: توضیح فیچر تفکیک صدای تماس از موزیک کابین",
+       "استوری ۳: نظرسنجی: نظرتون چیه؟ تکنولوژی مفید یا عامل تصادف؟"
+      ],
+      "visual_tip_fa": "تصویر باکیفیت فرمان بنز با عینک متا روی داشبورد و استفاده از استیکر پول (Poll) اینستاگرام."
+     }
+    ],
+    "hashtags": [
+     "#مرسدس_بنز",
+     "#متا",
+     "#عینک_هوشمند",
+     "#فناوری_خودرو",
+     "#هوش_مصنوعی",
+     "#MercedesBenz",
+     "#MetaAI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "2684774a77"
+  },
+  {
+   "title": "ty 1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty/",
+   "source": "Simon Willison",
+   "published": "2026-12-01T21:53:09+00:00",
+   "origin": "Simon Willison",
+   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "ty-1-fast-python-typechecker",
+   "topic_key": "python-tooling-astral",
+   "already_reported": true,
+   "viral": 4,
+   "title_fa": "سازندگان روف از ty رونمایی کردند؛ ابزار فوق‌سریع بررسی تایپ پایتون",
+   "one_liner_fa": "نسخه یک ty به عنوان ابزار سریع بررسی تایپ در پایتون منتشر شد و اکنون ابزار پیش‌فرض مورد استفاده در اوپن‌ای‌آی است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "448a56e6f1"
+  },
+  {
+   "title": "AT Protocol: The Spaces Public Beta is Now Live",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+   "source": "Simon Willison",
+   "published": "2026-12-01T20:48:54+00:00",
+   "origin": "Simon Willison",
+   "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even mil",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "atproto-spaces-private-beta",
+   "topic_key": "bluesky-atproto-privacy",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "تحول بزرگ در شبکه بلواسکای؛ فعال‌سازی دیتای خصوصی در پروتکل AT",
+   "one_liner_fa": "پروتکل متن‌باز AT که پایه شبکه بلواسکای است، قابلیت آزمایشی Spaces را برای امکان‌پذیر کردن انتشار محتوا و داده‌های خصوصی معرفی کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "e0c5c7bb92"
+  },
+  {
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "source": "aboutamazon.com",
+   "published": "2026-12-01T17:52:30+00:00",
+   "origin": "Hacker News",
+   "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+   "lang": "en",
+   "signal": "Hacker News: 1303 امتیاز، 531 کامنت",
+   "signal_value": 1303,
+   "discussion_url": "https://news.ycombinator.com/item?id=50718402",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "amazon-ergo-open-weight-model",
+   "topic_key": "amazon-ai-models",
+   "already_reported": true,
+   "viral": 6,
+   "title_fa": "ورود آمازون به دنیای متن‌باز با عرضه مدل مقرون‌به‌صرفه Ergo",
+   "one_liner_fa": "آمازون وزن‌های اولین مدل زبانی باز خود به نام Ergo را به منظور پردازش سریع و کم‌هزینه برای سازمان‌ها روی هاگینگ‌فیس منتشر کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2fab1b5d17"
+  },
+  {
+   "title": "Backblaze sending the names of files on B2 to an ad tracker again",
+   "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+   "source": "bsky.app",
+   "published": "2026-12-01T17:14:13+00:00",
+   "origin": "Hacker News",
+   "summary": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaz...",
+   "lang": "en",
+   "signal": "Hacker News: 322 امتیاز، 59 کامنت",
+   "signal_value": 322,
+   "discussion_url": "https://news.ycombinator.com/item?id=50717723",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "backblaze-b2-filename-tracker-leak",
+   "topic_key": "privacy-data-leaks",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "78ece0910e"
+  },
+  {
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "source": "atproto.com",
+   "published": "2026-12-01T19:07:37+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 299 امتیاز، 127 کامنت",
+   "signal_value": 299,
+   "discussion_url": "https://news.ycombinator.com/item?id=50719485",
+   "media": [],
+   "also_covered_by": [
+    "Simon Willison"
+   ],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "atproto-spaces-private-beta",
+   "topic_key": "bluesky-atproto-privacy",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "قابلیت انتشار خصوصی به پروتکل بلواسکای (ATProto) اضافه شد",
+   "one_liner_fa": "پروتکل AT شبکه بلواسکای سرانجام نسخه آزمایشی امکان ذخیره‌سازی و مدیریت اطلاعات به صورت خصوصی را در دسترس قرار داد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f0d8b04b84"
+  },
+  {
+   "title": "GTA 6 and the weaponization of copyright",
+   "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+   "source": "blog.dera.page",
+   "published": "2026-12-01T21:01:18+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 282 امتیاز، 210 کامنت",
+   "signal_value": 282,
+   "discussion_url": "https://news.ycombinator.com/item?id=50720975",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "gta6-copyright-weaponization",
+   "topic_key": "gta6-tech-culture",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "519b2c3902"
+  },
+  {
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "source": "today.ucsd.edu",
+   "published": "2026-12-01T20:39:45+00:00",
+   "origin": "Hacker News",
+   "summary": "https://2k.com/games/borderlands/news/borderlands-science/",
+   "lang": "en",
+   "signal": "Hacker News: 224 امتیاز، 79 کامنت",
+   "signal_value": 224,
+   "discussion_url": "https://news.ycombinator.com/item?id=50720734",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "gamers-help-discover-ibd-bacteria",
+   "topic_key": "citizen-science-gaming",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "39ebd9d48a"
+  },
+  {
+   "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "source": "quantamagazine.org",
+   "published": "2026-12-01T18:05:55+00:00",
+   "origin": "Hacker News",
+   "summary": "https://x.com/drmichaellevin/status/2097681695856058801 https://www.mdpi.com/2409-9287/11/5/161",
+   "lang": "en",
+   "signal": "Hacker News: 165 امتیاز، 101 کامنت",
+   "signal_value": 165,
+   "discussion_url": "https://news.ycombinator.com/item?id=50718594",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "michael-levin-platonic-space-hypothesis",
+   "topic_key": "ai-emergence-biology",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "51db6e1347"
+  },
+  {
+   "title": "Pegasus spyware maker registers as a Canadian lobby",
+   "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+   "source": "thespec.com",
+   "published": "2026-12-01T06:46:14+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 155 امتیاز، 35 کامنت",
+   "signal_value": 155,
+   "discussion_url": "https://news.ycombinator.com/item?id=50711540",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "policy_regulation",
+   "story_key": "nso-pegasus-canada-lobbying",
+   "topic_key": "spyware-pegasus",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "4910fd0551"
+  },
+  {
+   "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+   "url": "https://huggingface.co/papers/2611.41434",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-29T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (e.g., GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agent",
+   "lang": "en",
+   "signal": "Hugging Face: 83 رأی",
+   "signal_value": 83,
+   "discussion_url": "https://github.com/AI45Lab/AgentDoG",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41434.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "agentdog2-alignment-framework",
+   "topic_key": "ai-agent-safety",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "947ac89eed"
+  },
+  {
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "https://huggingface.co/papers/2612.02428",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as",
+   "lang": "en",
+   "signal": "Hugging Face: 68 رأی",
+   "signal_value": 68,
+   "discussion_url": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02428.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "video-models-as-generative-renderers",
+   "topic_key": "generative-video-advances",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c3ae71d840"
+  },
+  {
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "url": "https://huggingface.co/papers/2612.02084",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for denser audio signals and sparser video signals. At inference time, a real-time frontend delegates longer-running tasks to a backend while continuing to interact with the user; the frontend then incorporates returned results into the ongoing conversation. Across full-duplex audio evalu",
+   "lang": "en",
+   "signal": "Hugging Face: 40 رأی",
+   "signal_value": 40,
+   "discussion_url": "https://github.com/InternLM/Sage-Interaction",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02084.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "sage-interaction-omni-model",
+   "topic_key": "multimodal-omni-models",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c08c4018b1"
+  },
+  {
+   "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+   "url": "https://huggingface.co/papers/2612.02452",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched action branches from a shared history, while the Long-Horizon Loop Consistency Reward evaluates scene recovery at pose-matched revisits along closed camera trajectories. Both rewards combine semantic and geometric feedback, with cross-action supervision additionally anchoring information preservation to the last history observation. Together with action-following and visual-quality feedback, they form a three-level reward framework. Stagewise reward training progresses from action-and-quality warm-up",
+   "lang": "en",
+   "signal": "Hugging Face: 23 رأی",
+   "signal_value": 23,
+   "discussion_url": "https://archernsy.github.io/CohereWorld/",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02452.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "cohereworld-interactive-world-models",
+   "topic_key": "interactive-world-models",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7f7924c99e"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
