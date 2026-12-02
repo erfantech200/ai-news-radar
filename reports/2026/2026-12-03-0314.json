@@ -1,0 +1,1533 @@
+{
+ "content": [
+  {
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "OpenAI",
+   "published": "2026-12-02T00:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/6Hy4HyCRwvQNIXllblDW7/756d37b45414e02335de65588cbfb54b/activity-view.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/4TxXvg3AvLGtbso9lbmb4U/0e15baf644b2c7900439a222963b462d/iCloud_Mail_1024x1024.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/1qMkAuhkaT4lfLZjm73paq/965c6cd6939abb8b113606302db4eed0/privacy.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/a8298611-fe6e-4853-90e1-7ec5b3bbdf5f.6a518def.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/8sL53Bp1mHxr6ASHIbFeD/50d1c33dde04603c981db37a59b63b26/introducing-chatgpt-for-sales-cover.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/z04YGXDiiB9gJhtnjWey2/1cef69c9ddda33271ccfdf8a5b4986e5/more-ways-to-move-care-forward-with-chatgpt-for-healthcare-cover.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/l-intro-1796170664.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget",
+    "TechCrunch"
+   ],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "chatgpt-dots-rollout",
+   "topic_key": "openai-agent-dots",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "دستیار هوشمند و فعال «داتس» در چت‌جی‌پی‌تی جهانی شد",
+   "one_liner_fa": "اوپن‌ای‌آی (OpenAI) قابلیت دستیار شخصی و کنشگر «Dots» را به همراه بازطراحی اپلیکیشن موبایل، برای کاربران اشتراک پلاس در سراسر جهان فعال کرد.",
+   "deep": {
+    "id": "472e764eb8",
+    "title_fa": "دستیار هوشمند و فعال «داتس» در چت‌جی‌پی‌تی جهانی شد",
+    "summary_fa": "اوپن‌ای‌آی (OpenAI) اعلام کرد که ویژگی دستیار فعال داتس (Dots) را برای تمامی کاربران چت‌جی‌پی‌تی پلاس (ChatGPT Plus) در سراسر دنیا و مناطق اروپا، بریتانیا و سوئیس در دسترس قرار داده است. برخلاف چت‌بات‌های سنتی که منتظر فرمان کاربر می‌مانند، داتس دستیاری پیشگیرانه است که می‌تواند کارهای ادامه‌دار را به عهده بگیرد و نیازها را پیش از درخواست کاربر شناسایی کند. این دستیار کارهایی مثل هشدار افزایش قبوض، پس گرفتن تفاوت قیمت خریدهای ارزان‌شده و هماهنگی برنامه‌های کاری را انجام می‌دهد. همزمان رابط کاربری نسخه موبایل چت‌جی‌پی‌تی نیز برای دسترسی سریع‌تر به این قابلیت به‌روزرسانی شده است.",
+    "key_points_fa": [
+     "در دسترس برای کاربران پلن‌های پلاس (Plus)، پرو (Pro)، بیزنس استاندارد و پریمیوم در سراسر جهان، و فعال به طور پیش‌فرض در پلن انترپرایز (Enterprise).",
+     "گسترش پوشش به منطقه اقتصادی اروپا (EEA)، بریتانیا و سوئیس.",
+     "امکانات مالی: پیگیری افزایش غیرمنتظره قبوض دوره‌ای و رصد کاهش قیمت خریدهای قبلی تا سقف ۳۰۰ دلار جهت ثبت درخواست استرداد وجه (Refund).",
+     "کاربرد در سبک زندگی: جست‌وجوی خودکار آگهی خانه متناسب با بودجه و مدیریت تداخل‌های تقویم و برنامه‌ریزی.",
+     "کاربرد کاری و بیزنس: ردیابی تعهدات در ایمیل، اسلک (Slack) و مایکروسافت تیمز (Teams)، ارائه بریف صبحگاهی و تولید لیدهای تجاری.",
+     "به‌روزرسانی اپلیکیشن موبایل با تب جدید More و امکان پین کردن ابزارهای پرکاربرد در نوار پایین."
+    ],
+    "why_it_matters_fa": "این ارتقا مرز میان چت‌بات‌های گفت‌وگومحور و ایجنت‌های هوشمند واقعی را کمرنگ می‌کند؛ هوش مصنوعی حالا دیگر فقط جواب سؤال نمی‌دهد، بلکه خودش کارهای معوقه زندگی و کار شما را جلو می‌برد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی بالاخره خودش دست‌به‌کار شد!",
+      "hook_fa": "چت‌جی‌پی‌تی دیگه منتظر دستور شما نمیمونه؛ خودش پولتون رو پس میگیره و تقویمتون رو هماهنگ می‌کنه!",
+      "angle_fa": "روایت تغییر تجربه کاربری از پرسش‌وپاسخ به داشتن یک منشی واقعی و مستقل در گوشی.",
+      "outline_fa": [
+       "نمایش ویدیویی از افت قیمت تلویزیون و اقدام هوش مصنوعی برای بازپس‌گیری مابه‌التفاوت",
+       "معرفی ویژگی داتس (Dots) و تفاوتش با حالت قبلی چت‌جی‌پی‌تی",
+       "بررسی مثال‌های کاری مثل یادآوری قرارهای فراموش‌شده در اسلک و تیمز",
+       "نحوه دسترسی برای کاربران پلاس و تغییرات جدید اپلیکیشن موبایل"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌ریکورد محیط داتس در اپ چت‌جی‌پی‌تی که در مقاله آمده، به همراه متن‌های متحرک برای نمایش کارهای خودکار."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "دستیار جدید Dots چطور کارهای زندگی‌ات را اتوماتیک می‌کند؟",
+      "hook_fa": "۵ کاری که دستیار جدید چت‌جی‌پی‌تی بدون اینکه بگی برات انجام میده!",
+      "angle_fa": "راهنمای اسلایدی و سناریومحور برای استفاده کاربردی از قابلیت جدید داتس.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی داتس و باز شدن دسترسی برای کاربران پلاس در جهان",
+       "اسلاید ۲: هوش مصنوعی کیف پولت را نجات می‌دهد (مانیتورینگ قبض‌ها و تخفیف‌ها)",
+       "اسلاید ۳: نجات‌دهنده شلوغی‌های کاری (پیگیری وعده‌ها در ایمیل و جلسات)",
+       "اسلاید ۴: شروع هوشمند روز کاری با گزارش‌های صبحگاهی خودکار",
+       "اسلاید ۵: نحوه فعال‌سازی در پلن‌های مختلف و تب جدید اپلیکیشن"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهای مینیمال با استفاده از اسکرین‌شات‌های محیط داتس از مقاله، با آیکون‌های متناسب با تسک‌های مالی و کاری."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#چت_جی_پی_تی",
+     "#OpenAI",
+     "#ChatGPT",
+     "#تکنولوژی",
+     "#دستیار_هوشمند"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "472e764eb8"
+  },
+  {
+   "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+   "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+   "source": "Engadget",
+   "published": "2026-12-02T10:44:40+00:00",
+   "origin": "Engadget",
+   "summary": "NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/l-intro-1796208211.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/intro-1796208211.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "hardware_chips",
+   "story_key": "jensen-admits-chips-diverted-china",
+   "topic_key": "nvidia-china-chips",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "اعتراف خبرساز جن‌سن هوانگ: تراشه‌های انویدیا به چین قاچاق شده‌اند",
+   "one_liner_fa": "مدیرعامل انویدیا (NVIDIA) در برابر قانون‌گذاران واشنگتن تأیید کرد که تراشه‌های هوش مصنوعی پیشرفته این شرکت به چین هدایت و منتقل شده‌اند.",
+   "deep": {
+    "id": "48747691bd",
+    "title_fa": "اعتراف خبرساز جن‌سن هوانگ: تراشه‌های انویدیا به چین قاچاق شده‌اند",
+    "summary_fa": "جن‌سن هوانگ (Jensen Huang)، مدیرعامل انویدیا (Nvidia)، پس از ماه‌ها انکار سرانجام در برابر قانون‌گذاران کنگره آمریکا تحت سوگند اعتراف کرد که تراشه‌های هوش مصنوعی پیشرفته این شرکت به چین منحرف و قاچاق شده‌اند. هوانگ در یک جلسه استماع غیرعلنی ۱۱ ساعته با اتهاماتی پیرامون بی‌توجهی تعمدی به امنیت ملی و نیز روابط شخصی با فردی مظنون به جاسوسی برای پکن مورد بازجویی قرار گرفت. تراشه‌های پرچمدار انویدیا مانند بلک‌ول (Blackwell) و روبین (Rubin) از سال ۲۰۲۲ تحت تحریم‌های صادراتی وزارت بازرگانی آمریکا قرار دارند.",
+    "key_points_fa": [
+     "اعتراف رسمی تحت سوگند به انحراف تراشه‌ها به سمت چین پس از انکارهای قبلی هوانگ.",
+     "جلسه بازجویی ۱۱ ساعته پشت درهای بسته در برابر دو کمیته کنگره آمریکا با پاسخ‌های پرتکرار «به خاطر نمی‌آورم».",
+     "تحریم صادراتی تراشه‌های هوش مصنوعی مثل بلک‌ول (Blackwell) و روبین (Rubin) از سال ۲۰۲۲ توسط وزارت بازرگانی آمریکا.",
+     "گزارش قاچاق تراشه‌ها از کشورهای همسایه مانند سنگاپور و استفاده از سشوار برای کندن برچسب‌های انویدیا.",
+     "ارتباط خرید برخی تراشه‌ها با شرکتی مرتبط با آلیس هوانگ و رسیدن آن‌ها به پایگاه هوش مصنوعی شانگهای.",
+     "حضور هوانگ در جلسه علنی سنا در پنج‌شنبه و پاسخگویی هاوارد لوتنیک وزیر بازرگانی آمریکا.",
+     "ایجاد دو پست جدید ارشد انطباق و امنیت ملی در انویدیا برای تشدید نظارت بر فروش جهانی."
+    ],
+    "why_it_matters_fa": "این ماجرا مستقیماً روی تنش تکنولوژیک آمریکا و چین و سرنوشت زنجیره تأمین چیپ‌های هوش مصنوعی تأثیر می‌گذارد و ممکن است به محدودیت‌های شدیدتر علیه انویدیا ختم شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پشت‌پرده قاچاق تراشه‌های انویدیا با سشوار!",
+      "hook_fa": "مدیرعامل انویدیا ۱۱ ساعت بازجویی شد و بالاخره اعتراف کرد؛ پای جاسوسی و تراشه‌های قاچاق در میان است!",
+      "angle_fa": "روایت دراماتیک و هیجان‌انگیز از دور زدن تحریم‌های تراشه‌ای و جلسه داغ هوانگ در کنگره.",
+      "outline_fa": [
+       "روایت بازجویی ۱۱ ساعته جن‌سن هوانگ و چرخش از انکار به اعتراف رسمی",
+       "شگرد عجیب قاچاقچیان با سشوار کشیدن روی تراشه‌های فوق‌پیشرفته",
+       "پرونده مشکوک آلیس هوانگ و سر درآوردن تراشه‌ها در شانگهای",
+       "پیامدهای این ماجرا برای آینده هوش مصنوعی و دادگاه علنی بعدی سنا"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر جذاب جن‌سن هوانگ با کاپشن چرمی معروفش، عکس تراشه‌های بلک‌ول و تصاویر خبری ساختمان کنگره با تدوین پرسرعت."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "بحران بزرگ برای پادشاه هوش مصنوعی جهان",
+      "hook_fa": "امروز تو واشنگتن چه بلایی سر مدیرعامل انویدیا اومد؟ ورق بزنید!",
+      "angle_fa": "پوشش لحظه‌ای و اسلایدی یک درام حقوقی-امنیتی بزرگ در دنیای سخت‌افزار هوش مصنوعی.",
+      "outline_fa": [
+       "استوری ۱: اعلام خبر اعتراف هوانگ به انحراف تراشه‌ها به چین",
+       "استوری ۲: توضیح ماجرای ۱۱ ساعت بازجویی و جواب‌های طفره‌آمیز او",
+       "استوری ۳: داستان عجیب کندن لیبل‌ها در سنگاپور و رسیدن به چین",
+       "استوری ۴: جلسه علنی فردا در سنا و نظرسنجی: آیا تحریم‌ها انویدیا را فلج می‌کند؟"
+      ],
+      "visual_tip_fa": "عکس‌های خبری باکیفیت از هوانگ، اسکرین‌شات تیتر رسانه‌های خارجی و باکس نظرسنجی اینستاگرام."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#Nvidia",
+     "#تکنولوژی",
+     "#سخت_افزار",
+     "#هوش_مصنوعی",
+     "#اخبار_تکنولوژی"
+    ],
+    "caution_fa": "اتهامات مربوط به انتقال مستقیم اطلاعات توسط هوانگ به عنوان جاسوسی هنوز اثبات قانونی نشده و وی آن را رد کرده است؛ روی اصل اعتراف به انحراف تراشه‌ها تمرکز شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "48747691bd"
+  },
+  {
+   "title": "Motional goes driverless in Las Vegas",
+   "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/motional.gif?w=680",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/081_Motional_UBER.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2021/08/Screen-Shot-2021-08-18-at-12.33.03-PM.png?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "motional-driverless-uber-vegas",
+   "topic_key": "robotaxi-autonomous-cars",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "تاکسی‌های کاملاً بدون راننده موشنال در اوبر به خیابان‌های لاس‌وگاس آمدند",
+   "one_liner_fa": "شرکت موشنال (Motional) وابسته به گروه خودروسازی هیوندای، سرویس رباتاکسی کاملاً خودران خود را از طریق پلتفرم اوبر در لاس‌وگاس راه‌اندازی کرد.",
+   "deep": {
+    "id": "13dd22e634",
+    "title_fa": "تاکسی‌های کاملاً بدون راننده موشنال در اوبر به خیابان‌های لاس‌وگاس آمدند",
+    "summary_fa": "شرکت خودروهای خودران موشنال (Motional) با سهامداری عمده گروه هیوندای موتور (Hyundai)، سرویس تاکسی‌های کاملاً بدون راننده خود را در پلتفرم اوبر (Uber) در لاس‌وگاس راه‌اندازی کرد. از این پس مسافران اوبر در لاس‌وگاس ممکن است بدون هزینه اضافی با یک خودروی برقی هیوندای آیونیک ۵ بدون راننده جابه‌جا شوند. این اقدام پس از بازطراحی کامل سیستم این شرکت بر پایه معماری مدرن هوش مصنوعی صورت می‌گیرد و لاس‌وگاس را به اولین شهر جهان با دو ارائه‌دهنده مستقل رباتاکسی در اپلیکیشن اوبر تبدیل می‌کند.",
+    "key_points_fa": [
+     "راه‌اندازی سرویس کاملاً بدون سرنشین با خودروهای هیوندای آیونیک ۵ (Hyundai Ioniq 5).",
+     "تخصیص تصادفی برای سفارش‌های UberX، Uber Comfort و سرویس‌های الکتریکی بدون دریافت هزینه اضافی.",
+     "امکان انتخاب مسافر برای رد کردن ماشین بدون راننده یا افزایش شانس دریافت آن در تنظیمات اپ اوبر.",
+     "باز کردن درها و صندوق عقب توسط مسافر از طریق اپلیکیشن، همراه با کنترل مسیر، دما و موسیقی از طریق نمایشگر لمسی داخل کابین به ۴ زبان.",
+     "پوشش مناطق استریپ (Strip)، مرکز شهر (Downtown) و تاون اسکوئر در فاز اول (به جز فرودگاه).",
+     "رقابت همزمان موشنال و زوکس (Zoox متعلق به آمازون) در داخل اوبر، در کنار برنامه‌های آینده تسلا و ویمو (Waymo) در نوادا."
+    ],
+    "why_it_matters_fa": "خودروهای بدون راننده دیگر فقط یک تست آزمایشگاهی برای کاربران خاص نیستند، بلکه حالا مردم عادی در سفرهای روزمره شهری و بدون پرداخت هزینه اضافه سوارشان می‌شوند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "سوار اوبر شدم، اصلاً راننده نداشت!",
+      "hook_fa": "تصور کن تو خیابون ماشین گرفتی، درش با گوشیت باز میشه و صندلی راننده کاملاً خالیه!",
+      "angle_fa": "تجربه صفر تا صد سوار شدن به رباتاکسی و نمایش اینکه آینده چطور وارد زندگی روزمره شده است.",
+      "outline_fa": [
+       "نمایش ویدیویی لحظه رسیدن آیونیک ۵ بدون راننده و باز کردن در با اپلیکیشن",
+       "معرفی سرویس مشترک هیوندای، موشنال و اوبر در لاس‌وگاس",
+       "بررسی کنترل‌های داخل کابین: موسیقی، کولر و ارتباط با پشتیبانی از مانیتور",
+       "نحوه رقابت غول‌ها از تسلا تا آمازون در بازار تاکسی‌های بدون راننده"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر ۴ گانه مقاله از نمای بیرونی آیونیک ۵ موشنال با سنسورها و فضای داخلی کابین با مانیتور تعاملی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "جنگ تاکسی‌های بدون راننده؛ در لاس‌وگاس چه خبر است؟",
+      "hook_fa": "در این شهر، اپلیکیشن اوبر رو باز کنی ماشین بدون راننده برات میاد!",
+      "angle_fa": "تحلیل رقابت شرکت‌های بزرگ در گرفتن مجوز و پیاده‌سازی رباتاکسی‌ها در آمریکا.",
+      "outline_fa": [
+       "اسلاید ۱: آغاز رسمی سرویس بدون راننده موشنال در اوبر",
+       "اسلاید ۲: تجربه مسافر عادی (بدون اپلیکیشن اضافه و بدون هزینه بیشتر)",
+       "اسلاید ۳: نجات موشنال با سرمایه ۱ میلیارد دلاری هیوندای و تغییر سیستم به AI-first",
+       "اسلاید ۴: لاس‌وگاس میدان نبرد: مقایسه زوکس (آمازون)، موشنال، تسلا و ویمو",
+       "اسلاید ۵: آیا زمان خداحافظی با شغل رانندگی تاکسی فرا رسیده؟"
+      ],
+      "visual_tip_fa": "طراحی کاروسل مقایسه‌ای با عکس‌های خودروهای خودران موشنال و زوکس و آمارهای عددی مجوزهای نوادا."
+     }
+    ],
+    "hashtags": [
+     "#ماشین_خودران",
+     "#اوبر",
+     "#رباتاکسی",
+     "#هیوندای",
+     "#هوش_مصنوعی",
+     "#تکنولوژی",
+     "#Uber"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "13dd22e634"
+  },
+  {
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T14:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/08/julie-bort-disrupt.jpg?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "aws-claude-on-premises",
+   "topic_key": "anthropic-aws-partnership",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "هوش مصنوعی کلاود برای اولین‌بار به سرورهای محلی سازمان‌ها می‌آید",
+   "one_liner_fa": "آمازون وب سرویس (AWS) امکان اجرای مدل‌های هوش مصنوعی کلود (Claude) را به صورت محلی در دیتاسنترهای خود سازمان‌ها فراهم کرد.",
+   "deep": {
+    "id": "8c5d30bc59",
+    "title_fa": "هوش مصنوعی کلاود برای اولین‌بار به سرورهای محلی سازمان‌ها می‌آید",
+    "summary_fa": "آمازون وب‌سرویسز (AWS) و شرکت آنتروپیک (Anthropic) در کنفرانس re:Invent اعلام کردند که مدل هوش مصنوعی کلاود (Claude) برای نخستین‌بار می‌تواند روی سرورها و دیتاسنترهای اختصاصی خود مشتریان اجرا شود. این سرویس سازمانی که از طریق بستر AI Factories و آمازون بدراک (Amazon Bedrock) ارائه می‌شود، از چیپ‌های ایزوله‌کننده Nitro v7 استفاده می‌کند تا تضمین کند هیچ داده‌ای برای آموزش مجدد مدل توسط آمازون یا آنتروپیک ذخیره یا خوانده نمی‌شود. این همکاری امکان استفاده از پیشرفته‌ترین مدل‌های اختصاصی را برای سازمان‌های فوق‌العاده حساس مانند بانک‌ها و مراکز درمانی فراهم می‌کند.",
+    "key_points_fa": [
+     "عرضه کلاود در دیتاسنتر اختصاصی مشتریان (On-premises) از طریق سرویس AI Factories آمازون.",
+     "امکان اجرا روی تراشه‌های اختصاصی ترینیوم (Trainium) آمازون یا پردازنده‌های گرافیکی انویدیا.",
+     "معرفی سرویس Claude Managed Agents در بدراک برای اجرای مستقل ایجنت‌ها در زیرساخت مشتری.",
+     "تضمین امنیت با سخت‌افزار Nitro v7 که دسترسی به پرامپت‌ها، پاسخ‌ها و فایل‌ها را از آمازون و آنتروپیک سلب می‌کند.",
+     "جلوگیری از نشت ردپای داده‌ها (Context Exhaust) و استفاده نکردن از داده‌های سازمان‌ها برای آموزش مدل‌های جدید.",
+     "رقابت مستقیم با مدل‌های متن‌باز (Open-weight) که سازمان‌های بزرگ به دلیل مسائل حریم خصوصی به سراغشان می‌رفتند."
+    ],
+    "why_it_matters_fa": "بزرگترین مانع ورود غول‌های سنتی مالی، پزشکی و دولتی به دنیای هوش مصنوعی، نگرانی از افشای داده‌های محرمانه بود که حالا با اجرای محلی کلاود برطرف شده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "کلاود در قفس امنیتی آمازون حبس شد!",
+      "hook_fa": "چرا تا الان بانک‌ها و بیمارستان‌های بزرگ حق نداشتن از هوش مصنوعی کلاود یا چت‌جی‌پی‌تی استفاده کنن؟",
+      "angle_fa": "توضیح ساده و جذاب دغدغه حریم خصوصی سازمان‌ها و راه‌حل غافلگیرکننده جدید آمازون و آنتروپیک.",
+      "outline_fa": [
+       "طرح معضل خروج داده‌های محرمانه شرکت‌ها به سمت سرورهای ابری",
+       "معرفی راه‌حل جدید اجرای Claude درون دیتاسنتر اختصاصی مشتری",
+       "معرفی سخت‌افزار Nitro v7 و اینکه چطور جلوی سرقت داده توسط سازندگان مدل را می‌گیرد",
+       "تأثیر این تحول بر ورود هوش مصنوعی به سیستم‌های حیاتی مالی و نظامی"
+      ],
+      "visual_tip_fa": "نمایش فوتیج‌های باکیفیت از سالن‌های سرور و دیتاسنتر، لوگوهای AWS و Claude و نمایش انیمیشنی قفل شدن داده‌ها."
+     },
+     {
+      "format": "پست",
+      "title_fa": "پایان سلطه مدل‌های متن‌باز در سازمان‌ها؟ حرکت بزرگ آمازون و کلاود",
+      "hook_fa": "آمازون و آنتروپیک هوشمندانه‌ترین سد مقابل مدل‌های اوپن‌سورس را بنا کردند!",
+      "angle_fa": "تحلیل تخصصی برای مخاطبان فنی درباره آینده بازار کلاود اختصاصی و امنیت داده‌ها.",
+      "outline_fa": [
+       "چرا شرکت‌های حساس به سمت مدل‌های اوپن‌ویت (مثل لاما) رفتند؟",
+       "پاسخ کلاود با سرویس AI Factories: قدرت مدل اختصاصی، امنیت سرور خودت!",
+       "عملکرد Nitro v7 و مسدودسازی دسترسی به داده‌ها",
+       "معرفی سرویس Claude Managed Agents برای خودکارسازی فرآیندهای حساس"
+      ],
+      "visual_tip_fa": "اینفوگرافیک معماری AI Factories شامل دیتاسنتر، تراشه‌های Trainium و سیستم ایزولاسیون سخت‌افزاری."
+     }
+    ],
+    "hashtags": [
+     "#کلاود",
+     "#Claude",
+     "#Anthropic",
+     "#آمازون",
+     "#AWS",
+     "#امنیت_اطلاعات",
+     "#هوش_مصنوعی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "8c5d30bc59"
+  },
+  {
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/01/7a9bd5727569147c3025b40e3775fc64.png?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "ora-agent-web-funding",
+   "topic_key": "ai-agents-infrastructure",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "سرمایه‌گذاری ۷۵ میلیون دلاری غول‌های سیلیکون‌ولی روی استارتاپ Ora برای تغییر وب به نفع هوش مصنوعی",
+   "one_liner_fa": "استارتاپ Ora با سرمایه‌گذاری سکویا به ارزش ۴۳۵ میلیون دلار رسید تا با همکاری گوگل، اوپن‌ای‌آی و آنتروپیک زیرساخت‌های وب را برای ایجنت‌های مستقل بازطراحی کند.",
+   "deep": {
+    "id": "01182928d9",
+    "title_fa": "سرمایه‌گذاری ۷۵ میلیون دلاری غول‌های سیلیکون‌ولی روی استارتاپ Ora برای تغییر وب به نفع هوش مصنوعی",
+    "summary_fa": "استارتاپ Ora با جذب ۷۵ میلیون دلار سرمایه از صندوق‌های صاحب‌نامی چون سکویا کپیتال (Sequoia)، ایندکس ونچرز (Index) و بسمر (Bessemer) و با ارزش‌گذاری ۴۳۵ میلیون دلاری رسماً آغاز به کار کرد. وب امروزی برای انسان‌ها و کلیک‌های بصری طراحی شده است و ایجنت‌های هوش مصنوعی برای انجام کارهای ساده روی این سایت‌ها تا ۴۵ برابر توکن بیشتری مصرف می‌کنند؛ مشکلی که مدیرعامل این شرکت آن را «مالیات ایجنت» (Agent Tax) می‌نامد. پلتفرم Ora به سایت‌ها کمک می‌کند بدون نیاز به بازطراحی کامل، ساختار خود را برای درک، تعامل و خرید سریع توسط ایجنت‌های هوش مصنوعی سازگار کنند.",
+    "key_points_fa": [
+     "جذب ۷۵ میلیون دلار در راندهای سید و سری A و ارزش‌گذاری ۴۳۵ میلیون دلاری شرکت پس از ۶ ماه از تأسیس.",
+     "مشارکت چهره‌های برجسته مثل اندرو ان‌جی (Andrew Ng)، مارک بنیوف (Marc Benioff) و آراویند سرینیواس (Aravind Srinivas).",
+     "توسط بنیان‌گذاران باسابقه: آساف الوویک (بنیان‌گذار موتور جستجوی Tavily) و لیاد یوسف (رهبر سابق تجارت ایجنتی در Shopify).",
+     "حل پدیده «مالیات ایجنت» که در وب انسانی تا ۴۵ برابر توکن و بار پردازشی بیشتری هدر می‌دهد.",
+     "ثبت‌نام بیش از ۱۶۰ هزار کسب‌وکار در ابزار امتیازدهی به سازگاری سایت‌ها با ایجنت‌های هوش مصنوعی.",
+     "نتیجه ملموس در مانگو دی‌بی (MongoDB): افزایش ۲۵ درصدی پیشنهاد توسط ربات‌ها و رشد ۲۷۰ درصدی تبدیل آن به ثبت‌نام واقعی.",
+     "همکاری نزدیک با گوگل، اوپن‌ای‌آی، آنتروپیک، استرایپ و کلودفلر برای تدوین استانداردهای تعامل وب با ایجنت‌ها."
+    ],
+    "why_it_matters_fa": "آینده وب‌گردی متعلق به ایجنت‌های هوش مصنوعی است که جای ما خرید و کارهایمان را انجام می‌دهند؛ این استارتاپ نشان می‌دهد سئو (SEO) به زودی جای خود را به بهینه‌سازی سایت‌ها برای فهم ایجنت‌ها خواهد داد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وب‌سایت‌ها باید زبان ربات‌ها را یاد بگیرند!",
+      "hook_fa": "سایت‌های امروزی برای هوش مصنوعی مثل شکنجه‌گاه هستن؛ یک استارتاپ جدید قراره کل ساختار اینترنت رو عوض کنه!",
+      "angle_fa": "معرفی مفهوم انقلابی Agentic Web و اینکه چطور وب برای هوش مصنوعی بهینه‌سازی می‌شود.",
+      "outline_fa": [
+       "توضیح مشکل: چرا خرید کردن یک ایجنت هوش مصنوعی در سایت‌های عادی ۴۵ برابر انرژی هدر می‌دهد؟",
+       "مفهوم «مالیات ایجنت» و تولد استارتاپ Ora با سرمایه نجومی ۷۵ میلیون دلاری",
+       "ابزار سنجش وب‌سایت برای هوش مصنوعی و نتایج عجیب برای شرکت‌هایی مثل MongoDB",
+       "مرگ سئوی قدیمی و تولد اینترنت ساخته‌شده برای ربات‌ها"
+      ],
+      "visual_tip_fa": "تصاویر اسکرول کردن سخت یک بات روی وب‌سایت انسانی در مقابل لود دیتای ساختاریافته تمیز، همراه با چهره اندرو ان‌جی و لوگوی سرمایه‌گذاران."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پایان دوران سئو؟ استارتاپی که وب را برای ایجنت‌ها بازطراحی می‌کند",
+      "hook_fa": "اگر صاحب وب‌سایت هستید، به زودی بیشتر ترافیک شما انسان نخواهد بود!",
+      "angle_fa": "راهنمای بیزنسی-تکنولوژی برای صاحبان سایت‌ها درباره نحوه رفتار هوش مصنوعی هنگام ورود به فروشگاه‌ها و سایت‌ها.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی استارتاپ Ora و ارزش‌گذاری ۴۳۵ میلیون دلاری آن",
+       "اسلاید ۲: Agent Tax چیست؟ مقایسه مصرف توکن ربات در سایت انسانی و سایت بهینه",
+       "اسلاید ۳: ابزار تست وب‌سایت Ora و آمادگی برای ورود ربات‌ها",
+       "اسلاید ۴: آمار انفجاری MongoDB با رشد ۲۷۰ درصدی جذب مشتری هوش مصنوعی",
+       "اسلاید ۵: اتحاد غول‌ها (گوگل، OpenAI، استرایپ) برای استانداردهای وب ایجنتی"
+      ],
+      "visual_tip_fa": "اسلایدهای اینفوگرافیک با فونت مدرن، نمایش دیاگرام جریان وب‌گردی ایجنت و نمودارهای مقایسه‌ای نرخ تبدیل."
+     }
+    ],
+    "hashtags": [
+     "#ایجنت_هوش_مصنوعی",
+     "#استارتاپ",
+     "#AIAgents",
+     "#سئو",
+     "#تکنولوژی",
+     "#سرمایه_گذاری"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "01182928d9"
+  }
+ ],
+ "others": [
+  {
+   "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+   "source": "Google Blog",
+   "published": "2026-12-02T16:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "big_tech",
+   "story_key": "google-georgia-datacenter",
+   "topic_key": "ai-datacenter-infrastructure",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "سرمایه‌گذاری غول‌آسای ۱۷ میلیارد دلاری گوگل برای ساخت دیتاسنتر هوش مصنوعی",
+   "one_liner_fa": "گوگل از برنامه احداث یک پردیس عظیم دیتاسنتر ۱۷ میلیارد دلاری در ایالت جورجیای آمریکا برای پاسخ به تقاضای پردازش ابری و هوش مصنوعی خبر داد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "78decc669f"
+  },
+  {
+   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:01:50+00:00",
+   "origin": "TechCrunch",
+   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "business_funding",
+   "story_key": "jio-accenture-ai-venture",
+   "topic_key": "enterprise-ai-expansion",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "ورود موکش آمبانی به بازار هوش مصنوعی سازمانی آمریکا با همکاری ۴۸۰ میلیون دلاری اکسنچر",
+   "one_liner_fa": "شرکت هندی جیو (Jio) با شراکت ۴۸۰ میلیون دلاری با اکسنچر، قصد دارد بازار نرم‌افزارهای هوش مصنوعی شرکت‌های آمریکایی را تصاحب کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3850b202bd"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "OpenAI",
+   "published": "2026-12-02T00:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/6Hy4HyCRwvQNIXllblDW7/756d37b45414e02335de65588cbfb54b/activity-view.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/4TxXvg3AvLGtbso9lbmb4U/0e15baf644b2c7900439a222963b462d/iCloud_Mail_1024x1024.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/1qMkAuhkaT4lfLZjm73paq/965c6cd6939abb8b113606302db4eed0/privacy.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/a8298611-fe6e-4853-90e1-7ec5b3bbdf5f.6a518def.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/8sL53Bp1mHxr6ASHIbFeD/50d1c33dde04603c981db37a59b63b26/introducing-chatgpt-for-sales-cover.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/z04YGXDiiB9gJhtnjWey2/1cef69c9ddda33271ccfdf8a5b4986e5/more-ways-to-move-care-forward-with-chatgpt-for-healthcare-cover.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/l-intro-1796170664.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget",
+    "TechCrunch"
+   ],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "chatgpt-dots-rollout",
+   "topic_key": "openai-agent-dots",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "دستیار هوشمند و فعال «داتس» در چت‌جی‌پی‌تی جهانی شد",
+   "one_liner_fa": "اوپن‌ای‌آی (OpenAI) قابلیت دستیار شخصی و کنشگر «Dots» را به همراه بازطراحی اپلیکیشن موبایل، برای کاربران اشتراک پلاس در سراسر جهان فعال کرد.",
+   "deep": {
+    "id": "472e764eb8",
+    "title_fa": "دستیار هوشمند و فعال «داتس» در چت‌جی‌پی‌تی جهانی شد",
+    "summary_fa": "اوپن‌ای‌آی (OpenAI) اعلام کرد که ویژگی دستیار فعال داتس (Dots) را برای تمامی کاربران چت‌جی‌پی‌تی پلاس (ChatGPT Plus) در سراسر دنیا و مناطق اروپا، بریتانیا و سوئیس در دسترس قرار داده است. برخلاف چت‌بات‌های سنتی که منتظر فرمان کاربر می‌مانند، داتس دستیاری پیشگیرانه است که می‌تواند کارهای ادامه‌دار را به عهده بگیرد و نیازها را پیش از درخواست کاربر شناسایی کند. این دستیار کارهایی مثل هشدار افزایش قبوض، پس گرفتن تفاوت قیمت خریدهای ارزان‌شده و هماهنگی برنامه‌های کاری را انجام می‌دهد. همزمان رابط کاربری نسخه موبایل چت‌جی‌پی‌تی نیز برای دسترسی سریع‌تر به این قابلیت به‌روزرسانی شده است.",
+    "key_points_fa": [
+     "در دسترس برای کاربران پلن‌های پلاس (Plus)، پرو (Pro)، بیزنس استاندارد و پریمیوم در سراسر جهان، و فعال به طور پیش‌فرض در پلن انترپرایز (Enterprise).",
+     "گسترش پوشش به منطقه اقتصادی اروپا (EEA)، بریتانیا و سوئیس.",
+     "امکانات مالی: پیگیری افزایش غیرمنتظره قبوض دوره‌ای و رصد کاهش قیمت خریدهای قبلی تا سقف ۳۰۰ دلار جهت ثبت درخواست استرداد وجه (Refund).",
+     "کاربرد در سبک زندگی: جست‌وجوی خودکار آگهی خانه متناسب با بودجه و مدیریت تداخل‌های تقویم و برنامه‌ریزی.",
+     "کاربرد کاری و بیزنس: ردیابی تعهدات در ایمیل، اسلک (Slack) و مایکروسافت تیمز (Teams)، ارائه بریف صبحگاهی و تولید لیدهای تجاری.",
+     "به‌روزرسانی اپلیکیشن موبایل با تب جدید More و امکان پین کردن ابزارهای پرکاربرد در نوار پایین."
+    ],
+    "why_it_matters_fa": "این ارتقا مرز میان چت‌بات‌های گفت‌وگومحور و ایجنت‌های هوشمند واقعی را کمرنگ می‌کند؛ هوش مصنوعی حالا دیگر فقط جواب سؤال نمی‌دهد، بلکه خودش کارهای معوقه زندگی و کار شما را جلو می‌برد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی بالاخره خودش دست‌به‌کار شد!",
+      "hook_fa": "چت‌جی‌پی‌تی دیگه منتظر دستور شما نمیمونه؛ خودش پولتون رو پس میگیره و تقویمتون رو هماهنگ می‌کنه!",
+      "angle_fa": "روایت تغییر تجربه کاربری از پرسش‌وپاسخ به داشتن یک منشی واقعی و مستقل در گوشی.",
+      "outline_fa": [
+       "نمایش ویدیویی از افت قیمت تلویزیون و اقدام هوش مصنوعی برای بازپس‌گیری مابه‌التفاوت",
+       "معرفی ویژگی داتس (Dots) و تفاوتش با حالت قبلی چت‌جی‌پی‌تی",
+       "بررسی مثال‌های کاری مثل یادآوری قرارهای فراموش‌شده در اسلک و تیمز",
+       "نحوه دسترسی برای کاربران پلاس و تغییرات جدید اپلیکیشن موبایل"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌ریکورد محیط داتس در اپ چت‌جی‌پی‌تی که در مقاله آمده، به همراه متن‌های متحرک برای نمایش کارهای خودکار."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "دستیار جدید Dots چطور کارهای زندگی‌ات را اتوماتیک می‌کند؟",
+      "hook_fa": "۵ کاری که دستیار جدید چت‌جی‌پی‌تی بدون اینکه بگی برات انجام میده!",
+      "angle_fa": "راهنمای اسلایدی و سناریومحور برای استفاده کاربردی از قابلیت جدید داتس.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی داتس و باز شدن دسترسی برای کاربران پلاس در جهان",
+       "اسلاید ۲: هوش مصنوعی کیف پولت را نجات می‌دهد (مانیتورینگ قبض‌ها و تخفیف‌ها)",
+       "اسلاید ۳: نجات‌دهنده شلوغی‌های کاری (پیگیری وعده‌ها در ایمیل و جلسات)",
+       "اسلاید ۴: شروع هوشمند روز کاری با گزارش‌های صبحگاهی خودکار",
+       "اسلاید ۵: نحوه فعال‌سازی در پلن‌های مختلف و تب جدید اپلیکیشن"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهای مینیمال با استفاده از اسکرین‌شات‌های محیط داتس از مقاله، با آیکون‌های متناسب با تسک‌های مالی و کاری."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#چت_جی_پی_تی",
+     "#OpenAI",
+     "#ChatGPT",
+     "#تکنولوژی",
+     "#دستیار_هوشمند"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "472e764eb8"
+  },
+  {
+   "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+   "source": "Google Blog",
+   "published": "2026-12-02T16:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "big_tech",
+   "story_key": "google-georgia-datacenter",
+   "topic_key": "ai-datacenter-infrastructure",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "سرمایه‌گذاری غول‌آسای ۱۷ میلیارد دلاری گوگل برای ساخت دیتاسنتر هوش مصنوعی",
+   "one_liner_fa": "گوگل از برنامه احداث یک پردیس عظیم دیتاسنتر ۱۷ میلیارد دلاری در ایالت جورجیای آمریکا برای پاسخ به تقاضای پردازش ابری و هوش مصنوعی خبر داد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "78decc669f"
+  },
+  {
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-02T15:59:23+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "open_source",
+   "story_key": "molmoweb-2-release",
+   "topic_key": "visual-web-agents",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "622a06fa28"
+  },
+  {
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-02T15:06:47+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "eva-bench-multilingual",
+   "topic_key": "multilingual-evaluations",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1892b127ca"
+  },
+  {
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T14:35:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "chatgpt-dots-rollout",
+   "topic_key": "openai-agent-dots",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "دستیارهای شخصی Dots به چت‌جی‌پی‌تی پلاس آمدند!",
+   "one_liner_fa": "اوپن‌ای‌آی (OpenAI) با بازطراحی اپلیکیشن موبایل و افزودن تب مجزا، دستیار جدید Dots را در اختیار کاربران نسخه پلاس قرار داد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "bf55831474"
+  },
+  {
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T14:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/08/julie-bort-disrupt.jpg?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "aws-claude-on-premises",
+   "topic_key": "anthropic-aws-partnership",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "هوش مصنوعی کلاود برای اولین‌بار به سرورهای محلی سازمان‌ها می‌آید",
+   "one_liner_fa": "آمازون وب سرویس (AWS) امکان اجرای مدل‌های هوش مصنوعی کلود (Claude) را به صورت محلی در دیتاسنترهای خود سازمان‌ها فراهم کرد.",
+   "deep": {
+    "id": "8c5d30bc59",
+    "title_fa": "هوش مصنوعی کلاود برای اولین‌بار به سرورهای محلی سازمان‌ها می‌آید",
+    "summary_fa": "آمازون وب‌سرویسز (AWS) و شرکت آنتروپیک (Anthropic) در کنفرانس re:Invent اعلام کردند که مدل هوش مصنوعی کلاود (Claude) برای نخستین‌بار می‌تواند روی سرورها و دیتاسنترهای اختصاصی خود مشتریان اجرا شود. این سرویس سازمانی که از طریق بستر AI Factories و آمازون بدراک (Amazon Bedrock) ارائه می‌شود، از چیپ‌های ایزوله‌کننده Nitro v7 استفاده می‌کند تا تضمین کند هیچ داده‌ای برای آموزش مجدد مدل توسط آمازون یا آنتروپیک ذخیره یا خوانده نمی‌شود. این همکاری امکان استفاده از پیشرفته‌ترین مدل‌های اختصاصی را برای سازمان‌های فوق‌العاده حساس مانند بانک‌ها و مراکز درمانی فراهم می‌کند.",
+    "key_points_fa": [
+     "عرضه کلاود در دیتاسنتر اختصاصی مشتریان (On-premises) از طریق سرویس AI Factories آمازون.",
+     "امکان اجرا روی تراشه‌های اختصاصی ترینیوم (Trainium) آمازون یا پردازنده‌های گرافیکی انویدیا.",
+     "معرفی سرویس Claude Managed Agents در بدراک برای اجرای مستقل ایجنت‌ها در زیرساخت مشتری.",
+     "تضمین امنیت با سخت‌افزار Nitro v7 که دسترسی به پرامپت‌ها، پاسخ‌ها و فایل‌ها را از آمازون و آنتروپیک سلب می‌کند.",
+     "جلوگیری از نشت ردپای داده‌ها (Context Exhaust) و استفاده نکردن از داده‌های سازمان‌ها برای آموزش مدل‌های جدید.",
+     "رقابت مستقیم با مدل‌های متن‌باز (Open-weight) که سازمان‌های بزرگ به دلیل مسائل حریم خصوصی به سراغشان می‌رفتند."
+    ],
+    "why_it_matters_fa": "بزرگترین مانع ورود غول‌های سنتی مالی، پزشکی و دولتی به دنیای هوش مصنوعی، نگرانی از افشای داده‌های محرمانه بود که حالا با اجرای محلی کلاود برطرف شده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "کلاود در قفس امنیتی آمازون حبس شد!",
+      "hook_fa": "چرا تا الان بانک‌ها و بیمارستان‌های بزرگ حق نداشتن از هوش مصنوعی کلاود یا چت‌جی‌پی‌تی استفاده کنن؟",
+      "angle_fa": "توضیح ساده و جذاب دغدغه حریم خصوصی سازمان‌ها و راه‌حل غافلگیرکننده جدید آمازون و آنتروپیک.",
+      "outline_fa": [
+       "طرح معضل خروج داده‌های محرمانه شرکت‌ها به سمت سرورهای ابری",
+       "معرفی راه‌حل جدید اجرای Claude درون دیتاسنتر اختصاصی مشتری",
+       "معرفی سخت‌افزار Nitro v7 و اینکه چطور جلوی سرقت داده توسط سازندگان مدل را می‌گیرد",
+       "تأثیر این تحول بر ورود هوش مصنوعی به سیستم‌های حیاتی مالی و نظامی"
+      ],
+      "visual_tip_fa": "نمایش فوتیج‌های باکیفیت از سالن‌های سرور و دیتاسنتر، لوگوهای AWS و Claude و نمایش انیمیشنی قفل شدن داده‌ها."
+     },
+     {
+      "format": "پست",
+      "title_fa": "پایان سلطه مدل‌های متن‌باز در سازمان‌ها؟ حرکت بزرگ آمازون و کلاود",
+      "hook_fa": "آمازون و آنتروپیک هوشمندانه‌ترین سد مقابل مدل‌های اوپن‌سورس را بنا کردند!",
+      "angle_fa": "تحلیل تخصصی برای مخاطبان فنی درباره آینده بازار کلاود اختصاصی و امنیت داده‌ها.",
+      "outline_fa": [
+       "چرا شرکت‌های حساس به سمت مدل‌های اوپن‌ویت (مثل لاما) رفتند؟",
+       "پاسخ کلاود با سرویس AI Factories: قدرت مدل اختصاصی، امنیت سرور خودت!",
+       "عملکرد Nitro v7 و مسدودسازی دسترسی به داده‌ها",
+       "معرفی سرویس Claude Managed Agents برای خودکارسازی فرآیندهای حساس"
+      ],
+      "visual_tip_fa": "اینفوگرافیک معماری AI Factories شامل دیتاسنتر، تراشه‌های Trainium و سیستم ایزولاسیون سخت‌افزاری."
+     }
+    ],
+    "hashtags": [
+     "#کلاود",
+     "#Claude",
+     "#Anthropic",
+     "#آمازون",
+     "#AWS",
+     "#امنیت_اطلاعات",
+     "#هوش_مصنوعی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "8c5d30bc59"
+  },
+  {
+   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:01:50+00:00",
+   "origin": "TechCrunch",
+   "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "business_funding",
+   "story_key": "jio-accenture-ai-venture",
+   "topic_key": "enterprise-ai-expansion",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "ورود موکش آمبانی به بازار هوش مصنوعی سازمانی آمریکا با همکاری ۴۸۰ میلیون دلاری اکسنچر",
+   "one_liner_fa": "شرکت هندی جیو (Jio) با شراکت ۴۸۰ میلیون دلاری با اکسنچر، قصد دارد بازار نرم‌افزارهای هوش مصنوعی شرکت‌های آمریکایی را تصاحب کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3850b202bd"
+  },
+  {
+   "title": "Motional goes driverless in Las Vegas",
+   "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/motional.gif?w=680",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/081_Motional_UBER.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2021/08/Screen-Shot-2021-08-18-at-12.33.03-PM.png?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "motional-driverless-uber-vegas",
+   "topic_key": "robotaxi-autonomous-cars",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "تاکسی‌های کاملاً بدون راننده موشنال در اوبر به خیابان‌های لاس‌وگاس آمدند",
+   "one_liner_fa": "شرکت موشنال (Motional) وابسته به گروه خودروسازی هیوندای، سرویس رباتاکسی کاملاً خودران خود را از طریق پلتفرم اوبر در لاس‌وگاس راه‌اندازی کرد.",
+   "deep": {
+    "id": "13dd22e634",
+    "title_fa": "تاکسی‌های کاملاً بدون راننده موشنال در اوبر به خیابان‌های لاس‌وگاس آمدند",
+    "summary_fa": "شرکت خودروهای خودران موشنال (Motional) با سهامداری عمده گروه هیوندای موتور (Hyundai)، سرویس تاکسی‌های کاملاً بدون راننده خود را در پلتفرم اوبر (Uber) در لاس‌وگاس راه‌اندازی کرد. از این پس مسافران اوبر در لاس‌وگاس ممکن است بدون هزینه اضافی با یک خودروی برقی هیوندای آیونیک ۵ بدون راننده جابه‌جا شوند. این اقدام پس از بازطراحی کامل سیستم این شرکت بر پایه معماری مدرن هوش مصنوعی صورت می‌گیرد و لاس‌وگاس را به اولین شهر جهان با دو ارائه‌دهنده مستقل رباتاکسی در اپلیکیشن اوبر تبدیل می‌کند.",
+    "key_points_fa": [
+     "راه‌اندازی سرویس کاملاً بدون سرنشین با خودروهای هیوندای آیونیک ۵ (Hyundai Ioniq 5).",
+     "تخصیص تصادفی برای سفارش‌های UberX، Uber Comfort و سرویس‌های الکتریکی بدون دریافت هزینه اضافی.",
+     "امکان انتخاب مسافر برای رد کردن ماشین بدون راننده یا افزایش شانس دریافت آن در تنظیمات اپ اوبر.",
+     "باز کردن درها و صندوق عقب توسط مسافر از طریق اپلیکیشن، همراه با کنترل مسیر، دما و موسیقی از طریق نمایشگر لمسی داخل کابین به ۴ زبان.",
+     "پوشش مناطق استریپ (Strip)، مرکز شهر (Downtown) و تاون اسکوئر در فاز اول (به جز فرودگاه).",
+     "رقابت همزمان موشنال و زوکس (Zoox متعلق به آمازون) در داخل اوبر، در کنار برنامه‌های آینده تسلا و ویمو (Waymo) در نوادا."
+    ],
+    "why_it_matters_fa": "خودروهای بدون راننده دیگر فقط یک تست آزمایشگاهی برای کاربران خاص نیستند، بلکه حالا مردم عادی در سفرهای روزمره شهری و بدون پرداخت هزینه اضافه سوارشان می‌شوند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "سوار اوبر شدم، اصلاً راننده نداشت!",
+      "hook_fa": "تصور کن تو خیابون ماشین گرفتی، درش با گوشیت باز میشه و صندلی راننده کاملاً خالیه!",
+      "angle_fa": "تجربه صفر تا صد سوار شدن به رباتاکسی و نمایش اینکه آینده چطور وارد زندگی روزمره شده است.",
+      "outline_fa": [
+       "نمایش ویدیویی لحظه رسیدن آیونیک ۵ بدون راننده و باز کردن در با اپلیکیشن",
+       "معرفی سرویس مشترک هیوندای، موشنال و اوبر در لاس‌وگاس",
+       "بررسی کنترل‌های داخل کابین: موسیقی، کولر و ارتباط با پشتیبانی از مانیتور",
+       "نحوه رقابت غول‌ها از تسلا تا آمازون در بازار تاکسی‌های بدون راننده"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر ۴ گانه مقاله از نمای بیرونی آیونیک ۵ موشنال با سنسورها و فضای داخلی کابین با مانیتور تعاملی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "جنگ تاکسی‌های بدون راننده؛ در لاس‌وگاس چه خبر است؟",
+      "hook_fa": "در این شهر، اپلیکیشن اوبر رو باز کنی ماشین بدون راننده برات میاد!",
+      "angle_fa": "تحلیل رقابت شرکت‌های بزرگ در گرفتن مجوز و پیاده‌سازی رباتاکسی‌ها در آمریکا.",
+      "outline_fa": [
+       "اسلاید ۱: آغاز رسمی سرویس بدون راننده موشنال در اوبر",
+       "اسلاید ۲: تجربه مسافر عادی (بدون اپلیکیشن اضافه و بدون هزینه بیشتر)",
+       "اسلاید ۳: نجات موشنال با سرمایه ۱ میلیارد دلاری هیوندای و تغییر سیستم به AI-first",
+       "اسلاید ۴: لاس‌وگاس میدان نبرد: مقایسه زوکس (آمازون)، موشنال، تسلا و ویمو",
+       "اسلاید ۵: آیا زمان خداحافظی با شغل رانندگی تاکسی فرا رسیده؟"
+      ],
+      "visual_tip_fa": "طراحی کاروسل مقایسه‌ای با عکس‌های خودروهای خودران موشنال و زوکس و آمارهای عددی مجوزهای نوادا."
+     }
+    ],
+    "hashtags": [
+     "#ماشین_خودران",
+     "#اوبر",
+     "#رباتاکسی",
+     "#هیوندای",
+     "#هوش_مصنوعی",
+     "#تکنولوژی",
+     "#Uber"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "13dd22e634"
+  },
+  {
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T13:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/01/7a9bd5727569147c3025b40e3775fc64.png?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "ora-agent-web-funding",
+   "topic_key": "ai-agents-infrastructure",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "سرمایه‌گذاری ۷۵ میلیون دلاری غول‌های سیلیکون‌ولی روی استارتاپ Ora برای تغییر وب به نفع هوش مصنوعی",
+   "one_liner_fa": "استارتاپ Ora با سرمایه‌گذاری سکویا به ارزش ۴۳۵ میلیون دلار رسید تا با همکاری گوگل، اوپن‌ای‌آی و آنتروپیک زیرساخت‌های وب را برای ایجنت‌های مستقل بازطراحی کند.",
+   "deep": {
+    "id": "01182928d9",
+    "title_fa": "سرمایه‌گذاری ۷۵ میلیون دلاری غول‌های سیلیکون‌ولی روی استارتاپ Ora برای تغییر وب به نفع هوش مصنوعی",
+    "summary_fa": "استارتاپ Ora با جذب ۷۵ میلیون دلار سرمایه از صندوق‌های صاحب‌نامی چون سکویا کپیتال (Sequoia)، ایندکس ونچرز (Index) و بسمر (Bessemer) و با ارزش‌گذاری ۴۳۵ میلیون دلاری رسماً آغاز به کار کرد. وب امروزی برای انسان‌ها و کلیک‌های بصری طراحی شده است و ایجنت‌های هوش مصنوعی برای انجام کارهای ساده روی این سایت‌ها تا ۴۵ برابر توکن بیشتری مصرف می‌کنند؛ مشکلی که مدیرعامل این شرکت آن را «مالیات ایجنت» (Agent Tax) می‌نامد. پلتفرم Ora به سایت‌ها کمک می‌کند بدون نیاز به بازطراحی کامل، ساختار خود را برای درک، تعامل و خرید سریع توسط ایجنت‌های هوش مصنوعی سازگار کنند.",
+    "key_points_fa": [
+     "جذب ۷۵ میلیون دلار در راندهای سید و سری A و ارزش‌گذاری ۴۳۵ میلیون دلاری شرکت پس از ۶ ماه از تأسیس.",
+     "مشارکت چهره‌های برجسته مثل اندرو ان‌جی (Andrew Ng)، مارک بنیوف (Marc Benioff) و آراویند سرینیواس (Aravind Srinivas).",
+     "توسط بنیان‌گذاران باسابقه: آساف الوویک (بنیان‌گذار موتور جستجوی Tavily) و لیاد یوسف (رهبر سابق تجارت ایجنتی در Shopify).",
+     "حل پدیده «مالیات ایجنت» که در وب انسانی تا ۴۵ برابر توکن و بار پردازشی بیشتری هدر می‌دهد.",
+     "ثبت‌نام بیش از ۱۶۰ هزار کسب‌وکار در ابزار امتیازدهی به سازگاری سایت‌ها با ایجنت‌های هوش مصنوعی.",
+     "نتیجه ملموس در مانگو دی‌بی (MongoDB): افزایش ۲۵ درصدی پیشنهاد توسط ربات‌ها و رشد ۲۷۰ درصدی تبدیل آن به ثبت‌نام واقعی.",
+     "همکاری نزدیک با گوگل، اوپن‌ای‌آی، آنتروپیک، استرایپ و کلودفلر برای تدوین استانداردهای تعامل وب با ایجنت‌ها."
+    ],
+    "why_it_matters_fa": "آینده وب‌گردی متعلق به ایجنت‌های هوش مصنوعی است که جای ما خرید و کارهایمان را انجام می‌دهند؛ این استارتاپ نشان می‌دهد سئو (SEO) به زودی جای خود را به بهینه‌سازی سایت‌ها برای فهم ایجنت‌ها خواهد داد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وب‌سایت‌ها باید زبان ربات‌ها را یاد بگیرند!",
+      "hook_fa": "سایت‌های امروزی برای هوش مصنوعی مثل شکنجه‌گاه هستن؛ یک استارتاپ جدید قراره کل ساختار اینترنت رو عوض کنه!",
+      "angle_fa": "معرفی مفهوم انقلابی Agentic Web و اینکه چطور وب برای هوش مصنوعی بهینه‌سازی می‌شود.",
+      "outline_fa": [
+       "توضیح مشکل: چرا خرید کردن یک ایجنت هوش مصنوعی در سایت‌های عادی ۴۵ برابر انرژی هدر می‌دهد؟",
+       "مفهوم «مالیات ایجنت» و تولد استارتاپ Ora با سرمایه نجومی ۷۵ میلیون دلاری",
+       "ابزار سنجش وب‌سایت برای هوش مصنوعی و نتایج عجیب برای شرکت‌هایی مثل MongoDB",
+       "مرگ سئوی قدیمی و تولد اینترنت ساخته‌شده برای ربات‌ها"
+      ],
+      "visual_tip_fa": "تصاویر اسکرول کردن سخت یک بات روی وب‌سایت انسانی در مقابل لود دیتای ساختاریافته تمیز، همراه با چهره اندرو ان‌جی و لوگوی سرمایه‌گذاران."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پایان دوران سئو؟ استارتاپی که وب را برای ایجنت‌ها بازطراحی می‌کند",
+      "hook_fa": "اگر صاحب وب‌سایت هستید، به زودی بیشتر ترافیک شما انسان نخواهد بود!",
+      "angle_fa": "راهنمای بیزنسی-تکنولوژی برای صاحبان سایت‌ها درباره نحوه رفتار هوش مصنوعی هنگام ورود به فروشگاه‌ها و سایت‌ها.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی استارتاپ Ora و ارزش‌گذاری ۴۳۵ میلیون دلاری آن",
+       "اسلاید ۲: Agent Tax چیست؟ مقایسه مصرف توکن ربات در سایت انسانی و سایت بهینه",
+       "اسلاید ۳: ابزار تست وب‌سایت Ora و آمادگی برای ورود ربات‌ها",
+       "اسلاید ۴: آمار انفجاری MongoDB با رشد ۲۷۰ درصدی جذب مشتری هوش مصنوعی",
+       "اسلاید ۵: اتحاد غول‌ها (گوگل، OpenAI، استرایپ) برای استانداردهای وب ایجنتی"
+      ],
+      "visual_tip_fa": "اسلایدهای اینفوگرافیک با فونت مدرن، نمایش دیاگرام جریان وب‌گردی ایجنت و نمودارهای مقایسه‌ای نرخ تبدیل."
+     }
+    ],
+    "hashtags": [
+     "#ایجنت_هوش_مصنوعی",
+     "#استارتاپ",
+     "#AIAgents",
+     "#سئو",
+     "#تکنولوژی",
+     "#سرمایه_گذاری"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "01182928d9"
+  },
+  {
+   "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+   "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+   "source": "Engadget",
+   "published": "2026-12-02T14:30:00+00:00",
+   "origin": "Engadget",
+   "summary": "Pro and Plus users can also start using the company's redesigned mobile app.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/l-intro-1796170664.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "chatgpt-dots-rollout",
+   "topic_key": "openai-agent-dots",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "دستیارهای شخصی Dots به چت‌جی‌پی‌تی پلاس آمدند!",
+   "one_liner_fa": "کاربران اشتراک ماهانه ۲۰ دلاری چت‌جی‌پی‌تی پلاس اکنون می‌توانند از ایجنت‌های هوشمند Dots و ظاهر جدید اپلیکیشن موبایل استفاده کنند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cb64b5e38e"
+  },
+  {
+   "title": "Facebook adds Messenger support to CarPlay",
+   "url": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
+   "source": "Engadget",
+   "published": "2026-12-02T14:13:02+00:00",
+   "origin": "Engadget",
+   "summary": "Meta just boosted your CarPlay communications options with the addition of Facebook Messenger.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/facebook-adds-messenger-support-to-carplay/l-intro-1796220485.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "product_launch",
+   "story_key": "messenger-carplay-support",
+   "topic_key": "meta-carplay",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "31a318f160"
+  },
+  {
+   "title": "The Kindle Scribe is getting gesture navigation and a task switcher",
+   "url": "https://www.engadget.com/2332993/the-kindle-scribe-is-getting-gesture-navigation-and-task-switcher/",
+   "source": "Engadget",
+   "published": "2026-12-02T14:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Amazon says the E Ink tablet will also support voice-dictated notes in 2027",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/the-kindle-scribe-is-getting-gesture-navigation-and-a-task-switcher/l-intro-1796161409.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "product_launch",
+   "story_key": "kindle-scribe-gesture-nav",
+   "topic_key": "kindle-updates",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "895bfbaaa2"
+  },
+  {
+   "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes",
+   "url": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+   "source": "Engadget",
+   "published": "2026-12-02T13:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Spotify Wrapped has arrived on schedule to help you reflect on the music you listened to in 2026.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/l-intro-1796204036.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "spotify-wrapped-audio-twin",
+   "topic_key": "spotify-wrapped",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "62a6bbe56e"
+  },
+  {
+   "title": "Fujifilm's X-T6 camera finally arrives with faster autofocus and 8K video",
+   "url": "https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/",
+   "source": "Engadget",
+   "published": "2026-12-02T12:35:43+00:00",
+   "origin": "Engadget",
+   "summary": "Fuijfilm has finally launched the X-T6 mirrorless camera four years after the debut of its popular X-T5.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/l-intro-1796217549.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "fujifilm-xt6-launch",
+   "topic_key": "digital-cameras",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "93ddbab8b3"
+  },
+  {
+   "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+   "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+   "source": "Engadget",
+   "published": "2026-12-02T10:44:40+00:00",
+   "origin": "Engadget",
+   "summary": "NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/l-intro-1796208211.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/intro-1796208211.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "hardware_chips",
+   "story_key": "jensen-admits-chips-diverted-china",
+   "topic_key": "nvidia-china-chips",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "اعتراف خبرساز جن‌سن هوانگ: تراشه‌های انویدیا به چین قاچاق شده‌اند",
+   "one_liner_fa": "مدیرعامل انویدیا (NVIDIA) در برابر قانون‌گذاران واشنگتن تأیید کرد که تراشه‌های هوش مصنوعی پیشرفته این شرکت به چین هدایت و منتقل شده‌اند.",
+   "deep": {
+    "id": "48747691bd",
+    "title_fa": "اعتراف خبرساز جن‌سن هوانگ: تراشه‌های انویدیا به چین قاچاق شده‌اند",
+    "summary_fa": "جن‌سن هوانگ (Jensen Huang)، مدیرعامل انویدیا (Nvidia)، پس از ماه‌ها انکار سرانجام در برابر قانون‌گذاران کنگره آمریکا تحت سوگند اعتراف کرد که تراشه‌های هوش مصنوعی پیشرفته این شرکت به چین منحرف و قاچاق شده‌اند. هوانگ در یک جلسه استماع غیرعلنی ۱۱ ساعته با اتهاماتی پیرامون بی‌توجهی تعمدی به امنیت ملی و نیز روابط شخصی با فردی مظنون به جاسوسی برای پکن مورد بازجویی قرار گرفت. تراشه‌های پرچمدار انویدیا مانند بلک‌ول (Blackwell) و روبین (Rubin) از سال ۲۰۲۲ تحت تحریم‌های صادراتی وزارت بازرگانی آمریکا قرار دارند.",
+    "key_points_fa": [
+     "اعتراف رسمی تحت سوگند به انحراف تراشه‌ها به سمت چین پس از انکارهای قبلی هوانگ.",
+     "جلسه بازجویی ۱۱ ساعته پشت درهای بسته در برابر دو کمیته کنگره آمریکا با پاسخ‌های پرتکرار «به خاطر نمی‌آورم».",
+     "تحریم صادراتی تراشه‌های هوش مصنوعی مثل بلک‌ول (Blackwell) و روبین (Rubin) از سال ۲۰۲۲ توسط وزارت بازرگانی آمریکا.",
+     "گزارش قاچاق تراشه‌ها از کشورهای همسایه مانند سنگاپور و استفاده از سشوار برای کندن برچسب‌های انویدیا.",
+     "ارتباط خرید برخی تراشه‌ها با شرکتی مرتبط با آلیس هوانگ و رسیدن آن‌ها به پایگاه هوش مصنوعی شانگهای.",
+     "حضور هوانگ در جلسه علنی سنا در پنج‌شنبه و پاسخگویی هاوارد لوتنیک وزیر بازرگانی آمریکا.",
+     "ایجاد دو پست جدید ارشد انطباق و امنیت ملی در انویدیا برای تشدید نظارت بر فروش جهانی."
+    ],
+    "why_it_matters_fa": "این ماجرا مستقیماً روی تنش تکنولوژیک آمریکا و چین و سرنوشت زنجیره تأمین چیپ‌های هوش مصنوعی تأثیر می‌گذارد و ممکن است به محدودیت‌های شدیدتر علیه انویدیا ختم شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پشت‌پرده قاچاق تراشه‌های انویدیا با سشوار!",
+      "hook_fa": "مدیرعامل انویدیا ۱۱ ساعت بازجویی شد و بالاخره اعتراف کرد؛ پای جاسوسی و تراشه‌های قاچاق در میان است!",
+      "angle_fa": "روایت دراماتیک و هیجان‌انگیز از دور زدن تحریم‌های تراشه‌ای و جلسه داغ هوانگ در کنگره.",
+      "outline_fa": [
+       "روایت بازجویی ۱۱ ساعته جن‌سن هوانگ و چرخش از انکار به اعتراف رسمی",
+       "شگرد عجیب قاچاقچیان با سشوار کشیدن روی تراشه‌های فوق‌پیشرفته",
+       "پرونده مشکوک آلیس هوانگ و سر درآوردن تراشه‌ها در شانگهای",
+       "پیامدهای این ماجرا برای آینده هوش مصنوعی و دادگاه علنی بعدی سنا"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر جذاب جن‌سن هوانگ با کاپشن چرمی معروفش، عکس تراشه‌های بلک‌ول و تصاویر خبری ساختمان کنگره با تدوین پرسرعت."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "بحران بزرگ برای پادشاه هوش مصنوعی جهان",
+      "hook_fa": "امروز تو واشنگتن چه بلایی سر مدیرعامل انویدیا اومد؟ ورق بزنید!",
+      "angle_fa": "پوشش لحظه‌ای و اسلایدی یک درام حقوقی-امنیتی بزرگ در دنیای سخت‌افزار هوش مصنوعی.",
+      "outline_fa": [
+       "استوری ۱: اعلام خبر اعتراف هوانگ به انحراف تراشه‌ها به چین",
+       "استوری ۲: توضیح ماجرای ۱۱ ساعت بازجویی و جواب‌های طفره‌آمیز او",
+       "استوری ۳: داستان عجیب کندن لیبل‌ها در سنگاپور و رسیدن به چین",
+       "استوری ۴: جلسه علنی فردا در سنا و نظرسنجی: آیا تحریم‌ها انویدیا را فلج می‌کند؟"
+      ],
+      "visual_tip_fa": "عکس‌های خبری باکیفیت از هوانگ، اسکرین‌شات تیتر رسانه‌های خارجی و باکس نظرسنجی اینستاگرام."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#Nvidia",
+     "#تکنولوژی",
+     "#سخت_افزار",
+     "#هوش_مصنوعی",
+     "#اخبار_تکنولوژی"
+    ],
+    "caution_fa": "اتهامات مربوط به انتقال مستقیم اطلاعات توسط هوانگ به عنوان جاسوسی هنوز اثبات قانونی نشده و وی آن را رد کرده است؛ روی اصل اعتراف به انحراف تراشه‌ها تمرکز شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "48747691bd"
+  },
+  {
+   "title": "Lego is finally letting people buy extra Smart Bricks for $30 each",
+   "url": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+   "source": "Engadget",
+   "published": "2026-12-02T09:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "There's also a new $40 All-in-One Activator set that's not tied to Lego's existing Star Wars and Pokemon collabs.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/l-intro-1796160963.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "product_launch",
+   "story_key": "lego-smart-bricks-standalone",
+   "topic_key": "lego-smart-tech",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c140357fd7"
+  },
+  {
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "source": "deepmind.google",
+   "published": "2026-12-02T08:41:23+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 436 امتیاز، 90 کامنت",
+   "signal_value": 436,
+   "discussion_url": "https://news.ycombinator.com/item?id=50726701",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "deepmind-cellgemma",
+   "topic_key": "ai-in-healthcare",
+   "already_reported": true,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "15bdad2e16"
+  },
+  {
+   "title": "Warren Buffett has died",
+   "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+   "source": "nbcnews.com",
+   "published": "2026-12-01T23:09:16+00:00",
+   "origin": "Hacker News",
+   "summary": "https://berkshirehathaway.com/dec0126.pdf",
+   "lang": "en",
+   "signal": "Hacker News: 260 امتیاز، 2 کامنت",
+   "signal_value": 260,
+   "discussion_url": "https://news.ycombinator.com/item?id=50722372",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "warren-buffett-death-report",
+   "topic_key": "global-finance-news",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "457534194d"
+  },
+  {
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://huggingface.co/papers/2612.02442",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI)",
+   "lang": "en",
+   "signal": "Hugging Face: 133 رأی",
+   "signal_value": 133,
+   "discussion_url": "https://github.com/microsoft/FreeHand",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "freehand-bitter-lesson-agents",
+   "topic_key": "agent-architecture-research",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "669d1d46ca"
+  },
+  {
+   "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "url": "https://huggingface.co/papers/2611.41901",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-29T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce , a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize tra",
+   "lang": "en",
+   "signal": "Hugging Face: 85 رأی",
+   "signal_value": 85,
+   "discussion_url": "https://github.com/microsoft/EnvOpt",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41901.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "envopt-agent-post-training",
+   "topic_key": "agent-post-training",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3e0544e037"
+  },
+  {
+   "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+   "url": "https://huggingface.co/papers/2612.02403",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To address this deficiency, we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating dependent events prior to video synthesis. To turn these symbolic plans into reliable generator inputs, we introduce PhyHarness to execute each plan and verify it against event specifications. It then routes the resulting numerical, structural, and appearance controls into frozen video generators across diverse conditioning modes. Training a planner to produce the verifiable plans requires supervision ov",
+   "lang": "en",
+   "signal": "Hugging Face: 21 رأی",
+   "signal_value": 21,
+   "discussion_url": "https://github.com/inFaaa/DominoPlanner",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02403.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "dominoplanner-video-generation",
+   "topic_key": "physics-video-generation",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "4201f8a5c7"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
