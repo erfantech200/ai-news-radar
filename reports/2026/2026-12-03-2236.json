@@ -1,0 +1,1721 @@
+{
+ "content": [
+  {
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source": "TechCrunch",
+   "published": "2026-12-03T02:10:36+00:00",
+   "origin": "TechCrunch",
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/08/julie-bort-disrupt.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "big_tech",
+   "story_key": "openai-reverses-cursor-cutoff",
+   "topic_key": "cursor-code-editor",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "عقب‌نشینی اوپن‌ای‌آی: توافق غیرمنتظره با اسپیس‌ایکس بر سر ادیتور محبوب کِرسِر",
+   "one_liner_fa": "اوپن‌ای‌آی پس از توافق جدید با اسپیس‌ایکس، تصمیم خود را برای قطع دسترسی ابزار محبوب برنامه‌نویسی کرسر (Cursor) پس گرفت.",
+   "deep": {
+    "id": "a2bbe83533",
+    "title_fa": "عقب‌نشینی اوپن‌ای‌آی: توافق غیرمنتظره با اسپیس‌ایکس بر سر ادیتور محبوب کِرسِر",
+    "summary_fa": "اوپن‌ای‌آی (OpenAI) که پیش‌تر اعلام کرده بود دسترسی ابزار کدنویسی محبوب کِرسِر (Cursor) را به دلیل خریده شدن توسط اسپیس‌ایکس (SpaceX) قطع می‌کند، تصمیم خود را کاملاً تغییر داد. طبق توافق جدید با شرکت ایلان ماسک، مدل‌های اوپن‌ای‌آی همچنان درون این ادیتور کدنویسی (که اکنون Grok Build نامیده می‌شود) باقی می‌مانند. علاوه بر این، دسترسی به مدل‌های آسترا (Astra) نیز برای کسب‌وکارها و توسعه‌دهندگان گسترش خواهد یافت. این آتش‌بس تجاری در شرایطی رخ می‌دهد که اوپن‌ای‌آی خود را برای عرضه اولیه سهام (IPO) آماده می‌کند و به درآمد محصولات پرطرفدار نیاز دارد.",
+    "key_points_fa": [
+     "اوپن‌ای‌آی قبلاً قرار بود دسترسی کِرسِر را از ۱۲ نوامبر قطع کند اما موعد را تمدید کرده بود.",
+     "اسپیس‌ایکس ابزار Cursor را با مبلغ ۶۰ میلیارد دلار خریداری کرده و نام آن را به Grok Build تغییر داده است.",
+     "توافق جدید دسترسی به مدل‌های OpenAI و مدل‌های Astra را برای توسعه‌دهندگان حفظ و گسترش می‌دهد.",
+     "قوانین و تدابیر حفاظتی سفت‌وسخت‌تری درباره نحوه خروجی‌ها و داده‌های مدل‌ها در این توافق لحاظ شده است.",
+     "این توافق با وجود سابقه تنش‌های حقوقی شدید میان ایلان ماسک و اوپن‌ای‌آی در اوایل سال ۲۰۲۶ بسته شد."
+    ],
+    "why_it_matters_fa": "برنامه‌نویسان و توسعه‌دهندگانی که به ادیتور Cursor و مدل‌های OpenAI وابسته هستند، بدون اختلال می‌توانند به کار با ابزار خود ادامه دهند و رقابت غول‌ها به حذف دسترسی منجر نشد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "ایلان ماسک و سم آلتمن باز هم به هم رسیدن!",
+      "hook_fa": "فکر می‌کردید Cursor قراره مدل‌های OpenAI رو از دست بده؟ همه‌چی عوض شد!",
+      "angle_fa": "داستان جذاب دعوای حقوقی و پایان عمل‌گرایانه به خاطر بیزینس و پول قبل از عرضه سهام.",
+      "outline_fa": [
+       "ماجرای خرید ۶۰ میلیارد دلاری Cursor توسط اسپیس‌ایکس و قهر اولیه اوپن‌ای‌آی",
+       "تهدید قطع دسترسی تا ۱۲ نوامبر و نگرانی برنامه‌نویسان",
+       "اعلام ناگهانی توافق رسمی جدید و حفظ مدل‌ها در Grok Build",
+       "دلیل اصلی عقب‌نشینی: سود کلان طرفین و آمادگی اوپن‌ای‌آی برای IPO"
+      ],
+      "visual_tip_fa": "استفاده از لوگوی تغییریافته Cursor به Grok Build، تصویر تقابل ایلان ماسک و سم آلتمن، و اسکرین‌شات متن توافقنامه رسمی."
+     },
+     {
+      "format": "پست",
+      "title_fa": "سرنوشت ادیتور کِرسِر (Grok Build) چه شد؟ بررسی توافق جدید",
+      "hook_fa": "برنامه‌نویس‌ها نفس راحت بکشند: مدل‌های ChatGPT در Cursor ماندگار شدند.",
+      "angle_fa": "بررسی فنی و تجاری توافق و پاسخ به سوالات برنامه‌نویسان در خصوص آینده این ابزار.",
+      "outline_fa": [
+       "خلاصه خبر توافق جدید OpenAI و SpaceX",
+       "چه مدل‌هایی در دسترس می‌مانند؟ (اضافه شدن مدل‌های Astra)",
+       "تغییر نام رسمی Cursor به Grok Build و آینده ادیتور",
+       "محدودیت‌ها و تدابیر امنیتی جدید اضافه شده به خروجی کدها"
+      ],
+      "visual_tip_fa": "اینفوگرافیک با پس‌زمینه محیط کدنویسی کِرسِر و نمایش مسیر ماجرا از تحریم تا توافق."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#برنامه_نویسی",
+     "#کدنویسی",
+     "#ایلان_ماسک",
+     "#OpenAI",
+     "#CursorAI",
+     "#SpaceX",
+     "#AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "a2bbe83533"
+  },
+  {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "source": "openai.com",
+   "published": "2026-12-03T03:58:00+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 368 امتیاز، 343 کامنت",
+   "signal_value": 368,
+   "discussion_url": "https://news.ycombinator.com/item?id=50740554",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/7s66NRbeeddt0jh03kqYVr/e24d600e7890401b9ee82255ec7cb915/empowering-cyber-defenders-cover.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/2DbgwJ93neBePatQjKO2h7/d63008264f83f3dcc786fe98410151be/government-blog-card-option-051-review-1080x1080.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/mkN5DS8fsUZdCbrtXU5CJ/7ffd117eefcd930dd8a0dc4c82721d99/strengthening-nato-and-allied-cyber-defences-with-ai-cover.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/l-intro-1796287576.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Simon Willison",
+    "Engadget"
+   ],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "post-quantum-joint-warning",
+   "topic_key": "post-quantum-crypto",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "اتحاد تاریخی غول‌های فناوری برای نجات اینترنت از خطر کامپیوترهای کوانتومی",
+   "one_liner_fa": "اوپن‌ای‌آی در یک بیانیه مشترک رسمی، از ضرورت گذار سریع زیرساخت‌های دیجیتال به رمزنگاری مقاوم در برابر الگوریتم‌های هوش مصنوعی و رایانه‌های کوانتومی خبر داد.",
+   "deep": {
+    "id": "97eeb16efc",
+    "title_fa": "اتحاد تاریخی غول‌های فناوری برای نجات اینترنت از خطر کامپیوترهای کوانتومی",
+    "summary_fa": "هشت شرکت بزرگ حوزه فناوری از جمله اپل، گوگل، مایکروسافت، آمازون و اوپن‌ای‌آی بیانیه‌ای مشترک منتشر کردند. در این بیانیه، آن‌ها از راهنما و استانداردهای دولت آمریکا و مؤسسه NIST برای گذار به «رمزنگاری پساکوانتومی» (Post-Quantum Cryptography) حمایت کرده‌اند. هدف این حرکت، ایمن‌سازی زیرساخت‌های اینترنت در برابر نسل آینده کامپیوترهای کوانتومی است که می‌توانند رمزنگاری‌های فعلی را بشکنند. این شرکت‌ها متعهد شده‌اند فرآیند مهاجرت به این الگوریتم‌های جدید امن را تسریع کنند.",
+    "key_points_fa": [
+     "شرکت‌های امضاکننده: اپل (Apple)، گوگل (Google)، مایکروسافت (Microsoft)، اوپن‌ای‌آی (OpenAI)، آمازون (Amazon)، آنتروپیک (Anthropic)، کلودفلر (Cloudflare) و اوراکل (Oracle).",
+     "حمایت قاطع از استانداردهای رمزنگاری پساکوانتومی مؤسسه ملی استاندارد و فناوری آمریکا (NIST).",
+     "تأکید بر لزوم مهاجرت فوری شرکت‌ها و دولت‌ها به الگوریتم‌های جدید جهت حفظ امنیت داده‌ها در اینترنت."
+    ],
+    "why_it_matters_fa": "کامپیوترهای کوانتومی آینده می‌توانند تمام پسوردها و پروتکل‌های رمزنگاری فعلی بانک‌ها و شبکه‌ها را بی‌اثر کنند؛ این توافق ایمنی نسل بعدی وب و هوش مصنوعی را تضمین می‌کند.",
+    "content_ideas": [
+     {
+      "format": "کاروسل",
+      "title_fa": "چرا اپل، گوگل و اوپن‌ای‌آی با هم متحد شدند؟ خطر نابودی رمزهای اینترنت!",
+      "hook_fa": "اگر کامپیوترهای کوانتومی بیان، تمام رمزهای جهان توی چند ثانیه شکسته میشن!",
+      "angle_fa": "ساده‌سازی مفهوم رمزنگاری پساکوانتومی (PQC) و چرایی ترس مشترک غول‌های آی‌تی.",
+      "outline_fa": [
+       "معرفی بیانیه مشترک ۸ غول فناوری دنیا و اهمیت تاریخی این اتفاق",
+       "کامپیوتر کوانتومی چیست و چطور رمزهای امروزی (RSA و ...) را نابود می‌کند؟",
+       "مفهوم PQC یا رمزنگاری پساکوانتومی به زبان ساده",
+       "تاثیر این تغییر زیرساختی بر اطلاعات شخصی و حریم خصوصی ما کاربران",
+       "نتیجه‌گیری: رقابت سر هوش مصنوعی، اما رفاقت برای بقای امنیت اینترنت"
+      ],
+      "visual_tip_fa": "طراحی اسلاید اول با ترکیب لوگوی اپل، گوگل، OpenAI و مایکروسافت روی تصویر چیپست کوانتومی با نور آبی نئونی."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت پرده توافق امنیتی جدید شرکت‌های تکنولوژی",
+      "hook_fa": "وقتی رقبای سرسخت برای نجات امنیت داده‌ها کنار هم جمع میشن...",
+      "angle_fa": "انتقال سریع و خبری همراه با کوییز تعاملی در مورد مفهوم امنیت کوانتومی.",
+      "outline_fa": [
+       "تصویر متن بیانیه مشترک اوپن‌ای‌آی و دیگر شرکت‌ها",
+       "توضیح ۱۰ ثانیه‌ای خطر رمزشکنی کوانتومی",
+       "طرح سوال چهارگزینه‌ای: 'فکر می‌کنی تا آمدن کامپیوترهای کوانتومی تجاری چقدر مونده؟'"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات پست رسمی وبلاگ اوپن‌ای‌آی با هایلایت کردن اسامی شرکت‌های هم‌پیمان."
+     }
+    ],
+    "hashtags": [
+     "#تکنولوژی",
+     "#امنیت_سایبری",
+     "#کامپیوتر_کوانتومی",
+     "#گوگل",
+     "#اپل",
+     "#Cryptography",
+     "#QuantumComputing",
+     "#TechNews"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "97eeb16efc"
+  },
+  {
+   "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+   "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+   "source": "Engadget",
+   "published": "2026-12-03T11:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Huang has already been speaking publicly at NVIDIA's GTC event in Washington, DC this week.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/jensen-huang-testimony-live-updates-from-the-nvidia-ceos-senate-hearing/l-intro-1796247110.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/jensen-huang-testimony-live-updates-from-the-nvidia-ceos-senate-hearing/intro-1796247110.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "jensen-huang-senate-testimony",
+   "topic_key": "nvidia-china-chips",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "جن‌سن هوانگ بدون کت چرم همیشگی؛ بازجویی سخت مدیرعامل انویدیا در سنای آمریکا",
+   "one_liner_fa": "جن‌سن هوانگ، مدیرعامل انویدیا، در جلسه استماع سنای آمریکا حاضر شد تا درباره جنجال‌های اخیر صادرات تراشه‌های پیشرفته هوش مصنوعی به چین پاسخ دهد.",
+   "deep": {
+    "id": "82f5fb7837",
+    "title_fa": "جن‌سن هوانگ بدون کت چرم همیشگی؛ بازجویی سخت مدیرعامل انویدیا در سنای آمریکا",
+    "summary_fa": "جن‌سن هوانگ، مدیرعامل انویدیا (NVIDIA)، برای ادای توضیحات در برابر کمیته بانکداری مجلس سنای آمریکا حاضر شد. این جلسه پس از حواشی مربوط به برکناری موقت و بازگشت سریع او به صندلی مدیریت برگزار می‌شود. موضوع اصلی بازجویی، بررسی رعایت قوانین امنیت ملی و شایعات فروش تراشه‌های تحریمی هوش مصنوعی به چین است. هوانگ در بیانیه خود تأکید کرده که اطلاعات حساسی را لو نداده و شرکتش قوانین امنیتی ملی را کاملاً رعایت کرده است.",
+    "key_points_fa": [
+     "جلسه رسیدگی در کمیته بانکداری سنا در ساعت ۱۰ صبح به وقت واشنگتن برگزار شد و به صورت زنده پخش شد.",
+     "هوانگ در اقدامی نمادین کت چرم مشهورش را کنار گذاشت و با کت‌وشلوار رسمی در کنگره حاضر شد.",
+     "رد هرگونه نقض قوانین صادرات: هوانگ اعلام کرد انویدیا به هیچ مشتری که تراشه‌ها را به چین منتقل کند، قطعه نفروخته است.",
+     "تغییر ساختار درون انویدیا: اضافه شدن سمت‌های جدید شامل مدیر ارشد انطباق (Compliance) و معاونت اطلاعات جهانی و امنیت ملی.",
+     "انتقاد همزمان نمایندگان هر دو حزب دموکرات و جمهوری‌خواه از هوانگ و بازگشت شتاب‌زده او به مدیریت انویدیا."
+    ],
+    "why_it_matters_fa": "انویدیا ستون فقرات پردازش هوش مصنوعی در دنیاست و هرگونه محدودیت قانونی یا تغییر مدیریتی در آن، تأثیر مستقیمی بر عرضه و قیمت تراشه‌ها در تمام دنیا دارد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "روزی که مدیرعامل انویدیا کت چرمش را درآورد!",
+      "hook_fa": "وقتی رئیس قدرتمندترین شرکت تراشه‌سازی جهان رو به دادگاه سنا می‌کشن!",
+      "angle_fa": "نمایش تقابل قدرت غول‌های سیلیکون‌ولی با قانون‌گذاران بر سر تراشه‌های جنگ هوش مصنوعی.",
+      "outline_fa": [
+       "تصویر جن‌سن هوانگ با کت و شلوار در راه پله‌های کنگره به جای کت چرم همیشگی",
+       "ماجرای برکناری مرموز قبلی و بازگشت دوباره‌اش به ریاست انویدیا",
+       "اتهام اصلی: آیا انویدیا تحریم‌ها رو دور زده و به چین تراشه داده؟",
+       "دفاعیات هوانگ و ایجاد پست‌های امنیتی جدید در شرکت",
+       "چرا سرنوشت انویدیا آینده کل هوش مصنوعی دنیا رو تعیین می‌کنه؟"
+      ],
+      "visual_tip_fa": "مقایسه تصویری جن‌سن هوانگ در رویداد GTC با کت چرم و استایل او با کت‌وشلوار رسمی در کنگره سنا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت پرده جلسه استیضاح جن‌سن هوانگ در کنگره آمریکا",
+      "hook_fa": "آیا انویدیا به چین تراشه هوش مصنوعی فروخته؟ دفاعیات جنجالی هوانگ در سنا.",
+      "angle_fa": "بررسی جزئیات اتهامات، پاسخ‌های هوانگ و تغییرات ساختاری شرکت انویدیا.",
+      "outline_fa": [
+       "چرا هوانگ احضار شد؟ بررسی پرونده امنیت ملی و انتقال تراشه‌ها",
+       "پاسخ‌های آماده هوانگ: تکذیب اشتراک اطلاعات حساس با آلیس هوانگ",
+       "تغییرات مدیریتی فوری در انویدیا جهت جلوگیری از جریمه‌های دولتی",
+       "فشار نمایندگان هر دو حزب آمریکا بر انویدیا",
+       "تحلیل اثر این حواشی بر آینده بازار سخت‌افزار AI"
+      ],
+      "visual_tip_fa": "عکس‌های زنده پوشش خبری از چهره هوانگ هنگام شهادت در کمیته بانکداری سنا."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#تکنولوژی",
+     "#سخت_افزار",
+     "#تراشه",
+     "#NVIDIA",
+     "#JensenHuang",
+     "#AIChips",
+     "#TechNews"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "82f5fb7837"
+  },
+  {
+   "title": "Meta Announces IRL App",
+   "url": "https://irl.meta.com/",
+   "source": "irl.meta.com",
+   "published": "2026-12-02T18:07:08+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 163 امتیاز، 190 کامنت",
+   "signal_value": 163,
+   "discussion_url": "https://news.ycombinator.com/item?id=50732953",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "meta-irl-app-launch",
+   "topic_key": "meta-consumer-apps",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "رونمایی متا از اپلیکیشن جدید IRL؛ بازگشت به ارتباطات دنیای واقعی؟",
+   "one_liner_fa": "متا از اپلیکیشن جدیدی به نام IRL رونمایی کرده که تمرکز آن بر تسهیل ارتباطات، رویدادها و قرارهای حضوری و واقعی کاربران است.",
+   "deep": {
+    "id": "3183499cf0",
+    "title_fa": "رونمایی متا از اپلیکیشن جدید IRL؛ بازگشت به ارتباطات دنیای واقعی؟",
+    "summary_fa": "شرکت متا (Meta) از محصول جدیدی به نام IRL در دامنه رسمی irl.meta.com رونمایی کرد. با توجه به نام مخفف IRL (In Real Life) به معنای «در دنیای واقعی»، به نظر می‌رسد این پروژه بر تعاملات غیرمجازی یا سبک جدیدی از شبکه‌های اجتماعی متمرکز است. در حال حاضر جزئیات فنی و پلتفرم نهایی این سرویس هنوز به شکل کامل تشریح نشده است.",
+    "key_points_fa": [
+     "راه‌اندازی توسط متا در آدرس رسمی irl.meta.com ثبت شده است.",
+     "عنوان IRL اشاره به مفهوم 'In Real Life' (در دنیای واقعی) دارد.",
+     "هنوز بیانیه مطبوعاتی و جزئیات دقیق قابلیت‌های آن منتشر نشده است."
+    ],
+    "why_it_matters_fa": "هر زمان متا اپلیکیشن مستقلی معرفی می‌کند، می‌تواند رفتار صدها میلیون کاربر شبکه‌های اجتماعی را تحت تأثیر قرار دهد.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "برنامه جدید زاکربرگ: متا IRL چیست؟",
+      "hook_fa": "متا یه اپ جدید به اسم IRL ثبت کرد! یعنی زاکربرگ خسته شد از دنیای مجازی؟",
+      "angle_fa": "معرفی گذرا و کنجکاوکننده همراه با فراخوان نظرخواهی از مخاطبان درباره اهداف متا.",
+      "outline_fa": [
+       "اسکرین‌شات از دامنه و صفحه irl.meta.com",
+       "معنی واژه IRL و گمانه‌زنی درباره رقابت با پلتفرم‌های ارتباط حضوری و رویدادمحور",
+       "استیکر نظرسنجی: 'به نظرتون موفق میشه یا شکست می‌خوره؟'"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات لندینگ‌پیج رسمی irl.meta.com و آیکون متا."
+     },
+     {
+      "format": "پست",
+      "title_fa": "پروژه مرموز جدید متا: اپلیکیشن IRL معرفی شد",
+      "hook_fa": "متا می‌خواهد ما را از دنیای مجازی بیرون بکشد؟ پروژه جدید مارک زاکربرگ لو رفت.",
+      "angle_fa": "تحلیل استراتژی‌های جدید متا در عرضه اپ‌های جانبی مثل تردز و ارتباط آن با زندگی واقعی.",
+      "outline_fa": [
+       "معرفی خبر انتشار لینک و نام اپلیکیشن IRL توسط متا",
+       "تحلیل کاربردهای احتمالی (برنامه‌ریزی دورهمی‌ها، اشتراک موقعیت مکانی و ...)",
+       "سابقه متا در خرید یا کپی‌برداری از اپلیکیشن‌های نوظهور",
+       "چه زمانی به دست عموم کاربران می‌رسد؟"
+      ],
+      "visual_tip_fa": "تایپوگرافی شیک از لوگوی Meta و کلمه اختصاری IRL در کنار المان‌های بصری موبایلی."
+     }
+    ],
+    "hashtags": [
+     "#متا",
+     "#مارک_زاکربرگ",
+     "#اینستاگرام",
+     "#اپلیکیشن",
+     "#Meta",
+     "#IRL",
+     "#SocialMedia"
+    ],
+    "caution_fa": "هنوز جزئیات کامل و کارکردهای رسمی اپلیکیشن به صورت تفصیلی اعلام نشده و صفحه تنها در مرحله معرفی اولیه است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "3183499cf0"
+  },
+  {
+   "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+   "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+   "source": "cbc.ca",
+   "published": "2026-12-02T16:35:22+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 209 امتیاز، 203 کامنت",
+   "signal_value": 209,
+   "discussion_url": "https://news.ycombinator.com/item?id=50731512",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i.cbc.ca/ais/5fd0a8b5-b8c4-4ef8-8269-d4819dea5c44,1795800316913/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=YrpCjqexqAc",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/zachxbt/status/2041873508180095032?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.cbc.ca/news/canada/1795800316913/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D1280",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.cbc.ca/news/canada/1795800165466/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5727%2C3818%29%3BResize%3D1280",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://i.cbc.ca/ais/b603149a-3aa7-4095-91f9-de6fe8a92328,1736947033282/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://i.cbc.ca/ais/7fdc8928-0185-464f-95a9-4f2879741c35,1795729000779/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1080%2C1920%29%3BResize%3D343",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.cbc.ca/news/canada/1795469872317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C552%2C361%29%3BResize%3D1280",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/YrpCjqexqAc/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "other_tech",
+   "story_key": "north-korea-laptop-farm-raid",
+   "topic_key": "cyber-espionage",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "حمله پلیس کانادا به مزرعه لپ‌تاپی کارمندان جعلی کره شمالی!",
+   "one_liner_fa": "پلیس فدرال کانادا به خانه‌ای در بریتیش کلمبیا یورش برد که مظنون به میزبانی زیرساخت‌های سرقت هویت و کلاهبرداری دورکاری کارمندان وابسته به کره‌شمالی بود.",
+   "deep": {
+    "id": "709d3af123",
+    "title_fa": "حمله پلیس کانادا به مزرعه لپ‌تاپی کارمندان جعلی کره شمالی!",
+    "summary_fa": "پلیس سواره‌نظام سلطنتی کانادا (RCMP) به خانه‌ای در ایالت بریتیش کلمبیا که مظنون به میزبانی یک «مزرعه لپ‌تاپ» متعلق به نیروهای دورکار کره شمالی بود، حمله کرد. تحقیقات رسانه CBC نشان می‌دهد که کارگزاران کره شمالی با تأسیس شرکت‌های جعلی و مدارک ساختگی کانادایی، به عنوان برنامه‌نویس و نیروی IT در پروژه‌های دولتی و خصوصی نفوذ کرده بودند تا برای رژیم پیونگ‌یانگ درآمد ارزی ایجاد کنند.",
+    "key_points_fa": [
+     "عملیات حمله توسط پلیس RCMP در بریتیش کلمبیا (B.C.) کانادا صورت گرفت.",
+     "تحقیقات مستند بیش از یک سال توسط برنامه The Fifth Estate از شبکه CBC ادامه داشته است.",
+     "نیروهای کره شمالی شرکت‌های صوری کانادایی تاسیس کرده و قراردادهای دورکاری در بخش دولتی و خصوصی می‌گرفتند.",
+     "استفاده از سیستم «laptop farm» (مزرعه لپ‌تاپ) برای مخفی کردن موقعیت جغرافیایی و وانمود کردن به حضور در خاک کانادا."
+    ],
+    "why_it_matters_fa": "این پرونده پشت‌پرده خطرات استخدام دورکاری (Remote) در پروژه‌های نرم‌افزاری و روش‌های پیشرفته جعل هویت در حوزه فناوری را آشکار می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "نفوذ برنامه‌نویس‌های مخفی کره شمالی به دولت کانادا!",
+      "hook_fa": "شاید برنامه‌نویس دورکاری که هفته پیش استخدام کردید، در واقع یک هکر کره شمالی باشه!",
+      "angle_fa": "داستان‌گویی هیجان‌انگیز و پلیسی از چگونگی عملکرد مزارع لپ‌تاپ و هویت‌های جعلی.",
+      "outline_fa": [
+       "حمله ناگهانی پلیس کانادا به یک خانه معمولی در ونکوور",
+       "کشف ده‌ها لپ‌تاپ روشن که به نام شهروندان کانادایی دورکاری می‌کردند",
+       "کره شمالی چطور تحریم‌ها رو دور می‌زنه و پول درمیاره؟",
+       "هشدار به کسب‌وکارهای IT درباره احراز هویت نیروهای فریلنسر و ریموت"
+      ],
+      "visual_tip_fa": "استفاده از کات‌های ویدیویی یوتیوب مستند CBC و تصاویر شماتیک اتصال مزرعه لپ‌تاپ به سرورهای ناشناس."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "مزرعه لپ‌تاپ (Laptop Farm) چیست و کره شمالی چگونه از آن پول درمی‌آورد؟",
+      "hook_fa": "شغل‌های دلاری فیک: روش عجیب نفوذ متخصصان آی‌تی کره شمالی به شرکت‌های بزرگ دنیا.",
+      "angle_fa": "روایت آموزشی و امنیتی درباره روش کار Laptop Farmها و پیامدهای امنیتی استخدام‌های ناشناس.",
+      "outline_fa": [
+       "توضیح گزارش تحقیقی جدید کانادا و ماجرای حمله پلیس",
+       "مزرعه لپ‌تاپ دقیقاً چطور کار می‌کند؟ (تغییر IP و اتصال از راه دور)",
+       "استفاده از هویت‌های سرقت شده شهروندان غربی",
+       "چرا شرکت‌های مطرح در دام این نیروهای ارزان قیمت می‌افتند؟",
+       "نکات کلیدی برای مصاحبه و احراز هویت فنی در پروژه‌های بین‌المللی"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهایی با تم دارک‌وب و دیاگرام تصویری از مسیر ارتباط کارمند از پیونگ‌یانگ تا لپ‌تاپ کانادا و سرور کارفرما."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_اطلاعات",
+     "#کره_شمالی",
+     "#فریلنسری",
+     "#دورکاری",
+     "#هک",
+     "#CyberSecurity",
+     "#RemoteWork",
+     "#TechScam"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "709d3af123"
+  }
+ ],
+ "others": [],
+ "scored": [
+  {
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-03T05:01:31+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "visionpsy2-on-device-vlm",
+   "topic_key": "on-device-vlm",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "89c5d2b005"
+  },
+  {
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source": "TechCrunch",
+   "published": "2026-12-03T02:10:36+00:00",
+   "origin": "TechCrunch",
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/08/julie-bort-disrupt.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "big_tech",
+   "story_key": "openai-reverses-cursor-cutoff",
+   "topic_key": "cursor-code-editor",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "عقب‌نشینی اوپن‌ای‌آی: توافق غیرمنتظره با اسپیس‌ایکس بر سر ادیتور محبوب کِرسِر",
+   "one_liner_fa": "اوپن‌ای‌آی پس از توافق جدید با اسپیس‌ایکس، تصمیم خود را برای قطع دسترسی ابزار محبوب برنامه‌نویسی کرسر (Cursor) پس گرفت.",
+   "deep": {
+    "id": "a2bbe83533",
+    "title_fa": "عقب‌نشینی اوپن‌ای‌آی: توافق غیرمنتظره با اسپیس‌ایکس بر سر ادیتور محبوب کِرسِر",
+    "summary_fa": "اوپن‌ای‌آی (OpenAI) که پیش‌تر اعلام کرده بود دسترسی ابزار کدنویسی محبوب کِرسِر (Cursor) را به دلیل خریده شدن توسط اسپیس‌ایکس (SpaceX) قطع می‌کند، تصمیم خود را کاملاً تغییر داد. طبق توافق جدید با شرکت ایلان ماسک، مدل‌های اوپن‌ای‌آی همچنان درون این ادیتور کدنویسی (که اکنون Grok Build نامیده می‌شود) باقی می‌مانند. علاوه بر این، دسترسی به مدل‌های آسترا (Astra) نیز برای کسب‌وکارها و توسعه‌دهندگان گسترش خواهد یافت. این آتش‌بس تجاری در شرایطی رخ می‌دهد که اوپن‌ای‌آی خود را برای عرضه اولیه سهام (IPO) آماده می‌کند و به درآمد محصولات پرطرفدار نیاز دارد.",
+    "key_points_fa": [
+     "اوپن‌ای‌آی قبلاً قرار بود دسترسی کِرسِر را از ۱۲ نوامبر قطع کند اما موعد را تمدید کرده بود.",
+     "اسپیس‌ایکس ابزار Cursor را با مبلغ ۶۰ میلیارد دلار خریداری کرده و نام آن را به Grok Build تغییر داده است.",
+     "توافق جدید دسترسی به مدل‌های OpenAI و مدل‌های Astra را برای توسعه‌دهندگان حفظ و گسترش می‌دهد.",
+     "قوانین و تدابیر حفاظتی سفت‌وسخت‌تری درباره نحوه خروجی‌ها و داده‌های مدل‌ها در این توافق لحاظ شده است.",
+     "این توافق با وجود سابقه تنش‌های حقوقی شدید میان ایلان ماسک و اوپن‌ای‌آی در اوایل سال ۲۰۲۶ بسته شد."
+    ],
+    "why_it_matters_fa": "برنامه‌نویسان و توسعه‌دهندگانی که به ادیتور Cursor و مدل‌های OpenAI وابسته هستند، بدون اختلال می‌توانند به کار با ابزار خود ادامه دهند و رقابت غول‌ها به حذف دسترسی منجر نشد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "ایلان ماسک و سم آلتمن باز هم به هم رسیدن!",
+      "hook_fa": "فکر می‌کردید Cursor قراره مدل‌های OpenAI رو از دست بده؟ همه‌چی عوض شد!",
+      "angle_fa": "داستان جذاب دعوای حقوقی و پایان عمل‌گرایانه به خاطر بیزینس و پول قبل از عرضه سهام.",
+      "outline_fa": [
+       "ماجرای خرید ۶۰ میلیارد دلاری Cursor توسط اسپیس‌ایکس و قهر اولیه اوپن‌ای‌آی",
+       "تهدید قطع دسترسی تا ۱۲ نوامبر و نگرانی برنامه‌نویسان",
+       "اعلام ناگهانی توافق رسمی جدید و حفظ مدل‌ها در Grok Build",
+       "دلیل اصلی عقب‌نشینی: سود کلان طرفین و آمادگی اوپن‌ای‌آی برای IPO"
+      ],
+      "visual_tip_fa": "استفاده از لوگوی تغییریافته Cursor به Grok Build، تصویر تقابل ایلان ماسک و سم آلتمن، و اسکرین‌شات متن توافقنامه رسمی."
+     },
+     {
+      "format": "پست",
+      "title_fa": "سرنوشت ادیتور کِرسِر (Grok Build) چه شد؟ بررسی توافق جدید",
+      "hook_fa": "برنامه‌نویس‌ها نفس راحت بکشند: مدل‌های ChatGPT در Cursor ماندگار شدند.",
+      "angle_fa": "بررسی فنی و تجاری توافق و پاسخ به سوالات برنامه‌نویسان در خصوص آینده این ابزار.",
+      "outline_fa": [
+       "خلاصه خبر توافق جدید OpenAI و SpaceX",
+       "چه مدل‌هایی در دسترس می‌مانند؟ (اضافه شدن مدل‌های Astra)",
+       "تغییر نام رسمی Cursor به Grok Build و آینده ادیتور",
+       "محدودیت‌ها و تدابیر امنیتی جدید اضافه شده به خروجی کدها"
+      ],
+      "visual_tip_fa": "اینفوگرافیک با پس‌زمینه محیط کدنویسی کِرسِر و نمایش مسیر ماجرا از تحریم تا توافق."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#برنامه_نویسی",
+     "#کدنویسی",
+     "#ایلان_ماسک",
+     "#OpenAI",
+     "#CursorAI",
+     "#SpaceX",
+     "#AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "a2bbe83533"
+  },
+  {
+   "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+   "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+   "source": "Engadget",
+   "published": "2026-12-03T11:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Huang has already been speaking publicly at NVIDIA's GTC event in Washington, DC this week.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/jensen-huang-testimony-live-updates-from-the-nvidia-ceos-senate-hearing/l-intro-1796247110.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/jensen-huang-testimony-live-updates-from-the-nvidia-ceos-senate-hearing/intro-1796247110.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "jensen-huang-senate-testimony",
+   "topic_key": "nvidia-china-chips",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "جن‌سن هوانگ بدون کت چرم همیشگی؛ بازجویی سخت مدیرعامل انویدیا در سنای آمریکا",
+   "one_liner_fa": "جن‌سن هوانگ، مدیرعامل انویدیا، در جلسه استماع سنای آمریکا حاضر شد تا درباره جنجال‌های اخیر صادرات تراشه‌های پیشرفته هوش مصنوعی به چین پاسخ دهد.",
+   "deep": {
+    "id": "82f5fb7837",
+    "title_fa": "جن‌سن هوانگ بدون کت چرم همیشگی؛ بازجویی سخت مدیرعامل انویدیا در سنای آمریکا",
+    "summary_fa": "جن‌سن هوانگ، مدیرعامل انویدیا (NVIDIA)، برای ادای توضیحات در برابر کمیته بانکداری مجلس سنای آمریکا حاضر شد. این جلسه پس از حواشی مربوط به برکناری موقت و بازگشت سریع او به صندلی مدیریت برگزار می‌شود. موضوع اصلی بازجویی، بررسی رعایت قوانین امنیت ملی و شایعات فروش تراشه‌های تحریمی هوش مصنوعی به چین است. هوانگ در بیانیه خود تأکید کرده که اطلاعات حساسی را لو نداده و شرکتش قوانین امنیتی ملی را کاملاً رعایت کرده است.",
+    "key_points_fa": [
+     "جلسه رسیدگی در کمیته بانکداری سنا در ساعت ۱۰ صبح به وقت واشنگتن برگزار شد و به صورت زنده پخش شد.",
+     "هوانگ در اقدامی نمادین کت چرم مشهورش را کنار گذاشت و با کت‌وشلوار رسمی در کنگره حاضر شد.",
+     "رد هرگونه نقض قوانین صادرات: هوانگ اعلام کرد انویدیا به هیچ مشتری که تراشه‌ها را به چین منتقل کند، قطعه نفروخته است.",
+     "تغییر ساختار درون انویدیا: اضافه شدن سمت‌های جدید شامل مدیر ارشد انطباق (Compliance) و معاونت اطلاعات جهانی و امنیت ملی.",
+     "انتقاد همزمان نمایندگان هر دو حزب دموکرات و جمهوری‌خواه از هوانگ و بازگشت شتاب‌زده او به مدیریت انویدیا."
+    ],
+    "why_it_matters_fa": "انویدیا ستون فقرات پردازش هوش مصنوعی در دنیاست و هرگونه محدودیت قانونی یا تغییر مدیریتی در آن، تأثیر مستقیمی بر عرضه و قیمت تراشه‌ها در تمام دنیا دارد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "روزی که مدیرعامل انویدیا کت چرمش را درآورد!",
+      "hook_fa": "وقتی رئیس قدرتمندترین شرکت تراشه‌سازی جهان رو به دادگاه سنا می‌کشن!",
+      "angle_fa": "نمایش تقابل قدرت غول‌های سیلیکون‌ولی با قانون‌گذاران بر سر تراشه‌های جنگ هوش مصنوعی.",
+      "outline_fa": [
+       "تصویر جن‌سن هوانگ با کت و شلوار در راه پله‌های کنگره به جای کت چرم همیشگی",
+       "ماجرای برکناری مرموز قبلی و بازگشت دوباره‌اش به ریاست انویدیا",
+       "اتهام اصلی: آیا انویدیا تحریم‌ها رو دور زده و به چین تراشه داده؟",
+       "دفاعیات هوانگ و ایجاد پست‌های امنیتی جدید در شرکت",
+       "چرا سرنوشت انویدیا آینده کل هوش مصنوعی دنیا رو تعیین می‌کنه؟"
+      ],
+      "visual_tip_fa": "مقایسه تصویری جن‌سن هوانگ در رویداد GTC با کت چرم و استایل او با کت‌وشلوار رسمی در کنگره سنا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت پرده جلسه استیضاح جن‌سن هوانگ در کنگره آمریکا",
+      "hook_fa": "آیا انویدیا به چین تراشه هوش مصنوعی فروخته؟ دفاعیات جنجالی هوانگ در سنا.",
+      "angle_fa": "بررسی جزئیات اتهامات، پاسخ‌های هوانگ و تغییرات ساختاری شرکت انویدیا.",
+      "outline_fa": [
+       "چرا هوانگ احضار شد؟ بررسی پرونده امنیت ملی و انتقال تراشه‌ها",
+       "پاسخ‌های آماده هوانگ: تکذیب اشتراک اطلاعات حساس با آلیس هوانگ",
+       "تغییرات مدیریتی فوری در انویدیا جهت جلوگیری از جریمه‌های دولتی",
+       "فشار نمایندگان هر دو حزب آمریکا بر انویدیا",
+       "تحلیل اثر این حواشی بر آینده بازار سخت‌افزار AI"
+      ],
+      "visual_tip_fa": "عکس‌های زنده پوشش خبری از چهره هوانگ هنگام شهادت در کمیته بانکداری سنا."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#تکنولوژی",
+     "#سخت_افزار",
+     "#تراشه",
+     "#NVIDIA",
+     "#JensenHuang",
+     "#AIChips",
+     "#TechNews"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "82f5fb7837"
+  },
+  {
+   "title": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
+   "url": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
+   "source": "Engadget",
+   "published": "2026-12-03T10:15:29+00:00",
+   "origin": "Engadget",
+   "summary": "Nikon has unveiled the Z70, its new flagship APS-C mirrorless camera with a 41-megapixel sensor.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/l-intro-1796292856.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "other_tech",
+   "story_key": "nikon-z70-launch",
+   "topic_key": "cameras-hardware",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "fe9d86525b"
+  },
+  {
+   "title": "Tech giants advise shift to new encryption methods over impending AI threat",
+   "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+   "source": "Engadget",
+   "published": "2026-12-03T08:32:47+00:00",
+   "origin": "Engadget",
+   "summary": "Tech companies and US security agencies are sounding a warning about vulnerabilities in current encryption standards.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/l-intro-1796287576.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "post-quantum-joint-warning",
+   "topic_key": "post-quantum-crypto",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "هشدار مشترک غول‌های فناوری: هوش مصنوعی ساختار رمزنگاری جهان را تهدید می‌کند!",
+   "one_liner_fa": "شرکت‌های بزرگ فناوری و آژانس‌های امنیتی خواستار مهاجرت فوری به استانداردهای رمزنگاری پسا-کوانتومی در پی پیشرفت‌های نگران‌کننده مدل‌های هوش مصنوعی شدند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "462b64cd3c"
+  },
+  {
+   "title": "Quoting Matthew Prince",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "source": "Simon Willison",
+   "published": "2026-12-03T05:06:41+00:00",
+   "origin": "Simon Willison",
+   "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "post-quantum-joint-warning",
+   "topic_key": "post-quantum-crypto",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "هشدار تکان‌دهنده مدیرعامل کلودفلر: رمزنگاری فعلی در برابر هوش مصنوعی دوام نمی‌آورد!",
+   "one_liner_fa": "متیو پرینس، مدیرعامل کلودفلر، با اشاره به پیشرفت‌های محرمانه جدید هشدار داد ارتقا به رمزنگاری پسا-کوانتومی (یا پسا-هوش‌مصنوعی) مسئله‌ای به‌شدت حیاتی و فوری است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "96e6a047d0"
+  },
+  {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "source": "openai.com",
+   "published": "2026-12-03T03:58:00+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 368 امتیاز، 343 کامنت",
+   "signal_value": 368,
+   "discussion_url": "https://news.ycombinator.com/item?id=50740554",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/7s66NRbeeddt0jh03kqYVr/e24d600e7890401b9ee82255ec7cb915/empowering-cyber-defenders-cover.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/2DbgwJ93neBePatQjKO2h7/d63008264f83f3dcc786fe98410151be/government-blog-card-option-051-review-1080x1080.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/mkN5DS8fsUZdCbrtXU5CJ/7ffd117eefcd930dd8a0dc4c82721d99/strengthening-nato-and-allied-cyber-defences-with-ai-cover.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/l-intro-1796287576.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Simon Willison",
+    "Engadget"
+   ],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "post-quantum-joint-warning",
+   "topic_key": "post-quantum-crypto",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "اتحاد تاریخی غول‌های فناوری برای نجات اینترنت از خطر کامپیوترهای کوانتومی",
+   "one_liner_fa": "اوپن‌ای‌آی در یک بیانیه مشترک رسمی، از ضرورت گذار سریع زیرساخت‌های دیجیتال به رمزنگاری مقاوم در برابر الگوریتم‌های هوش مصنوعی و رایانه‌های کوانتومی خبر داد.",
+   "deep": {
+    "id": "97eeb16efc",
+    "title_fa": "اتحاد تاریخی غول‌های فناوری برای نجات اینترنت از خطر کامپیوترهای کوانتومی",
+    "summary_fa": "هشت شرکت بزرگ حوزه فناوری از جمله اپل، گوگل، مایکروسافت، آمازون و اوپن‌ای‌آی بیانیه‌ای مشترک منتشر کردند. در این بیانیه، آن‌ها از راهنما و استانداردهای دولت آمریکا و مؤسسه NIST برای گذار به «رمزنگاری پساکوانتومی» (Post-Quantum Cryptography) حمایت کرده‌اند. هدف این حرکت، ایمن‌سازی زیرساخت‌های اینترنت در برابر نسل آینده کامپیوترهای کوانتومی است که می‌توانند رمزنگاری‌های فعلی را بشکنند. این شرکت‌ها متعهد شده‌اند فرآیند مهاجرت به این الگوریتم‌های جدید امن را تسریع کنند.",
+    "key_points_fa": [
+     "شرکت‌های امضاکننده: اپل (Apple)، گوگل (Google)، مایکروسافت (Microsoft)، اوپن‌ای‌آی (OpenAI)، آمازون (Amazon)، آنتروپیک (Anthropic)، کلودفلر (Cloudflare) و اوراکل (Oracle).",
+     "حمایت قاطع از استانداردهای رمزنگاری پساکوانتومی مؤسسه ملی استاندارد و فناوری آمریکا (NIST).",
+     "تأکید بر لزوم مهاجرت فوری شرکت‌ها و دولت‌ها به الگوریتم‌های جدید جهت حفظ امنیت داده‌ها در اینترنت."
+    ],
+    "why_it_matters_fa": "کامپیوترهای کوانتومی آینده می‌توانند تمام پسوردها و پروتکل‌های رمزنگاری فعلی بانک‌ها و شبکه‌ها را بی‌اثر کنند؛ این توافق ایمنی نسل بعدی وب و هوش مصنوعی را تضمین می‌کند.",
+    "content_ideas": [
+     {
+      "format": "کاروسل",
+      "title_fa": "چرا اپل، گوگل و اوپن‌ای‌آی با هم متحد شدند؟ خطر نابودی رمزهای اینترنت!",
+      "hook_fa": "اگر کامپیوترهای کوانتومی بیان، تمام رمزهای جهان توی چند ثانیه شکسته میشن!",
+      "angle_fa": "ساده‌سازی مفهوم رمزنگاری پساکوانتومی (PQC) و چرایی ترس مشترک غول‌های آی‌تی.",
+      "outline_fa": [
+       "معرفی بیانیه مشترک ۸ غول فناوری دنیا و اهمیت تاریخی این اتفاق",
+       "کامپیوتر کوانتومی چیست و چطور رمزهای امروزی (RSA و ...) را نابود می‌کند؟",
+       "مفهوم PQC یا رمزنگاری پساکوانتومی به زبان ساده",
+       "تاثیر این تغییر زیرساختی بر اطلاعات شخصی و حریم خصوصی ما کاربران",
+       "نتیجه‌گیری: رقابت سر هوش مصنوعی، اما رفاقت برای بقای امنیت اینترنت"
+      ],
+      "visual_tip_fa": "طراحی اسلاید اول با ترکیب لوگوی اپل، گوگل، OpenAI و مایکروسافت روی تصویر چیپست کوانتومی با نور آبی نئونی."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت پرده توافق امنیتی جدید شرکت‌های تکنولوژی",
+      "hook_fa": "وقتی رقبای سرسخت برای نجات امنیت داده‌ها کنار هم جمع میشن...",
+      "angle_fa": "انتقال سریع و خبری همراه با کوییز تعاملی در مورد مفهوم امنیت کوانتومی.",
+      "outline_fa": [
+       "تصویر متن بیانیه مشترک اوپن‌ای‌آی و دیگر شرکت‌ها",
+       "توضیح ۱۰ ثانیه‌ای خطر رمزشکنی کوانتومی",
+       "طرح سوال چهارگزینه‌ای: 'فکر می‌کنی تا آمدن کامپیوترهای کوانتومی تجاری چقدر مونده؟'"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات پست رسمی وبلاگ اوپن‌ای‌آی با هایلایت کردن اسامی شرکت‌های هم‌پیمان."
+     }
+    ],
+    "hashtags": [
+     "#تکنولوژی",
+     "#امنیت_سایبری",
+     "#کامپیوتر_کوانتومی",
+     "#گوگل",
+     "#اپل",
+     "#Cryptography",
+     "#QuantumComputing",
+     "#TechNews"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "97eeb16efc"
+  },
+  {
+   "title": "Laravel Go",
+   "url": "https://github.com/laravel/go",
+   "source": "github.com",
+   "published": "2026-12-02T18:16:11+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 247 امتیاز، 184 کامنت",
+   "signal_value": 247,
+   "discussion_url": "https://news.ycombinator.com/item?id=50733083",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "laravel-go-framework",
+   "topic_key": "developer-tools",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1bc54e0215"
+  },
+  {
+   "title": "After a year of tinkering, my factory is finally running smoothly",
+   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "source": "twitter.com",
+   "published": "2026-12-02T21:52:43+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 233 امتیاز، 305 کامنت",
+   "signal_value": 233,
+   "discussion_url": "https://news.ycombinator.com/item?id=50736864",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "tools_for_creators",
+   "story_key": "self-hosted-dev-factory",
+   "topic_key": "ai-dev-factory",
+   "already_reported": true,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3076e5ad9f"
+  },
+  {
+   "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+   "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+   "source": "cbc.ca",
+   "published": "2026-12-02T16:35:22+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 209 امتیاز، 203 کامنت",
+   "signal_value": 209,
+   "discussion_url": "https://news.ycombinator.com/item?id=50731512",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i.cbc.ca/ais/5fd0a8b5-b8c4-4ef8-8269-d4819dea5c44,1795800316913/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=YrpCjqexqAc",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/zachxbt/status/2041873508180095032?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.cbc.ca/news/canada/1795800316913/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D1280",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.cbc.ca/news/canada/1795800165466/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5727%2C3818%29%3BResize%3D1280",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://i.cbc.ca/ais/b603149a-3aa7-4095-91f9-de6fe8a92328,1736947033282/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://i.cbc.ca/ais/7fdc8928-0185-464f-95a9-4f2879741c35,1795729000779/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1080%2C1920%29%3BResize%3D343",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.cbc.ca/news/canada/1795469872317/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C552%2C361%29%3BResize%3D1280",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/YrpCjqexqAc/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "other_tech",
+   "story_key": "north-korea-laptop-farm-raid",
+   "topic_key": "cyber-espionage",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "حمله پلیس کانادا به مزرعه لپ‌تاپی کارمندان جعلی کره شمالی!",
+   "one_liner_fa": "پلیس فدرال کانادا به خانه‌ای در بریتیش کلمبیا یورش برد که مظنون به میزبانی زیرساخت‌های سرقت هویت و کلاهبرداری دورکاری کارمندان وابسته به کره‌شمالی بود.",
+   "deep": {
+    "id": "709d3af123",
+    "title_fa": "حمله پلیس کانادا به مزرعه لپ‌تاپی کارمندان جعلی کره شمالی!",
+    "summary_fa": "پلیس سواره‌نظام سلطنتی کانادا (RCMP) به خانه‌ای در ایالت بریتیش کلمبیا که مظنون به میزبانی یک «مزرعه لپ‌تاپ» متعلق به نیروهای دورکار کره شمالی بود، حمله کرد. تحقیقات رسانه CBC نشان می‌دهد که کارگزاران کره شمالی با تأسیس شرکت‌های جعلی و مدارک ساختگی کانادایی، به عنوان برنامه‌نویس و نیروی IT در پروژه‌های دولتی و خصوصی نفوذ کرده بودند تا برای رژیم پیونگ‌یانگ درآمد ارزی ایجاد کنند.",
+    "key_points_fa": [
+     "عملیات حمله توسط پلیس RCMP در بریتیش کلمبیا (B.C.) کانادا صورت گرفت.",
+     "تحقیقات مستند بیش از یک سال توسط برنامه The Fifth Estate از شبکه CBC ادامه داشته است.",
+     "نیروهای کره شمالی شرکت‌های صوری کانادایی تاسیس کرده و قراردادهای دورکاری در بخش دولتی و خصوصی می‌گرفتند.",
+     "استفاده از سیستم «laptop farm» (مزرعه لپ‌تاپ) برای مخفی کردن موقعیت جغرافیایی و وانمود کردن به حضور در خاک کانادا."
+    ],
+    "why_it_matters_fa": "این پرونده پشت‌پرده خطرات استخدام دورکاری (Remote) در پروژه‌های نرم‌افزاری و روش‌های پیشرفته جعل هویت در حوزه فناوری را آشکار می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "نفوذ برنامه‌نویس‌های مخفی کره شمالی به دولت کانادا!",
+      "hook_fa": "شاید برنامه‌نویس دورکاری که هفته پیش استخدام کردید، در واقع یک هکر کره شمالی باشه!",
+      "angle_fa": "داستان‌گویی هیجان‌انگیز و پلیسی از چگونگی عملکرد مزارع لپ‌تاپ و هویت‌های جعلی.",
+      "outline_fa": [
+       "حمله ناگهانی پلیس کانادا به یک خانه معمولی در ونکوور",
+       "کشف ده‌ها لپ‌تاپ روشن که به نام شهروندان کانادایی دورکاری می‌کردند",
+       "کره شمالی چطور تحریم‌ها رو دور می‌زنه و پول درمیاره؟",
+       "هشدار به کسب‌وکارهای IT درباره احراز هویت نیروهای فریلنسر و ریموت"
+      ],
+      "visual_tip_fa": "استفاده از کات‌های ویدیویی یوتیوب مستند CBC و تصاویر شماتیک اتصال مزرعه لپ‌تاپ به سرورهای ناشناس."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "مزرعه لپ‌تاپ (Laptop Farm) چیست و کره شمالی چگونه از آن پول درمی‌آورد؟",
+      "hook_fa": "شغل‌های دلاری فیک: روش عجیب نفوذ متخصصان آی‌تی کره شمالی به شرکت‌های بزرگ دنیا.",
+      "angle_fa": "روایت آموزشی و امنیتی درباره روش کار Laptop Farmها و پیامدهای امنیتی استخدام‌های ناشناس.",
+      "outline_fa": [
+       "توضیح گزارش تحقیقی جدید کانادا و ماجرای حمله پلیس",
+       "مزرعه لپ‌تاپ دقیقاً چطور کار می‌کند؟ (تغییر IP و اتصال از راه دور)",
+       "استفاده از هویت‌های سرقت شده شهروندان غربی",
+       "چرا شرکت‌های مطرح در دام این نیروهای ارزان قیمت می‌افتند؟",
+       "نکات کلیدی برای مصاحبه و احراز هویت فنی در پروژه‌های بین‌المللی"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهایی با تم دارک‌وب و دیاگرام تصویری از مسیر ارتباط کارمند از پیونگ‌یانگ تا لپ‌تاپ کانادا و سرور کارفرما."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_اطلاعات",
+     "#کره_شمالی",
+     "#فریلنسری",
+     "#دورکاری",
+     "#هک",
+     "#CyberSecurity",
+     "#RemoteWork",
+     "#TechScam"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "709d3af123"
+  },
+  {
+   "title": "Anatomy of an AI Kill Chain",
+   "url": "https://ai-killchain.airwars.org",
+   "source": "ai-killchain.airwars.org",
+   "published": "2026-12-03T08:18:38+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 198 امتیاز، 121 کامنت",
+   "signal_value": 198,
+   "discussion_url": "https://news.ycombinator.com/item?id=50742477",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "ai-kill-chain-report",
+   "topic_key": "ai-in-warfare",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "e095c6061f"
+  },
+  {
+   "title": "Agent harnesses need their eBPF",
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "source": "ut-infraai.github.io",
+   "published": "2026-12-03T03:55:54+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 178 امتیاز، 42 کامنت",
+   "signal_value": 178,
+   "discussion_url": "https://news.ycombinator.com/item?id=50740535",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "agent-harness-ebpf",
+   "topic_key": "ai-agents-infra",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "69a7a6e56b"
+  },
+  {
+   "title": "AI adoption is an org design problem",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "source": "cottageindustry.ai",
+   "published": "2026-12-02T18:22:32+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 172 امتیاز، 152 کامنت",
+   "signal_value": 172,
+   "discussion_url": "https://news.ycombinator.com/item?id=50733215",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "ai-adoption-org-design",
+   "topic_key": "ai-enterprise-adoption",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "8aac28745f"
+  },
+  {
+   "title": "Meta Announces IRL App",
+   "url": "https://irl.meta.com/",
+   "source": "irl.meta.com",
+   "published": "2026-12-02T18:07:08+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 163 امتیاز، 190 کامنت",
+   "signal_value": 163,
+   "discussion_url": "https://news.ycombinator.com/item?id=50732953",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "meta-irl-app-launch",
+   "topic_key": "meta-consumer-apps",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "رونمایی متا از اپلیکیشن جدید IRL؛ بازگشت به ارتباطات دنیای واقعی؟",
+   "one_liner_fa": "متا از اپلیکیشن جدیدی به نام IRL رونمایی کرده که تمرکز آن بر تسهیل ارتباطات، رویدادها و قرارهای حضوری و واقعی کاربران است.",
+   "deep": {
+    "id": "3183499cf0",
+    "title_fa": "رونمایی متا از اپلیکیشن جدید IRL؛ بازگشت به ارتباطات دنیای واقعی؟",
+    "summary_fa": "شرکت متا (Meta) از محصول جدیدی به نام IRL در دامنه رسمی irl.meta.com رونمایی کرد. با توجه به نام مخفف IRL (In Real Life) به معنای «در دنیای واقعی»، به نظر می‌رسد این پروژه بر تعاملات غیرمجازی یا سبک جدیدی از شبکه‌های اجتماعی متمرکز است. در حال حاضر جزئیات فنی و پلتفرم نهایی این سرویس هنوز به شکل کامل تشریح نشده است.",
+    "key_points_fa": [
+     "راه‌اندازی توسط متا در آدرس رسمی irl.meta.com ثبت شده است.",
+     "عنوان IRL اشاره به مفهوم 'In Real Life' (در دنیای واقعی) دارد.",
+     "هنوز بیانیه مطبوعاتی و جزئیات دقیق قابلیت‌های آن منتشر نشده است."
+    ],
+    "why_it_matters_fa": "هر زمان متا اپلیکیشن مستقلی معرفی می‌کند، می‌تواند رفتار صدها میلیون کاربر شبکه‌های اجتماعی را تحت تأثیر قرار دهد.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "برنامه جدید زاکربرگ: متا IRL چیست؟",
+      "hook_fa": "متا یه اپ جدید به اسم IRL ثبت کرد! یعنی زاکربرگ خسته شد از دنیای مجازی؟",
+      "angle_fa": "معرفی گذرا و کنجکاوکننده همراه با فراخوان نظرخواهی از مخاطبان درباره اهداف متا.",
+      "outline_fa": [
+       "اسکرین‌شات از دامنه و صفحه irl.meta.com",
+       "معنی واژه IRL و گمانه‌زنی درباره رقابت با پلتفرم‌های ارتباط حضوری و رویدادمحور",
+       "استیکر نظرسنجی: 'به نظرتون موفق میشه یا شکست می‌خوره؟'"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات لندینگ‌پیج رسمی irl.meta.com و آیکون متا."
+     },
+     {
+      "format": "پست",
+      "title_fa": "پروژه مرموز جدید متا: اپلیکیشن IRL معرفی شد",
+      "hook_fa": "متا می‌خواهد ما را از دنیای مجازی بیرون بکشد؟ پروژه جدید مارک زاکربرگ لو رفت.",
+      "angle_fa": "تحلیل استراتژی‌های جدید متا در عرضه اپ‌های جانبی مثل تردز و ارتباط آن با زندگی واقعی.",
+      "outline_fa": [
+       "معرفی خبر انتشار لینک و نام اپلیکیشن IRL توسط متا",
+       "تحلیل کاربردهای احتمالی (برنامه‌ریزی دورهمی‌ها، اشتراک موقعیت مکانی و ...)",
+       "سابقه متا در خرید یا کپی‌برداری از اپلیکیشن‌های نوظهور",
+       "چه زمانی به دست عموم کاربران می‌رسد؟"
+      ],
+      "visual_tip_fa": "تایپوگرافی شیک از لوگوی Meta و کلمه اختصاری IRL در کنار المان‌های بصری موبایلی."
+     }
+    ],
+    "hashtags": [
+     "#متا",
+     "#مارک_زاکربرگ",
+     "#اینستاگرام",
+     "#اپلیکیشن",
+     "#Meta",
+     "#IRL",
+     "#SocialMedia"
+    ],
+    "caution_fa": "هنوز جزئیات کامل و کارکردهای رسمی اپلیکیشن به صورت تفصیلی اعلام نشده و صفحه تنها در مرحله معرفی اولیه است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "3183499cf0"
+  },
+  {
+   "title": "AI 'prepping' for the medium term",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "source": "anil.recoil.org",
+   "published": "2026-12-02T16:04:33+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 159 امتیاز، 180 کامنت",
+   "signal_value": 159,
+   "discussion_url": "https://news.ycombinator.com/item?id=50730923",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "ai-prepping-guide",
+   "topic_key": "ai-societal-impact",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "18bf94fcba"
+  },
+  {
+   "title": "Subminute CI",
+   "url": "https://engineering.moab.com/posts/subminute-ci/",
+   "source": "engineering.moab.com",
+   "published": "2026-12-02T17:54:06+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 158 امتیاز، 63 کامنت",
+   "signal_value": 158,
+   "discussion_url": "https://news.ycombinator.com/item?id=50732761",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "other_tech",
+   "story_key": "subminute-ci-system",
+   "topic_key": "developer-infra",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cd9728a25c"
+  },
+  {
+   "title": "Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning",
+   "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+   "source": "wsj.com",
+   "published": "2026-12-02T17:24:35+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 156 امتیاز، 211 کامنت",
+   "signal_value": 156,
+   "discussion_url": "https://news.ycombinator.com/item?id=50732321",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "ford-carbon-monoxide-recall",
+   "topic_key": "automotive-safety",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6991488925"
+  },
+  {
+   "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+   "url": "https://pryzmera.com/",
+   "source": "pryzmera.com",
+   "published": "2026-12-02T15:27:15+00:00",
+   "origin": "Hacker News",
+   "summary": "In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that would render them at more than a few frames per second. I thought that if we simply converted those paths into triangles the GPU could just blast through them. Today, after more than 5 years and 3 iterations in 3 different languages, I would like to share with you the 3rd iteration of my PDF viewer: Named \"Pryzmera\", I wrote it by hand with the goal to render those CAD PD",
+   "lang": "en",
+   "signal": "Hacker News: 152 امتیاز، 58 کامنت",
+   "signal_value": 152,
+   "discussion_url": "https://news.ycombinator.com/item?id=50730306",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "tools_for_creators",
+   "story_key": "pryzmera-gpu-pdf-viewer",
+   "topic_key": "developer-tools",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0685f416d2"
+  },
+  {
+   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "url": "https://huggingface.co/papers/2612.04362",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-01T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe actio",
+   "lang": "en",
+   "signal": "Hugging Face: 87 رأی",
+   "signal_value": 87,
+   "discussion_url": "https://github.com/MirroS-Lab/EmbodiVerse",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04362.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "embodiverse-physical-ai-benchmark",
+   "topic_key": "robotics-physical-ai",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "71b44e26c3"
+  },
+  {
+   "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+   "url": "https://huggingface.co/papers/2612.03216",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-01T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across understanding, generation, and editing. To address the challenges of direct RGB prediction, we introduce a Dimension Bottleneck into the gated detail-residual pathway and append three Transformer blocks in the pixel prediction head. Furthermore, we construct a progressive training paradigm by incorporating Masked Image Reconstruction during pretraining and continuously co-training on instruction-base",
+   "lang": "en",
+   "signal": "Hugging Face: 67 رأی",
+   "signal_value": 67,
+   "discussion_url": "https://github.com/ernie-research/Beers",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03216.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "beers-pixel-space-vlm",
+   "topic_key": "multimodal-ai-architectures",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d9464fcdb6"
+  },
+  {
+   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+   "url": "https://huggingface.co/papers/2612.04349",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-01T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improves the performance. This finding motivates Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories for 4D QA. Its grounding module identifies the target and required perspective for trajectory construction, while Trajectory-QA MLLM uses the resulting motion evidence to answer questions. Experiments on DSI-Bench and VLM4D demonstrate consistent improvements ov",
+   "lang": "en",
+   "signal": "Hugging Face: 52 رأی",
+   "signal_value": 52,
+   "discussion_url": "https://github.com/cvlab-kaist/Quartet4D",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04349.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "relative-trajectories-4d-mllm",
+   "topic_key": "multimodal-ai-architectures",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "158da71fcb"
+  },
+  {
+   "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+   "url": "https://huggingface.co/papers/2612.01413",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We const",
+   "lang": "en",
+   "signal": "Hugging Face: 52 رأی",
+   "signal_value": 52,
+   "discussion_url": "https://github.com/OpenDCAI/GameFactory-3A",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01413.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "gamebench-llm-eval",
+   "topic_key": "ai-game-development",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6046a83259"
+  },
+  {
+   "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+   "url": "https://huggingface.co/papers/2612.03900",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-01T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND lea",
+   "lang": "en",
+   "signal": "Hugging Face: 48 رأی",
+   "signal_value": 48,
+   "discussion_url": "https://github.com/Tencent-TEXCH/DiffusionPOND",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03900.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "diffusionpond-rl-few-step",
+   "topic_key": "diffusion-models-optimization",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "96027c9cfc"
+  },
+  {
+   "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+   "url": "https://huggingface.co/papers/2612.02557",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches ",
+   "lang": "en",
+   "signal": "Hugging Face: 40 رأی",
+   "signal_value": 40,
+   "discussion_url": "https://github.com/molinx-ai/Neso",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02557.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "neso-robot-use-agent",
+   "topic_key": "robotics-physical-ai",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "668ade81c8"
+  },
+  {
+   "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+   "url": "https://huggingface.co/papers/2612.04169",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-01T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving the static world, and with it the ego motion, underspecified, while frame-level memories grow quickly and cannot tell which cached tokens belong to which instance. We present DriveBlox, a driving video diffusion model conditioned on a code-defined blocks world, a controllable abstraction of the world defined in code that a closed-loop coding agent builds from a single image or video. This representation densely specifies both instance motion and the ego trajectory, and enables instance-level KV caching: each instance's tokens are cached from its most complete observations and re-embedded where its block projects ",
+   "lang": "en",
+   "signal": "Hugging Face: 38 رأی",
+   "signal_value": 38,
+   "discussion_url": "https://github.com/minseop-kwak/DriveBlox",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04169.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "driveblox-driving-video-gen",
+   "topic_key": "autonomous-driving-sims",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b97397cc40"
+  },
+  {
+   "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+   "url": "https://huggingface.co/papers/2612.04359",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-01T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduce an auxiliary depth branch predicting depth from shared features. We incorporate goal-relative supervision to encourage movement toward the destination, and develop a geometry-guided residual consistency loss to promote coherent visual predictions across viewpoints. We construct a CARLA traversal dataset with aligned RGB, depth, and camera poses, and evaluate video-action coherence by comparing p",
+   "lang": "en",
+   "signal": "Hugging Face: 37 رأی",
+   "signal_value": 37,
+   "discussion_url": "https://github.com/cvlab-kaist/WAMderer",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04359.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "wamderer-world-action-model",
+   "topic_key": "world-models-ai",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a58433f71d"
+  },
+  {
+   "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+   "url": "https://huggingface.co/papers/2612.02018",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, execution harness, proxy granularity, prompt engineering, and generative backend. Evaluating only the final videos makes it difficult to assess the contribution of each component or identify key bottlenecks. To disentangle this pipeline, we introduce PrevisWorld, a benchmark organized around three carefully designed proxy levels: spatial blockouts (L1), articulated actions (L2), and detailed part ge",
+   "lang": "en",
+   "signal": "Hugging Face: 23 رأی",
+   "signal_value": 23,
+   "discussion_url": "https://github.com/PrevisWorld/PrevisWorld",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02018.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "previsworld-agentic-video",
+   "topic_key": "ai-video-generation",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "8c9fa35ee0"
+  },
+  {
+   "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+   "url": "https://huggingface.co/papers/2612.02632",
+   "source": "Hugging Face Papers",
+   "published": "2026-11-30T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Diffusion transformers (DiTs) dominate visual generation, yet they still rely on guidance to produce high-quality samples, which comes with its own drawbacks. We identify an overlooked bottleneck in the sampling process: each step computes rich internal features, yet consecutive steps communicate only through the much lower-dimensional sample space. We propose fwDiT, which forwards late-layer features from one sampling step to the next: a trainable projector maps them to forwarded features that are added to the model's input, and a LoRA adapter on the frozen pre-trained model learns to use them. Remarkably, about two epochs of fine-tuning suffice to reduce the unguided ImageNet 256x256 FID of SiT-XL/2 from 8.67 to 1.74 and that of REPA from 6.00 to 1.36, outperforming the pre-trained models with classifier-free guidance (CFG) at a matched sampling budget. Even shorter fine-tuning is effe",
+   "lang": "en",
+   "signal": "Hugging Face: 22 رأی",
+   "signal_value": 22,
+   "discussion_url": "https://github.com/DanielGilo/fwdit",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02632.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "fwdit-cross-step-feature-forwarding",
+   "topic_key": "diffusion-models-optimization",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2517393d1f"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}

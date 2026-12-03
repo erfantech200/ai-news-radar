@@ -1146,7 +1146,35 @@
   "https://openssh.org/pq.html": "2026-12-03",
   "https://8e9f.github.io/amber_eye": "2026-12-03",
   "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking": "2026-12-03",
-  "https://codeberg.org/ziglang/zig/pulls/37793": "2026-12-03"
+  "https://codeberg.org/ziglang/zig/pulls/37793": "2026-12-03",
+  "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03",
+  "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex": "2026-12-03",
+  "https://engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog": "2026-12-03",
+  "https://engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video": "2026-12-03",
+  "https://engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat": "2026-12-03",
+  "https://simonwillison.net/2026/Dec/3/matthew-prince": "2026-12-03",
+  "https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-03",
+  "https://github.com/laravel/go": "2026-12-03",
+  "https://twitter.com/Steve_Yegge/status/2127977854944288923": "2026-12-03",
+  "https://cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396": "2026-12-03",
+  "https://ai-killchain.airwars.org/": "2026-12-03",
+  "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf": "2026-12-03",
+  "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem": "2026-12-03",
+  "https://irl.meta.com/": "2026-12-03",
+  "https://anil.recoil.org/notes/ai-prepping": "2026-12-03",
+  "https://engineering.moab.com/posts/subminute-ci": "2026-12-03",
+  "https://wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8": "2026-12-03",
+  "https://pryzmera.com/": "2026-12-03",
+  "https://huggingface.co/papers/2612.04362": "2026-12-03",
+  "https://huggingface.co/papers/2612.03216": "2026-12-03",
+  "https://huggingface.co/papers/2612.04349": "2026-12-03",
+  "https://huggingface.co/papers/2612.01413": "2026-12-03",
+  "https://huggingface.co/papers/2612.03900": "2026-12-03",
+  "https://huggingface.co/papers/2612.02557": "2026-12-03",
+  "https://huggingface.co/papers/2612.04169": "2026-12-03",
+  "https://huggingface.co/papers/2612.04359": "2026-12-03",
+  "https://huggingface.co/papers/2612.02018": "2026-12-03",
+  "https://huggingface.co/papers/2612.02632": "2026-12-03"
  },
  "reported": [
   {
@@ -1616,6 +1644,36 @@
    "title": "See what 14 builders are making with Gemini 4 models",
    "title_fa": "کاربردهای خلاقانه مدل‌های جدید جمینای ۴ توسط توسعه‌دهندگان",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "title_fa": "عقب‌نشینی اوپن‌ای‌آی: توافق غیرمنتظره با اسپیس‌ایکس بر سر ادیتور محبوب کِرسِر",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "title_fa": "اتحاد تاریخی غول‌های فناوری برای نجات اینترنت از خطر کامپیوترهای کوانتومی",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+   "title_fa": "جن‌سن هوانگ بدون کت چرم همیشگی؛ بازجویی سخت مدیرعامل انویدیا در سنای آمریکا",
+   "url": "https://engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Meta Announces IRL App",
+   "title_fa": "رونمایی متا از اپلیکیشن جدید IRL؛ بازگشت به ارتباطات دنیای واقعی؟",
+   "url": "https://irl.meta.com/"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+   "title_fa": "حمله پلیس کانادا به مزرعه لپ‌تاپی کارمندان جعلی کره شمالی!",
+   "url": "https://cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396"
   }
  ],
  "telegram_chat_id": "925911315"
