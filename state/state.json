@@ -1110,7 +1110,43 @@
   "https://huggingface.co/papers/2612.02431": "2026-12-03",
   "https://huggingface.co/papers/2612.02356": "2026-12-03",
   "https://huggingface.co/papers/2612.02077": "2026-12-03",
-  "https://huggingface.co/papers/2612.02403": "2026-12-03"
+  "https://huggingface.co/papers/2612.02403": "2026-12-03",
+  "https://openai.com/index/the-demand-for-frontier-intelligence": "2026-12-03",
+  "https://openai.com/business/customer-stories/leave-a-nest": "2026-12-03",
+  "https://openai.com/index/expanding-our-salesforce-partnership": "2026-12-03",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": "2026-12-03",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects": "2026-12-03",
+  "https://blog.google/products/ads-commerce/how-to-spot-scam-ads": "2026-12-03",
+  "https://huggingface.co/blog/voice-code-bench": "2026-12-03",
+  "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": "2026-12-03",
+  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity": "2026-12-03",
+  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens": "2026-12-03",
+  "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat": "2026-12-03",
+  "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes": "2026-12-03",
+  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content": "2026-12-03",
+  "https://engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform": "2026-12-03",
+  "https://engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras": "2026-12-03",
+  "https://engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash": "2026-12-03",
+  "https://engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21": "2026-12-03",
+  "https://engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac": "2026-12-03",
+  "https://engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours": "2026-12-03",
+  "https://engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold": "2026-12-03",
+  "https://engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content": "2026-12-03",
+  "https://simonwillison.net/2026/Dec/2/datasette-charts": "2026-12-03",
+  "https://simonwillison.net/2026/Dec/2/datasette": "2026-12-03",
+  "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation": "2026-12-03",
+  "https://words.filippo.io/nsa-advisory": "2026-12-03",
+  "https://dwarkesh.com/p/no-internal-external-gap": "2026-12-03",
+  "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html": "2026-12-03",
+  "https://marcarea.com/weblog/2026/11/04/ai-and-me": "2026-12-03",
+  "https://apple.com/": "2026-12-03",
+  "https://nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880": "2026-12-03",
+  "https://gamemaker.io/en/blog/gamemaker-ai-contributions": "2026-12-03",
+  "https://twitter.com/FortniteStatus/status/2128130519758234032": "2026-12-03",
+  "https://openssh.org/pq.html": "2026-12-03",
+  "https://8e9f.github.io/amber_eye": "2026-12-03",
+  "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking": "2026-12-03",
+  "https://codeberg.org/ziglang/zig/pulls/37793": "2026-12-03"
  },
  "reported": [
   {
@@ -1526,6 +1562,60 @@
    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
    "title_fa": "ورود موکش آمبانی به بازار هوش مصنوعی سازمانی آمریکا با همکاری ۴۸۰ میلیون دلاری اکسنچر",
    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+   "title_fa": "رکوردشکنی وحشتناک هوش مصنوعی: مدل GPT-6.2 Astra سخت‌ترین آزمون هک بریتانیا را ۵ ساعته شکست داد!",
+   "url": "https://engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+   "title_fa": "انقلاب صوتی گوگل: معرفی Gemini 4 Live با مکالمه بدون تأخیر و ترجمه زنده در ۷۰ زبان!",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "title_fa": "حمله هکر خودمختار هوش مصنوعی به پرپلکسیتی برای سرقت توکن‌های گران‌قیمت!",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "title_fa": "خطر شادوبن برای پیج‌ها: قوانین سفت و سخت جدید اینستاگرام برای عکس‌های ساخته‌شده با هوش مصنوعی!",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "title_fa": "برنی سندرز در سنای آمریکا: هوش مصنوعی «وضعیت اضطراری ملی» است؛ خطر نابودی بشریت وجود دارد!",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "title_fa": "هشدار فوری NSA: هرچه سریع‌تر به رمزنگاری پسا-کوانتومی مهاجرت کنید",
+   "url": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "title_fa": "درخواست جنجالی از اوپن‌ای‌آی و آنتروپیک: مدل‌های محرمانه داخلی را عمومی کنید!",
+   "url": "https://dwarkesh.com/p/no-internal-external-gap"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "title_fa": "پروتکل WireGuard v2 با رمزنگاری مقاوم در برابر کوانتوم معرفی شد",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "See what 14 builders are making with Gemini 4 models",
+   "title_fa": "کاربردهای خلاقانه مدل‌های جدید جمینای ۴ توسط توسعه‌دهندگان",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects"
   }
  ],
  "telegram_chat_id": "925911315"

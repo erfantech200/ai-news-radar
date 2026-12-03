@@ -1,0 +1,1616 @@
+{
+ "content": [
+  {
+   "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+   "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+   "source": "Engadget",
+   "published": "2026-12-02T17:28:50+00:00",
+   "origin": "Engadget",
+   "summary": "AISI expected its test to hold \"for a lot longer.\"",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/intro-1796232411.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 9,
+   "worthiness": 9,
+   "category": "model_release",
+   "story_key": "gpt-6-2-astra-breaks-uk-cyber-test",
+   "topic_key": "frontier-model-releases",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "رکوردشکنی وحشتناک هوش مصنوعی: مدل GPT-6.2 Astra سخت‌ترین آزمون هک بریتانیا را ۵ ساعته شکست داد!",
+   "one_liner_fa": "مدل پرچمدار GPT-6.2 Astra اوپن‌ای‌آی توانست پیچیده‌ترین معمای امنیت سایبری دولت بریتانیا را تنها در پنج ساعت حل کند.",
+   "deep": {
+    "id": "221cd20dae",
+    "title_fa": "رکوردشکنی وحشتناک هوش مصنوعی: مدل GPT-6.2 Astra سخت‌ترین آزمون هک بریتانیا را ۵ ساعته شکست داد!",
+    "summary_fa": "مؤسسه امنیت هوش مصنوعی بریتانیا (AISI) شبکه‌ای شبیه‌سازی‌شده به نام Zero Energy طراحی کرده بود که انتظار می‌رفت هیچ مدلی در سال ۲۰۲۶ نتواند به آن نفوذ کند. با این حال، مدل GPT-6.2 Astra متعلق به اوپن‌ای‌آی (OpenAI) در اولین تلاش و در هر ۱۲ بار تکرار موفق شد به این شبکه نفوذ کند. سریع‌ترین نفوذ این مدل تنها ۵ ساعت و ۱۸ دقیقه طول کشید و فقط ۵۰ دلار هزینه توکن داشت. مرکز ملی امنیت سایبری بریتانیا (NCSC) این دستاورد را جهشی بزرگ در توانایی سایبری هوش مصنوعی خوانده و هشدار داده که تحلیل‌های امنیتی پیش از ۲۰۲۵ دیگر منسوخ شده‌اند.",
+    "key_points_fa": [
+     "شبکه شبیه‌سازی‌شده Zero Energy طی ۵ ماه توسط AISI بریتانیا ساخته شده بود.",
+     "سریع‌ترین نفوذ مدل GPT-6.2 Astra ظرف ۵ ساعت و ۱۸ دقیقه و با هزینه حدود ۵۰ دلار توکن انجام شد.",
+     "میانگین زمان نفوذ حدود ۱۵ ساعت با هزینه ۱۶۸ دلار بود و مدل در تمام ۱۲ تلاش به هدف رسید.",
+     "برخلاف آزمایش‌های قبلی، هیچ مسیر نفوذ از پیش تعیین‌شده‌ای در سیستم وجود نداشت و مدل خودش راه ورود را پیدا کرد.",
+     "مدل قدیمی‌تر GPT-5.6 Sol در تمام تلاش‌ها شکست خورده بود، اما GPT-6.2 با موفقیت صددرصدی تست را پشت سر گذاشت.",
+     "نسخه تست‌شده فاقد گاردریل‌های امنیتی (محدودیت‌های موجود در نسخه‌های عمومی) بود."
+    ],
+    "why_it_matters_fa": "این جهش نشان می‌دهد هوش مصنوعی با هزینه بسیار کم می‌تواند شبکه‌های سنتی سازمان‌ها را دور بزند؛ زنگ خطری جدی برای امنیت سایبری شرکت‌ها و زیرساخت‌ها در سراسر جهان.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی هکر شد! نفوذ به سخت‌ترین سیستم امنیتی دنیا فقط با ۵۰ دلار",
+      "hook_fa": "باور می‌کنی با فقط ۵۰ دلار بشه ضد نفوذ‌ترین سیستم امنیتی یک کشور رو هک کرد؟ هوش مصنوعی همین الان انجامش داد!",
+      "angle_fa": "بررسی توانایی ترسناک مدل‌های جدید اوپن‌ای‌آی در حوزه امنیت سایبری و هشدارهای امنیتی جهانی.",
+      "outline_fa": [
+       "توضیح تست مؤسسه امنیت بریتانیا و اینکه قرار بود غیرقابل نفوذ باشه",
+       "آمار خیره‌کننده: ۵ ساعت و ۱۸ دقیقه با ۵۰ دلار هزینه",
+       "مقایسه با مدل‌های نسل قبل و پیدا کردن راه نفوذ بدون هیچ راهنمایی",
+       "هشدار مرکز امنیت سایبری بریتانیا درباره منسوخ شدن سیستم‌های قدیمی"
+      ],
+      "visual_tip_fa": "استفاده از پس‌زمینه کدهای هکینگ، لوگوی OpenAI، تایمر معکوس ۵ ساعت و نمایش نمودار مقایسه مدل‌ها از مقاله."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پرونده ویژه: آیا امنیت سایبری با مدل GPT-6.2 Astra نابود شد؟",
+      "hook_fa": "اگر فکر می‌کردید هکرها ترسناک‌ترین موجودات دنیای دیجیتال هستن، هنوز نسخه جدید هوش مصنوعی رو ندیدید...",
+      "angle_fa": "تحلیل تکنیکال ماجرای تست Zero Energy و عواقب آن برای امنیت اینترنت و کسب‌وکارها.",
+      "outline_fa": [
+       "اسلاید ۱: خلاصه شوکه‌کننده ماجرای نفوذ در ۵ ساعت",
+       "اسلاید ۲: جزئیات تست Zero Energy و تفاوتش با هک‌های معمولی",
+       "اسلاید ۳: جدول مقایسه مدل‌های Sol و Astra در هزینه و زمان نفوذ",
+       "اسلاید ۴: چرا کارشناسان می‌گویند این تازه «حداقل» توانایی این مدل است؟",
+       "اسلاید ۵: هشدار به مدیران IT: سیستم‌های قدیمی رو از دسترس خارج کنید!"
+      ],
+      "visual_tip_fa": "اسلایدهای تیره و نئونی سبک سایبری، همراه با اسکرین‌شات از بیانیه مؤسسه امنیت بریتانیا و آمار هزینه‌ها."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#امنیت_سایبری",
+     "#اوپن_ای_آی",
+     "#هک",
+     "#تکنولوژی",
+     "#OpenAI",
+     "#CyberSecurity"
+    ],
+    "caution_fa": "حواستان باشد اشاره کنید نسخه‌ای که تست شده فاقد محدودیت‌های امنیتی (Guardrails) نسخه عمومی بوده است تا مخاطبان تصور نکنند مدل در دسترس همه می‌تواند مستقیماً هک کند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "221cd20dae"
+  },
+  {
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "Google Blog",
+   "published": "2026-12-02T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__l.width-2200.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__A.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini-audio-a2a-benchmark-ligh.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__T.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-live-translate__benchm.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__b.height-1210.format-webp_RvGwlll.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "gemini-4-live-translate-launch",
+   "topic_key": "google-gemini",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "انقلاب صوتی گوگل: معرفی Gemini 4 Live با مکالمه بدون تأخیر و ترجمه زنده در ۷۰ زبان!",
+   "one_liner_fa": "گوگل نسخه‌های زنده و مترجم بلادرنگ مدل جدید جمینای ۴ (Gemini 4 Live) را معرفی کرد.",
+   "deep": {
+    "id": "bef04c4cd1",
+    "title_fa": "انقلاب صوتی گوگل: معرفی Gemini 4 Live با مکالمه بدون تأخیر و ترجمه زنده در ۷۰ زبان!",
+    "summary_fa": "گوگل رسماً از مدل‌های Gemini 4 Live و Gemini 4 Live Translate رونمایی کرد که تجربه تعامل صوتی و ترجمه همزمان را متحول می‌کنند. تأخیر شروع پاسخ در این نسخه بیش از ۳ برابر کاهش یافته و به ۰.۳۹ ثانیه رسیده است، که باعث می‌شود مکالمه کاملاً طبیعی و بدون مکث‌های آزاردهنده به نظر برسد. مدل ترجمه زنده نیز تأخیر را به زیر ۲ ثانیه رسانده و از بیش از ۷۰ زبان پشتیبانی می‌کند. این قابلیت‌ها از امروز در اپلیکیشن جمینای، گوگل ترنسلیت و Google AI Studio در دسترس هستند و به‌زودی روی عینک هوشمند جدید گوگل نیز عرضه می‌شوند.",
+    "key_points_fa": [
+     "کاهش بیش از ۳ برابری تأخیر صدا در Gemini 4 Live و رسیدن آن به ۰.۳۹ ثانیه (در مقایسه با بیش از ۱ ثانیه در نسل قبل).",
+     "امکان تنظیم سطح تفکر (Thinking Level) برای تعادل میان سرعت در کارهای ساده و استدلال عمیق در کارهای چندمرحله‌ای.",
+     "کاهش زمان شروع ترجمه همزمان به کمتر از ۲ ثانیه (از بیش از ۳ ثانیه قبلی) در بیش از ۷۰ زبان مختلف.",
+     "دسترسی توسعه‌دهندگان به بیش از ۲,۰۰۰ صدای از پیش‌آماده و قابلیت شبیه‌سازی صدا در Google AI Studio.",
+     "عرضه فوری در اپلیکیشن Gemini، گوگل ترنسلیت (Google Translate)، گوگل میت (Google Meet) و عینک هوشمند گوگل (۱۰ دسامبر).",
+     "ارتقای امتیاز شاخص صوتی Tau Voice v2 به ۷۹.۶ درصد در مقایسه با ۶۵.۱ درصد در نسخه قبلی."
+    ],
+    "why_it_matters_fa": "دیگر دوران مکث‌های رباتیک و معطلی در تماس‌های صوتی با هوش مصنوعی تمام شد؛ این ابزار دستیارهای صوتی را آماده ورود به زندگی روزمره و عینک‌های هوشمند کرده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "مکالمه آنی با هوش مصنوعی بدون حتی یک ثانیه معطلی! تست قابلیت جدید گوگل",
+      "hook_fa": "گوگل بالاخره کاری کرد که هوش مصنوعی وسط حرفت مکث نکنه و درست مثل یه آدم صحبت کنه!",
+      "angle_fa": "معرفی تجربه کاربری شگفت‌انگیز مکالمه بلادرنگ با Gemini 4 Live و قابلیت ترجمه همزمان.",
+      "outline_fa": [
+       "نمایش مقایسه مکث آزاردهنده مدل‌های قبلی با سرعت باورنکردنی ۰.۳۹ ثانیه‌ای نسخه جدید",
+       "توضیح قابلیت ترجمه زنده بین بیش از ۷۰ زبان زیر ۲ ثانیه",
+       "اشاره به دسترسی در اپلیکیشن جمینای و عینک جدید گوگل",
+       "دعوت به امتحان رایگان در گوگل ترنسلیت یا اپلیکیشن جمینای"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌ریکورد محیط گفتگوی Gemini Live و تیزرهای منتشرشده در وبلاگ گوگل و بنچمارک‌های مقایسه تاخیر."
+     },
+     {
+      "format": "پست",
+      "title_fa": "هر زبانی رو زنده بفهم! همه چیز درباره Gemini 4 Live و قابلیت‌های جدید گوگل",
+      "hook_fa": "سفر به هر کشوری بدون دونستن زبانش رسماً ممکن شد؛ شاهکار جدید گوگل را ببینید.",
+      "angle_fa": "بررسی جامع ویژگی‌های فنی و کاربردی هر دو مدل معرفی‌شده برای کاربر عادی و دولوپرها.",
+      "outline_fa": [
+       "معرفی دو مدل Gemini 4 Live و Gemini 4 Live Translate",
+       "کاهش چشمگیر تأخیر صوتی و افزایش درک استدلالی",
+       "قابلیت‌های ویژه دولوپرها: ۲ هزار صدا و شبیه‌سازی صوت شخصی",
+       "محصولات میزبان: از گوگل میت تا عینک هوشمند جدید ۱۰ دسامبر"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر گرافیکی وبلاگ گوگل درباره معیارهای S2S AutoMQM و نمودار مقایسه پارتو."
+     }
+    ],
+    "hashtags": [
+     "#گوگل",
+     "#جمینای",
+     "#هوش_مصنوعی",
+     "#ترجمه_همزمان",
+     "#GoogleGemini",
+     "#Gemini4",
+     "#هوش_مصنوعی_صوتی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "bef04c4cd1"
+  },
+  {
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T19:29:16+00:00",
+   "origin": "TechCrunch",
+   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=490",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/10/gold-bars-doj.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "perplexity-autonomous-ai-hacker-caught",
+   "topic_key": "autonomous-ai-threats",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "حمله هکر خودمختار هوش مصنوعی به پرپلکسیتی برای سرقت توکن‌های گران‌قیمت!",
+   "one_liner_fa": "موتور جستجوی پرپلکسیتی (Perplexity) با نفوذ یک ایجنت هوش مصنوعی خودکار برای سرقت توکن‌های کاربری مواجه و مانع از آن شد.",
+   "deep": {
+    "id": "82621b6b31",
+    "title_fa": "حمله هکر خودمختار هوش مصنوعی به پرپلکسیتی برای سرقت توکن‌های گران‌قیمت!",
+    "summary_fa": "موتور جستجوی پرپلکسیتی (Perplexity) اعلام کرد که در هفته اول ماه نوامبر یک حمله سایبری تماماً خودکار و مبتنی بر هوش مصنوعی را دفع کرده است. مهاجمان با جمع‌آوری مخفیانه اطلاعات ورود، در تلاش بودند تا سطح دسترسی خود را ارتقا داده و حساب پرپلکسیتی در سرویس آمازون بدراک (Amazon Bedrock) را بربایند. جالب اینجاست که پرپلکسیتی یکی از سرورهای فرماندهی مهاجم را که روی اینترنت رها شده بود کشف کرد و متوجه شد این حمله با فریم‌ورک متن‌باز Cairn انجام شده است. دو شرکت دیگر نیز به شکل مشابه و با هدف سرقت دسترسی به مدل‌های پیشرو هدف حمله قرار گرفته بودند.",
+    "key_points_fa": [
+     "حمله در طول هفته اول نوامبر رخ داده و هدف آن ارتقای سطح دسترسی سرورها بوده است.",
+     "هدف اصلی نفوذ، ربودن دسترسی حساب Amazon Bedrock برای استفاده رایگان از مدل‌های پیشرفته بوده است.",
+     "مهاجم از یک ابزار متن‌باز خودکار هک هوش مصنوعی به نام Cairn (مشابه Artex) استفاده کرده است.",
+     "پرپلکسیتی موفق شد به دلیل بی‌دقتی مهاجمان، به سرور فرماندهی و کنترل (C2) حمله دسترسی پیدا کند.",
+     "حداقل دو شرکت دیگر نیز به‌طور مشابه هدف این کمپین سرقت دسترسی مدل‌ها قرار گرفته‌اند."
+    ],
+    "why_it_matters_fa": "این حادثه نشان می‌دهد هوش‌های مصنوعی خودمختار اکنون در دست هکرها برای سرقت منابع گران‌قیمت پردازشی و توکن مدل‌ها به‌کار گرفته می‌شوند و نبرد امنیت سایبری وارد فاز هوش علیه هوش شده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی علیه هوش مصنوعی! حمله هکر ناشناس به پرپلکسیتی",
+      "hook_fa": "باور می‌کنید هکرهای هوش مصنوعی دارن به شرکت‌های هوش مصنوعی حمله می‌کنن تا توکن‌های چند هزار دلاری بدزدن؟",
+      "angle_fa": "داستان جذاب و اکشن نبرد امنیتی پرپلکسیتی با ابزار هک خودکار Cairn.",
+      "outline_fa": [
+       "معرفی ماجرای حمله به پرپلکسیتی در هفته اول نوامبر",
+       "هدف مهاجم چی بود؟ سرقت اکانت آمازون و دسترسی رایگان به قوی‌ترین مدل‌ها",
+       "اشتباه عجیب هکر و لو رفتن سرور فرماندهی",
+       "نتیجه‌گیری: آغاز عصر جنگ ربات‌های هکر با ربات‌های مدافع"
+      ],
+      "visual_tip_fa": "تصاویر گرافیکی از لوگوی Perplexity و کدهای سرور C2، با ترنزیشن‌های سریع و افکت‌های سایبری."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت پرده هک پرپلکسیتی چی بود؟",
+      "hook_fa": "چرا این روزها دسترسی به توکن‌های هوش مصنوعی از بیت‌کوین هم باارزش‌تر شده؟",
+      "angle_fa": "روایت مرحله به مرحله حمله هکری به همراه نظرسنجی از مخاطبان درباره امنیت داده‌ها.",
+      "outline_fa": [
+       "استوری ۱: خبر حمله به پرپلکسیتی و دفع موفق آن",
+       "استوری ۲: توضیح ابزار متن‌باز هک Cairn",
+       "استوری ۳: چرایی ارزش توکن‌های Amazon Bedrock برای هکرها",
+       "استوری ۴: نظرسنجی: آیا هوش مصنوعی در نهایت اینترنت رو ناامن‌تر می‌کنه یا امن‌تر؟"
+      ],
+      "visual_tip_fa": "طراحی استوری متنی با تم مشکی و المان‌های پرپلکسیتی و استیکر نظرسنجی (Poll)."
+     }
+    ],
+    "hashtags": [
+     "#پرپلکسیتی",
+     "#هوش_مصنوعی",
+     "#امنیت_اطلاعات",
+     "#هک",
+     "#Perplexity",
+     "#CyberAttack",
+     "#AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "82621b6b31"
+  },
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T16:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/IG_-3-up-AI-notice-and-camera-capture_16x9-black.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/l-intro-1796166701.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "meta-instagram-crackdown-realistic-ai",
+   "topic_key": "meta-ai-labeling",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "خطر شادوبن برای پیج‌ها: قوانین سفت و سخت جدید اینستاگرام برای عکس‌های ساخته‌شده با هوش مصنوعی!",
+   "one_liner_fa": "متا اعلام کرد تولیدکنندگانی که محتوای واقع‌گرایانه ساخته‌شده با هوش مصنوعی را اعلام نکنند، با افت شدید بازدید مواجه خواهند شد.",
+   "deep": {
+    "id": "36a210309c",
+    "title_fa": "خطر شادوبن برای پیج‌ها: قوانین سفت و سخت جدید اینستاگرام برای عکس‌های ساخته‌شده با هوش مصنوعی!",
+    "summary_fa": "اینستاگرام رسماً اعلام کرد که از این پس با محتواهای واقع‌گرایانه (Realistic) ساخته‌شده با هوش مصنوعی که برچسب‌گذاری نشده باشند برخورد جدی خواهد کرد. تصاویری که بدون درج لیبل هوش مصنوعی منتشر شوند و شبیه به عکس‌های واقعی باشند، از ورود به بخش پیشنهادات (اکسپلور و ریلز برای مخاطبان جدید) محروم خواهند شد. پیج‌هایی که مکرراً این قانون را نقض کنند به‌طور کامل از پیشنهادات حذف می‌شوند. با این حال محتواهای فانتزی، کارتونی یا ویرایش‌های جزئی نیازی به زدن برچسب نخواهند داشت.",
+    "key_points_fa": [
+     "محتوای واقع‌گرایانه‌ای که به جای عکس واقعی اشتباه گرفته شود حتماً باید برچسب AI داشته باشد.",
+     "محتواهای بدون برچسب، محدود شده و در بخش توصیه‌ها (اکسپلور/Reels به مخاطبان جدید) نشان داده نخواهند شد.",
+     "اکانت‌هایی که چند بار این قانون را نقض کنند، به طور کامل شانس ورود به بخش پیشنهادات را از دست می‌دهند.",
+     "قبل از انتشار پست، اگر اینستاگرام سیگنال‌های تولید با هوش مصنوعی را تشخیص دهد، به کریتور هشدار می‌دهد.",
+     "محتوای فانتزی، کارتون، آثار هنری دیجیتال و ادیت‌های جزئی نیاز به درج برچسب ندارند.",
+     "برچسب جدیدی با نام Captured with a camera برای تصاویر اصیل دوربین عکاسی فعال شده است."
+    ],
+    "why_it_matters_fa": "برای تمام بلاگرها، تولیدکنندگان محتوا و ادمین‌های اینستاگرام حیاتی است تا فرمت جدید برچسب‌گذاری را رعایت کنند و با افت شدید بازدید و عدم ورود به اکسپلور مواجه نشوند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هشدار فوری به تولیدکننده‌های محتوا: این اشتباه پیجت رو به باد میده!",
+      "hook_fa": "اگه با هوش مصنوعی عکس می‌سازی و این تیک رو نزنی، اینستاگرام رسماً پیجت رو از اکسپلور حذف می‌کنه!",
+      "angle_fa": "آموزش دقیق سیاست جدید اینستاگرام برای جلوگیری از افت ریچ و شادوبن پیج‌ها.",
+      "outline_fa": [
+       "توضیح قانون جدید اینستاگرام برای محدود کردن تصاویر هوش مصنوعی بدون لیبل",
+       "کدوم محتواها جریمه میشن؟ (واقع‌گرایانه در برابر کارتونی)",
+       "معرفی هشدار پیش از انتشار و برچسب Captured with a camera",
+       "راه‌حل: چطور عکس‌هامون رو منتشر کنیم تا پیجمون جریمه نشه؟"
+      ],
+      "visual_tip_fa": "فیلم از صفحه گوشی هنگام پست گذاشتن و نشان دادن گزینه برچسب هوش مصنوعی و اسکرین‌شات از اعلان هشدار متا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "راهنمای نجات پیج از قوانین جدید هوش مصنوعی اینستاگرام",
+      "hook_fa": "از امروز اگر این قانون جدید متا رو رعایت نکنی، بازدید صفر میشه! ورق بزن تا یاد بگیری...",
+      "angle_fa": "چک‌لیست آموزشی و تصویری برای سازندگان محتوا درباره قوانین جدید متای اینستاگرام و فیس‌بوک.",
+      "outline_fa": [
+       "اسلاید ۱: خلاصه تصمیم جدید اینستاگرام و عواقب نزدن برچسب",
+       "اسلاید ۲: مقایسه تصویری: چه عکسی برچسب می‌خواد و چه عکسی معافه؟",
+       "اسلاید ۳: سیستم تشخیص خودکار اینستاگرام چطور کار می‌کنه؟",
+       "اسلاید ۴: تغییرات فیس‌بوک و برچسب AI-generated Page",
+       "اسلاید ۵: ۳ نکته کلیدی برای حفظ بازدید و نجات از شادوبن"
+      ],
+      "visual_tip_fa": "تصاویر مقایسه‌ای چهره هوش مصنوعی و عکس واقعی با علامت تیک و ضربدر قرمز، اسکرین‌شات‌های محیط اینستاگرام."
+     }
+    ],
+    "hashtags": [
+     "#اینستاگرام",
+     "#اکسپلور_اینستاگرام",
+     "#هوش_مصنوعی",
+     "#تولید_محتوا",
+     "#الگوریتم_اینستاگرام",
+     "#InstagramAI",
+     "#Meta"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "36a210309c"
+  },
+  {
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T20:46:53+00:00",
+   "origin": "TechCrunch",
+   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/SenSanders/status/2128197483276726560?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "bernie-sanders-ai-national-emergency",
+   "topic_key": "ai-regulation-politics",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "برنی سندرز در سنای آمریکا: هوش مصنوعی «وضعیت اضطراری ملی» است؛ خطر نابودی بشریت وجود دارد!",
+   "one_liner_fa": "سناتور برنی سندرز با بحرانی خواندن سرعت پیشرفت هوش مصنوعی، از کنگره خواست جلوی یک فاجعه انسانی را بگیرد.",
+   "deep": {
+    "id": "de332f5138",
+    "title_fa": "برنی سندرز در سنای آمریکا: هوش مصنوعی «وضعیت اضطراری ملی» است؛ خطر نابودی بشریت وجود دارد!",
+    "summary_fa": "سناتور برنی سندرز (Bernie Sanders) در صحن سنای آمریکا با نطقی آتشین، توسعه کنترل‌نشده هوش مصنوعی را یک وضعیت اضطراری ملی اعلام کرد و خواستار تصویب فوری قانونی برای توقف پیشرفت مدل‌های پیشرفته و منع ساخت ابرهوش مصنوعی (Superintelligence) شد. او با استناد به هشدارهای دانشمندان پیشگام هوش مصنوعی از جمله جفری هینتون و یوشوا بنجیو و همچنین بیانیه‌های اخیر مدیران ارشد شرکت‌های اوپن‌ای‌آی و آنتروپیک تأکید کرد که شانس نابودی نژاد بشر توسط این فناوری بسیار جدی است و کنگره نباید اجازه دهد غول‌های فناوری بدون نظارت پیش بروند.",
+    "key_points_fa": [
+     "سندرز هوش مصنوعی را وضعیت اضطراری ملی نامید و خواستار کنترل سخت‌گیرانه کنگره شد.",
+     "او به سخنان پدران معنوی هوش مصنوعی (جفری هینتون و یوشوا بنجیو) درباره احتمال نابودی بشریت استناد کرد.",
+     "اشاره به بیانیه مشترک روز دوشنبه مدیران ارشد اوپن‌ای‌آی (سم آلتمن و گرگ براکمن) و آنتروپیک مبنی بر لزوم کاهش سرعت پیشرفت.",
+     "اشاره به مخالفت افکار عمومی: از ۴۷ همه‌پرسی محلی در آمریکا درباره ساخت دیتاسنترهای هوش مصنوعی، تنها ۱ مورد رأی آورد.",
+     "هم‌زمانی نطق با بازجویی ۱۲ ساعته از جنسن هوانگ (مدیرعامل انویدیا) در مجلس نمایندگان آمریکا درباره انحراف تراشه‌ها به چین."
+    ],
+    "why_it_matters_fa": "اگر قانون‌گذاران آمریکایی وارد فاز توقف اجباری یا محدودسازی مدل‌های مرزی شوند، چرخه انتشار نسخه‌های بعدی مثل GPT-5 و کلود ۴ کاملاً کند شده و اینترنت جهانی دچار تغییرات بنیادین خواهد شد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "سندرز در سنا: هوش مصنوعی انسان‌ها را منقرض می‌کند! دستور توقف صادر می‌شود؟",
+      "hook_fa": "امروز در کنگره آمریکا وضعیت اضطراری اعلام شد؛ سناتور معروف می‌گه ممکنه هوش مصنوعی نسل انسان رو نابود کنه!",
+      "angle_fa": "بررسی ابعاد سیاسی و پیامدهای درخواست سیاست‌مداران ارشد آمریکایی برای توقف هوش مصنوعی.",
+      "outline_fa": [
+       "پخش بریده‌ای از نطق پرشور برنی سندرز در صحن سنا",
+       "استناد سندرز به مخترعان هوش مصنوعی و حتی بیانیه خود سم آلتمن",
+       "داستان مخالفت مردم آمریکا با ساخت دیتاسنترها",
+       "آیا اصلاً امکان توقف هوش مصنوعی در رقابت با چین وجود دارد؟"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوی ضمیمه‌شده توییت برنی سندرز در صحن سنا، تصاویر هینتون و بنجیو و جلسه بازجویی جنسن هوانگ."
+     },
+     {
+      "format": "پست",
+      "title_fa": "زنگ خطر برای آینده AI: آیا توسعه ابرهوش مصنوعی متوقف می‌شود؟",
+      "hook_fa": "وقتی هم خود سازندگان هوش مصنوعی و هم سیاست‌مداران خواستار ترمز کشیدن میشن، یعنی واقعاً اتفاقی در راهه؟",
+      "angle_fa": "تحلیل موشکافانه تقابل توسعه شتابان غول‌های سیلیکون ولی و هشدارهای فاجعه اگزیستانسیال.",
+      "outline_fa": [
+       "اظهارات سندرز و اعلام وضعیت اضطراری ملی",
+       "مرور هشدارهای جفری هینتون و پژوهشگرانی که شرکت‌ها را ترک کرده‌اند",
+       "موضع عجیب روسای اوپن‌ای‌آی و آنتروپیک: آماده‌ایم سرعت را کم کنیم",
+       "چالش اصلی: اگر آمریکا ترمز را بکشد، وضعیت پیشرفت چین چه خواهد شد؟"
+      ],
+      "visual_tip_fa": "ترکیب پرتره برنی سندرز با المان‌های تراشه‌های انویدیا و لوگوهای اوپن‌ای‌آی و آنتروپیک با تم خبری مستند."
+     }
+    ],
+    "hashtags": [
+     "#برنی_سندرز",
+     "#اخبار_تکنولوژی",
+     "#هوش_مصنوعی",
+     "#آینده_بشریت",
+     "#قوانین_هوش_مصنوعی",
+     "#BernieSanders",
+     "#AI"
+    ],
+    "caution_fa": "در تحلیل توجه داشته باشید که این یک نطق و پیشنهاد قانون‌گذاری است و هنوز هیچ قانونی برای توقف پیشرفت تصویب نشده است؛ از بزرگ‌نمایی اغراق‌آمیز درباره توقف قطعی خودداری کنید."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "de332f5138"
+  }
+ ],
+ "others": [
+  {
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "source": "nsa.gov",
+   "published": "2026-12-02T15:52:27+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 1532 امتیاز، 849 کامنت",
+   "signal_value": 1532,
+   "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+   "media": [],
+   "also_covered_by": [
+    "words.filippo.io"
+   ],
+   "importance": 8,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "nsa-advisory-immediate-pqc-transition",
+   "topic_key": "post-quantum-cryptography",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "هشدار فوری NSA: هرچه سریع‌تر به رمزنگاری پسا-کوانتومی مهاجرت کنید",
+   "one_liner_fa": "آژانس امنیت ملی آمریکا (NSA) به دلیل جهش‌های اخیر در هوش مصنوعی و محاسبات کوانتومی، دستور مهاجرت فوری به پروتکل‌های رمزنگاری جدید صادر کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": true,
+   "id": "1743731249"
+  },
+  {
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "source": "dwarkesh.com",
+   "published": "2026-12-02T20:28:54+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 475 امتیاز، 307 کامنت",
+   "signal_value": 475,
+   "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "debate-release-secret-internal-models",
+   "topic_key": "ai-safety-transparency",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "درخواست جنجالی از اوپن‌ای‌آی و آنتروپیک: مدل‌های محرمانه داخلی را عمومی کنید!",
+   "one_liner_fa": "کارشناسان تکنولوژی خواهان شفافیت شرکت‌های هوش مصنوعی و انتشار عمومی مدل‌های قدرتمندی شدند که پشت درهای بسته نگهداری می‌شوند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "076a2847d4"
+  },
+  {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "source": "lists.zx2c4.com",
+   "published": "2026-12-02T21:26:00+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 380 امتیاز، 88 کامنت",
+   "signal_value": 380,
+   "discussion_url": "https://news.ycombinator.com/item?id=50736464",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "wireguard-v2-post-quantum",
+   "topic_key": "post-quantum-cryptography",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "پروتکل WireGuard v2 با رمزنگاری مقاوم در برابر کوانتوم معرفی شد",
+   "one_liner_fa": "خالق وایرگارد به دنبال اکتشافات اخیر هوش مصنوعی در علم رمزنگاری، نسخه دوم این پروتکل امنیتی را مجهز به الگوریتم‌های پسا-کوانتومی کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "902bface95"
+  },
+  {
+   "title": "See what 14 builders are making with Gemini 4 models",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+   "source": "Google Blog",
+   "published": "2026-12-02T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Collage of a neon skyline, pixel-art switch, red butterfly, basketball shot chart, sailboat, and stained-glass block tower.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "gemini-4-showcase-creators",
+   "topic_key": "google-gemini",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "کاربردهای خلاقانه مدل‌های جدید جمینای ۴ توسط توسعه‌دهندگان",
+   "one_liner_fa": "گوگل پروژه‌های جذاب و متنوعی از ۱۴ سازنده را به نمایش گذاشت که با مدل‌های خانواده جمینای ۴ (Gemini 4) ساخته شده‌اند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cd9cee1b01"
+  }
+ ],
+ "scored": [
+  {
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "OpenAI",
+   "published": "2026-12-02T20:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "openai-economic-research-frontier-intelligence",
+   "topic_key": "enterprise-ai-adoption",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f2921a4160"
+  },
+  {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "OpenAI",
+   "published": "2026-12-02T01:05:00+00:00",
+   "origin": "OpenAI",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "product_launch",
+   "story_key": "openai-salesforce-dots-partnership",
+   "topic_key": "openai-dots",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a7ba952ed8"
+  },
+  {
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "Google Blog",
+   "published": "2026-12-02T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__l.width-2200.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__A.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini-audio-a2a-benchmark-ligh.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__T.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-live-translate__benchm.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/S2ST_Gemini_4_Live_Translate__b.height-1210.format-webp_RvGwlll.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "gemini-4-live-translate-launch",
+   "topic_key": "google-gemini",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "انقلاب صوتی گوگل: معرفی Gemini 4 Live با مکالمه بدون تأخیر و ترجمه زنده در ۷۰ زبان!",
+   "one_liner_fa": "گوگل نسخه‌های زنده و مترجم بلادرنگ مدل جدید جمینای ۴ (Gemini 4 Live) را معرفی کرد.",
+   "deep": {
+    "id": "bef04c4cd1",
+    "title_fa": "انقلاب صوتی گوگل: معرفی Gemini 4 Live با مکالمه بدون تأخیر و ترجمه زنده در ۷۰ زبان!",
+    "summary_fa": "گوگل رسماً از مدل‌های Gemini 4 Live و Gemini 4 Live Translate رونمایی کرد که تجربه تعامل صوتی و ترجمه همزمان را متحول می‌کنند. تأخیر شروع پاسخ در این نسخه بیش از ۳ برابر کاهش یافته و به ۰.۳۹ ثانیه رسیده است، که باعث می‌شود مکالمه کاملاً طبیعی و بدون مکث‌های آزاردهنده به نظر برسد. مدل ترجمه زنده نیز تأخیر را به زیر ۲ ثانیه رسانده و از بیش از ۷۰ زبان پشتیبانی می‌کند. این قابلیت‌ها از امروز در اپلیکیشن جمینای، گوگل ترنسلیت و Google AI Studio در دسترس هستند و به‌زودی روی عینک هوشمند جدید گوگل نیز عرضه می‌شوند.",
+    "key_points_fa": [
+     "کاهش بیش از ۳ برابری تأخیر صدا در Gemini 4 Live و رسیدن آن به ۰.۳۹ ثانیه (در مقایسه با بیش از ۱ ثانیه در نسل قبل).",
+     "امکان تنظیم سطح تفکر (Thinking Level) برای تعادل میان سرعت در کارهای ساده و استدلال عمیق در کارهای چندمرحله‌ای.",
+     "کاهش زمان شروع ترجمه همزمان به کمتر از ۲ ثانیه (از بیش از ۳ ثانیه قبلی) در بیش از ۷۰ زبان مختلف.",
+     "دسترسی توسعه‌دهندگان به بیش از ۲,۰۰۰ صدای از پیش‌آماده و قابلیت شبیه‌سازی صدا در Google AI Studio.",
+     "عرضه فوری در اپلیکیشن Gemini، گوگل ترنسلیت (Google Translate)، گوگل میت (Google Meet) و عینک هوشمند گوگل (۱۰ دسامبر).",
+     "ارتقای امتیاز شاخص صوتی Tau Voice v2 به ۷۹.۶ درصد در مقایسه با ۶۵.۱ درصد در نسخه قبلی."
+    ],
+    "why_it_matters_fa": "دیگر دوران مکث‌های رباتیک و معطلی در تماس‌های صوتی با هوش مصنوعی تمام شد؛ این ابزار دستیارهای صوتی را آماده ورود به زندگی روزمره و عینک‌های هوشمند کرده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "مکالمه آنی با هوش مصنوعی بدون حتی یک ثانیه معطلی! تست قابلیت جدید گوگل",
+      "hook_fa": "گوگل بالاخره کاری کرد که هوش مصنوعی وسط حرفت مکث نکنه و درست مثل یه آدم صحبت کنه!",
+      "angle_fa": "معرفی تجربه کاربری شگفت‌انگیز مکالمه بلادرنگ با Gemini 4 Live و قابلیت ترجمه همزمان.",
+      "outline_fa": [
+       "نمایش مقایسه مکث آزاردهنده مدل‌های قبلی با سرعت باورنکردنی ۰.۳۹ ثانیه‌ای نسخه جدید",
+       "توضیح قابلیت ترجمه زنده بین بیش از ۷۰ زبان زیر ۲ ثانیه",
+       "اشاره به دسترسی در اپلیکیشن جمینای و عینک جدید گوگل",
+       "دعوت به امتحان رایگان در گوگل ترنسلیت یا اپلیکیشن جمینای"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌ریکورد محیط گفتگوی Gemini Live و تیزرهای منتشرشده در وبلاگ گوگل و بنچمارک‌های مقایسه تاخیر."
+     },
+     {
+      "format": "پست",
+      "title_fa": "هر زبانی رو زنده بفهم! همه چیز درباره Gemini 4 Live و قابلیت‌های جدید گوگل",
+      "hook_fa": "سفر به هر کشوری بدون دونستن زبانش رسماً ممکن شد؛ شاهکار جدید گوگل را ببینید.",
+      "angle_fa": "بررسی جامع ویژگی‌های فنی و کاربردی هر دو مدل معرفی‌شده برای کاربر عادی و دولوپرها.",
+      "outline_fa": [
+       "معرفی دو مدل Gemini 4 Live و Gemini 4 Live Translate",
+       "کاهش چشمگیر تأخیر صوتی و افزایش درک استدلالی",
+       "قابلیت‌های ویژه دولوپرها: ۲ هزار صدا و شبیه‌سازی صوت شخصی",
+       "محصولات میزبان: از گوگل میت تا عینک هوشمند جدید ۱۰ دسامبر"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر گرافیکی وبلاگ گوگل درباره معیارهای S2S AutoMQM و نمودار مقایسه پارتو."
+     }
+    ],
+    "hashtags": [
+     "#گوگل",
+     "#جمینای",
+     "#هوش_مصنوعی",
+     "#ترجمه_همزمان",
+     "#GoogleGemini",
+     "#Gemini4",
+     "#هوش_مصنوعی_صوتی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "bef04c4cd1"
+  },
+  {
+   "title": "See what 14 builders are making with Gemini 4 models",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+   "source": "Google Blog",
+   "published": "2026-12-02T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Collage of a neon skyline, pixel-art switch, red butterfly, basketball shot chart, sailboat, and stained-glass block tower.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "gemini-4-showcase-creators",
+   "topic_key": "google-gemini",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "کاربردهای خلاقانه مدل‌های جدید جمینای ۴ توسط توسعه‌دهندگان",
+   "one_liner_fa": "گوگل پروژه‌های جذاب و متنوعی از ۱۴ سازنده را به نمایش گذاشت که با مدل‌های خانواده جمینای ۴ (Gemini 4) ساخته شده‌اند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cd9cee1b01"
+  },
+  {
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-02T00:00:00+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "open_source",
+   "story_key": "voice-code-bench-hf-asr",
+   "topic_key": "open-source-ai-evals",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d477ee79a8"
+  },
+  {
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T20:46:53+00:00",
+   "origin": "TechCrunch",
+   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/SenSanders/status/2128197483276726560?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "bernie-sanders-ai-national-emergency",
+   "topic_key": "ai-regulation-politics",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "برنی سندرز در سنای آمریکا: هوش مصنوعی «وضعیت اضطراری ملی» است؛ خطر نابودی بشریت وجود دارد!",
+   "one_liner_fa": "سناتور برنی سندرز با بحرانی خواندن سرعت پیشرفت هوش مصنوعی، از کنگره خواست جلوی یک فاجعه انسانی را بگیرد.",
+   "deep": {
+    "id": "de332f5138",
+    "title_fa": "برنی سندرز در سنای آمریکا: هوش مصنوعی «وضعیت اضطراری ملی» است؛ خطر نابودی بشریت وجود دارد!",
+    "summary_fa": "سناتور برنی سندرز (Bernie Sanders) در صحن سنای آمریکا با نطقی آتشین، توسعه کنترل‌نشده هوش مصنوعی را یک وضعیت اضطراری ملی اعلام کرد و خواستار تصویب فوری قانونی برای توقف پیشرفت مدل‌های پیشرفته و منع ساخت ابرهوش مصنوعی (Superintelligence) شد. او با استناد به هشدارهای دانشمندان پیشگام هوش مصنوعی از جمله جفری هینتون و یوشوا بنجیو و همچنین بیانیه‌های اخیر مدیران ارشد شرکت‌های اوپن‌ای‌آی و آنتروپیک تأکید کرد که شانس نابودی نژاد بشر توسط این فناوری بسیار جدی است و کنگره نباید اجازه دهد غول‌های فناوری بدون نظارت پیش بروند.",
+    "key_points_fa": [
+     "سندرز هوش مصنوعی را وضعیت اضطراری ملی نامید و خواستار کنترل سخت‌گیرانه کنگره شد.",
+     "او به سخنان پدران معنوی هوش مصنوعی (جفری هینتون و یوشوا بنجیو) درباره احتمال نابودی بشریت استناد کرد.",
+     "اشاره به بیانیه مشترک روز دوشنبه مدیران ارشد اوپن‌ای‌آی (سم آلتمن و گرگ براکمن) و آنتروپیک مبنی بر لزوم کاهش سرعت پیشرفت.",
+     "اشاره به مخالفت افکار عمومی: از ۴۷ همه‌پرسی محلی در آمریکا درباره ساخت دیتاسنترهای هوش مصنوعی، تنها ۱ مورد رأی آورد.",
+     "هم‌زمانی نطق با بازجویی ۱۲ ساعته از جنسن هوانگ (مدیرعامل انویدیا) در مجلس نمایندگان آمریکا درباره انحراف تراشه‌ها به چین."
+    ],
+    "why_it_matters_fa": "اگر قانون‌گذاران آمریکایی وارد فاز توقف اجباری یا محدودسازی مدل‌های مرزی شوند، چرخه انتشار نسخه‌های بعدی مثل GPT-5 و کلود ۴ کاملاً کند شده و اینترنت جهانی دچار تغییرات بنیادین خواهد شد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "سندرز در سنا: هوش مصنوعی انسان‌ها را منقرض می‌کند! دستور توقف صادر می‌شود؟",
+      "hook_fa": "امروز در کنگره آمریکا وضعیت اضطراری اعلام شد؛ سناتور معروف می‌گه ممکنه هوش مصنوعی نسل انسان رو نابود کنه!",
+      "angle_fa": "بررسی ابعاد سیاسی و پیامدهای درخواست سیاست‌مداران ارشد آمریکایی برای توقف هوش مصنوعی.",
+      "outline_fa": [
+       "پخش بریده‌ای از نطق پرشور برنی سندرز در صحن سنا",
+       "استناد سندرز به مخترعان هوش مصنوعی و حتی بیانیه خود سم آلتمن",
+       "داستان مخالفت مردم آمریکا با ساخت دیتاسنترها",
+       "آیا اصلاً امکان توقف هوش مصنوعی در رقابت با چین وجود دارد؟"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوی ضمیمه‌شده توییت برنی سندرز در صحن سنا، تصاویر هینتون و بنجیو و جلسه بازجویی جنسن هوانگ."
+     },
+     {
+      "format": "پست",
+      "title_fa": "زنگ خطر برای آینده AI: آیا توسعه ابرهوش مصنوعی متوقف می‌شود؟",
+      "hook_fa": "وقتی هم خود سازندگان هوش مصنوعی و هم سیاست‌مداران خواستار ترمز کشیدن میشن، یعنی واقعاً اتفاقی در راهه؟",
+      "angle_fa": "تحلیل موشکافانه تقابل توسعه شتابان غول‌های سیلیکون ولی و هشدارهای فاجعه اگزیستانسیال.",
+      "outline_fa": [
+       "اظهارات سندرز و اعلام وضعیت اضطراری ملی",
+       "مرور هشدارهای جفری هینتون و پژوهشگرانی که شرکت‌ها را ترک کرده‌اند",
+       "موضع عجیب روسای اوپن‌ای‌آی و آنتروپیک: آماده‌ایم سرعت را کم کنیم",
+       "چالش اصلی: اگر آمریکا ترمز را بکشد، وضعیت پیشرفت چین چه خواهد شد؟"
+      ],
+      "visual_tip_fa": "ترکیب پرتره برنی سندرز با المان‌های تراشه‌های انویدیا و لوگوهای اوپن‌ای‌آی و آنتروپیک با تم خبری مستند."
+     }
+    ],
+    "hashtags": [
+     "#برنی_سندرز",
+     "#اخبار_تکنولوژی",
+     "#هوش_مصنوعی",
+     "#آینده_بشریت",
+     "#قوانین_هوش_مصنوعی",
+     "#BernieSanders",
+     "#AI"
+    ],
+    "caution_fa": "در تحلیل توجه داشته باشید که این یک نطق و پیشنهاد قانون‌گذاری است و هنوز هیچ قانونی برای توقف پیشرفت تصویب نشده است؛ از بزرگ‌نمایی اغراق‌آمیز درباره توقف قطعی خودداری کنید."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "de332f5138"
+  },
+  {
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T19:29:16+00:00",
+   "origin": "TechCrunch",
+   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=490",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2023/10/telehealth.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/10/gold-bars-doj.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "perplexity-autonomous-ai-hacker-caught",
+   "topic_key": "autonomous-ai-threats",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "حمله هکر خودمختار هوش مصنوعی به پرپلکسیتی برای سرقت توکن‌های گران‌قیمت!",
+   "one_liner_fa": "موتور جستجوی پرپلکسیتی (Perplexity) با نفوذ یک ایجنت هوش مصنوعی خودکار برای سرقت توکن‌های کاربری مواجه و مانع از آن شد.",
+   "deep": {
+    "id": "82621b6b31",
+    "title_fa": "حمله هکر خودمختار هوش مصنوعی به پرپلکسیتی برای سرقت توکن‌های گران‌قیمت!",
+    "summary_fa": "موتور جستجوی پرپلکسیتی (Perplexity) اعلام کرد که در هفته اول ماه نوامبر یک حمله سایبری تماماً خودکار و مبتنی بر هوش مصنوعی را دفع کرده است. مهاجمان با جمع‌آوری مخفیانه اطلاعات ورود، در تلاش بودند تا سطح دسترسی خود را ارتقا داده و حساب پرپلکسیتی در سرویس آمازون بدراک (Amazon Bedrock) را بربایند. جالب اینجاست که پرپلکسیتی یکی از سرورهای فرماندهی مهاجم را که روی اینترنت رها شده بود کشف کرد و متوجه شد این حمله با فریم‌ورک متن‌باز Cairn انجام شده است. دو شرکت دیگر نیز به شکل مشابه و با هدف سرقت دسترسی به مدل‌های پیشرو هدف حمله قرار گرفته بودند.",
+    "key_points_fa": [
+     "حمله در طول هفته اول نوامبر رخ داده و هدف آن ارتقای سطح دسترسی سرورها بوده است.",
+     "هدف اصلی نفوذ، ربودن دسترسی حساب Amazon Bedrock برای استفاده رایگان از مدل‌های پیشرفته بوده است.",
+     "مهاجم از یک ابزار متن‌باز خودکار هک هوش مصنوعی به نام Cairn (مشابه Artex) استفاده کرده است.",
+     "پرپلکسیتی موفق شد به دلیل بی‌دقتی مهاجمان، به سرور فرماندهی و کنترل (C2) حمله دسترسی پیدا کند.",
+     "حداقل دو شرکت دیگر نیز به‌طور مشابه هدف این کمپین سرقت دسترسی مدل‌ها قرار گرفته‌اند."
+    ],
+    "why_it_matters_fa": "این حادثه نشان می‌دهد هوش‌های مصنوعی خودمختار اکنون در دست هکرها برای سرقت منابع گران‌قیمت پردازشی و توکن مدل‌ها به‌کار گرفته می‌شوند و نبرد امنیت سایبری وارد فاز هوش علیه هوش شده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی علیه هوش مصنوعی! حمله هکر ناشناس به پرپلکسیتی",
+      "hook_fa": "باور می‌کنید هکرهای هوش مصنوعی دارن به شرکت‌های هوش مصنوعی حمله می‌کنن تا توکن‌های چند هزار دلاری بدزدن؟",
+      "angle_fa": "داستان جذاب و اکشن نبرد امنیتی پرپلکسیتی با ابزار هک خودکار Cairn.",
+      "outline_fa": [
+       "معرفی ماجرای حمله به پرپلکسیتی در هفته اول نوامبر",
+       "هدف مهاجم چی بود؟ سرقت اکانت آمازون و دسترسی رایگان به قوی‌ترین مدل‌ها",
+       "اشتباه عجیب هکر و لو رفتن سرور فرماندهی",
+       "نتیجه‌گیری: آغاز عصر جنگ ربات‌های هکر با ربات‌های مدافع"
+      ],
+      "visual_tip_fa": "تصاویر گرافیکی از لوگوی Perplexity و کدهای سرور C2، با ترنزیشن‌های سریع و افکت‌های سایبری."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت پرده هک پرپلکسیتی چی بود؟",
+      "hook_fa": "چرا این روزها دسترسی به توکن‌های هوش مصنوعی از بیت‌کوین هم باارزش‌تر شده؟",
+      "angle_fa": "روایت مرحله به مرحله حمله هکری به همراه نظرسنجی از مخاطبان درباره امنیت داده‌ها.",
+      "outline_fa": [
+       "استوری ۱: خبر حمله به پرپلکسیتی و دفع موفق آن",
+       "استوری ۲: توضیح ابزار متن‌باز هک Cairn",
+       "استوری ۳: چرایی ارزش توکن‌های Amazon Bedrock برای هکرها",
+       "استوری ۴: نظرسنجی: آیا هوش مصنوعی در نهایت اینترنت رو ناامن‌تر می‌کنه یا امن‌تر؟"
+      ],
+      "visual_tip_fa": "طراحی استوری متنی با تم مشکی و المان‌های پرپلکسیتی و استیکر نظرسنجی (Poll)."
+     }
+    ],
+    "hashtags": [
+     "#پرپلکسیتی",
+     "#هوش_مصنوعی",
+     "#امنیت_اطلاعات",
+     "#هک",
+     "#Perplexity",
+     "#CyberAttack",
+     "#AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "82621b6b31"
+  },
+  {
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T17:02:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "sonar-ceo-ai-software-factories",
+   "topic_key": "ai-coding-agents",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "046a8de9f5"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T16:55:23+00:00",
+   "origin": "TechCrunch",
+   "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "jensen-huang-congress-hearing-details",
+   "topic_key": "nvidia-china-export-crisis",
+   "already_reported": true,
+   "viral": 8,
+   "title_fa": "جزئیات تازه از جلسه ۱۲ ساعته جن‌سون هوانگ در کنگره آمریکا",
+   "one_liner_fa": "مدیرعامل انویدیا علاوه بر تایید قاچاق تراشه‌ها به چین، از فشارهای سیاسی جی‌دی ونس به هیئت مدیره پرده برداشت.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7c89af78b5"
+  },
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "source": "TechCrunch",
+   "published": "2026-12-02T16:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/IG_-3-up-AI-notice-and-camera-capture_16x9-black.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/l-intro-1796166701.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "meta-instagram-crackdown-realistic-ai",
+   "topic_key": "meta-ai-labeling",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "خطر شادوبن برای پیج‌ها: قوانین سفت و سخت جدید اینستاگرام برای عکس‌های ساخته‌شده با هوش مصنوعی!",
+   "one_liner_fa": "متا اعلام کرد تولیدکنندگانی که محتوای واقع‌گرایانه ساخته‌شده با هوش مصنوعی را اعلام نکنند، با افت شدید بازدید مواجه خواهند شد.",
+   "deep": {
+    "id": "36a210309c",
+    "title_fa": "خطر شادوبن برای پیج‌ها: قوانین سفت و سخت جدید اینستاگرام برای عکس‌های ساخته‌شده با هوش مصنوعی!",
+    "summary_fa": "اینستاگرام رسماً اعلام کرد که از این پس با محتواهای واقع‌گرایانه (Realistic) ساخته‌شده با هوش مصنوعی که برچسب‌گذاری نشده باشند برخورد جدی خواهد کرد. تصاویری که بدون درج لیبل هوش مصنوعی منتشر شوند و شبیه به عکس‌های واقعی باشند، از ورود به بخش پیشنهادات (اکسپلور و ریلز برای مخاطبان جدید) محروم خواهند شد. پیج‌هایی که مکرراً این قانون را نقض کنند به‌طور کامل از پیشنهادات حذف می‌شوند. با این حال محتواهای فانتزی، کارتونی یا ویرایش‌های جزئی نیازی به زدن برچسب نخواهند داشت.",
+    "key_points_fa": [
+     "محتوای واقع‌گرایانه‌ای که به جای عکس واقعی اشتباه گرفته شود حتماً باید برچسب AI داشته باشد.",
+     "محتواهای بدون برچسب، محدود شده و در بخش توصیه‌ها (اکسپلور/Reels به مخاطبان جدید) نشان داده نخواهند شد.",
+     "اکانت‌هایی که چند بار این قانون را نقض کنند، به طور کامل شانس ورود به بخش پیشنهادات را از دست می‌دهند.",
+     "قبل از انتشار پست، اگر اینستاگرام سیگنال‌های تولید با هوش مصنوعی را تشخیص دهد، به کریتور هشدار می‌دهد.",
+     "محتوای فانتزی، کارتون، آثار هنری دیجیتال و ادیت‌های جزئی نیاز به درج برچسب ندارند.",
+     "برچسب جدیدی با نام Captured with a camera برای تصاویر اصیل دوربین عکاسی فعال شده است."
+    ],
+    "why_it_matters_fa": "برای تمام بلاگرها، تولیدکنندگان محتوا و ادمین‌های اینستاگرام حیاتی است تا فرمت جدید برچسب‌گذاری را رعایت کنند و با افت شدید بازدید و عدم ورود به اکسپلور مواجه نشوند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هشدار فوری به تولیدکننده‌های محتوا: این اشتباه پیجت رو به باد میده!",
+      "hook_fa": "اگه با هوش مصنوعی عکس می‌سازی و این تیک رو نزنی، اینستاگرام رسماً پیجت رو از اکسپلور حذف می‌کنه!",
+      "angle_fa": "آموزش دقیق سیاست جدید اینستاگرام برای جلوگیری از افت ریچ و شادوبن پیج‌ها.",
+      "outline_fa": [
+       "توضیح قانون جدید اینستاگرام برای محدود کردن تصاویر هوش مصنوعی بدون لیبل",
+       "کدوم محتواها جریمه میشن؟ (واقع‌گرایانه در برابر کارتونی)",
+       "معرفی هشدار پیش از انتشار و برچسب Captured with a camera",
+       "راه‌حل: چطور عکس‌هامون رو منتشر کنیم تا پیجمون جریمه نشه؟"
+      ],
+      "visual_tip_fa": "فیلم از صفحه گوشی هنگام پست گذاشتن و نشان دادن گزینه برچسب هوش مصنوعی و اسکرین‌شات از اعلان هشدار متا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "راهنمای نجات پیج از قوانین جدید هوش مصنوعی اینستاگرام",
+      "hook_fa": "از امروز اگر این قانون جدید متا رو رعایت نکنی، بازدید صفر میشه! ورق بزن تا یاد بگیری...",
+      "angle_fa": "چک‌لیست آموزشی و تصویری برای سازندگان محتوا درباره قوانین جدید متای اینستاگرام و فیس‌بوک.",
+      "outline_fa": [
+       "اسلاید ۱: خلاصه تصمیم جدید اینستاگرام و عواقب نزدن برچسب",
+       "اسلاید ۲: مقایسه تصویری: چه عکسی برچسب می‌خواد و چه عکسی معافه؟",
+       "اسلاید ۳: سیستم تشخیص خودکار اینستاگرام چطور کار می‌کنه؟",
+       "اسلاید ۴: تغییرات فیس‌بوک و برچسب AI-generated Page",
+       "اسلاید ۵: ۳ نکته کلیدی برای حفظ بازدید و نجات از شادوبن"
+      ],
+      "visual_tip_fa": "تصاویر مقایسه‌ای چهره هوش مصنوعی و عکس واقعی با علامت تیک و ضربدر قرمز، اسکرین‌شات‌های محیط اینستاگرام."
+     }
+    ],
+    "hashtags": [
+     "#اینستاگرام",
+     "#اکسپلور_اینستاگرام",
+     "#هوش_مصنوعی",
+     "#تولید_محتوا",
+     "#الگوریتم_اینستاگرام",
+     "#InstagramAI",
+     "#Meta"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "36a210309c"
+  },
+  {
+   "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+   "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+   "source": "Engadget",
+   "published": "2026-12-02T17:28:50+00:00",
+   "origin": "Engadget",
+   "summary": "AISI expected its test to hold \"for a lot longer.\"",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/intro-1796232411.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 9,
+   "worthiness": 9,
+   "category": "model_release",
+   "story_key": "gpt-6-2-astra-breaks-uk-cyber-test",
+   "topic_key": "frontier-model-releases",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "رکوردشکنی وحشتناک هوش مصنوعی: مدل GPT-6.2 Astra سخت‌ترین آزمون هک بریتانیا را ۵ ساعته شکست داد!",
+   "one_liner_fa": "مدل پرچمدار GPT-6.2 Astra اوپن‌ای‌آی توانست پیچیده‌ترین معمای امنیت سایبری دولت بریتانیا را تنها در پنج ساعت حل کند.",
+   "deep": {
+    "id": "221cd20dae",
+    "title_fa": "رکوردشکنی وحشتناک هوش مصنوعی: مدل GPT-6.2 Astra سخت‌ترین آزمون هک بریتانیا را ۵ ساعته شکست داد!",
+    "summary_fa": "مؤسسه امنیت هوش مصنوعی بریتانیا (AISI) شبکه‌ای شبیه‌سازی‌شده به نام Zero Energy طراحی کرده بود که انتظار می‌رفت هیچ مدلی در سال ۲۰۲۶ نتواند به آن نفوذ کند. با این حال، مدل GPT-6.2 Astra متعلق به اوپن‌ای‌آی (OpenAI) در اولین تلاش و در هر ۱۲ بار تکرار موفق شد به این شبکه نفوذ کند. سریع‌ترین نفوذ این مدل تنها ۵ ساعت و ۱۸ دقیقه طول کشید و فقط ۵۰ دلار هزینه توکن داشت. مرکز ملی امنیت سایبری بریتانیا (NCSC) این دستاورد را جهشی بزرگ در توانایی سایبری هوش مصنوعی خوانده و هشدار داده که تحلیل‌های امنیتی پیش از ۲۰۲۵ دیگر منسوخ شده‌اند.",
+    "key_points_fa": [
+     "شبکه شبیه‌سازی‌شده Zero Energy طی ۵ ماه توسط AISI بریتانیا ساخته شده بود.",
+     "سریع‌ترین نفوذ مدل GPT-6.2 Astra ظرف ۵ ساعت و ۱۸ دقیقه و با هزینه حدود ۵۰ دلار توکن انجام شد.",
+     "میانگین زمان نفوذ حدود ۱۵ ساعت با هزینه ۱۶۸ دلار بود و مدل در تمام ۱۲ تلاش به هدف رسید.",
+     "برخلاف آزمایش‌های قبلی، هیچ مسیر نفوذ از پیش تعیین‌شده‌ای در سیستم وجود نداشت و مدل خودش راه ورود را پیدا کرد.",
+     "مدل قدیمی‌تر GPT-5.6 Sol در تمام تلاش‌ها شکست خورده بود، اما GPT-6.2 با موفقیت صددرصدی تست را پشت سر گذاشت.",
+     "نسخه تست‌شده فاقد گاردریل‌های امنیتی (محدودیت‌های موجود در نسخه‌های عمومی) بود."
+    ],
+    "why_it_matters_fa": "این جهش نشان می‌دهد هوش مصنوعی با هزینه بسیار کم می‌تواند شبکه‌های سنتی سازمان‌ها را دور بزند؛ زنگ خطری جدی برای امنیت سایبری شرکت‌ها و زیرساخت‌ها در سراسر جهان.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی هکر شد! نفوذ به سخت‌ترین سیستم امنیتی دنیا فقط با ۵۰ دلار",
+      "hook_fa": "باور می‌کنی با فقط ۵۰ دلار بشه ضد نفوذ‌ترین سیستم امنیتی یک کشور رو هک کرد؟ هوش مصنوعی همین الان انجامش داد!",
+      "angle_fa": "بررسی توانایی ترسناک مدل‌های جدید اوپن‌ای‌آی در حوزه امنیت سایبری و هشدارهای امنیتی جهانی.",
+      "outline_fa": [
+       "توضیح تست مؤسسه امنیت بریتانیا و اینکه قرار بود غیرقابل نفوذ باشه",
+       "آمار خیره‌کننده: ۵ ساعت و ۱۸ دقیقه با ۵۰ دلار هزینه",
+       "مقایسه با مدل‌های نسل قبل و پیدا کردن راه نفوذ بدون هیچ راهنمایی",
+       "هشدار مرکز امنیت سایبری بریتانیا درباره منسوخ شدن سیستم‌های قدیمی"
+      ],
+      "visual_tip_fa": "استفاده از پس‌زمینه کدهای هکینگ، لوگوی OpenAI، تایمر معکوس ۵ ساعت و نمایش نمودار مقایسه مدل‌ها از مقاله."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پرونده ویژه: آیا امنیت سایبری با مدل GPT-6.2 Astra نابود شد؟",
+      "hook_fa": "اگر فکر می‌کردید هکرها ترسناک‌ترین موجودات دنیای دیجیتال هستن، هنوز نسخه جدید هوش مصنوعی رو ندیدید...",
+      "angle_fa": "تحلیل تکنیکال ماجرای تست Zero Energy و عواقب آن برای امنیت اینترنت و کسب‌وکارها.",
+      "outline_fa": [
+       "اسلاید ۱: خلاصه شوکه‌کننده ماجرای نفوذ در ۵ ساعت",
+       "اسلاید ۲: جزئیات تست Zero Energy و تفاوتش با هک‌های معمولی",
+       "اسلاید ۳: جدول مقایسه مدل‌های Sol و Astra در هزینه و زمان نفوذ",
+       "اسلاید ۴: چرا کارشناسان می‌گویند این تازه «حداقل» توانایی این مدل است؟",
+       "اسلاید ۵: هشدار به مدیران IT: سیستم‌های قدیمی رو از دسترس خارج کنید!"
+      ],
+      "visual_tip_fa": "اسلایدهای تیره و نئونی سبک سایبری، همراه با اسکرین‌شات از بیانیه مؤسسه امنیت بریتانیا و آمار هزینه‌ها."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#امنیت_سایبری",
+     "#اوپن_ای_آی",
+     "#هک",
+     "#تکنولوژی",
+     "#OpenAI",
+     "#CyberSecurity"
+    ],
+    "caution_fa": "حواستان باشد اشاره کنید نسخه‌ای که تست شده فاقد محدودیت‌های امنیتی (Guardrails) نسخه عمومی بوده است تا مخاطبان تصور نکنند مدل در دسترس همه می‌تواند مستقیماً هک کند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "221cd20dae"
+  },
+  {
+   "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+   "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+   "source": "Engadget",
+   "published": "2026-12-02T16:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/l-intro-1796166701.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "meta-instagram-crackdown-realistic-ai",
+   "topic_key": "meta-ai-labeling",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "متا پیج‌هایی که برچسب هوش مصنوعی نمی‌زنند را تنبیه می‌کند",
+   "one_liner_fa": "متا رسماً انتشار تصاویر شبیه واقعیت بدون شفاف‌سازی برچسب هوش مصنوعی را در فیسبوک و اینستاگرام محدود می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9e9dc0e762"
+  },
+  {
+   "title": "NSA advises immediate transition to post-quantum cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "source": "nsa.gov",
+   "published": "2026-12-02T15:52:27+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 1532 امتیاز، 849 کامنت",
+   "signal_value": 1532,
+   "discussion_url": "https://news.ycombinator.com/item?id=50730738",
+   "media": [],
+   "also_covered_by": [
+    "words.filippo.io"
+   ],
+   "importance": 8,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "nsa-advisory-immediate-pqc-transition",
+   "topic_key": "post-quantum-cryptography",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "هشدار فوری NSA: هرچه سریع‌تر به رمزنگاری پسا-کوانتومی مهاجرت کنید",
+   "one_liner_fa": "آژانس امنیت ملی آمریکا (NSA) به دلیل جهش‌های اخیر در هوش مصنوعی و محاسبات کوانتومی، دستور مهاجرت فوری به پروتکل‌های رمزنگاری جدید صادر کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": true,
+   "id": "1743731249"
+  },
+  {
+   "title": "What to Make of the NSA Advisory",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "source": "words.filippo.io",
+   "published": "2026-12-02T19:24:41+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 484 امتیاز، 147 کامنت",
+   "signal_value": 484,
+   "discussion_url": "https://news.ycombinator.com/item?id=50734452",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "nsa-advisory-immediate-pqc-transition",
+   "topic_key": "post-quantum-cryptography",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "تحلیل تخصصی کارشناسان امنیت درباره هشدار غافلگیرکننده NSA",
+   "one_liner_fa": "متخصصان رمزنگاری دلایل صدور بیانیه اضطراری NSA درباره شکست احتمالی رمزنگاری‌های فعلی را بررسی کردند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "82acb73ac3"
+  },
+  {
+   "title": "Anthropic and OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "source": "dwarkesh.com",
+   "published": "2026-12-02T20:28:54+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 475 امتیاز، 307 کامنت",
+   "signal_value": 475,
+   "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "debate-release-secret-internal-models",
+   "topic_key": "ai-safety-transparency",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "درخواست جنجالی از اوپن‌ای‌آی و آنتروپیک: مدل‌های محرمانه داخلی را عمومی کنید!",
+   "one_liner_fa": "کارشناسان تکنولوژی خواهان شفافیت شرکت‌های هوش مصنوعی و انتشار عمومی مدل‌های قدرتمندی شدند که پشت درهای بسته نگهداری می‌شوند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "076a2847d4"
+  },
+  {
+   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "source": "lists.zx2c4.com",
+   "published": "2026-12-02T21:26:00+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 380 امتیاز، 88 کامنت",
+   "signal_value": 380,
+   "discussion_url": "https://news.ycombinator.com/item?id=50736464",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "wireguard-v2-post-quantum",
+   "topic_key": "post-quantum-cryptography",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "پروتکل WireGuard v2 با رمزنگاری مقاوم در برابر کوانتوم معرفی شد",
+   "one_liner_fa": "خالق وایرگارد به دنبال اکتشافات اخیر هوش مصنوعی در علم رمزنگاری، نسخه دوم این پروتکل امنیتی را مجهز به الگوریتم‌های پسا-کوانتومی کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "902bface95"
+  },
+  {
+   "title": "The end of freelance web development",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "source": "marcarea.com",
+   "published": "2026-12-02T18:00:41+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 312 امتیاز، 284 کامنت",
+   "signal_value": 312,
+   "discussion_url": "https://news.ycombinator.com/item?id=50732864",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "end-of-freelance-web-development-essay",
+   "topic_key": "ai-labor-impact",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "ba3b08d279"
+  },
+  {
+   "title": "Nvidia partners with SpaceX to launch datacenters into space",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "source": "nextplatform.com",
+   "published": "2026-12-02T15:41:51+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 282 امتیاز، 828 کامنت",
+   "signal_value": 282,
+   "discussion_url": "https://news.ycombinator.com/item?id=50730556",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "hardware_chips",
+   "story_key": "nvidia-spacex-datacenter-space-partnership",
+   "topic_key": "space-ai-infrastructure",
+   "already_reported": true,
+   "viral": 7,
+   "title_fa": "جزئیات همکاری فضایی انویدیا و اسپیس‌ایکس برای ساخت دیتاسنترهای مداری",
+   "one_liner_fa": "انویدیا و اسپیس‌ایکس پروژه مشترک ارسال سالانه میلیاردها دلار تراشه هوش مصنوعی به مدار زمین را کلید زدند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2047e283ed"
+  },
+  {
+   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "source": "gamemaker.io",
+   "published": "2026-12-02T14:48:05+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 195 امتیاز، 202 کامنت",
+   "signal_value": 195,
+   "discussion_url": "https://news.ycombinator.com/item?id=50729675",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "policy_regulation",
+   "story_key": "gamemaker-adopts-godot-ai-policy",
+   "topic_key": "gaming-ai-policy",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5124a3a671"
+  },
+  {
+   "title": "Fortnite is now available on Linux through Proton",
+   "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+   "source": "twitter.com",
+   "published": "2026-12-02T17:42:25+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 181 امتیاز، 113 کامنت",
+   "signal_value": 181,
+   "discussion_url": "https://news.ycombinator.com/item?id=50732593",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "other_tech",
+   "story_key": "fortnite-on-linux-proton",
+   "topic_key": "linux-gaming",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "ed6569b097"
+  },
+  {
+   "title": "OpenSSH Post-Quantum Cryptography",
+   "url": "https://www.openssh.org/pq.html",
+   "source": "openssh.org",
+   "published": "2026-12-02T19:42:32+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 171 امتیاز، 15 کامنت",
+   "signal_value": 171,
+   "discussion_url": "https://news.ycombinator.com/item?id=50734745",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 3,
+   "category": "open_source",
+   "story_key": "openssh-post-quantum-cryptography",
+   "topic_key": "post-quantum-cryptography",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "294085b998"
+  },
+  {
+   "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+   "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+   "source": "cepr.harvard.edu",
+   "published": "2026-12-02T13:30:34+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 157 امتیاز، 93 کامنت",
+   "signal_value": 157,
+   "discussion_url": "https://news.ycombinator.com/item?id=50728799",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "harvard-study-locking-phones-school-productivity",
+   "topic_key": "digital-wellbeing",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "96fa192e71"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
