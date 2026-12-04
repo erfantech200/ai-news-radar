@@ -1,0 +1,1975 @@
+{
+ "content": [
+  {
+   "title": "Flux 3.1 Image",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "source": "bfl.ai",
+   "published": "2026-12-03T18:30:20+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 176 امتیاز، 75 کامنت",
+   "signal_value": 176,
+   "discussion_url": "https://news.ycombinator.com/item?id=50750293",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/_next/image?url=%2Fblog%2Fflux-3-1%2Fhero-collage.webp&w=3840&q=75",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-editing-speed.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-editing-price.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-t2i-speed.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-t2i-price.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-modes-speed.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "model_release",
+   "story_key": "flux-3-1-image-release",
+   "topic_key": "black-forest-labs-flux",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "رونمایی از FLUX 3.1 Image؛ تولید و ویرایش دقیق تصویر در ۳ ثانیه",
+   "one_liner_fa": "استارتاپ بلک فارست لبز (Black Forest Labs) از نسخه جدید Flux 3.1 با بهبود چشمگیر کیفیت، جزئیات چهره و سرعت پردازش رونمایی کرد.",
+   "deep": {
+    "id": "60c4674200",
+    "title_fa": "رونمایی از FLUX 3.1 Image؛ تولید و ویرایش دقیق تصویر در ۳ ثانیه",
+    "summary_fa": "شرکت بلک‌فارست‌لبز (Black Forest Labs) از مدل تصویرساز جدید خود به نام FLUX 3.1 Image رونمایی کرد که سریع‌ترین مدل مرزی تولید تصویر در دنیا نام گرفته است. این مدل توانایی تولید تصاویر ۱ مگاپیکسلی در ۳ ثانیه و تصاویر با کیفیت 4K (تا ۱۶ مگاپیکسل) را در کمتر از ۱۵ ثانیه داراست. علاوه بر رندر پیشرفته متون و بافت‌ها، قابلیت‌های ویرایشی دقیقی مثل ماسک‌کردن بخشی از عکس و تعویض المان‌ها با دستور متنی یا کد رنگی (Hex) فراهم شده است. این ابزار از طریق استودیو و API اختصاصی شرکت با دو حالت سریع و باکیفیت در دسترس قرار دارد.",
+    "key_points_fa": [
+     "سرعت تولید تصویر ۱ مگاپیکسلی در ۳ ثانیه و ۱۶ مگاپیکسلی (4K) در کمتر از ۱۵ ثانیه",
+     "ارتقای ۱۴ پله‌ای در جدول بنچمارک رتبه‌بندی Elo نسبت به نسل قبل و پیشی گرفتن از رقیبش Nano Banana 2.1",
+     "حالت Fast با قیمت ۰.۰۱۵ دلار به ازای هر تصویر ۱ مگاپیکسلی برای کارهای حجیم",
+     "حالت Quality با قیمت ۰.۰۳۰ دلار برای جزئیات بالاتر، تایپوگرافی دقیق‌تر و حفظ یکپارچگی کاراکتر",
+     "قابلیت ویرایش مبتنی بر ماسک (Mask-based) برای تغییر بخشی از تصویر با کد رنگ هگزادسیمال یا کادر اختصاصی بدون تغییر بقیه محیط",
+     "دسترسی از همین امروز از طریق Image Studio و BFL API و پشتیبانی از حفظ پیوستگی کاراکتر/محصول با چندین تصویر مرجع"
+    ],
+    "why_it_matters_fa": "سرعت ۳ ثانیه‌ای در کنار ویرایش بدون تخریب بقیه تصویر، طراحی گرافیک، فتوشاپ و تولید محتوا برای فروشگاه‌های اینترنتی را وارد مرحله کاملاً جدیدی از اتوماسیون می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "تست سرعت و ادیت با FLUX 3.1",
+      "hook_fa": "تولید تصویر با هوش مصنوعی توی ۳ ثانیه؟! فتوشاپ رسماً داره نابود میشه!",
+      "angle_fa": "بررسی عملی سرعت دیوانه‌کننده و ویژگی تغییر لباس و رنگ اشیا با ماسک‌کردن",
+      "outline_fa": [
+       "شروع پرانرژی با کرونومتر و نشان دادن تولید خروجی ۱ مگاپیکسلی در ۳ ثانیه",
+       "نمایش قابلیت ادیت با قلم‌مو روی لباس و تغییر رنگ با وارد کردن Hex Code",
+       "مقایسه کیفیت متنی و بافت ۴K چهره در زوم ۱۰۰ درصد",
+       "جمع‌بندی و اشاره به قیمت هر تصویر (۱.۵ سنت) و نحوه دسترسی"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌رکورد محیط ادیت ماسک و زوم ۱۰۰ درصدی روی بافت پوست یا فونت‌های ادیت‌شده از تصاویر معرفی وبلاگ."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "بررسی تمام امکانات FLUX 3.1 در چند اسلاید",
+      "hook_fa": "غول جدید تولید تصویر اومد: FLUX 3.1 چطوری بازار رو تغییر میده؟",
+      "angle_fa": "ورق‌زدنی آموزشی و مقایسه‌ای برای طراحان و دیجیتال‌مارکترها",
+      "outline_fa": [
+       "اسلاید اول: کاور جذاب و طرح سؤال درباره سرعت هوش مصنوعی",
+       "اسلاید دوم: سرعت ۳ ثانیه‌ای، رزولوشن 4K و رتبه جدید بنچمارک",
+       "اسلاید سوم: قابلیت ویرایش دقیق مبتنی بر ماسک بدون خراب شدن بقیه عکس",
+       "اسلاید چهارم: ثبات کاراکتر و چهره در سناریوهای مختلف برای کاتالوگ فروشگاهی",
+       "اسلاید آخر: جدول هزینه‌ها و نحوه تست از طریق API و Studio"
+      ],
+      "visual_tip_fa": "استفاده از نمونه‌های کنار هم (Before/After) ویرایش صندلی و استایل لباس از گالری نمونه‌های ارائه‌شده."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#هوش_مصنوعی_تصویر",
+     "#فتوشاپ",
+     "#طراحی_گرافیک",
+     "#Flux3",
+     "#AIArt",
+     "#GenerativeAI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "60c4674200"
+  },
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source": "futurism.com",
+   "published": "2026-12-04T04:14:12+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 335 امتیاز، 311 کامنت",
+   "signal_value": 335,
+   "discussion_url": "https://news.ycombinator.com/item?id=50756365",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?quality=85&w=2048",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "business_funding",
+   "story_key": "openai-capital-raising-struggle",
+   "topic_key": "openai-financial-pressures",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "بحران مالی در اوپن‌ای‌آی؛ تقلا برای جذب ۲۰ میلیارد دلار و ترکیدن حباب سرمایه‌گذاری",
+   "one_liner_fa": "گزارش‌های تازه نشان می‌دهند اوپن‌ای‌آی (OpenAI) در متقاعد کردن سرمایه‌گذاران جدید به چالش خورده و موجی از تردید نسبت به حباب این شرکت شکل گرفته است.",
+   "deep": {
+    "id": "0f95fa92ee",
+    "title_fa": "بحران مالی در اوپن‌ای‌آی؛ تقلا برای جذب ۲۰ میلیارد دلار و ترکیدن حباب سرمایه‌گذاری",
+    "summary_fa": "بر اساس گزارش فایننشال تایمز، اوپن‌ای‌آی (OpenAI) به مدیریت سم آلتمن (Sam Altman) در بستن راند تامین مالی جدید خود با مشکلات جدی مواجه شده است. این شرکت که ابتدا هدف‌گذاری ۳۰ میلیارد دلاری با ارزش‌گذاری بیش از ۱.۴ تریلیون دلار را داشت، به دلیل بی‌میلی سرمایه‌گذاران هدف خود را به ۲۰ میلیارد دلار کاهش داد. عدم شفافیت مالی، زیان عملیاتی سرسام‌آور ۱۳.۵ میلیارد دلاری در فصل گذشته و موفقیت‌های رقیب اصلی یعنی آنتروپیک (Anthropic) باعث دلسردی سرمایه‌گذاران شده و بحث ترکیدن حباب هوش مصنوعی را داغ کرده است.",
+    "key_points_fa": [
+     "ناتوانی اوپن‌ای‌آی در بستن دور جذب سرمایه ۲۰ میلیارد دلاری علی‌رغم کاهش هدف از ۳۰ میلیارد دلار اولیه",
+     "افت شدید پیش‌بینی درآمد سالانه از ۷۰ میلیارد به ۵۰ میلیارد دلار که در ماه سپتامبر به سرمایه‌گذاران اعلام شد",
+     "ثبت زیان عملیاتی ۱۳.۵ میلیارد دلاری فقط در یک فصل گذشته (بیشتر از تمام زیان‌های طول تاریخ آنتروپیک)",
+     "پیروزی تجاری آنتروپیک با جذب تاریخی ۸۱ میلیارد دلار در جریان عرضه عمومی (IPO) و تصاحب بازار سازمانی",
+     "افت کلی سهام فناوری و تشدید نگرانی سرمایه‌گذاران از بازگشت سرمایه و سخت‌گیری‌های نظارتی دولت آمریکا"
+    ],
+    "why_it_matters_fa": "اوپن‌ای‌آی پرچمدار انقلاب هوش مصنوعی بود؛ کمبود بودجه یا بحران مالی آن می‌تواند باعث تغییر استراتژی، افزایش هزینه اشتراک‌ها و کاهش سرعت عرضه مدل‌های رایگان شود.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "آیا حباب اوپن‌ای‌آی در حال ترکیدنه؟",
+      "hook_fa": "اوپن‌ای‌آی به بن‌بست مالی خورد! سرمایه‌گذارها دیگه به سم آلتمن پول نمیدن؟",
+      "angle_fa": "تحلیل دلایل افول جذابیت مالی اوپن‌ای‌آی و مقایسه با پیروزی‌های کلود (Claude)",
+      "outline_fa": [
+       "توضیح کوتاه خبر تلاش ناموفق برای جذب ۲۰ میلیارد دلار و ریزش تارگت",
+       "هزینه‌های وحشتناک: ۱۳.۵ میلیارد دلار زیان فقط توی ۳ ماه!",
+       "مقایسه با آنتروپیک: تمرکز روی کارهای تجاری و کدنویسی به جای مصرف‌کننده عمومی",
+       "نتیجه‌گیری: این موضوع چه تاثیری روی کاربران عادی و قیمت ChatGPT میذاره؟"
+      ],
+      "visual_tip_fa": "تصویرسازی چهره متفکر سم آلتمن همراه با نمودار فرضی نزول سرمایه‌گذاری و لوگوی فایننشال تایمز."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت‌پرده وضعیت مالی بحرانی ChatGPT",
+      "hook_fa": "خبر فوری: سرمایه‌گذارها دارن دست از حمایت اوپن‌ای‌آی برمی‌دارن!",
+      "angle_fa": "پوشش خبری مرحله به مرحله با تعامل و نظرسنجی مخاطبان",
+      "outline_fa": [
+       "استوری ۱: انتشار تیتر خبر و شوک سرمایه‌گذاران به نقل از فایننشال تایمز",
+       "استوری ۲: آمار عجیب زیان ۱۳.۵ میلیارد دلاری و پیشی گرفتن شرکت آنتروپیک",
+       "استوری ۳: نظرسنجی: «به نظرتون چت‌جی‌پی‌تی هنوز اوله یا کلود جاشو گرفته؟»"
+      ],
+      "visual_tip_fa": "باکس نظرسنجی اینستاگرام روی عکسی تیره از سرورهای هوش مصنوعی یا لوگوی OpenAI."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#چت_جی_پی_تی",
+     "#اوپن_ای_ای",
+     "#OpenAI",
+     "#ChatGPT",
+     "#Anthropic",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "0f95fa92ee"
+  },
+  {
+   "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+   "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+   "source": "Engadget",
+   "published": "2026-12-04T10:31:34+00:00",
+   "origin": "Engadget",
+   "summary": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/l-intro-1796380217.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/intro-1796380217.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "jensen-huang-nuclear-security-clearance",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "افشای مجوز محرمانه اتمی جنسن هوانگ، مدیرعامل انویدیا، و لغو ناگهانی آن",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهند مدیرعامل انویدیا مجوز امنیتی سطح بالایی برای دسترسی به محرمانه‌ترین اسرار هسته‌ای ایالات متحده داشته است.",
+   "deep": {
+    "id": "1198a5ebb8",
+    "title_fa": "افشای مجوز محرمانه اتمی جنسن هوانگ، مدیرعامل انویدیا، و لغو ناگهانی آن",
+    "summary_fa": "بر اساس گزارش شبکه سی‌ان‌ان، جنسن هوانگ (Jensen Huang)، مدیرعامل انویدیا (NVIDIA)، بین سال‌های ۲۰۱۹ تا ۲۰۲۵ دارای مجوز امنیتی سطح بالا از نوع «سطح Q» بوده که به او دسترسی به اسرار برنامه هسته‌ای ایالات متحده را می‌داده است. هوانگ این مجوز را برای همکاری با آزمایشگاه ملی لوس آلاموس جهت ساخت ابررایانه‌های شبیه‌ساز آزمایش‌های هسته‌ای دریافت کرده بود، اما این دسترسی اخیراً لغو شده است. این افشاگری پس از ادعای بی‌اطلاعی هوانگ از مسائل امنیت ملی در جلسه سنا و همچنین حواشی ارتباط اعلام‌نشده او با آلیس هوانگ (متهم به جاسوسی برای چین) جنجال‌ساز شده است.",
+    "key_points_fa": [
+     "برخورداری هوانگ از مجوز امنیتی فوق‌العاده حساس «Q-level» مربوط به وزارت انرژی آمریکا بین سال‌های ۲۰۱۹ تا ۲۰۲۵",
+     "لغو اخیر و غیرفعال شدن این مجوز فوق‌امنیتی",
+     "هدف اعطای مجوز: همکاری نزدیک انویدیا با آزمایشگاه ملی لوس آلاموس برای توسعه ابررایانه‌های شبیه‌سازی سلاح‌های هسته‌ای",
+     "اظهار بی‌اطلاعی قبلی هوانگ در کمیته بانکی سنا در مورد اهمیت انویدیا در امنیت ملی آمریکا",
+     "بررسی ارتباطات خارجی گزارش‌نشده او، از جمله دسترسی آلیس هوانگ (مدیرعامل Megaspeed و متهم به جاسوسی برای چین) به گوشی و کامپیوتر شخصی جنسن هوانگ"
+    ],
+    "why_it_matters_fa": "انویدیا ستون اصلی قدرت سخت‌افزاری پردازش هوش مصنوعی جهان است؛ ورود مدیرعامل آن به پرونده‌های امنیتی و هسته‌ای نشان می‌دهد جنگ تراشه‌ها تا چه حد با سیاست‌های نظامی و جاسوسی گره خورده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "راز بزرگ کت‌چرمی انویدیا فاش شد!",
+      "hook_fa": "مدیرعامل انویدیا دسترسی به اسرار بمب اتم آمریکا داشت؟ بله، واقعیت داره!",
+      "angle_fa": "داستان جذاب و پرتعلیق پیرامون دسترسی امنیتی جنسن هوانگ و حواشی جاسوسی چین",
+      "outline_fa": [
+       "قلاب و نمایش تصویر معروف جنسن هوانگ با کت چرمی‌اش",
+       "توضیح مجوز سری Q-Level و نقش تراشه‌های انویدیا در آزمایش بمب اتمی در لوس آلاموس",
+       "تناقض عجیب: ادعای بی‌اطلاعی توی کنگره در مقایسه با واقعیت دسترسی هسته‌ای",
+       "بخش جنجالی: پای یک زن متهم به جاسوسی برای چین و لغو شدن مجوز هوانگ"
+      ],
+      "visual_tip_fa": "استفاده از تصویر جنسن هوانگ در کنگره، اسلایدهای شبیه‌سازی ابرکامپیوترها و فکت‌های متنی سریع روی تصویر."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پرونده محرمانه جنسن هوانگ و اسرار اتمی انویدیا",
+      "hook_fa": "انویدیا فقط کارت گرافیک گیمینگ نمی‌سازه؛ پای بمب اتم در میونه!",
+      "angle_fa": "نگاه عمیق‌تر به ارتباط انویدیا با صنایع دفاعی و چالش‌های اخیر هوانگ",
+      "outline_fa": [
+       "اسلاید ۱: مقدمه و افشای ماجرای مجوز Q-Level توسط CNN",
+       "اسلاید ۲: مجوز Q دقیقا چیه و چه ارتباطی به آزمایشگاه لوس آلاموس داره؟",
+       "اسلاید ۳: چرا مجوز لغو شد؟ ردپای پرونده‌های امنیتی و ارتباطات خارجی",
+       "اسلاید ۴: بازی انویدیا در جنگ سرد فناوری میان چین و آمریکا"
+      ],
+      "visual_tip_fa": "طراحی اسلایدها با تِم دارک و جاسوسی، به همراه اسناد و سرتیفیکیت‌های نمادین محرمانه."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#جنسن_هوانگ",
+     "#امنیت_ملی",
+     "#Nvidia",
+     "#سخت_افزار",
+     "#تراشه",
+     "#JensenHuang"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1198a5ebb8"
+  },
+  {
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "source": "claude.com",
+   "published": "2026-12-04T00:23:05+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 197 امتیاز، 194 کامنت",
+   "signal_value": 197,
+   "discussion_url": "https://news.ycombinator.com/item?id=50754549",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/b87507b2ca680b626804a95946d15f34391e07f7.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/bc5343b7f36d1704f728e53c69f672ae05c576e1.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/734b3f5688057d9a672bf9f32aa4c450c8732e8d.png",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "claude-personal-finance",
+   "topic_key": "anthropic-claude-features",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "مدیریت امور مالی شخصی با هوش مصنوعی؛ ویژگی جدید کلود معرفی شد",
+   "one_liner_fa": "آنتروپیک ویژگی اختصاصی تحلیل و مدیریت امور مالی شخصی را معرفی کرد تا کاربران بتوانند بودجه و هزینه‌های خود را مستقیماً با مدل کلود (Claude) مدیریت کنند.",
+   "deep": {
+    "id": "00183b0048",
+    "title_fa": "مدیریت امور مالی شخصی با هوش مصنوعی؛ ویژگی جدید کلود معرفی شد",
+    "summary_fa": "آنتروپیک از قابلیت جدید «امور مالی شخصی» (Personal Finance) در چت‌بات کلود (Claude) رونمایی کرد. با این ویژگی کاربران می‌توانند حساب‌های بانکی و کارت‌های اعتباری خود را از طریق پلتفرم امن پلید (Plaid) به کلود متصل کرده و تحلیل دخل و خرج خود را به زبان عامیانه دریافت کنند. این قابلیت کاملاً فقط-خواندنی (Read-Only) است، امکان انتقال وجه یا دسترسی به رمز کاربران را ندارد و داده‌های مالی برای آموزش مدل‌ها استفاده نخواهند شد. این قابلیت فعلاً به صورت آزمایشی (بتا) برای کاربران پلن‌های پولی در آمریکا فعال شده است.",
+    "key_points_fa": [
+     "دسترسی کاملاً فقط‌خواندنی (Read-Only) بدون قابلیت انتقال، سرمایه‌گذاری یا جابه‌جایی پول",
+     "اتصال امن به حساب‌های بانکی بدون لو رفتن پسورد از طریق سرویس معتبر Plaid",
+     "دسترسی به تراکنش‌های حداکثر ۲ سال گذشته جهت تحلیل الگوی خرج‌کرد و یادآوری قبوض و هزینه‌های اضافه",
+     "عدم استفاده از پیام‌ها و داده‌های بخش امور مالی برای آموزش مدل‌های هوش مصنوعی (Privacy-friendly)",
+     "عدم وجود تبلیغات، کارت‌های اعتباری پیشنهادی یا پیشنهاد وام در سیستم",
+     "عرضه نسخه بتا در این هفته برای کاربران اشتراک‌های Pro، Max و Ultra در آمریکا"
+    ],
+    "why_it_matters_fa": "کلود رسماً وارد نقش حسابدار شخصی و روزمره شده؛ تبدیل ریزتراکنش‌های خشک بانکی به چت صمیمی و ساده، آینده مدیریت مالی خانواده‌ها را متحول می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "دیگه به اکسل حسابداری نیاز نداری!",
+      "hook_fa": "به هوش مصنوعی بگو: «پولای این ماهم کجا رفت؟» خودش بهت میگه!",
+      "angle_fa": "معرفی کاربردی ویژگی جدید کلود به زبان ساده و نحوه تعامل با آن",
+      "outline_fa": [
+       "طرح دردسر مدیریت هزینه‌ها و سر زدن به چندتا اپلیکیشن بانکی مختلف",
+       "معرفی ویژگی Personal Finance در کلود و سناریوی سوال پرسیدن عامیانه",
+       "نمایش ویژگی‌ها: پیدا کردن اشتراک‌های تکراری، یادآوری قبوض، نمودار بودجه",
+       "توضیح خیال‌راحت‌کننده درباره امنیت (دسترسی فقط‌خواندنی و عدم دخالت هوش مصنوعی در جابه‌جایی پول)"
+      ],
+      "visual_tip_fa": "اسکرین‌شات‌های چت با کلود از داخل مقاله (طراحی نمودار خرج ماهیانه ۴۳۰۹ دلار) با افکت‌های هایلایت متنی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "حسابدار هوشمند شخصی؛ کلود چطور هزینه‌هات رو مدیریت میکنه؟",
+      "hook_fa": "کلود حسابدارت میشه؛ اما امنیتش چطوره؟ خطرناکه یا نه؟",
+      "angle_fa": "بررسی دقیق امنیت و امکانات برای کسانی که نگران افشای اطلاعات بانکی هستند",
+      "outline_fa": [
+       "اسلاید ۱: معرفی سرویس امور مالی جدید آنتروپیک در کلود",
+       "اسلاید ۲: چه کارهایی بلده؟ (شناسایی هزینه‌های پنهان، بودجه‌بندی تا روز حقوق)",
+       "اسلاید ۳: بحث حیاتی امنیت: سرویس Plaid، دسترسی Read-Only و نبود پسورد",
+       "اسلاید ۴: حریم خصوصی: چت‌های مالی وارد دیتابیس آموزش هوش مصنوعی نمیشن",
+       "اسلاید ۵: وضعیت عرضه و برنامه فعلی (آمریکا / نسخه‌های پولی)"
+      ],
+      "visual_tip_fa": "طراحی داشبوردهای بصری مالی کلود و نمادهای قفل امنیتی برای جلب اعتماد مخاطب."
+     }
+    ],
+    "hashtags": [
+     "#کلود",
+     "#هوش_مصنوعی",
+     "#مدیریت_مالی",
+     "#ClaudeAI",
+     "#حسابداری",
+     "#Anthropic",
+     "#فین‌تک"
+    ],
+    "caution_fa": "تاکید شود که این ویژگی فعلا فقط برای کاربران ساکن آمریکا و پلن‌های پولی فعال شده و دسترسی بانکی در ایران ندارد."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "00183b0048"
+  },
+  {
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "huggingface.co",
+   "published": "2026-12-04T02:12:12+00:00",
+   "origin": "Hacker News",
+   "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+   "lang": "en",
+   "signal": "Hacker News: 914 امتیاز، 221 کامنت",
+   "signal_value": 914,
+   "discussion_url": "https://news.ycombinator.com/item?id=50755448",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "model_release",
+   "story_key": "qwen4-35b-a3b-release",
+   "topic_key": "qwen-4-saga",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "انتشار مدل چندرسانه‌ای جدید Qwen4-35B-A3B با ۵۷ میلیارد پارامتر",
+   "one_liner_fa": "علی‌بابا از نسخه بهینه‌سازی‌شده مدل جدید Qwen4 با ۳ میلیارد پارامتر فعال رونمایی کرد که کارایی خیره‌کننده‌ای را روی سیستم‌های محلی ارائه می‌دهد.",
+   "deep": {
+    "id": "d7c31a9336",
+    "title_fa": "انتشار مدل چندرسانه‌ای جدید Qwen4-35B-A3B با ۵۷ میلیارد پارامتر",
+    "summary_fa": "تیم کوئن (Qwen) مدل متن‌باز جدیدی تحت عنوان Qwen4-35B-A3B را روی پلتفرم هاگینگ‌فیس منتشر کرد. این مدل از نوع پردازش تصویر و متن به متن (Image-Text-to-Text) بوده و دارای ۵۷ میلیارد پارامتر است. انتشار این مدل متن‌باز توجه گسترده جامعه توسعه‌دهندگان و مهندسان هوش مصنوعی را در پلتفرم هکرنیوز به خود جلب کرده است.",
+    "key_points_fa": [
+     "مدل جدید از خانواده محبوب Qwen از نوع چندرسانه‌ای (Image-Text-to-Text)",
+     "دارای ۵۷ میلیارد پارامتر کلی برای استدلال، دید ماشینی و پردازش متن",
+     "عرضه عمومی، قابل دانلود و اجرا از طریق مخزن رسمی هاگینگ‌فیس (Hugging Face)",
+     "استقبال بالا در انجمن‌های فنی و کسب امتیاز بیش از ۹۰۰ در Hacker News"
+    ],
+    "why_it_matters_fa": "مدل‌های سری Qwen نشان داده‌اند که می‌توانند رقیب جدی مدل‌های تجاری و بسته باشند؛ عرضه این مدل دسترسی محققان به هوش مصنوعی بینایی چندرسانه‌ای قدرتمند را گسترش می‌دهد.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "غول چندرسانه‌ای جدید و متن‌باز چینی‌ها منتشر شد",
+      "hook_fa": "کوئن دوباره برگشته! مدل ۵۷ میلیارد پارامتری جدید Qwen منتشر شد.",
+      "angle_fa": "اطلاع‌رسانی فنی و سریع به جامعه توسعه‌دهندگان و خوره‌های هوش مصنوعی",
+      "outline_fa": [
+       "معرفی مدل جدید Qwen4-35B-A3B در پلتفرم Hugging Face",
+       "مشخصات فنی: چندرسانه‌ای بودن (تصویر و متن) با حجم ۵۷ میلیارد پارامتر",
+       "چرا مدل‌های Qwen برای کاربران ایرانی و ران کردن روی سیستم شخصی مهمن؟",
+       "نحوه دسترسی و تست مدل در هاگینگ‌فیس"
+      ],
+      "visual_tip_fa": "لوگوی رسمی سری Qwen روی پس‌زمینه گرافیکی به همراه کارت صفحه مدل در هاگینگ‌فیس."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "خبر سریع: مدل متن‌باز جدید Qwen4",
+      "hook_fa": "خبر خوش برای برنامه‌نویس‌ها و هوش مصنوعی‌کارها!",
+      "angle_fa": "لینک و آلرت خبری فوری",
+      "outline_fa": [
+       "معرفی عرضه مدل ۵۷ میلیارد پارامتری Qwen4-35B-A3B",
+       "توضیح قابلیت ورودی تصویر و متن به صورت هم‌زمان",
+       "باکس ریپلای: «کی با مدل‌های کوئن کار کرده؟ ازش راضی بودید؟»"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از صفحه هاگینگ‌فیس و امتیاز بالای آن در هکرنیوز."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#کوئن",
+     "#Qwen",
+     "#اوپن_سورس",
+     "#هاگینگ_فیس",
+     "#برنامه_نویسی",
+     "#MachineLearning"
+    ],
+    "caution_fa": "اطلاعات متنی منتشره در منبع بسیار محدود است؛ از ادعای جزئیات بنچمارک یا عملکرد بدون داکیومنت رسمی خودداری شود."
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "d7c31a9336"
+  }
+ ],
+ "others": [
+  {
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "source": "theguardian.com",
+   "published": "2026-12-04T13:52:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 155 امتیاز، 103 کامنت",
+   "signal_value": 155,
+   "discussion_url": "https://news.ycombinator.com/item?id=50760716",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "business_funding",
+   "story_key": "openai-revenue-miss-market-selloff",
+   "topic_key": "openai-financial-pressures",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "ریزش سهام فناوری؛ زنگ خطر وال‌استریت پس از محقق نشدن پیش‌بینی‌های اوپن‌ای‌آی",
+   "one_liner_fa": "نگرانی از عدم دستیابی اوپن‌ای‌آی به اهداف درآمدی تعیین‌شده موجب ریزش سنگین سهام شرکت‌های بزرگ حوزه فناوری در بازارهای مالی شد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f51f5f4dfa"
+  },
+  {
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "source": "melurna.com",
+   "published": "2026-12-04T12:37:52+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 401 امتیاز، 130 کامنت",
+   "signal_value": 401,
+   "discussion_url": "https://news.ycombinator.com/item?id=50759957",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "us-banks-share-ssn-ad-trackers",
+   "topic_key": "ad-privacy-scandals",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "رسوایی حریم خصوصی؛ افشای شماره تأمین اجتماعی مشتریان بانک‌ها در ردیت و ایکس",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهند برخی بانک‌های مطرح آمریکایی اطلاعات حساس هویتی کاربران را با پلتفرم‌های تبلیغاتی ردیت و ایکس به اشتراک گذاشته‌اند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c2802f3d8a"
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source": "an.dywa.ng",
+   "published": "2026-12-04T16:00:11+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 269 امتیاز، 182 کامنت",
+   "signal_value": 269,
+   "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "ai-rediscovers-nsa-crypto-attack",
+   "topic_key": "ai-cryptography-discoveries",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "کشف شگفت‌انگیز؛ هوش مصنوعی حمله محرمانه آژانس امنیت ملی آمریکا را بازآفرینی کرد!",
+   "one_liner_fa": "محققان متوجه شدند که یک سیستم هوش مصنوعی موفق شده روش هک رمزنگاری فوق‌محرمانه‌ای را که NSA از سال ۲۰۱۵ مخفی نگه داشته بود، مستقلاً کشف کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "28b623dd60"
+  },
+  {
+   "title": "US teens, and only teens, can now opt out of the Instagram algorithm",
+   "url": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+   "source": "Engadget",
+   "published": "2026-12-04T17:04:48+00:00",
+   "origin": "Engadget",
+   "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796403829.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "instagram-teens-opt-out-algorithm",
+   "topic_key": "meta-teen-safety",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "امکان غیرفعال‌سازی الگوریتم اینستاگرام برای نوجوانان آمریکایی فراهم شد",
+   "one_liner_fa": "طبق توافق جدید متا با دادستان‌ها، نوجوانان در آمریکا می‌توانند فید الگوریتمی اینستاگرام را خاموش کرده و پست‌ها را به ترتیب زمانی ببینند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "11da887135"
+  },
+  {
+   "title": "Meta opens up WhatsApp group chats to third-party EU message apps",
+   "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+   "source": "Engadget",
+   "published": "2026-12-04T11:32:04+00:00",
+   "origin": "Engadget",
+   "summary": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/l-intro-1796383578.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "big_tech",
+   "story_key": "whatsapp-third-party-eu-interop",
+   "topic_key": "eu-dma-interoperability",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "قابلیت پیوستن کاربران سایر پیام‌رسان‌ها به گروه‌های واتس‌اپ در اروپا",
+   "one_liner_fa": "شرکت متا در راستای اجرای قوانین ضدانحصار اتحادیه اروپا، امکان حضور کاربران پیام‌رسان‌های دیگر را در چت‌های گروهی واتس‌اپ ممکن کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "66ac279edd"
+  },
+  {
+   "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+   "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+   "source": "Engadget",
+   "published": "2026-12-04T09:20:18+00:00",
+   "origin": "Engadget",
+   "summary": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/l-intro-1796375711.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "doordash-ai-data-breach",
+   "topic_key": "ai-cybersecurity-threats",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "نفوذ سایبری با هوش مصنوعی؛ اطلاعات کاربران «دورداش» به سرقت رفت",
+   "one_liner_fa": "پلتفرم دورداش (DoorDash) تأیید کرد هکرها با به‌کارگیری ابزارهای هوش مصنوعی به سیستم‌ها نفوذ کرده و بخشی از داده‌های کاربران را سرقت کرده‌اند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d207955c16"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "published": "2026-12-04T16:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "business_funding",
+   "story_key": "openai-california-government-plan",
+   "topic_key": "openai-enterprise-adoption",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9d20888656"
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-04T15:30:06+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "model_release",
+   "story_key": "ash-edge-physical-ai",
+   "topic_key": "physical-ai-edge",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "294380d1fa"
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T13:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "compute-cost-limiting-runaway-ai",
+   "topic_key": "ai-safety-and-compute",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0acf9cc3b8"
+  },
+  {
+   "title": "US teens, and only teens, can now opt out of the Instagram algorithm",
+   "url": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+   "source": "Engadget",
+   "published": "2026-12-04T17:04:48+00:00",
+   "origin": "Engadget",
+   "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796403829.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "instagram-teens-opt-out-algorithm",
+   "topic_key": "meta-teen-safety",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "امکان غیرفعال‌سازی الگوریتم اینستاگرام برای نوجوانان آمریکایی فراهم شد",
+   "one_liner_fa": "طبق توافق جدید متا با دادستان‌ها، نوجوانان در آمریکا می‌توانند فید الگوریتمی اینستاگرام را خاموش کرده و پست‌ها را به ترتیب زمانی ببینند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "11da887135"
+  },
+  {
+   "title": "Meta opens up WhatsApp group chats to third-party EU message apps",
+   "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+   "source": "Engadget",
+   "published": "2026-12-04T11:32:04+00:00",
+   "origin": "Engadget",
+   "summary": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/l-intro-1796383578.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "big_tech",
+   "story_key": "whatsapp-third-party-eu-interop",
+   "topic_key": "eu-dma-interoperability",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "قابلیت پیوستن کاربران سایر پیام‌رسان‌ها به گروه‌های واتس‌اپ در اروپا",
+   "one_liner_fa": "شرکت متا در راستای اجرای قوانین ضدانحصار اتحادیه اروپا، امکان حضور کاربران پیام‌رسان‌های دیگر را در چت‌های گروهی واتس‌اپ ممکن کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "66ac279edd"
+  },
+  {
+   "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+   "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+   "source": "Engadget",
+   "published": "2026-12-04T10:31:34+00:00",
+   "origin": "Engadget",
+   "summary": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/l-intro-1796380217.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/intro-1796380217.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "jensen-huang-nuclear-security-clearance",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "افشای مجوز محرمانه اتمی جنسن هوانگ، مدیرعامل انویدیا، و لغو ناگهانی آن",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهند مدیرعامل انویدیا مجوز امنیتی سطح بالایی برای دسترسی به محرمانه‌ترین اسرار هسته‌ای ایالات متحده داشته است.",
+   "deep": {
+    "id": "1198a5ebb8",
+    "title_fa": "افشای مجوز محرمانه اتمی جنسن هوانگ، مدیرعامل انویدیا، و لغو ناگهانی آن",
+    "summary_fa": "بر اساس گزارش شبکه سی‌ان‌ان، جنسن هوانگ (Jensen Huang)، مدیرعامل انویدیا (NVIDIA)، بین سال‌های ۲۰۱۹ تا ۲۰۲۵ دارای مجوز امنیتی سطح بالا از نوع «سطح Q» بوده که به او دسترسی به اسرار برنامه هسته‌ای ایالات متحده را می‌داده است. هوانگ این مجوز را برای همکاری با آزمایشگاه ملی لوس آلاموس جهت ساخت ابررایانه‌های شبیه‌ساز آزمایش‌های هسته‌ای دریافت کرده بود، اما این دسترسی اخیراً لغو شده است. این افشاگری پس از ادعای بی‌اطلاعی هوانگ از مسائل امنیت ملی در جلسه سنا و همچنین حواشی ارتباط اعلام‌نشده او با آلیس هوانگ (متهم به جاسوسی برای چین) جنجال‌ساز شده است.",
+    "key_points_fa": [
+     "برخورداری هوانگ از مجوز امنیتی فوق‌العاده حساس «Q-level» مربوط به وزارت انرژی آمریکا بین سال‌های ۲۰۱۹ تا ۲۰۲۵",
+     "لغو اخیر و غیرفعال شدن این مجوز فوق‌امنیتی",
+     "هدف اعطای مجوز: همکاری نزدیک انویدیا با آزمایشگاه ملی لوس آلاموس برای توسعه ابررایانه‌های شبیه‌سازی سلاح‌های هسته‌ای",
+     "اظهار بی‌اطلاعی قبلی هوانگ در کمیته بانکی سنا در مورد اهمیت انویدیا در امنیت ملی آمریکا",
+     "بررسی ارتباطات خارجی گزارش‌نشده او، از جمله دسترسی آلیس هوانگ (مدیرعامل Megaspeed و متهم به جاسوسی برای چین) به گوشی و کامپیوتر شخصی جنسن هوانگ"
+    ],
+    "why_it_matters_fa": "انویدیا ستون اصلی قدرت سخت‌افزاری پردازش هوش مصنوعی جهان است؛ ورود مدیرعامل آن به پرونده‌های امنیتی و هسته‌ای نشان می‌دهد جنگ تراشه‌ها تا چه حد با سیاست‌های نظامی و جاسوسی گره خورده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "راز بزرگ کت‌چرمی انویدیا فاش شد!",
+      "hook_fa": "مدیرعامل انویدیا دسترسی به اسرار بمب اتم آمریکا داشت؟ بله، واقعیت داره!",
+      "angle_fa": "داستان جذاب و پرتعلیق پیرامون دسترسی امنیتی جنسن هوانگ و حواشی جاسوسی چین",
+      "outline_fa": [
+       "قلاب و نمایش تصویر معروف جنسن هوانگ با کت چرمی‌اش",
+       "توضیح مجوز سری Q-Level و نقش تراشه‌های انویدیا در آزمایش بمب اتمی در لوس آلاموس",
+       "تناقض عجیب: ادعای بی‌اطلاعی توی کنگره در مقایسه با واقعیت دسترسی هسته‌ای",
+       "بخش جنجالی: پای یک زن متهم به جاسوسی برای چین و لغو شدن مجوز هوانگ"
+      ],
+      "visual_tip_fa": "استفاده از تصویر جنسن هوانگ در کنگره، اسلایدهای شبیه‌سازی ابرکامپیوترها و فکت‌های متنی سریع روی تصویر."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پرونده محرمانه جنسن هوانگ و اسرار اتمی انویدیا",
+      "hook_fa": "انویدیا فقط کارت گرافیک گیمینگ نمی‌سازه؛ پای بمب اتم در میونه!",
+      "angle_fa": "نگاه عمیق‌تر به ارتباط انویدیا با صنایع دفاعی و چالش‌های اخیر هوانگ",
+      "outline_fa": [
+       "اسلاید ۱: مقدمه و افشای ماجرای مجوز Q-Level توسط CNN",
+       "اسلاید ۲: مجوز Q دقیقا چیه و چه ارتباطی به آزمایشگاه لوس آلاموس داره؟",
+       "اسلاید ۳: چرا مجوز لغو شد؟ ردپای پرونده‌های امنیتی و ارتباطات خارجی",
+       "اسلاید ۴: بازی انویدیا در جنگ سرد فناوری میان چین و آمریکا"
+      ],
+      "visual_tip_fa": "طراحی اسلایدها با تِم دارک و جاسوسی، به همراه اسناد و سرتیفیکیت‌های نمادین محرمانه."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#جنسن_هوانگ",
+     "#امنیت_ملی",
+     "#Nvidia",
+     "#سخت_افزار",
+     "#تراشه",
+     "#JensenHuang"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1198a5ebb8"
+  },
+  {
+   "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+   "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+   "source": "Engadget",
+   "published": "2026-12-04T09:20:18+00:00",
+   "origin": "Engadget",
+   "summary": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/l-intro-1796375711.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "doordash-ai-data-breach",
+   "topic_key": "ai-cybersecurity-threats",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "نفوذ سایبری با هوش مصنوعی؛ اطلاعات کاربران «دورداش» به سرقت رفت",
+   "one_liner_fa": "پلتفرم دورداش (DoorDash) تأیید کرد هکرها با به‌کارگیری ابزارهای هوش مصنوعی به سیستم‌ها نفوذ کرده و بخشی از داده‌های کاربران را سرقت کرده‌اند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d207955c16"
+  },
+  {
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "huggingface.co",
+   "published": "2026-12-04T02:12:12+00:00",
+   "origin": "Hacker News",
+   "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+   "lang": "en",
+   "signal": "Hacker News: 914 امتیاز، 221 کامنت",
+   "signal_value": 914,
+   "discussion_url": "https://news.ycombinator.com/item?id=50755448",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "model_release",
+   "story_key": "qwen4-35b-a3b-release",
+   "topic_key": "qwen-4-saga",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "انتشار مدل چندرسانه‌ای جدید Qwen4-35B-A3B با ۵۷ میلیارد پارامتر",
+   "one_liner_fa": "علی‌بابا از نسخه بهینه‌سازی‌شده مدل جدید Qwen4 با ۳ میلیارد پارامتر فعال رونمایی کرد که کارایی خیره‌کننده‌ای را روی سیستم‌های محلی ارائه می‌دهد.",
+   "deep": {
+    "id": "d7c31a9336",
+    "title_fa": "انتشار مدل چندرسانه‌ای جدید Qwen4-35B-A3B با ۵۷ میلیارد پارامتر",
+    "summary_fa": "تیم کوئن (Qwen) مدل متن‌باز جدیدی تحت عنوان Qwen4-35B-A3B را روی پلتفرم هاگینگ‌فیس منتشر کرد. این مدل از نوع پردازش تصویر و متن به متن (Image-Text-to-Text) بوده و دارای ۵۷ میلیارد پارامتر است. انتشار این مدل متن‌باز توجه گسترده جامعه توسعه‌دهندگان و مهندسان هوش مصنوعی را در پلتفرم هکرنیوز به خود جلب کرده است.",
+    "key_points_fa": [
+     "مدل جدید از خانواده محبوب Qwen از نوع چندرسانه‌ای (Image-Text-to-Text)",
+     "دارای ۵۷ میلیارد پارامتر کلی برای استدلال، دید ماشینی و پردازش متن",
+     "عرضه عمومی، قابل دانلود و اجرا از طریق مخزن رسمی هاگینگ‌فیس (Hugging Face)",
+     "استقبال بالا در انجمن‌های فنی و کسب امتیاز بیش از ۹۰۰ در Hacker News"
+    ],
+    "why_it_matters_fa": "مدل‌های سری Qwen نشان داده‌اند که می‌توانند رقیب جدی مدل‌های تجاری و بسته باشند؛ عرضه این مدل دسترسی محققان به هوش مصنوعی بینایی چندرسانه‌ای قدرتمند را گسترش می‌دهد.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "غول چندرسانه‌ای جدید و متن‌باز چینی‌ها منتشر شد",
+      "hook_fa": "کوئن دوباره برگشته! مدل ۵۷ میلیارد پارامتری جدید Qwen منتشر شد.",
+      "angle_fa": "اطلاع‌رسانی فنی و سریع به جامعه توسعه‌دهندگان و خوره‌های هوش مصنوعی",
+      "outline_fa": [
+       "معرفی مدل جدید Qwen4-35B-A3B در پلتفرم Hugging Face",
+       "مشخصات فنی: چندرسانه‌ای بودن (تصویر و متن) با حجم ۵۷ میلیارد پارامتر",
+       "چرا مدل‌های Qwen برای کاربران ایرانی و ران کردن روی سیستم شخصی مهمن؟",
+       "نحوه دسترسی و تست مدل در هاگینگ‌فیس"
+      ],
+      "visual_tip_fa": "لوگوی رسمی سری Qwen روی پس‌زمینه گرافیکی به همراه کارت صفحه مدل در هاگینگ‌فیس."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "خبر سریع: مدل متن‌باز جدید Qwen4",
+      "hook_fa": "خبر خوش برای برنامه‌نویس‌ها و هوش مصنوعی‌کارها!",
+      "angle_fa": "لینک و آلرت خبری فوری",
+      "outline_fa": [
+       "معرفی عرضه مدل ۵۷ میلیارد پارامتری Qwen4-35B-A3B",
+       "توضیح قابلیت ورودی تصویر و متن به صورت هم‌زمان",
+       "باکس ریپلای: «کی با مدل‌های کوئن کار کرده؟ ازش راضی بودید؟»"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از صفحه هاگینگ‌فیس و امتیاز بالای آن در هکرنیوز."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#کوئن",
+     "#Qwen",
+     "#اوپن_سورس",
+     "#هاگینگ_فیس",
+     "#برنامه_نویسی",
+     "#MachineLearning"
+    ],
+    "caution_fa": "اطلاعات متنی منتشره در منبع بسیار محدود است؛ از ادعای جزئیات بنچمارک یا عملکرد بدون داکیومنت رسمی خودداری شود."
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "d7c31a9336"
+  },
+  {
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "source": "blog.google",
+   "published": "2026-12-04T05:16:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 447 امتیاز، 240 کامنت",
+   "signal_value": 447,
+   "discussion_url": "https://news.ycombinator.com/item?id=50756729",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "chrome-https-security-upgrades",
+   "topic_key": "web-security-standards",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "abb531f43e"
+  },
+  {
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source": "reddit.com",
+   "published": "2026-12-04T13:35:38+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 409 امتیاز، 205 کامنت",
+   "signal_value": 409,
+   "discussion_url": "https://news.ycombinator.com/item?id=50760520",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "gcp-delayed-alert-76k-bill",
+   "topic_key": "cloud-ai-billing-disasters",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "fd55e5d2d0"
+  },
+  {
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "source": "melurna.com",
+   "published": "2026-12-04T12:37:52+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 401 امتیاز، 130 کامنت",
+   "signal_value": 401,
+   "discussion_url": "https://news.ycombinator.com/item?id=50759957",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "us-banks-share-ssn-ad-trackers",
+   "topic_key": "ad-privacy-scandals",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "رسوایی حریم خصوصی؛ افشای شماره تأمین اجتماعی مشتریان بانک‌ها در ردیت و ایکس",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهند برخی بانک‌های مطرح آمریکایی اطلاعات حساس هویتی کاربران را با پلتفرم‌های تبلیغاتی ردیت و ایکس به اشتراک گذاشته‌اند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c2802f3d8a"
+  },
+  {
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "source": "noemamag.com",
+   "published": "2026-12-04T07:24:44+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 338 امتیاز، 276 کامنت",
+   "signal_value": 338,
+   "discussion_url": "https://news.ycombinator.com/item?id=50757517",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "intellectual-debt-generative-ai",
+   "topic_key": "ai-societal-impact",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "25e8d71784"
+  },
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source": "futurism.com",
+   "published": "2026-12-04T04:14:12+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 335 امتیاز، 311 کامنت",
+   "signal_value": 335,
+   "discussion_url": "https://news.ycombinator.com/item?id=50756365",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?quality=85&w=2048",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "business_funding",
+   "story_key": "openai-capital-raising-struggle",
+   "topic_key": "openai-financial-pressures",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "بحران مالی در اوپن‌ای‌آی؛ تقلا برای جذب ۲۰ میلیارد دلار و ترکیدن حباب سرمایه‌گذاری",
+   "one_liner_fa": "گزارش‌های تازه نشان می‌دهند اوپن‌ای‌آی (OpenAI) در متقاعد کردن سرمایه‌گذاران جدید به چالش خورده و موجی از تردید نسبت به حباب این شرکت شکل گرفته است.",
+   "deep": {
+    "id": "0f95fa92ee",
+    "title_fa": "بحران مالی در اوپن‌ای‌آی؛ تقلا برای جذب ۲۰ میلیارد دلار و ترکیدن حباب سرمایه‌گذاری",
+    "summary_fa": "بر اساس گزارش فایننشال تایمز، اوپن‌ای‌آی (OpenAI) به مدیریت سم آلتمن (Sam Altman) در بستن راند تامین مالی جدید خود با مشکلات جدی مواجه شده است. این شرکت که ابتدا هدف‌گذاری ۳۰ میلیارد دلاری با ارزش‌گذاری بیش از ۱.۴ تریلیون دلار را داشت، به دلیل بی‌میلی سرمایه‌گذاران هدف خود را به ۲۰ میلیارد دلار کاهش داد. عدم شفافیت مالی، زیان عملیاتی سرسام‌آور ۱۳.۵ میلیارد دلاری در فصل گذشته و موفقیت‌های رقیب اصلی یعنی آنتروپیک (Anthropic) باعث دلسردی سرمایه‌گذاران شده و بحث ترکیدن حباب هوش مصنوعی را داغ کرده است.",
+    "key_points_fa": [
+     "ناتوانی اوپن‌ای‌آی در بستن دور جذب سرمایه ۲۰ میلیارد دلاری علی‌رغم کاهش هدف از ۳۰ میلیارد دلار اولیه",
+     "افت شدید پیش‌بینی درآمد سالانه از ۷۰ میلیارد به ۵۰ میلیارد دلار که در ماه سپتامبر به سرمایه‌گذاران اعلام شد",
+     "ثبت زیان عملیاتی ۱۳.۵ میلیارد دلاری فقط در یک فصل گذشته (بیشتر از تمام زیان‌های طول تاریخ آنتروپیک)",
+     "پیروزی تجاری آنتروپیک با جذب تاریخی ۸۱ میلیارد دلار در جریان عرضه عمومی (IPO) و تصاحب بازار سازمانی",
+     "افت کلی سهام فناوری و تشدید نگرانی سرمایه‌گذاران از بازگشت سرمایه و سخت‌گیری‌های نظارتی دولت آمریکا"
+    ],
+    "why_it_matters_fa": "اوپن‌ای‌آی پرچمدار انقلاب هوش مصنوعی بود؛ کمبود بودجه یا بحران مالی آن می‌تواند باعث تغییر استراتژی، افزایش هزینه اشتراک‌ها و کاهش سرعت عرضه مدل‌های رایگان شود.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "آیا حباب اوپن‌ای‌آی در حال ترکیدنه؟",
+      "hook_fa": "اوپن‌ای‌آی به بن‌بست مالی خورد! سرمایه‌گذارها دیگه به سم آلتمن پول نمیدن؟",
+      "angle_fa": "تحلیل دلایل افول جذابیت مالی اوپن‌ای‌آی و مقایسه با پیروزی‌های کلود (Claude)",
+      "outline_fa": [
+       "توضیح کوتاه خبر تلاش ناموفق برای جذب ۲۰ میلیارد دلار و ریزش تارگت",
+       "هزینه‌های وحشتناک: ۱۳.۵ میلیارد دلار زیان فقط توی ۳ ماه!",
+       "مقایسه با آنتروپیک: تمرکز روی کارهای تجاری و کدنویسی به جای مصرف‌کننده عمومی",
+       "نتیجه‌گیری: این موضوع چه تاثیری روی کاربران عادی و قیمت ChatGPT میذاره؟"
+      ],
+      "visual_tip_fa": "تصویرسازی چهره متفکر سم آلتمن همراه با نمودار فرضی نزول سرمایه‌گذاری و لوگوی فایننشال تایمز."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت‌پرده وضعیت مالی بحرانی ChatGPT",
+      "hook_fa": "خبر فوری: سرمایه‌گذارها دارن دست از حمایت اوپن‌ای‌آی برمی‌دارن!",
+      "angle_fa": "پوشش خبری مرحله به مرحله با تعامل و نظرسنجی مخاطبان",
+      "outline_fa": [
+       "استوری ۱: انتشار تیتر خبر و شوک سرمایه‌گذاران به نقل از فایننشال تایمز",
+       "استوری ۲: آمار عجیب زیان ۱۳.۵ میلیارد دلاری و پیشی گرفتن شرکت آنتروپیک",
+       "استوری ۳: نظرسنجی: «به نظرتون چت‌جی‌پی‌تی هنوز اوله یا کلود جاشو گرفته؟»"
+      ],
+      "visual_tip_fa": "باکس نظرسنجی اینستاگرام روی عکسی تیره از سرورهای هوش مصنوعی یا لوگوی OpenAI."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#چت_جی_پی_تی",
+     "#اوپن_ای_ای",
+     "#OpenAI",
+     "#ChatGPT",
+     "#Anthropic",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "0f95fa92ee"
+  },
+  {
+   "title": "How I almost found the eMudhra d=4 Private Key",
+   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "source": "blog.hboeck.de",
+   "published": "2026-12-04T09:15:31+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 296 امتیاز، 55 کامنت",
+   "signal_value": 296,
+   "discussion_url": "https://news.ycombinator.com/item?id=50758376",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "safety_ethics",
+   "story_key": "emudhra-rsa-private-key-weakness",
+   "topic_key": "cryptographic-flaws",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "aee9a77e6c"
+  },
+  {
+   "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+   "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "source": "politico.com",
+   "published": "2026-12-03T23:09:47+00:00",
+   "origin": "Hacker News",
+   "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp",
+   "lang": "en",
+   "signal": "Hacker News: 289 امتیاز، 879 کامنت",
+   "signal_value": 289,
+   "discussion_url": "https://news.ycombinator.com/item?id=50753804",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "big_tech",
+   "story_key": "jensen-huang-senate-defiance",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": true,
+   "viral": 6,
+   "title_fa": "حضور سرسختانه جن‌سن هوانگ در جلسه پاسخ‌گویی سنای آمریکا",
+   "one_liner_fa": "مدیرعامل انویدیا در جلسه کمیته سنا با رویکردی تهاجمی به اتهامات قاچاق تراشه پاسخ داد، اما فشار نهادهای نظارتی علیه او همچنان بالاست.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d750ce1ee4"
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source": "an.dywa.ng",
+   "published": "2026-12-04T16:00:11+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 269 امتیاز، 182 کامنت",
+   "signal_value": 269,
+   "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "ai-rediscovers-nsa-crypto-attack",
+   "topic_key": "ai-cryptography-discoveries",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "کشف شگفت‌انگیز؛ هوش مصنوعی حمله محرمانه آژانس امنیت ملی آمریکا را بازآفرینی کرد!",
+   "one_liner_fa": "محققان متوجه شدند که یک سیستم هوش مصنوعی موفق شده روش هک رمزنگاری فوق‌محرمانه‌ای را که NSA از سال ۲۰۱۵ مخفی نگه داشته بود، مستقلاً کشف کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "28b623dd60"
+  },
+  {
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "source": "timdbg.com",
+   "published": "2026-12-04T09:34:13+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 234 امتیاز، 118 کامنت",
+   "signal_value": 234,
+   "discussion_url": "https://news.ycombinator.com/item?id=50758542",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "other_tech",
+   "story_key": "actor-model-threadless-os",
+   "topic_key": "os-architecture",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6d1c89afe9"
+  },
+  {
+   "title": "Got PQC?",
+   "url": "https://www.gotpqc.com",
+   "source": "gotpqc.com",
+   "published": "2026-12-04T11:50:20+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 224 امتیاز، 104 کامنت",
+   "signal_value": 224,
+   "discussion_url": "https://news.ycombinator.com/item?id=50759568",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "safety_ethics",
+   "story_key": "got-pqc-tracker",
+   "topic_key": "post-quantum-cryptography",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "51a5bbfcd0"
+  },
+  {
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "source": "claude.com",
+   "published": "2026-12-04T00:23:05+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 197 امتیاز، 194 کامنت",
+   "signal_value": 197,
+   "discussion_url": "https://news.ycombinator.com/item?id=50754549",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/b87507b2ca680b626804a95946d15f34391e07f7.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/bc5343b7f36d1704f728e53c69f672ae05c576e1.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/734b3f5688057d9a672bf9f32aa4c450c8732e8d.png",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "claude-personal-finance",
+   "topic_key": "anthropic-claude-features",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "مدیریت امور مالی شخصی با هوش مصنوعی؛ ویژگی جدید کلود معرفی شد",
+   "one_liner_fa": "آنتروپیک ویژگی اختصاصی تحلیل و مدیریت امور مالی شخصی را معرفی کرد تا کاربران بتوانند بودجه و هزینه‌های خود را مستقیماً با مدل کلود (Claude) مدیریت کنند.",
+   "deep": {
+    "id": "00183b0048",
+    "title_fa": "مدیریت امور مالی شخصی با هوش مصنوعی؛ ویژگی جدید کلود معرفی شد",
+    "summary_fa": "آنتروپیک از قابلیت جدید «امور مالی شخصی» (Personal Finance) در چت‌بات کلود (Claude) رونمایی کرد. با این ویژگی کاربران می‌توانند حساب‌های بانکی و کارت‌های اعتباری خود را از طریق پلتفرم امن پلید (Plaid) به کلود متصل کرده و تحلیل دخل و خرج خود را به زبان عامیانه دریافت کنند. این قابلیت کاملاً فقط-خواندنی (Read-Only) است، امکان انتقال وجه یا دسترسی به رمز کاربران را ندارد و داده‌های مالی برای آموزش مدل‌ها استفاده نخواهند شد. این قابلیت فعلاً به صورت آزمایشی (بتا) برای کاربران پلن‌های پولی در آمریکا فعال شده است.",
+    "key_points_fa": [
+     "دسترسی کاملاً فقط‌خواندنی (Read-Only) بدون قابلیت انتقال، سرمایه‌گذاری یا جابه‌جایی پول",
+     "اتصال امن به حساب‌های بانکی بدون لو رفتن پسورد از طریق سرویس معتبر Plaid",
+     "دسترسی به تراکنش‌های حداکثر ۲ سال گذشته جهت تحلیل الگوی خرج‌کرد و یادآوری قبوض و هزینه‌های اضافه",
+     "عدم استفاده از پیام‌ها و داده‌های بخش امور مالی برای آموزش مدل‌های هوش مصنوعی (Privacy-friendly)",
+     "عدم وجود تبلیغات، کارت‌های اعتباری پیشنهادی یا پیشنهاد وام در سیستم",
+     "عرضه نسخه بتا در این هفته برای کاربران اشتراک‌های Pro، Max و Ultra در آمریکا"
+    ],
+    "why_it_matters_fa": "کلود رسماً وارد نقش حسابدار شخصی و روزمره شده؛ تبدیل ریزتراکنش‌های خشک بانکی به چت صمیمی و ساده، آینده مدیریت مالی خانواده‌ها را متحول می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "دیگه به اکسل حسابداری نیاز نداری!",
+      "hook_fa": "به هوش مصنوعی بگو: «پولای این ماهم کجا رفت؟» خودش بهت میگه!",
+      "angle_fa": "معرفی کاربردی ویژگی جدید کلود به زبان ساده و نحوه تعامل با آن",
+      "outline_fa": [
+       "طرح دردسر مدیریت هزینه‌ها و سر زدن به چندتا اپلیکیشن بانکی مختلف",
+       "معرفی ویژگی Personal Finance در کلود و سناریوی سوال پرسیدن عامیانه",
+       "نمایش ویژگی‌ها: پیدا کردن اشتراک‌های تکراری، یادآوری قبوض، نمودار بودجه",
+       "توضیح خیال‌راحت‌کننده درباره امنیت (دسترسی فقط‌خواندنی و عدم دخالت هوش مصنوعی در جابه‌جایی پول)"
+      ],
+      "visual_tip_fa": "اسکرین‌شات‌های چت با کلود از داخل مقاله (طراحی نمودار خرج ماهیانه ۴۳۰۹ دلار) با افکت‌های هایلایت متنی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "حسابدار هوشمند شخصی؛ کلود چطور هزینه‌هات رو مدیریت میکنه؟",
+      "hook_fa": "کلود حسابدارت میشه؛ اما امنیتش چطوره؟ خطرناکه یا نه؟",
+      "angle_fa": "بررسی دقیق امنیت و امکانات برای کسانی که نگران افشای اطلاعات بانکی هستند",
+      "outline_fa": [
+       "اسلاید ۱: معرفی سرویس امور مالی جدید آنتروپیک در کلود",
+       "اسلاید ۲: چه کارهایی بلده؟ (شناسایی هزینه‌های پنهان، بودجه‌بندی تا روز حقوق)",
+       "اسلاید ۳: بحث حیاتی امنیت: سرویس Plaid، دسترسی Read-Only و نبود پسورد",
+       "اسلاید ۴: حریم خصوصی: چت‌های مالی وارد دیتابیس آموزش هوش مصنوعی نمیشن",
+       "اسلاید ۵: وضعیت عرضه و برنامه فعلی (آمریکا / نسخه‌های پولی)"
+      ],
+      "visual_tip_fa": "طراحی داشبوردهای بصری مالی کلود و نمادهای قفل امنیتی برای جلب اعتماد مخاطب."
+     }
+    ],
+    "hashtags": [
+     "#کلود",
+     "#هوش_مصنوعی",
+     "#مدیریت_مالی",
+     "#ClaudeAI",
+     "#حسابداری",
+     "#Anthropic",
+     "#فین‌تک"
+    ],
+    "caution_fa": "تاکید شود که این ویژگی فعلا فقط برای کاربران ساکن آمریکا و پلن‌های پولی فعال شده و دسترسی بانکی در ایران ندارد."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "00183b0048"
+  },
+  {
+   "title": "Future of Software Is Open Source",
+   "url": "https://bexx.io/post/future-of-software-is-open-source/",
+   "source": "bexx.io",
+   "published": "2026-12-04T06:34:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 191 امتیاز، 152 کامنت",
+   "signal_value": 191,
+   "discussion_url": "https://news.ycombinator.com/item?id=50757204",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "future-software-open-source-thesis",
+   "topic_key": "open-source-software",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0b76e0d29b"
+  },
+  {
+   "title": "Flux 3.1 Image",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "source": "bfl.ai",
+   "published": "2026-12-03T18:30:20+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 176 امتیاز، 75 کامنت",
+   "signal_value": 176,
+   "discussion_url": "https://news.ycombinator.com/item?id=50750293",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/_next/image?url=%2Fblog%2Fflux-3-1%2Fhero-collage.webp&w=3840&q=75",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-editing-speed.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-editing-price.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-t2i-speed.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-t2i-price.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://bfl.ai/blog/flux-3-1/chart-modes-speed.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "model_release",
+   "story_key": "flux-3-1-image-release",
+   "topic_key": "black-forest-labs-flux",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "رونمایی از FLUX 3.1 Image؛ تولید و ویرایش دقیق تصویر در ۳ ثانیه",
+   "one_liner_fa": "استارتاپ بلک فارست لبز (Black Forest Labs) از نسخه جدید Flux 3.1 با بهبود چشمگیر کیفیت، جزئیات چهره و سرعت پردازش رونمایی کرد.",
+   "deep": {
+    "id": "60c4674200",
+    "title_fa": "رونمایی از FLUX 3.1 Image؛ تولید و ویرایش دقیق تصویر در ۳ ثانیه",
+    "summary_fa": "شرکت بلک‌فارست‌لبز (Black Forest Labs) از مدل تصویرساز جدید خود به نام FLUX 3.1 Image رونمایی کرد که سریع‌ترین مدل مرزی تولید تصویر در دنیا نام گرفته است. این مدل توانایی تولید تصاویر ۱ مگاپیکسلی در ۳ ثانیه و تصاویر با کیفیت 4K (تا ۱۶ مگاپیکسل) را در کمتر از ۱۵ ثانیه داراست. علاوه بر رندر پیشرفته متون و بافت‌ها، قابلیت‌های ویرایشی دقیقی مثل ماسک‌کردن بخشی از عکس و تعویض المان‌ها با دستور متنی یا کد رنگی (Hex) فراهم شده است. این ابزار از طریق استودیو و API اختصاصی شرکت با دو حالت سریع و باکیفیت در دسترس قرار دارد.",
+    "key_points_fa": [
+     "سرعت تولید تصویر ۱ مگاپیکسلی در ۳ ثانیه و ۱۶ مگاپیکسلی (4K) در کمتر از ۱۵ ثانیه",
+     "ارتقای ۱۴ پله‌ای در جدول بنچمارک رتبه‌بندی Elo نسبت به نسل قبل و پیشی گرفتن از رقیبش Nano Banana 2.1",
+     "حالت Fast با قیمت ۰.۰۱۵ دلار به ازای هر تصویر ۱ مگاپیکسلی برای کارهای حجیم",
+     "حالت Quality با قیمت ۰.۰۳۰ دلار برای جزئیات بالاتر، تایپوگرافی دقیق‌تر و حفظ یکپارچگی کاراکتر",
+     "قابلیت ویرایش مبتنی بر ماسک (Mask-based) برای تغییر بخشی از تصویر با کد رنگ هگزادسیمال یا کادر اختصاصی بدون تغییر بقیه محیط",
+     "دسترسی از همین امروز از طریق Image Studio و BFL API و پشتیبانی از حفظ پیوستگی کاراکتر/محصول با چندین تصویر مرجع"
+    ],
+    "why_it_matters_fa": "سرعت ۳ ثانیه‌ای در کنار ویرایش بدون تخریب بقیه تصویر، طراحی گرافیک، فتوشاپ و تولید محتوا برای فروشگاه‌های اینترنتی را وارد مرحله کاملاً جدیدی از اتوماسیون می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "تست سرعت و ادیت با FLUX 3.1",
+      "hook_fa": "تولید تصویر با هوش مصنوعی توی ۳ ثانیه؟! فتوشاپ رسماً داره نابود میشه!",
+      "angle_fa": "بررسی عملی سرعت دیوانه‌کننده و ویژگی تغییر لباس و رنگ اشیا با ماسک‌کردن",
+      "outline_fa": [
+       "شروع پرانرژی با کرونومتر و نشان دادن تولید خروجی ۱ مگاپیکسلی در ۳ ثانیه",
+       "نمایش قابلیت ادیت با قلم‌مو روی لباس و تغییر رنگ با وارد کردن Hex Code",
+       "مقایسه کیفیت متنی و بافت ۴K چهره در زوم ۱۰۰ درصد",
+       "جمع‌بندی و اشاره به قیمت هر تصویر (۱.۵ سنت) و نحوه دسترسی"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌رکورد محیط ادیت ماسک و زوم ۱۰۰ درصدی روی بافت پوست یا فونت‌های ادیت‌شده از تصاویر معرفی وبلاگ."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "بررسی تمام امکانات FLUX 3.1 در چند اسلاید",
+      "hook_fa": "غول جدید تولید تصویر اومد: FLUX 3.1 چطوری بازار رو تغییر میده؟",
+      "angle_fa": "ورق‌زدنی آموزشی و مقایسه‌ای برای طراحان و دیجیتال‌مارکترها",
+      "outline_fa": [
+       "اسلاید اول: کاور جذاب و طرح سؤال درباره سرعت هوش مصنوعی",
+       "اسلاید دوم: سرعت ۳ ثانیه‌ای، رزولوشن 4K و رتبه جدید بنچمارک",
+       "اسلاید سوم: قابلیت ویرایش دقیق مبتنی بر ماسک بدون خراب شدن بقیه عکس",
+       "اسلاید چهارم: ثبات کاراکتر و چهره در سناریوهای مختلف برای کاتالوگ فروشگاهی",
+       "اسلاید آخر: جدول هزینه‌ها و نحوه تست از طریق API و Studio"
+      ],
+      "visual_tip_fa": "استفاده از نمونه‌های کنار هم (Before/After) ویرایش صندلی و استایل لباس از گالری نمونه‌های ارائه‌شده."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#هوش_مصنوعی_تصویر",
+     "#فتوشاپ",
+     "#طراحی_گرافیک",
+     "#Flux3",
+     "#AIArt",
+     "#GenerativeAI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "60c4674200"
+  },
+  {
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "source": "theguardian.com",
+   "published": "2026-12-04T13:52:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 155 امتیاز، 103 کامنت",
+   "signal_value": 155,
+   "discussion_url": "https://news.ycombinator.com/item?id=50760716",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "business_funding",
+   "story_key": "openai-revenue-miss-market-selloff",
+   "topic_key": "openai-financial-pressures",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "ریزش سهام فناوری؛ زنگ خطر وال‌استریت پس از محقق نشدن پیش‌بینی‌های اوپن‌ای‌آی",
+   "one_liner_fa": "نگرانی از عدم دستیابی اوپن‌ای‌آی به اهداف درآمدی تعیین‌شده موجب ریزش سنگین سهام شرکت‌های بزرگ حوزه فناوری در بازارهای مالی شد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f51f5f4dfa"
+  },
+  {
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "url": "https://huggingface.co/papers/2612.05086",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route ",
+   "lang": "en",
+   "signal": "Hugging Face: 80 رأی",
+   "signal_value": 80,
+   "discussion_url": "https://github.com/naver-ai/seoul-world-model-2",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "seoul-world-model-2",
+   "topic_key": "interactive-world-models",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d553d0b8be"
+  },
+  {
+   "title": "Agentic Geometric Perception",
+   "url": "https://huggingface.co/papers/2612.06322",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task descr",
+   "lang": "en",
+   "signal": "Hugging Face: 61 رأی",
+   "signal_value": 61,
+   "discussion_url": "https://agentic-geometric-perception.github.io/",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06322.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "agentic-geometric-perception",
+   "topic_key": "agentic-vision-research",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "984c44d7e4"
+  },
+  {
+   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+   "url": "https://huggingface.co/papers/2612.05163",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator roll",
+   "lang": "en",
+   "signal": "Hugging Face: 38 رأی",
+   "signal_value": 38,
+   "discussion_url": "https://xpeng-robotics.github.io/EviPilot",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05163.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "embodied-agents-visual-evidence",
+   "topic_key": "embodied-ai",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d89b0219ac"
+  },
+  {
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "url": "https://huggingface.co/papers/2612.05524",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that trajectory and distribution supervision complement each other when applied to the same on-policy student states. Specifically, we continuously parameterize the student's output trajectory within each large transition and jointly apply trajectory and distribution supervision to the same intermediate stat",
+   "lang": "en",
+   "signal": "Hugging Face: 36 رأی",
+   "signal_value": 36,
+   "discussion_url": "https://nvlabs.github.io/AnyFlow/2.0/",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05524.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "anyflow-2-video-diffusion",
+   "topic_key": "video-generation-distillation",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "868c7bbeaa"
+  },
+  {
+   "title": "Grounded Policy Learning for Computer Use Agents",
+   "url": "https://huggingface.co/papers/2612.04357",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-01T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constr",
+   "lang": "en",
+   "signal": "Hugging Face: 32 رأی",
+   "signal_value": 32,
+   "discussion_url": "https://github.com/yanghyeonseo/GPL",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04357.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "grounded-policy-computer-use-agents",
+   "topic_key": "computer-use-agents",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cecc5f61e6"
+  },
+  {
+   "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+   "url": "https://huggingface.co/papers/2612.05396",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour. Our evaluation uses shared equal-duration inverse-action scripts, local motion estimation to limit accumulated pose estimation drift, and gated revisit verification to exclude stationary or collapsed rollouts. We validate the metrics through controlled failure tests and human studies. Evaluation of 17 open-weight models reveals three failure modes missed by short-session benchmarks. Nearly half reach their native generation limits within minutes and rarely recover earlier places after restarts. Of the 9 models that generate continuously for an hour, 6 show a statis",
+   "lang": "en",
+   "signal": "Hugging Face: 30 رأی",
+   "signal_value": 30,
+   "discussion_url": "https://github.com/meituan-longcat/WBench-Long",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05396.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "wbench-long-world-models",
+   "topic_key": "interactive-world-models",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "28d8f4827a"
+  },
+  {
+   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+   "url": "https://huggingface.co/papers/2612.06137",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task Intent (user goals and restrictions) and Execution Environment (action progress and source-tagged observations), keeping pending tool arguments literal. A question-conditioned Signal Guard reads this state, the pending call, and typed safety questions in one forward pass, scoring all legal answer options in parallel with zero decoded tokens. Deterministic rules combine these sig",
+   "lang": "en",
+   "signal": "Hugging Face: 28 رأی",
+   "signal_value": 28,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06137.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "signals-not-verdicts-agent-protection",
+   "topic_key": "ai-agent-safety",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "82316a6879"
+  },
+  {
+   "title": "Rethinking Active Perception with Passive VLMs",
+   "url": "https://huggingface.co/papers/2612.03306",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-01T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen. This choice often comes from an exploration strategy developed separately from the model that interprets observations. We show that pretrained VLMs already know how to explore, and identify the conditions under which this capability approaches oracle-view accuracy. One frozen VLM selects camera and interaction commands and decides when to answer, without additional active perception training or an external exploration strategy. We elicit this capability by having the model state the evidence it needs, predict what an action will reveal, and review the resulting observation before",
+   "lang": "en",
+   "signal": "Hugging Face: 26 رأی",
+   "signal_value": 26,
+   "discussion_url": "https://github.com/Leesangoh/rethinking-active-perception-code",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03306.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "rethinking-active-perception-vlms",
+   "topic_key": "vlm-active-perception",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b9c250a146"
+  },
+  {
+   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+   "url": "https://huggingface.co/papers/2612.05986",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravity into consistent behavior. At 1.2M, data alone brings both models together on local contact, whereas multi-agent reactions and long-term memory plateau at 5B and are unlocked by Halo-30B, which also surpasses Iris-5B's 1.2M score with 37.5% less data. Sustaining this scaling requires a closed-loop s",
+   "lang": "en",
+   "signal": "Hugging Face: 21 رأی",
+   "signal_value": 21,
+   "discussion_url": "https://amap-cvlab.github.io/ABot-World/",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05986.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "abot-world-physical-intelligence",
+   "topic_key": "interactive-world-models",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "088d46ea22"
+  },
+  {
+   "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+   "url": "https://huggingface.co/papers/2612.05675",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce Dream-Folding-Bench, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. We evaluate 12 frontier coding agents from Google, OpenAI, and Anthropic on CASP16 targets, with access to sequence and structure databases in the open-book setting and without access to those databases in the closed-book setting. The best agents, Fable 5.2, achieve a me",
+   "lang": "en",
+   "signal": "Hugging Face: 21 رأی",
+   "signal_value": 21,
+   "discussion_url": "https://github.com/google-research/dream-folding-bench",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05675.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "dream-folding-bench-protein-agents",
+   "topic_key": "ai-in-biology",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "e988759c3f"
+  },
+  {
+   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "url": "https://huggingface.co/papers/2612.06310",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, ",
+   "lang": "en",
+   "signal": "Hugging Face: 20 رأی",
+   "signal_value": 20,
+   "discussion_url": "https://cornell-vailab.github.io/DnA/",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "divide-and-accelerate-video-editing",
+   "topic_key": "video-generation-distillation",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3ec180fc53"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
