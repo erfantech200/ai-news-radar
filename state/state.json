@@ -1130,7 +1130,28 @@
   "https://guitarist.tools/": "2026-12-04",
   "https://ruxytrace.com/research/thought-transfer": "2026-12-04",
   "https://huggingface.co/papers/2612.01618": "2026-12-04",
-  "https://huggingface.co/papers/2612.04177": "2026-12-04"
+  "https://huggingface.co/papers/2612.04177": "2026-12-04",
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026": "2026-12-04",
+  "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement": "2026-12-04",
+  "https://huggingface.co/blog/qwen4": "2026-12-04",
+  "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": "2026-12-04",
+  "https://blogs.nvidia.com/blog/grid-data-centers": "2026-12-04",
+  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate": "2026-12-04",
+  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says": "2026-12-04",
+  "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom": "2026-12-04",
+  "https://engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5": "2026-12-04",
+  "https://engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket": "2026-12-04",
+  "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": "2026-12-04",
+  "https://simonwillison.net/2026/Dec/3/datasette-graphql": "2026-12-04",
+  "https://nixos.org/blog/announcements/2026/nixos-2611": "2026-12-04",
+  "https://tailscale.com/blog/pqc-key-exchange": "2026-12-04",
+  "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": "2026-12-04",
+  "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance": "2026-12-04",
+  "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous": "2026-12-04",
+  "https://harmful.cat-v.org/software": "2026-12-04",
+  "https://drawsolve.com/blog/building-with-ai": "2026-12-04",
+  "https://huggingface.co/papers/2612.03329": "2026-12-04",
+  "https://huggingface.co/papers/2612.04334": "2026-12-04"
  },
  "reported": [
   {
@@ -1660,6 +1681,42 @@
    "title": "Plaud One review: AI earbuds (almost) done right",
    "title_fa": "بررسی ایرباد هوش مصنوعی Plaud One؛ بالاخره یک پوشیدنی هوش مصنوعی واقعاً کاربردی!",
    "url": "https://engadget.com/2331559/plaud-one-review"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "title_fa": "شاهکار جدید در اجرای محلی: مدل ۷۴۸ میلیاردی دیپ‌سیک روی یک کارت گرافیک RTX 4090!",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "title_fa": "انتشار رسمی مدل Qwen 4؛ پرچم‌دار چندحالته علی‌بابا برای اجرا روی سیستم‌های محلی",
+   "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "title_fa": "جلسه جنجالی سنا علیه مدیرعامل انویدیا: هوانگ زیر تیغ اتهام قاچاق تراشه به چین!",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Redmond WA Police secretly implemented AI mass surveillance",
+   "title_fa": "جنجال ادعای نظارت جمعی مخفیانه پلیس واشنگتن با هوش مصنوعی",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "title_fa": "چرخش استارتاپ‌های کدنویسی هوش مصنوعی به سمت تبلیغات خودکار و خطر انفجار اسپم در وب!",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "title_fa": "رمزنگاری پسا-کوانتومی به شبکه امن Tailscale اضافه شد",
+   "url": "https://tailscale.com/blog/pqc-key-exchange"
   }
  ],
  "telegram_chat_id": "925911315"
