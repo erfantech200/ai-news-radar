@@ -1114,7 +1114,16 @@
   "https://huggingface.co/papers/2612.06137": "2026-12-05",
   "https://huggingface.co/papers/2612.06310": "2026-12-05",
   "https://huggingface.co/papers/2612.05439": "2026-12-05",
-  "https://huggingface.co/papers/2612.05986": "2026-12-05"
+  "https://huggingface.co/papers/2612.05986": "2026-12-05",
+  "https://simonwillison.net/2026/Dec/5/lawrence-lessig": "2026-12-05",
+  "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": "2026-12-05",
+  "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems": "2026-12-05",
+  "https://dmitryfrank.com/articles/ai_for_coding_in_2026": "2026-12-05",
+  "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": "2026-12-05",
+  "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": "2026-12-05",
+  "https://wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": "2026-12-05",
+  "https://anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05",
+  "https://ritmps.github.io/chumps": "2026-12-05"
  },
  "reported": [
   {
@@ -1686,6 +1695,42 @@
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
    "title_fa": "جنجال در ایمنی هوش مصنوعی: اتهام محدود کردن ناظران مستقل توسط اوپن‌ای‌آی",
    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "title_fa": "ادعای جنجالی اوپن‌ای‌آی: حدس ۴ بعدی پوانکاره رد شد؟",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "title_fa": "شوک به بازار: انویدیا انتشار گزارش مالی خود را به تعویق انداخت",
+   "url": "https://wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "title_fa": "سخت‌گیری جدید گوگل: حذف سیستم‌عامل‌های متفرقه از اپ‌های مهم",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Open Source Volumetric Capture",
+   "title_fa": "ثبت ویدیوی سه‌بعدی هولوگرافیک در خانه با پروژه متن‌باز OpenVolCap",
+   "url": "https://ritmps.github.io/chumps"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "title_fa": "شاهکار محاسباتی اوپن‌ای‌آی: حل یکی از سخت‌ترین مسائل بنیادین علوم کامپیوتر",
+   "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "title_fa": "چارچوب جدید آنتروپیک: سنجش دقیق قابلیت‌های خطرناک برای کنترل سرعت توسعه هوش مصنوعی",
+   "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier"
   }
  ],
  "telegram_chat_id": "925911315"

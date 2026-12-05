@@ -1,0 +1,913 @@
+{
+ "content": [
+  {
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "source": "github.com",
+   "published": "2026-12-05T01:56:13+00:00",
+   "origin": "Hacker News",
+   "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
+   "lang": "en",
+   "signal": "Hacker News: 201 امتیاز، 124 کامنت",
+   "signal_value": 201,
+   "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://opengraph.githubassets.com/7a55e44bc9ca98087746ed1568cc6d8d6fe5903222df8475049e73393f18d6f1/openai/math",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "research",
+   "story_key": "openai-math-disproves-poincare-conjecture",
+   "topic_key": "ai-mathematical-breakthroughs",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "ادعای جنجالی اوپن‌ای‌آی: حدس ۴ بعدی پوانکاره رد شد؟",
+   "one_liner_fa": "پژوهشگران اوپن‌ای‌آی در مقاله‌ای جدید ادعا کرده‌اند که با استفاده از هوش مصنوعی، حدس پوانکاره چهاربعدی هموار را رد کرده و به کشفی تاریخی در دنیای ریاضیات رسیده‌اند.",
+   "deep": {
+    "id": "adf0b0fa9e",
+    "title_fa": "ادعای جنجالی اوپن‌ای‌آی: حدس ۴ بعدی پوانکاره رد شد؟",
+    "summary_fa": "تیم تحقیقاتی اوپن‌ای‌آی (OpenAI) مقاله‌ای در گیت‌هاب منتشر کرده که ادعا می‌کند حدس هموار چهاربعدی پوانکاره را رد کرده است. این مقاله با عنوان «Exotic four-spheres detected by Khovanov homology» در مخزن ریاضی اوپن‌ای‌آی قرار گرفته است. این رویداد در صورت تایید نهایی توسط جامعه ریاضی‌دانان، نشان‌دهنده ورود جدی مدل‌های هوش مصنوعی به حل عمیق‌ترین و پیچیده‌ترین معماهای ریاضیات محض تاریخ است.",
+    "key_points_fa": [
+     "انتشار مقاله در مخزن رسمی openai/math در گیت‌هاب در دسامبر ۲۰۲۶",
+     "موضوع اصلی: رد حدس هموار پوانکاره در بعد چهارم (Smooth 4D Poincaré conjecture)",
+     "استفاده از همولوژی خووانوف (Khovanov homology) برای اثبات وجود ۴-کره‌های غیرعادی (Exotic 4-spheres)",
+     "واکنش گسترده در کامیونیتی فنی از جمله هکر نیوز با بیش از ۲۰۰ امتیاز و ۱۲۴ کامنت اولیه",
+     "تاییدکننده پتانسیل مدل‌های هوش مصنوعی استدلالی در کشف قضایای ریاضی ناشناخته"
+    ],
+    "why_it_matters_fa": "حل یا رد یکی از بزرگ‌ترین معماهای ریاضی جهان با مشارکت هوش مصنوعی نشان می‌دهد که مدل‌ها از کدنویسی ساده فراتر رفته و وارد مرزهای ناشناخته دانش بشری شده‌اند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی سخت‌ترین معمای ریاضی تاریخ را حل کرد؟",
+      "hook_fa": "باورتون میشه اوپن‌ای‌آی همین چند ساعت پیش ادعا کرد یکی از غیرممکن‌ترین معماهای ریاضی جهان رو حل کرده؟!",
+      "angle_fa": "روایت هیجان‌انگیز از ورود هوش مصنوعی به بالاترین سطح علم و کنار زدن محدودیت‌های ذهن انسان.",
+      "outline_fa": [
+       "شروع با اشاره به مسئله حل‌نشده حدس پوانکاره و جایزه یک میلیون دلاری مسائل هزاره",
+       "معرفی مقاله تازه منتشر شده اوپن‌ای‌آی در گیت‌هاب و ادعای رد حدس هموار پوانکاره در بعد ۴",
+       "توضیح اینکه چطور مدل‌های استدلالی هوش مصنوعی دارند ریاضیات محض را بازنویسی می‌کنند",
+       "دعوت به بحث: آیا هوش مصنوعی به زودی جای دانشمندان نظری رو می‌گیره؟"
+      ],
+      "visual_tip_fa": "تصویری از صفحه گیت‌هاب اوپن‌ای‌آی و رندرهای سه‌بعدی متحرک از اشکال توپولوژی و کره‌های ۴ بعدی در پس‌زمینه."
+     },
+     {
+      "format": "پست",
+      "title_fa": "زلزله علمی اوپن‌ای‌آی در ریاضیات",
+      "hook_fa": "آیا این بزرگ‌ترین دستاورد علمی ثبت‌شده توسط یک آزمایشگاه هوش مصنوعی است؟",
+      "angle_fa": "بررسی تحلیلی مقاله جدید اوپن‌ای‌آی و پیامدهای آن برای آینده استدلال هوش مصنوعی.",
+      "outline_fa": [
+       "خلاصه ماجرا و کشف ۴-کره‌های عجیب با روش همولوژی",
+       "چرا حدس پوانکاره در بعد ۴ تا این حد برای ریاضیدانان کابوس بود؟",
+       "نقش ابزارهای هوش مصنوعی اوپن‌ای‌آی در اثبات قضایا",
+       "مرحله بعدی: داوری همتا (Peer Review) توسط جامعه ریاضیدانان مستقل"
+      ],
+      "visual_tip_fa": "اسکرین‌شات تمیز از عنوان مقاله PDF اوپن‌ای‌آی همراه با نمودارهای بصری مربوط به ابعاد بالاتر توپولوژی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#اوپن_ای_ای",
+     "#ریاضیات",
+     "#OpenAI",
+     "#تکنولوژی_جدید",
+     "#اخبار_فناوری"
+    ],
+    "caution_fa": "این مقاله هنوز در قالب پیش‌نویس (Preprint) است و باید توسط ریاضیدانان مطرح دنیا بررسی همتا (Peer Review) و تایید شود؛ بنابراین قطعی بودن اثبات را با احتیاط بیان کنید."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "adf0b0fa9e"
+  },
+  {
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "source": "wsj.com",
+   "published": "2026-12-04T22:12:40+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 194 امتیاز، 146 کامنت",
+   "signal_value": 194,
+   "discussion_url": "https://news.ycombinator.com/item?id=50767641",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "nvidia-delays-quarterly-report-internal-controls",
+   "topic_key": "nvidia-investigation-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "شوک به بازار: انویدیا انتشار گزارش مالی خود را به تعویق انداخت",
+   "one_liner_fa": "انویدیا در پی کشف ضعف‌های جدی در کنترل‌های داخلی و ادامه بحران‌های مالی و حقوقی اخیر، گزارش مالی فصلی خود را به تعویق انداخت.",
+   "deep": {
+    "id": "0b74c05646",
+    "title_fa": "شوک به بازار: انویدیا انتشار گزارش مالی خود را به تعویق انداخت",
+    "summary_fa": "شرکت انویدیا (Nvidia) به دلیل وجود «نقاط ضعف اساسی در کنترل‌های داخلی»، انتشار گزارش مالی فصلی خود را به تاخیر انداخته است. وال استریت ژورنال گزارش داد که این تصمیم غیرمنتظره به مشکلات مربوط به فرآیندهای مالی داخلی این غول تراشه‌سازی بازمی‌گردد. این خبر با واکنش گسترده و نگرانی فعالان وال استریت و بازار تکنولوژی همراه شده است، زیرا انویدیا پیشران اصلی رونق سهام هوش مصنوعی محسوب می‌شود.",
+    "key_points_fa": [
+     "منبع گزارش: وال استریت ژورنال (Wall Street Journal)",
+     "علت تاخیر: وجود «نقاط ضعف بااهمیت» (Material Weaknesses) در کنترل‌های داخلی مالی",
+     "انویدیا موتور اصلی بازار هوش مصنوعی در حوزه پردازنده‌های گرافیکی (GPU) است",
+     "ایجاد نگرانی فوری در بازارهای مالی و بین سهامداران حوزه سخت‌افزار"
+    ],
+    "why_it_matters_fa": "انویدیا ستون فقرات انقلاب هوش مصنوعی کنونی است و هرگونه ابهام حسابداری یا کنترل داخلی در آن می‌تواند کل صنعت تک و بورس‌های جهانی را تحت تاثیر قرار دهد.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "توقف ناگهانی گزارش مالی انویدیا",
+      "hook_fa": "یک زلزله کوچک در بازار هوش مصنوعی! چرا انویدیا نتایج مالیش رو منتشر نکرد؟",
+      "angle_fa": "پوشش فوری و بدون حاشیه یک خبر تکان‌دهنده برای تریدرها و علاقه‌مندان به دنیای سخت‌افزار.",
+      "outline_fa": [
+       "اعلام فوری تعویق گزارش مالی فصلی انویدیا",
+       "علت رسمی: پیدا شدن ضعف‌های داخلی در نظارت مالی شرکت",
+       "طرح سوال از مخاطبان: به نظرتون سهام غول‌های هوش مصنوعی سقوط می‌کنه یا رفع میشه؟"
+      ],
+      "visual_tip_fa": "لوگوی انویدیا با رنگ سبز و نماد زرد هشدار مالی، همراه با تصویر تیتر وال استریت ژورنال."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "پشت پرده تاخیر گزارش مالی انویدیا چیه؟",
+      "hook_fa": "غول ۳ تریلیون دلاری دنیای هوش مصنوعی به مشکل خورده؟! داستان چیه؟",
+      "angle_fa": "بررسی احتمال خطاهای حسابداری یا حباب مالی ناشی از فروش سرسام‌آور چیپ‌ها.",
+      "outline_fa": [
+       "معرفی خبر تعویق گزارش مالی فصلی انویدیا",
+       "توضیح اصطلاح بورسی Material Weakness به زبان ساده برای کاربر عادی",
+       "بررسی حجم سرسام‌آور تراکنش‌های این شرکت به خاطر تقاضای هوش مصنوعی",
+       "نتیجه‌گیری درباره اهمیت شفافیت برای ادامه رشد بازار تراشه‌ها"
+      ],
+      "visual_tip_fa": "نمودار سهام، انیمیشن تراشه‌های H100 انویدیا و تصویر مدیرعامل، جن‌سون هوانگ."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#Nvidia",
+     "#بورس",
+     "#تکنولوژی",
+     "#اخبار_فناوری",
+     "#سخت_افزار"
+    ],
+    "caution_fa": "علت تاخیر کنترل‌های داخلی عنوان شده؛ از ادعای اختلاس یا ورشکستگی خودداری کرده و صرفاً به عبارت رسمی وال‌استریت ژورنال وفادار بمانید."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "0b74c05646"
+  },
+  {
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "source": "consumerrights.wiki",
+   "published": "2026-12-05T06:44:19+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 234 امتیاز، 70 کامنت",
+   "signal_value": 234,
+   "discussion_url": "https://news.ycombinator.com/item?id=50770970",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://consumerrights.wiki/thumb.php?f=GrapheneOS-attestation-guide-business-interests.png&width=1440",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "google-play-integrity-locks-out-custom-os",
+   "topic_key": "android-play-integrity-lockdown",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "سخت‌گیری جدید گوگل: حذف سیستم‌عامل‌های متفرقه از اپ‌های مهم",
+   "one_liner_fa": "گوگل با اعمال محدودیت‌های سخت‌گیرانه‌تر در سیستم Play Integrity، دسترسی کاربران رام‌های سفارشی و سیستم‌عامل‌های متفرقه اندروید به برنامه‌ها را مسدود کرد.",
+   "deep": {
+    "id": "0994248539",
+    "title_fa": "سخت‌گیری جدید گوگل: حذف سیستم‌عامل‌های متفرقه از اپ‌های مهم",
+    "summary_fa": "سیاست‌های سخت‌گیرانه گوگل با ابزار Play Integrity API باعث شده تا سیستم‌عامل‌های مستقل و متمرکز بر حریم خصوصی مانند گرافین‌او‌اس (GrapheneOS) و لینیج‌او‌اس (LineageOS) از اجرای اپلیکیشن‌های کلیدی محروم شوند. به تازگی اپلیکیشن رسمی فولکس‌واگن و حتی اپلیکیشن رسمی هویت دیجیتال اتحادیه اروپا به دلیل نداشتن تاییدیه‌های گوگل، از کار روی گوشی‌های آنلاک‌شده یا سیستم‌عامل‌های جایگزین جلوگیری کرده‌اند. توسعه‌دهندگان GrapheneOS معتقدند گوگل به جای امنیت، در حال سوءاستفاده تجاری و اجبار کاربران به استفاده از سرویس‌های اختصاصی خود (GMS) است.",
+    "key_points_fa": [
+     "جایگزینی کامل SafetyNet با ابزار Play Integrity API گوگل از ژانویه ۲۰۲۵",
+     "مسدود شدن دسترسی مالکان خودروهای فولکس‌واگن روی GrapheneOS و LineageOS به دلیل الزامات جدید",
+     "محروم شدن کاربران کاستوم رام‌ها و بوت‌لودرهای باز از اپ هویت دیجیتال اتحادیه اروپا (EU Digital Identity Wallet)",
+     "پاسخ گوگل: معرفی این API به عنوان ابزاری برای جلوگیری از تقلب، ربات‌ها و دستکاری باینری اپلیکیشن‌ها",
+     "انتقاد شدید GrapheneOS: گوگل امنیت را بهانه کرده تا کاربران را مجبور به انحصار و استفاده از سرویس‌های موبایلی گوگل (GMS) کند",
+     "همکاری موتورولا با بنیاد GrapheneOS در مارس ۲۰۲۶ برای ساخت گوشی اختصاصی و تعبیه ویژگی‌های امنیتی آن"
+    ],
+    "why_it_matters_fa": "اگر به حریم خصوصی اهمیت می‌دهید و از رام‌های غیررسمی استفاده می‌کنید، گوگل عملاً دارد امکان نصب اپ‌های بانکی، دولتی و حتی کنترل خودرو را از شما سلب می‌کند.",
+    "content_ideas": [
+     {
+      "format": "کاروسل",
+      "title_fa": "آیا گوگل در حال کشتن آزادی اندروید است؟",
+      "hook_fa": "اگر گوشی‌تون رو روت کردید یا سیستم‌عامل امنیتی نصب دارید، یک خبر خیلی بد براتون داریم!",
+      "angle_fa": "توضیح انحصارطلبی گوگل و تفاوت میان امنیت واقعی و تحمیل سرویس‌های گوگل.",
+      "outline_fa": [
+       "اسلاید ۱: اصل ماجرا؛ از کار افتادن اپ خودروی فولکس‌واگن و مدارک دولتی اروپا روی سیستم‌عامل‌های آزاد",
+       "اسلاید ۲: Play Integrity API گوگل چیست و چطور مثل چماق بالای سر توسعه‌دهنده‌هاست؟",
+       "اسلاید ۳: چرا GrapheneOS می‌گوید این تصمیم تجاری است و نه به خاطر امنیت؟",
+       "اسلاید ۴: پروژه جدید موتورولا با بنیاد گرافین‌او‌اس برای مقابله با این انحصار",
+       "اسلاید ۵: راه‌حل برای کاربران عادی و آینده آزادی در دنیای موبایل"
+      ],
+      "visual_tip_fa": "استفاده از آیکون‌های قفل، لوگوی اندروید، لوگوی گوگل‌پلی و بنر تحریم سیستم‌عامل‌های GrapheneOS و LineageOS."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "گوگل جلوی روشن شدن ماشینت رو می‌گیره؟!",
+      "hook_fa": "فکر کن ماشین چند میلیاردی خریدی، ولی چون نرم‌افزار گوشیت دلخواه گوگله نیست، در ماشینت باز نمیشه!",
+      "angle_fa": "نشان دادن اثر ملموس یک تصمیم فنی غول‌های تکنولوژی روی زندگی روزمره کاربران.",
+      "outline_fa": [
+       "شروع با ماجرای رانندگان فولکس‌واگن که اپلیکیشن خودرویشان روی رام سفارشی کار نکرد",
+       "توضیح سیستم اعتبارسنجی جدید گوگل (Play Integrity)",
+       "اعتراض کاربران به مسدود شدن مدارک هویتی در اتحادیه اروپا",
+       "نتیجه‌گیری پیرامون قدرت انحصاری گوگل روی اکوسیستم اندروید"
+      ],
+      "visual_tip_fa": "ویدیوی راننده‌ای که تلاش می‌کند با اپ گوشی قفل ماشینش را باز کند به همراه اسکرین‌شات ارور فولکس‌واگن."
+     }
+    ],
+    "hashtags": [
+     "#اندروید",
+     "#گوگل",
+     "#امنیت",
+     "#حریم_خصوصی",
+     "#GrapheneOS",
+     "#تکنولوژی",
+     "#موبایل"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "0994248539"
+  },
+  {
+   "title": "Open Source Volumetric Capture",
+   "url": "https://ritmps.github.io/chumps/",
+   "source": "ritmps.github.io",
+   "published": "2026-12-04T18:01:59+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 160 امتیاز، 2 کامنت",
+   "signal_value": 160,
+   "discussion_url": "https://news.ycombinator.com/item?id=50764457",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/LogoBlue.png",
+     "origin": "og"
+    },
+    {
+     "kind": "video",
+     "url": "https://ritmps.github.io/chumps/assets/videos/rockpaper.mp4",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=cbOWXawo_xM",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/gui.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/camerav2.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/apriltags.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/ster_depth_hd.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/blender.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/cbOWXawo_xM/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "open_source",
+   "story_key": "open-source-volumetric-capture",
+   "topic_key": "open-source-3d-ai",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "ثبت ویدیوی سه‌بعدی هولوگرافیک در خانه با پروژه متن‌باز OpenVolCap",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "1b5edfa0d4",
+    "title_fa": "ثبت ویدیوی سه‌بعدی هولوگرافیک در خانه با پروژه متن‌باز OpenVolCap",
+    "summary_fa": "یک پروژه متن‌باز جدید به نام OpenVolCap معرفی شده که امکان ضبط حجمی (Volumetric Capture) چهاربعدی حرکات انسان را به صورت کاملاً مقرون‌به‌صرفه فراهم می‌کند. این سیستم با استفاده از دوربین‌های دست‌ساز مبتنی بر رزبری‌پای ۵ (Raspberry Pi 5) و محفظه‌های پرینت سه‌بعدی موسوم به Chumper، فرایند کالیبراسیون و ضبط را تنها با یک کلیک انجام می‌دهد. خروجی این پروژه برای آموزش روش‌های نوین رندر سه‌بعدی نظیر گاوسیان اسپلتینگ (Gaussian Splatting) و میدان تابش عصبی (NeRF) در نرم‌افزارهایی مثل Postshot و Instant NGP طراحی شده است.",
+    "key_points_fa": [
+     "پروژه کاملاً رایگان و متن‌باز (Open Source) برای ضبط پرفورمنس‌های ۴ بعدی انسانی",
+     "استفاده از سخت‌افزارهای DIY شامل مینی‌کامپیوتر Raspberry Pi 5 به همراه شیلد PoE Hat",
+     "قابلیت کالیبراسیون خودکار دوربین‌ها و رابط کاربری آسان با امکان ضبط تک‌کلیکی",
+     "دارای قاب‌های پرینت سه‌بعدی شده تحت عنوان Chumper با پشتیبانی از چینش‌های مختلف سنسور",
+     "پشتیبانی مستقیم از متدهای مدرن رندر نظیر Gaussian Splatting و NeRF",
+     "خروجی سازگار با ابزارهای محبوب سه‌بعدی‌سازی مثل Postshot و Instant NGP"
+    ],
+    "why_it_matters_fa": "تجهیزات موشن‌کپچر و ضبط هولوگرافیک قبلاً میلیون‌ها دلار هزینه داشتند؛ حالا هر تولیدکننده محتوا و استودیوی مستقلی می‌تواند با چند رزبری‌پای ساده استودیوی سه‌بعدی خودش را بسازد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "استودیوی فیلم‌برداری هولوگرافیک و سه‌بعدی بسازید!",
+      "hook_fa": "با این پروژه اوپن‌سورس و چندتا رزبری‌پای می‌تونی صحنه‌های فیلم ماتریکس رو بازسازی کنی!",
+      "angle_fa": "آموزشی و هیجان‌انگیز، متمرکز بر ساخت استودیوی کم‌هزینه برای تولیدکنندگان انیمیشن و بازی‌سازان مستقل.",
+      "outline_fa": [
+       "نمایش ویدیوی دموی سیستم OpenVolCap و گردش آزادانه دوربین دور سوژه متحرک",
+       "معرفی سخت‌افزار: رزبری‌پای ۵ با کیس‌های پرینت شده سه‌بعدی Chumper",
+       "نحوه خروجی گرفتن و پردازش با متد ترند گاوسیان اسپلتینگ (Gaussian Splatting)",
+       "معرفی نرم‌افزارهای سازگار مثل Postshot و دعوت به سر زدن به صفحه پروژه"
+      ],
+      "visual_tip_fa": "کلیپ‌های دموی یوتیوب پروژه (cbOWXawo_xM)، نمایش فرآیند پرینت قاب‌های Chumper و ابر نقاط سه‌بعدی حاصل از تست."
+     },
+     {
+      "format": "پست",
+      "title_fa": "دموکراتیزه شدن ضبط سه‌بعدی با OpenVolCap",
+      "hook_fa": "پایان استودیوهای گران‌قیمت ضبط حجمی با این ابزار رایگان!",
+      "angle_fa": "معرفی عمیق معماری پروژه و نحوه استفاده کاربردی در بازی‌سازی و متاورس.",
+      "outline_fa": [
+       "سیستم ضبط حجمی (Volumetric Capture) چیست و چه فرقی با فیلم‌برداری عادی دارد؟",
+       "اجزای سیستم Chump و اتصال یکپارچه با PoE",
+       "فرایند تبدیل داده‌ها به مش و ویدیوی ۴ بعدی با فرمت‌های نوین رندرینگ",
+       "لینک و راهنمای ساخت این تجهیزات از روی مخزن گیتهاب ritmps"
+      ],
+      "visual_tip_fa": "عکس‌های قرار داده شده در سایت شامل قاب سه‌بعدی Chumper، چیدمان رزبری‌پای و نتایج رندر NeRF/Gaussian Splatting."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#رزبری_پای",
+     "#گرافیک_سه_بعدی",
+     "#GaussianSplatting",
+     "#متن_باز",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1b5edfa0d4"
+  }
+ ],
+ "others": [
+  {
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "source": "newscientist.com",
+   "published": "2026-12-04T22:01:24+00:00",
+   "origin": "Hacker News",
+   "summary": "https://archive.ph/vNsW4",
+   "lang": "en",
+   "signal": "Hacker News: 195 امتیاز، 33 کامنت",
+   "signal_value": 195,
+   "discussion_url": "https://news.ycombinator.com/item?id=50767519",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "openai-matrix-multiplication-breakthrough",
+   "topic_key": "ai-mathematical-breakthroughs",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "شاهکار محاسباتی اوپن‌ای‌آی: حل یکی از سخت‌ترین مسائل بنیادین علوم کامپیوتر",
+   "one_liner_fa": "مقاله پژوهشی اوپن‌ای‌آی درباره ضرب ماتریس‌ها نشان می‌دهد که هوش مصنوعی موفق به حل چالشی بنیادی و فوق‌العاده دشوار در حوزه الگوریتم‌های علوم کامپیوتر شده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6359d7780e"
+  },
+  {
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "source": "anthropic.com",
+   "published": "2026-12-04T19:32:35+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 168 امتیاز، 87 کامنت",
+   "signal_value": 168,
+   "discussion_url": "https://news.ycombinator.com/item?id=50765700",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "anthropic-measuring-model-capabilities-frontier",
+   "topic_key": "ai-frontier-evaluations",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "چارچوب جدید آنتروپیک: سنجش دقیق قابلیت‌های خطرناک برای کنترل سرعت توسعه هوش مصنوعی",
+   "one_liner_fa": "آنتروپیک روش‌شناسی جامع جدیدی برای ارزیابی مداوم و دقیق خطرات و قابلیت‌های پیشرفته مدل‌های مرزی هوش مصنوعی منتشر کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3267369d65"
+  }
+ ],
+ "scored": [
+  {
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "source": "sethmlarson.dev",
+   "published": "2026-12-04T22:28:51+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 270 امتیاز، 105 کامنت",
+   "signal_value": 270,
+   "discussion_url": "https://news.ycombinator.com/item?id=50767789",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "upgrade-ssh-pgp-p256",
+   "topic_key": "cryptography-p256-concerns",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7d5f5749e8"
+  },
+  {
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "source": "consumerrights.wiki",
+   "published": "2026-12-05T06:44:19+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 234 امتیاز، 70 کامنت",
+   "signal_value": 234,
+   "discussion_url": "https://news.ycombinator.com/item?id=50770970",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://consumerrights.wiki/thumb.php?f=GrapheneOS-attestation-guide-business-interests.png&width=1440",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "google-play-integrity-locks-out-custom-os",
+   "topic_key": "android-play-integrity-lockdown",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "سخت‌گیری جدید گوگل: حذف سیستم‌عامل‌های متفرقه از اپ‌های مهم",
+   "one_liner_fa": "گوگل با اعمال محدودیت‌های سخت‌گیرانه‌تر در سیستم Play Integrity، دسترسی کاربران رام‌های سفارشی و سیستم‌عامل‌های متفرقه اندروید به برنامه‌ها را مسدود کرد.",
+   "deep": {
+    "id": "0994248539",
+    "title_fa": "سخت‌گیری جدید گوگل: حذف سیستم‌عامل‌های متفرقه از اپ‌های مهم",
+    "summary_fa": "سیاست‌های سخت‌گیرانه گوگل با ابزار Play Integrity API باعث شده تا سیستم‌عامل‌های مستقل و متمرکز بر حریم خصوصی مانند گرافین‌او‌اس (GrapheneOS) و لینیج‌او‌اس (LineageOS) از اجرای اپلیکیشن‌های کلیدی محروم شوند. به تازگی اپلیکیشن رسمی فولکس‌واگن و حتی اپلیکیشن رسمی هویت دیجیتال اتحادیه اروپا به دلیل نداشتن تاییدیه‌های گوگل، از کار روی گوشی‌های آنلاک‌شده یا سیستم‌عامل‌های جایگزین جلوگیری کرده‌اند. توسعه‌دهندگان GrapheneOS معتقدند گوگل به جای امنیت، در حال سوءاستفاده تجاری و اجبار کاربران به استفاده از سرویس‌های اختصاصی خود (GMS) است.",
+    "key_points_fa": [
+     "جایگزینی کامل SafetyNet با ابزار Play Integrity API گوگل از ژانویه ۲۰۲۵",
+     "مسدود شدن دسترسی مالکان خودروهای فولکس‌واگن روی GrapheneOS و LineageOS به دلیل الزامات جدید",
+     "محروم شدن کاربران کاستوم رام‌ها و بوت‌لودرهای باز از اپ هویت دیجیتال اتحادیه اروپا (EU Digital Identity Wallet)",
+     "پاسخ گوگل: معرفی این API به عنوان ابزاری برای جلوگیری از تقلب، ربات‌ها و دستکاری باینری اپلیکیشن‌ها",
+     "انتقاد شدید GrapheneOS: گوگل امنیت را بهانه کرده تا کاربران را مجبور به انحصار و استفاده از سرویس‌های موبایلی گوگل (GMS) کند",
+     "همکاری موتورولا با بنیاد GrapheneOS در مارس ۲۰۲۶ برای ساخت گوشی اختصاصی و تعبیه ویژگی‌های امنیتی آن"
+    ],
+    "why_it_matters_fa": "اگر به حریم خصوصی اهمیت می‌دهید و از رام‌های غیررسمی استفاده می‌کنید، گوگل عملاً دارد امکان نصب اپ‌های بانکی، دولتی و حتی کنترل خودرو را از شما سلب می‌کند.",
+    "content_ideas": [
+     {
+      "format": "کاروسل",
+      "title_fa": "آیا گوگل در حال کشتن آزادی اندروید است؟",
+      "hook_fa": "اگر گوشی‌تون رو روت کردید یا سیستم‌عامل امنیتی نصب دارید، یک خبر خیلی بد براتون داریم!",
+      "angle_fa": "توضیح انحصارطلبی گوگل و تفاوت میان امنیت واقعی و تحمیل سرویس‌های گوگل.",
+      "outline_fa": [
+       "اسلاید ۱: اصل ماجرا؛ از کار افتادن اپ خودروی فولکس‌واگن و مدارک دولتی اروپا روی سیستم‌عامل‌های آزاد",
+       "اسلاید ۲: Play Integrity API گوگل چیست و چطور مثل چماق بالای سر توسعه‌دهنده‌هاست؟",
+       "اسلاید ۳: چرا GrapheneOS می‌گوید این تصمیم تجاری است و نه به خاطر امنیت؟",
+       "اسلاید ۴: پروژه جدید موتورولا با بنیاد گرافین‌او‌اس برای مقابله با این انحصار",
+       "اسلاید ۵: راه‌حل برای کاربران عادی و آینده آزادی در دنیای موبایل"
+      ],
+      "visual_tip_fa": "استفاده از آیکون‌های قفل، لوگوی اندروید، لوگوی گوگل‌پلی و بنر تحریم سیستم‌عامل‌های GrapheneOS و LineageOS."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "گوگل جلوی روشن شدن ماشینت رو می‌گیره؟!",
+      "hook_fa": "فکر کن ماشین چند میلیاردی خریدی، ولی چون نرم‌افزار گوشیت دلخواه گوگله نیست، در ماشینت باز نمیشه!",
+      "angle_fa": "نشان دادن اثر ملموس یک تصمیم فنی غول‌های تکنولوژی روی زندگی روزمره کاربران.",
+      "outline_fa": [
+       "شروع با ماجرای رانندگان فولکس‌واگن که اپلیکیشن خودرویشان روی رام سفارشی کار نکرد",
+       "توضیح سیستم اعتبارسنجی جدید گوگل (Play Integrity)",
+       "اعتراض کاربران به مسدود شدن مدارک هویتی در اتحادیه اروپا",
+       "نتیجه‌گیری پیرامون قدرت انحصاری گوگل روی اکوسیستم اندروید"
+      ],
+      "visual_tip_fa": "ویدیوی راننده‌ای که تلاش می‌کند با اپ گوشی قفل ماشینش را باز کند به همراه اسکرین‌شات ارور فولکس‌واگن."
+     }
+    ],
+    "hashtags": [
+     "#اندروید",
+     "#گوگل",
+     "#امنیت",
+     "#حریم_خصوصی",
+     "#GrapheneOS",
+     "#تکنولوژی",
+     "#موبایل"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "0994248539"
+  },
+  {
+   "title": "The spectrum between coding and vibe coding",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "source": "dmitryfrank.com",
+   "published": "2026-12-04T16:33:53+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 205 امتیاز، 115 کامنت",
+   "signal_value": 205,
+   "discussion_url": "https://news.ycombinator.com/item?id=50763084",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "tools_for_creators",
+   "story_key": "coding-vs-vibe-coding-spectrum",
+   "topic_key": "vibe-coding-debate",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d004d5b27e"
+  },
+  {
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "source": "github.com",
+   "published": "2026-12-05T01:56:13+00:00",
+   "origin": "Hacker News",
+   "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
+   "lang": "en",
+   "signal": "Hacker News: 201 امتیاز، 124 کامنت",
+   "signal_value": 201,
+   "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://opengraph.githubassets.com/7a55e44bc9ca98087746ed1568cc6d8d6fe5903222df8475049e73393f18d6f1/openai/math",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "research",
+   "story_key": "openai-math-disproves-poincare-conjecture",
+   "topic_key": "ai-mathematical-breakthroughs",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "ادعای جنجالی اوپن‌ای‌آی: حدس ۴ بعدی پوانکاره رد شد؟",
+   "one_liner_fa": "پژوهشگران اوپن‌ای‌آی در مقاله‌ای جدید ادعا کرده‌اند که با استفاده از هوش مصنوعی، حدس پوانکاره چهاربعدی هموار را رد کرده و به کشفی تاریخی در دنیای ریاضیات رسیده‌اند.",
+   "deep": {
+    "id": "adf0b0fa9e",
+    "title_fa": "ادعای جنجالی اوپن‌ای‌آی: حدس ۴ بعدی پوانکاره رد شد؟",
+    "summary_fa": "تیم تحقیقاتی اوپن‌ای‌آی (OpenAI) مقاله‌ای در گیت‌هاب منتشر کرده که ادعا می‌کند حدس هموار چهاربعدی پوانکاره را رد کرده است. این مقاله با عنوان «Exotic four-spheres detected by Khovanov homology» در مخزن ریاضی اوپن‌ای‌آی قرار گرفته است. این رویداد در صورت تایید نهایی توسط جامعه ریاضی‌دانان، نشان‌دهنده ورود جدی مدل‌های هوش مصنوعی به حل عمیق‌ترین و پیچیده‌ترین معماهای ریاضیات محض تاریخ است.",
+    "key_points_fa": [
+     "انتشار مقاله در مخزن رسمی openai/math در گیت‌هاب در دسامبر ۲۰۲۶",
+     "موضوع اصلی: رد حدس هموار پوانکاره در بعد چهارم (Smooth 4D Poincaré conjecture)",
+     "استفاده از همولوژی خووانوف (Khovanov homology) برای اثبات وجود ۴-کره‌های غیرعادی (Exotic 4-spheres)",
+     "واکنش گسترده در کامیونیتی فنی از جمله هکر نیوز با بیش از ۲۰۰ امتیاز و ۱۲۴ کامنت اولیه",
+     "تاییدکننده پتانسیل مدل‌های هوش مصنوعی استدلالی در کشف قضایای ریاضی ناشناخته"
+    ],
+    "why_it_matters_fa": "حل یا رد یکی از بزرگ‌ترین معماهای ریاضی جهان با مشارکت هوش مصنوعی نشان می‌دهد که مدل‌ها از کدنویسی ساده فراتر رفته و وارد مرزهای ناشناخته دانش بشری شده‌اند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی سخت‌ترین معمای ریاضی تاریخ را حل کرد؟",
+      "hook_fa": "باورتون میشه اوپن‌ای‌آی همین چند ساعت پیش ادعا کرد یکی از غیرممکن‌ترین معماهای ریاضی جهان رو حل کرده؟!",
+      "angle_fa": "روایت هیجان‌انگیز از ورود هوش مصنوعی به بالاترین سطح علم و کنار زدن محدودیت‌های ذهن انسان.",
+      "outline_fa": [
+       "شروع با اشاره به مسئله حل‌نشده حدس پوانکاره و جایزه یک میلیون دلاری مسائل هزاره",
+       "معرفی مقاله تازه منتشر شده اوپن‌ای‌آی در گیت‌هاب و ادعای رد حدس هموار پوانکاره در بعد ۴",
+       "توضیح اینکه چطور مدل‌های استدلالی هوش مصنوعی دارند ریاضیات محض را بازنویسی می‌کنند",
+       "دعوت به بحث: آیا هوش مصنوعی به زودی جای دانشمندان نظری رو می‌گیره؟"
+      ],
+      "visual_tip_fa": "تصویری از صفحه گیت‌هاب اوپن‌ای‌آی و رندرهای سه‌بعدی متحرک از اشکال توپولوژی و کره‌های ۴ بعدی در پس‌زمینه."
+     },
+     {
+      "format": "پست",
+      "title_fa": "زلزله علمی اوپن‌ای‌آی در ریاضیات",
+      "hook_fa": "آیا این بزرگ‌ترین دستاورد علمی ثبت‌شده توسط یک آزمایشگاه هوش مصنوعی است؟",
+      "angle_fa": "بررسی تحلیلی مقاله جدید اوپن‌ای‌آی و پیامدهای آن برای آینده استدلال هوش مصنوعی.",
+      "outline_fa": [
+       "خلاصه ماجرا و کشف ۴-کره‌های عجیب با روش همولوژی",
+       "چرا حدس پوانکاره در بعد ۴ تا این حد برای ریاضیدانان کابوس بود؟",
+       "نقش ابزارهای هوش مصنوعی اوپن‌ای‌آی در اثبات قضایا",
+       "مرحله بعدی: داوری همتا (Peer Review) توسط جامعه ریاضیدانان مستقل"
+      ],
+      "visual_tip_fa": "اسکرین‌شات تمیز از عنوان مقاله PDF اوپن‌ای‌آی همراه با نمودارهای بصری مربوط به ابعاد بالاتر توپولوژی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#اوپن_ای_ای",
+     "#ریاضیات",
+     "#OpenAI",
+     "#تکنولوژی_جدید",
+     "#اخبار_فناوری"
+    ],
+    "caution_fa": "این مقاله هنوز در قالب پیش‌نویس (Preprint) است و باید توسط ریاضیدانان مطرح دنیا بررسی همتا (Peer Review) و تایید شود؛ بنابراین قطعی بودن اثبات را با احتیاط بیان کنید."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "adf0b0fa9e"
+  },
+  {
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "source": "newscientist.com",
+   "published": "2026-12-04T22:01:24+00:00",
+   "origin": "Hacker News",
+   "summary": "https://archive.ph/vNsW4",
+   "lang": "en",
+   "signal": "Hacker News: 195 امتیاز، 33 کامنت",
+   "signal_value": 195,
+   "discussion_url": "https://news.ycombinator.com/item?id=50767519",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "openai-matrix-multiplication-breakthrough",
+   "topic_key": "ai-mathematical-breakthroughs",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "شاهکار محاسباتی اوپن‌ای‌آی: حل یکی از سخت‌ترین مسائل بنیادین علوم کامپیوتر",
+   "one_liner_fa": "مقاله پژوهشی اوپن‌ای‌آی درباره ضرب ماتریس‌ها نشان می‌دهد که هوش مصنوعی موفق به حل چالشی بنیادی و فوق‌العاده دشوار در حوزه الگوریتم‌های علوم کامپیوتر شده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6359d7780e"
+  },
+  {
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "source": "wsj.com",
+   "published": "2026-12-04T22:12:40+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 194 امتیاز، 146 کامنت",
+   "signal_value": 194,
+   "discussion_url": "https://news.ycombinator.com/item?id=50767641",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "nvidia-delays-quarterly-report-internal-controls",
+   "topic_key": "nvidia-investigation-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "شوک به بازار: انویدیا انتشار گزارش مالی خود را به تعویق انداخت",
+   "one_liner_fa": "انویدیا در پی کشف ضعف‌های جدی در کنترل‌های داخلی و ادامه بحران‌های مالی و حقوقی اخیر، گزارش مالی فصلی خود را به تعویق انداخت.",
+   "deep": {
+    "id": "0b74c05646",
+    "title_fa": "شوک به بازار: انویدیا انتشار گزارش مالی خود را به تعویق انداخت",
+    "summary_fa": "شرکت انویدیا (Nvidia) به دلیل وجود «نقاط ضعف اساسی در کنترل‌های داخلی»، انتشار گزارش مالی فصلی خود را به تاخیر انداخته است. وال استریت ژورنال گزارش داد که این تصمیم غیرمنتظره به مشکلات مربوط به فرآیندهای مالی داخلی این غول تراشه‌سازی بازمی‌گردد. این خبر با واکنش گسترده و نگرانی فعالان وال استریت و بازار تکنولوژی همراه شده است، زیرا انویدیا پیشران اصلی رونق سهام هوش مصنوعی محسوب می‌شود.",
+    "key_points_fa": [
+     "منبع گزارش: وال استریت ژورنال (Wall Street Journal)",
+     "علت تاخیر: وجود «نقاط ضعف بااهمیت» (Material Weaknesses) در کنترل‌های داخلی مالی",
+     "انویدیا موتور اصلی بازار هوش مصنوعی در حوزه پردازنده‌های گرافیکی (GPU) است",
+     "ایجاد نگرانی فوری در بازارهای مالی و بین سهامداران حوزه سخت‌افزار"
+    ],
+    "why_it_matters_fa": "انویدیا ستون فقرات انقلاب هوش مصنوعی کنونی است و هرگونه ابهام حسابداری یا کنترل داخلی در آن می‌تواند کل صنعت تک و بورس‌های جهانی را تحت تاثیر قرار دهد.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "توقف ناگهانی گزارش مالی انویدیا",
+      "hook_fa": "یک زلزله کوچک در بازار هوش مصنوعی! چرا انویدیا نتایج مالیش رو منتشر نکرد؟",
+      "angle_fa": "پوشش فوری و بدون حاشیه یک خبر تکان‌دهنده برای تریدرها و علاقه‌مندان به دنیای سخت‌افزار.",
+      "outline_fa": [
+       "اعلام فوری تعویق گزارش مالی فصلی انویدیا",
+       "علت رسمی: پیدا شدن ضعف‌های داخلی در نظارت مالی شرکت",
+       "طرح سوال از مخاطبان: به نظرتون سهام غول‌های هوش مصنوعی سقوط می‌کنه یا رفع میشه؟"
+      ],
+      "visual_tip_fa": "لوگوی انویدیا با رنگ سبز و نماد زرد هشدار مالی، همراه با تصویر تیتر وال استریت ژورنال."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "پشت پرده تاخیر گزارش مالی انویدیا چیه؟",
+      "hook_fa": "غول ۳ تریلیون دلاری دنیای هوش مصنوعی به مشکل خورده؟! داستان چیه؟",
+      "angle_fa": "بررسی احتمال خطاهای حسابداری یا حباب مالی ناشی از فروش سرسام‌آور چیپ‌ها.",
+      "outline_fa": [
+       "معرفی خبر تعویق گزارش مالی فصلی انویدیا",
+       "توضیح اصطلاح بورسی Material Weakness به زبان ساده برای کاربر عادی",
+       "بررسی حجم سرسام‌آور تراکنش‌های این شرکت به خاطر تقاضای هوش مصنوعی",
+       "نتیجه‌گیری درباره اهمیت شفافیت برای ادامه رشد بازار تراشه‌ها"
+      ],
+      "visual_tip_fa": "نمودار سهام، انیمیشن تراشه‌های H100 انویدیا و تصویر مدیرعامل، جن‌سون هوانگ."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#Nvidia",
+     "#بورس",
+     "#تکنولوژی",
+     "#اخبار_فناوری",
+     "#سخت_افزار"
+    ],
+    "caution_fa": "علت تاخیر کنترل‌های داخلی عنوان شده؛ از ادعای اختلاس یا ورشکستگی خودداری کرده و صرفاً به عبارت رسمی وال‌استریت ژورنال وفادار بمانید."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "0b74c05646"
+  },
+  {
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "source": "anthropic.com",
+   "published": "2026-12-04T19:32:35+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 168 امتیاز، 87 کامنت",
+   "signal_value": 168,
+   "discussion_url": "https://news.ycombinator.com/item?id=50765700",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "anthropic-measuring-model-capabilities-frontier",
+   "topic_key": "ai-frontier-evaluations",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "چارچوب جدید آنتروپیک: سنجش دقیق قابلیت‌های خطرناک برای کنترل سرعت توسعه هوش مصنوعی",
+   "one_liner_fa": "آنتروپیک روش‌شناسی جامع جدیدی برای ارزیابی مداوم و دقیق خطرات و قابلیت‌های پیشرفته مدل‌های مرزی هوش مصنوعی منتشر کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3267369d65"
+  },
+  {
+   "title": "Open Source Volumetric Capture",
+   "url": "https://ritmps.github.io/chumps/",
+   "source": "ritmps.github.io",
+   "published": "2026-12-04T18:01:59+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 160 امتیاز، 2 کامنت",
+   "signal_value": 160,
+   "discussion_url": "https://news.ycombinator.com/item?id=50764457",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/LogoBlue.png",
+     "origin": "og"
+    },
+    {
+     "kind": "video",
+     "url": "https://ritmps.github.io/chumps/assets/videos/rockpaper.mp4",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=cbOWXawo_xM",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/gui.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/camerav2.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/apriltags.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/ster_depth_hd.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://ritmps.github.io/chumps/assets/images/blender.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/cbOWXawo_xM/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "open_source",
+   "story_key": "open-source-volumetric-capture",
+   "topic_key": "open-source-3d-ai",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "ثبت ویدیوی سه‌بعدی هولوگرافیک در خانه با پروژه متن‌باز OpenVolCap",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "1b5edfa0d4",
+    "title_fa": "ثبت ویدیوی سه‌بعدی هولوگرافیک در خانه با پروژه متن‌باز OpenVolCap",
+    "summary_fa": "یک پروژه متن‌باز جدید به نام OpenVolCap معرفی شده که امکان ضبط حجمی (Volumetric Capture) چهاربعدی حرکات انسان را به صورت کاملاً مقرون‌به‌صرفه فراهم می‌کند. این سیستم با استفاده از دوربین‌های دست‌ساز مبتنی بر رزبری‌پای ۵ (Raspberry Pi 5) و محفظه‌های پرینت سه‌بعدی موسوم به Chumper، فرایند کالیبراسیون و ضبط را تنها با یک کلیک انجام می‌دهد. خروجی این پروژه برای آموزش روش‌های نوین رندر سه‌بعدی نظیر گاوسیان اسپلتینگ (Gaussian Splatting) و میدان تابش عصبی (NeRF) در نرم‌افزارهایی مثل Postshot و Instant NGP طراحی شده است.",
+    "key_points_fa": [
+     "پروژه کاملاً رایگان و متن‌باز (Open Source) برای ضبط پرفورمنس‌های ۴ بعدی انسانی",
+     "استفاده از سخت‌افزارهای DIY شامل مینی‌کامپیوتر Raspberry Pi 5 به همراه شیلد PoE Hat",
+     "قابلیت کالیبراسیون خودکار دوربین‌ها و رابط کاربری آسان با امکان ضبط تک‌کلیکی",
+     "دارای قاب‌های پرینت سه‌بعدی شده تحت عنوان Chumper با پشتیبانی از چینش‌های مختلف سنسور",
+     "پشتیبانی مستقیم از متدهای مدرن رندر نظیر Gaussian Splatting و NeRF",
+     "خروجی سازگار با ابزارهای محبوب سه‌بعدی‌سازی مثل Postshot و Instant NGP"
+    ],
+    "why_it_matters_fa": "تجهیزات موشن‌کپچر و ضبط هولوگرافیک قبلاً میلیون‌ها دلار هزینه داشتند؛ حالا هر تولیدکننده محتوا و استودیوی مستقلی می‌تواند با چند رزبری‌پای ساده استودیوی سه‌بعدی خودش را بسازد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "استودیوی فیلم‌برداری هولوگرافیک و سه‌بعدی بسازید!",
+      "hook_fa": "با این پروژه اوپن‌سورس و چندتا رزبری‌پای می‌تونی صحنه‌های فیلم ماتریکس رو بازسازی کنی!",
+      "angle_fa": "آموزشی و هیجان‌انگیز، متمرکز بر ساخت استودیوی کم‌هزینه برای تولیدکنندگان انیمیشن و بازی‌سازان مستقل.",
+      "outline_fa": [
+       "نمایش ویدیوی دموی سیستم OpenVolCap و گردش آزادانه دوربین دور سوژه متحرک",
+       "معرفی سخت‌افزار: رزبری‌پای ۵ با کیس‌های پرینت شده سه‌بعدی Chumper",
+       "نحوه خروجی گرفتن و پردازش با متد ترند گاوسیان اسپلتینگ (Gaussian Splatting)",
+       "معرفی نرم‌افزارهای سازگار مثل Postshot و دعوت به سر زدن به صفحه پروژه"
+      ],
+      "visual_tip_fa": "کلیپ‌های دموی یوتیوب پروژه (cbOWXawo_xM)، نمایش فرآیند پرینت قاب‌های Chumper و ابر نقاط سه‌بعدی حاصل از تست."
+     },
+     {
+      "format": "پست",
+      "title_fa": "دموکراتیزه شدن ضبط سه‌بعدی با OpenVolCap",
+      "hook_fa": "پایان استودیوهای گران‌قیمت ضبط حجمی با این ابزار رایگان!",
+      "angle_fa": "معرفی عمیق معماری پروژه و نحوه استفاده کاربردی در بازی‌سازی و متاورس.",
+      "outline_fa": [
+       "سیستم ضبط حجمی (Volumetric Capture) چیست و چه فرقی با فیلم‌برداری عادی دارد؟",
+       "اجزای سیستم Chump و اتصال یکپارچه با PoE",
+       "فرایند تبدیل داده‌ها به مش و ویدیوی ۴ بعدی با فرمت‌های نوین رندرینگ",
+       "لینک و راهنمای ساخت این تجهیزات از روی مخزن گیتهاب ritmps"
+      ],
+      "visual_tip_fa": "عکس‌های قرار داده شده در سایت شامل قاب سه‌بعدی Chumper، چیدمان رزبری‌پای و نتایج رندر NeRF/Gaussian Splatting."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#رزبری_پای",
+     "#گرافیک_سه_بعدی",
+     "#GaussianSplatting",
+     "#متن_باز",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1b5edfa0d4"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
