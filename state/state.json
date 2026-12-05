@@ -1,78 +1,5 @@
 {
  "seen": {
-  "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool": "2026-11-21",
-  "https://huggingface.co/blog/harness-adapters-at-scale": "2026-11-21",
-  "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing": "2026-11-21",
-  "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues": "2026-11-21",
-  "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter": "2026-11-21",
-  "https://engadget.com/2323187/nothings-ai-device-debuts-december-8-and-it-looks-like-two-vapes-stuck-together": "2026-11-21",
-  "https://engadget.com/2323145/full-gta-6-map-reveal-plane-trick": "2026-11-21",
-  "https://engadget.com/2322827/ray-ban-meta-gen-3-review": "2026-11-21",
-  "https://engadget.com/2322728/google-boosts-geminis-ability-to-do-repetitive-tasks-on-its-mac-app": "2026-11-21",
-  "https://engadget.com/2322717/whatsapps-group-chats-can-now-have-up-to-1500-members": "2026-11-21",
-  "https://engadget.com/2322705/the-trump-administration-has-replaced-its-cybersecurity-chief": "2026-11-21",
-  "https://simonwillison.net/2026/Nov/20/levent-alpoge": "2026-11-21",
-  "https://alpo.ge/remark.pdf": "2026-11-21",
-  "https://architectlabs.com/blog/frostbite": "2026-11-21",
-  "https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it": "2026-11-21",
-  "https://poolp.org/posts/2026-11-20/ill-never-buy-framework-hardware-again": "2026-11-21",
-  "https://ecohustler.com/article/one-corporation-to-pollute-them-all": "2026-11-21",
-  "https://em-online.bearblog.dev/i-can-tell-you-wrote-this-yourself": "2026-11-21",
-  "https://signal.org/blog/protecting-your-privacy": "2026-11-21",
-  "https://ffmpeg.org/download.html": "2026-11-21",
-  "https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it": "2026-11-21",
-  "https://ethanlowman.com/posts/jj-primer": "2026-11-21",
-  "https://synology.com/en-uk/security/advisory/Synology_SA_26_21": "2026-11-21",
-  "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules": "2026-11-21",
-  "https://snowflake.com/en/blog/engineering/postgres-19-repack-table-bloat": "2026-11-21",
-  "https://theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off": "2026-11-21",
-  "https://seremot.com/p/vint-cerf-on-why-tcpip-was-never": "2026-11-21",
-  "https://huggingface.co/papers/2611.26590": "2026-11-21",
-  "https://huggingface.co/papers/2611.26629": "2026-11-21",
-  "https://huggingface.co/papers/2611.26603": "2026-11-21",
-  "https://huggingface.co/papers/2611.26414": "2026-11-21",
-  "https://openai.com/index/combatting-adversarial-distillation": "2026-11-21",
-  "https://openai.com/business/customer-stories/hebbia": "2026-11-21",
-  "https://openai.com/index/introducing-medchembench": "2026-11-21",
-  "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands": "2026-11-21",
-  "https://huggingface.co/blog/inkling2mini": "2026-11-21",
-  "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building": "2026-11-21",
-  "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too": "2026-11-21",
-  "https://technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update": "2026-11-21",
-  "https://engadget.com/2323929/why-you-shouldnt-rely-on-gta-6-auto-save": "2026-11-21",
-  "https://engadget.com/2323927/youtube-could-pay-3-billion-to-settle-social-media-addiction-lawsuits-with-school-districts": "2026-11-21",
-  "https://engadget.com/2323828/the-internet-archives-workers-are-unionizing": "2026-11-21",
-  "https://engadget.com/2323793/how-to-stream-gta-6-iphone-ipad-mac": "2026-11-21",
-  "https://engadget.com/2323671/gta-6-made-dollar379-billion-in-its-first-day-but-rockstars-workers-still-lack-job-security": "2026-11-21",
-  "https://engadget.com/2323606/germany-seems-to-be-serious-about-a-tiktok-europe-takeover": "2026-11-21",
-  "https://engadget.com/2323574/signal-now-blocks-screenshots-by-default-to-stymie-ai-agents": "2026-11-21",
-  "https://engadget.com/2323542/change-these-settings-if-you-want-gta-6-to-feel-like-old-gta": "2026-11-21",
-  "https://engadget.com/2323486/gta-6-fast-travel-trick-price": "2026-11-21",
-  "https://engadget.com/2323390/teenage-engineerings-first-cd-player-kind-of-looks-like-a-turntable": "2026-11-21",
-  "https://engadget.com/2323323/gta-plus-benefits-gta-6-is-it-worth-it": "2026-11-21",
-  "https://engadget.com/2323016/openai-brings-its-collaborative-space-hubs-to-plus-users": "2026-11-21",
-  "https://simonwillison.net/2026/Nov/20/ravi-vakil": "2026-11-21",
-  "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh": "2026-11-21",
-  "https://thinkingmachines.ai/news/inkling-2-mini": "2026-11-21",
-  "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis": "2026-11-21",
-  "https://arxiv.org/abs/2611.21885": "2026-11-21",
-  "https://manidoraisamy.com/developer-to-architect.html": "2026-11-21",
-  "https://motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition": "2026-11-21",
-  "https://github.com/tristanbuckmaster/navier-stokes": "2026-11-21",
-  "https://marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627": "2026-11-21",
-  "https://scottaaronson.blog/?p=10344": "2026-11-21",
-  "https://jeanmicheljarre.com/aaa/the-making-of-oxygene": "2026-11-21",
-  "https://nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394": "2026-11-21",
-  "https://institute.deepmind.com/essays/what-comes-after-agi": "2026-11-21",
-  "https://gimp.org/news/2026/11/16/gimp-ui-tests": "2026-11-21",
-  "https://startups.novumsignals.com/": "2026-11-21",
-  "https://huggingface.co/papers/2611.26073": "2026-11-21",
-  "https://slopstrap.mikelacher.com/": "2026-11-21",
-  "https://ninlive.com/": "2026-11-21",
-  "https://masteringemacs.org/article/announcing-dreamcoder": "2026-11-21",
-  "https://borretti.me/article/re-riemann": "2026-11-21",
-  "https://backblaze.com/company/policy/privacy": "2026-11-21",
-  "https://news.ycombinator.com/item?id=50583761": "2026-11-21",
   "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood": "2026-11-22",
   "https://engadget.com/2318288/why-36-percent-households-ditching-streaming-subscriptions": "2026-11-22",
   "https://engadget.com/2318247/common-reasons-why-iphone-turning-off": "2026-11-22",
@@ -1123,123 +1050,42 @@
   "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": "2026-12-05",
   "https://wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": "2026-12-05",
   "https://anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05",
-  "https://ritmps.github.io/chumps": "2026-12-05"
+  "https://ritmps.github.io/chumps": "2026-12-05",
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": "2026-12-06",
+  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall": "2026-12-06",
+  "https://engadget.com/2331674/useful-mac-mini-apps": "2026-12-06",
+  "https://engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault": "2026-12-06",
+  "https://engadget.com/2334441/how-to-get-apple-music-replay-2026": "2026-12-06",
+  "https://engadget.com/2331669/dji-mini-4k-drone-how-long-far-can-fly": "2026-12-06",
+  "https://engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us": "2026-12-06",
+  "https://engadget.com/2331667/google-chrome-password-manager-not-right-use-these-instead-alternatives": "2026-12-06",
+  "https://engadget.com/2326929/charging-mistakes-could-ruin-laptop-battery-life": "2026-12-06",
+  "https://engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors": "2026-12-06",
+  "https://engadget.com/2331658/pros-cons-macbook-cases": "2026-12-06",
+  "https://engadget.com/2331655/why-important-regularly-clean-pc": "2026-12-06",
+  "https://engadget.com/2331648/glass-cleaner-on-solar-panels": "2026-12-06",
+  "https://engadget.com/2331643/how-get-better-answers-perplexity": "2026-12-06",
+  "https://engadget.com/2331640/siri-on-screen-awareness-tool-unexpected-use": "2026-12-06",
+  "https://engadget.com/2331637/tsa-digital-id-android-setup": "2026-12-06",
+  "https://engadget.com/2331635/what-is-power-surge-on-usb-port": "2026-12-06",
+  "https://engadget.com/2331633/tool-know-of-local-police-uses-flock-cameras": "2026-12-06",
+  "https://engadget.com/2331628/thermal-pads-vs-paste-comparison": "2026-12-06",
+  "https://engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature": "2026-12-06",
+  "https://engadget.com/2335533/how-to-access-redesigned-chatgpt-app": "2026-12-06",
+  "https://engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing": "2026-12-06",
+  "https://tornikeo.com/your-attention-costs-100k": "2026-12-06",
+  "https://calmatters.digitaldemocracy.org/bills/b-29278": "2026-12-06",
+  "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": "2026-12-06",
+  "https://microsoft.github.io/FreeHand": "2026-12-06",
+  "https://andonlabs.com/evals/mmm-bench": "2026-12-06",
+  "https://bspicesim.com/": "2026-12-06",
+  "https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f": "2026-12-06",
+  "https://blog.cr.yp.to/20220805-nsa.html": "2026-12-06",
+  "https://blog.euhe.eu/posts/second-hand-router-backdoor": "2026-12-06",
+  "https://tinybrowser.ericc.ch/": "2026-12-06",
+  "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9": "2026-12-06"
  },
  "reported": [
-  {
-   "date": "2026-12-01",
-   "title": "We Must Pace the Frontier, Part 2",
-   "title_fa": "مانیفست مدیرعامل آنتروپیک: چرا باید سرعت توسعه هوش مصنوعی را کنترل کنیم؟",
-   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Cursor has been officially Grok-ified",
-   "title_fa": "تغییر بزرگ در ابزار برنامه‌نویسی محبوب: کرسر به Grok Build تبدیل شد",
-   "url": "https://engadget.com/2331630/cursor-has-been-officially-grok-ified"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Amazon's AI workspace launches docs, sheets and slides apps",
-   "title_fa": "آمازون وارد جنگ نرم‌افزارهای اداری شد: رقیب هوشمند گوگل داکس و آفیس",
-   "url": "https://engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
-   "title_fa": "افشای عنوان مقاله جنجالی آنتروپیک: آیا هوش مصنوعی رمزنگاری را شکسته است؟",
-   "url": "https://twitter.com/justalexoki/status/2127397764250456277"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "title_fa": "تنظیمات جدید گوگل: جلوی آموزش هوش مصنوعی با سرچ‌هایتان را بگیرید",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "People must remain in control of the future",
-   "title_fa": "بیانیه جدید اوپن‌ای‌آی: کنترل آینده و ابرهوش مصنوعی باید در دست انسان باقی بماند",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "A spyware app was reportedly on the App Store for six months",
-   "title_fa": "رسوایی امنیتی اپل؛ حضور یک بدافزار جاسوسی خطرناک به مدت ۶ ماه در اپ استور!",
-   "url": "https://engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-   "title_fa": "شاهکار جدید در لینوکس؛ درایور متن‌باز کرنل با زبان راست برای گرافیک‌های انویدیا!",
-   "url": "https://github.com/QuixiAI/nvdriver"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-   "title_fa": "اقدام اضطراری انویدیا: تشدید ردگیری تراشه‌ها برای مقابله با قاچاق به چین",
-   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
-   "title_fa": "شکایت دسته‌جمعی از پرپلکسیتی؛ نقض حریم خصوصی در مرورگر Comet دردسرساز شد",
-   "url": "https://engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-   "title_fa": "کشف واکنشی کاملاً جدید در شیمی با هوش مصنوعی گوگل؛ آغاز عصر «علم بیگانه»",
-   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-   "title_fa": "قرارداد بزرگ اپل با رسانه‌های خبری؛ تزریق اطلاعات دست‌اول به سیری هوشمند",
-   "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Greater Zurich: A frontier lab for physical AI",
-   "title_fa": "حمایت بزرگان هوش مصنوعی از ربات‌های دارای حس لامسه؛ جذب ۳۰ میلیون دلار توسط Enact",
-   "url": "https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-   "title_fa": "ورود آنتروپیک به حوزه رمزنگاری کوانتومی: آیا استانداردهای امنیتی جدید در خطرند؟",
-   "url": "https://cirg.org/statements/1"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
-   "title_fa": "پروژه GlowNet نتفلیکس: تبدیل ویدیوهای بی‌کیفیت به تصویر فوق‌العاده HDR",
-   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-   "title_fa": "ورود مدل‌های دفاع سایبری کلود آنتروپیک به زیرساخت دولتی آمریکا",
-   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-   "title_fa": "فناوری Semantic Forcing: ساخت ویدیوهای تعاملی و پیوسته با هوش مصنوعی در زمان واقعی",
-   "url": "https://huggingface.co/papers/2611.41909"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-   "title_fa": "اجرای مدل Llama 3.1 با رمزنگاری همومورفیک: چت‌بات بدون امکان خواندن پیام‌های شما!",
-   "url": "https://bel.belfortlabs.com/"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-   "title_fa": "زلزله در دنیای ریاضیات کوانتومی؛ الگوریتم جدیدی که ساختار شبکه‌ها را هدف گرفته است",
-   "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
-  },
   {
    "date": "2026-12-02",
    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
@@ -1731,6 +1577,42 @@
    "title": "Measuring model capabilities for pacing the frontier",
    "title_fa": "چارچوب جدید آنتروپیک: سنجش دقیق قابلیت‌های خطرناک برای کنترل سرعت توسعه هوش مصنوعی",
    "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Jensen Huang does not recall",
+   "title_fa": "جنسن هوانگ در کنگره زیر تیغ انتقاد: ۲۶۰ بار ادعای بی‌اطلاعی در پرونده جنجالی انویدیا",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "California to require businesses to provide customers with human support",
+   "title_fa": "قانون جدید کالیفرنیا علیه چت‌بات‌ها: پشتیبانی مشتریان حتماً باید انسان باشد!",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Why Walmart, United and more are under FTC investigation for surveillance pricing",
+   "title_fa": "قیمت‌گذاری نظارتی با هوش مصنوعی: چرا والمارت، اوبر و یونایتد زیر ذره‌بین FTC رفتند؟",
+   "url": "https://engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Samsung Galaxy S25 faces US import ban over a single camera feature",
+   "title_fa": "خطر ممنوعیت واردات سامسونگ گلکسی S25 به آمریکا به خاطر یک ویژگی دوربین!",
+   "url": "https://engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "title_fa": "",
+   "url": "https://andonlabs.com/evals/mmm-bench"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "title_fa": "ارتقای امنیتی بزرگ در OpenSSH: کلید پیش‌فرض ارتباطات سروری اینترنت تغییر کرد",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
   }
  ],
  "telegram_chat_id": "925911315"

@@ -1,0 +1,987 @@
+{
+ "content": [
+  {
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T16:45:11+00:00",
+   "origin": "TechCrunch",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2021/01/vtobb68s1b8yujb2lsfk.jpg?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "huang-congress-testimony-stats",
+   "topic_key": "nvidia-investigation-hearing",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "جنسن هوانگ در کنگره زیر تیغ انتقاد: ۲۶۰ بار ادعای بی‌اطلاعی در پرونده جنجالی انویدیا",
+   "one_liner_fa": "بر اساس جزئیات فاش‌شده از جلسه محرمانه کنگره آمریکا، مدیرعامل انویدیا (NVIDIA) در جریان بازجویی‌ها ۱۳۸ بار گفته «به خاطر نمی‌آورم» و ۱۲۲ بار از گفتن «نمی‌دانم» استفاده کرده است.",
+   "deep": {
+    "id": "7a8762607f",
+    "title_fa": "جنسن هوانگ در کنگره زیر تیغ انتقاد: ۲۶۰ بار ادعای بی‌اطلاعی در پرونده جنجالی انویدیا",
+    "summary_fa": "متن رسمی جلسه بازجویی غیرعلنی جنسن هوانگ (Jensen Huang)، مدیرعامل انویدیا (Nvidia)، در کمیته روابط خارجی مجلس نمایندگان آمریکا منتشر شد. هوانگ در این جلسه ۱۳۸ بار عبارت «به خاطر نمی‌آورم» و ۱۲۲ بار «نمی‌دانم» را تکرار کرده است. این بازجویی درباره مواردی چون مجوزهای دسترسی امنیتی او، رابطه‌اش با آلیس هوانگ (Alice Huang) و ارتباط شرکت مگاسپید (Megaspeed) با تراشه‌های هوش مصنوعی و جاسوسی چین بود. نمایندگان کنگره او را به «نابینایی خودخواسته» در برابر تهدیدات امنیت ملی متهم کردند و انویدیا نیز ارسال گزارش مالی قانونی خود را به تاخیر انداخته است.",
+    "key_points_fa": [
+     "تکرار عبارت «به خاطر نمی‌آورم» (I do not recall) ۱۳۸ بار و «نمی‌دانم» (I don't know) ۱۲۲ بار توسط هوانگ.",
+     "تایید داشتن رابطه شخصی با آلیس هوانگ و احتمال داشتن مجوز امنیتی دولتی در همان دوره زمانی.",
+     "هوانگ ادعا کرد هرگز فکر نمی‌کرده آلیس هوانگ مهره اطلاعاتی یا جاسوس چین باشد.",
+     "حضور هوانگ در جلسات کمیته امور خارجی مجلس و سپس کمیته بانکی سنای آمریکا در روزهای سه‌شنبه و پنج‌شنبه.",
+     "به تعویق افتادن گزارش مالی قانونی انویدیا برای بررسی بیشتر رابطه هوانگ و اقدامات سایر مدیران.",
+     "تاکید کنگره بر ضرورت تصویب قانون جدید کنترل صادرات تراشه‌های هوش مصنوعی تا پایان سال."
+    ],
+    "why_it_matters_fa": "انویدیا ستون اصلی انقلاب هوش مصنوعی در دنیاست و هرگونه رسوایی امنیتی، تغییرات مدیریتی یا محدودیت قانونی علیه جنسن هوانگ، مستقیماً عرضه پردازنده‌های گرافیکی و اکوسیستم جهانی AI را تکان می‌دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وقتی مدیرعامل بزرگ‌ترین غول هوش مصنوعی جهان حافظه‌اش رو از دست میده!",
+      "hook_fa": "باورتون میشه جنسن هوانگ، مرد اول هوش مصنوعی دنیا، ۲۶۰ بار توی کنگره گفته «نمی‌دونم» و «یادم نمیاد»؟! قضیه چیه؟",
+      "angle_fa": "روایت دراماتیک و هیجان‌انگیز از فشار کنگره آمریکا روی مدیر انویدیا و درز اعترافات و روابط جنجالی او با مظنون جاسوسی چین.",
+      "outline_fa": [
+       "شروع با آمار عجیب ۲۶۰ بار فرار از پاسخ در شهادت بسته کنگره.",
+       "داستان چیه؟ رابطه با آلیس هوانگ و فروش چیپ‌ها به شرکت مشکوک به همکاری با اطلاعات چین.",
+       "واکنش عصبانی نمایندگان و پرسیدن سوال تحقیرآمیز: «آقای هوانگ، اختلال حافظه داری؟!»",
+       "تاثیر ماجرا: تعویق گزارش مالی انویدیا و احتمال وضع قوانین فوق‌سخت‌گیرانه صادرات تراشه‌ها.",
+       "کال تو اکشن: به نظرت انویدیا می‌تونه از این بحران بدون تغییر مدیرعامل عبور کنه؟"
+      ],
+      "visual_tip_fa": "استفاده از چهره جنسن هوانگ با کت چرمی مشهورش و سوئیچ به تیتر رسانه‌ها، بولت‌های متنی بزرگ با شماره ۱۳۸ و ۱۲۲ روی تصویر، همراه با افکت‌های صدای بازجویی دادگاه."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "رسوایی بزرگ در انویدیا: جنسن هوانگ چه چیزهایی را لو نداد؟",
+      "hook_fa": "پشت درهای بسته کنگره آمریکا چه گذشت؟ بررسی متن فاش‌شده از بازجویی مدیرعامل انویدیا.",
+      "angle_fa": "تحلیل گام‌به‌گام و اسلایدی پرونده امنیت ملی، تراشه‌های انویدیا و سناریوی احتمالی علیه غول تراشه‌سازی.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی بحران و ماجرای انتشار متن رسمی شهادت جنسن هوانگ.",
+       "اسلاید ۲: شرکت سنگاپوری Megaspeed و پای هوش مصنوعی چین در میان.",
+       "اسلاید ۳: ماجرای آلیس هوانگ و دسترسی‌های امنیتی دولت آمریکا.",
+       "اسلاید ۴: واکاوی اصطلاح «نابینایی خودخواسته» از نگاه نمایندگان کنگره.",
+       "اسلاید ۵: تبعات این اتفاق برای بازار چیپست‌ها و سهام انویدیا."
+      ],
+      "visual_tip_fa": "اسلایدهای تیره با لوگوی سبز انویدیا، استفاده از نقل‌قول‌های مستقیم داخل کوتیشن بزرگ و هایلایت‌شده با رنگ قرمز یا زرد برای جملات نمایندگان."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#جنسن_هوانگ",
+     "#هوش_مصنوعی",
+     "#امنیت_ملی",
+     "#Nvidia",
+     "#JensenHuang",
+     "#AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "7a8762607f"
+  },
+  {
+   "title": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "source": "calmatters.digitaldemocracy.org",
+   "published": "2026-12-05T08:00:58+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 486 امتیاز، 301 کامنت",
+   "signal_value": 486,
+   "discussion_url": "https://news.ycombinator.com/item?id=50771319",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "policy_regulation",
+   "story_key": "california-human-customer-support-law",
+   "topic_key": "ai-customer-support-regulation",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "قانون جدید کالیفرنیا علیه چت‌بات‌ها: پشتیبانی مشتریان حتماً باید انسان باشد!",
+   "one_liner_fa": "کالیفرنیا در حال وضع قانونی است که کسب‌وکارها را مجبور می‌کند امکان دسترسی آسان به اپراتور انسانی را فراهم کنند تا مشتریان در تله بی‌پایان پاسخ‌های ربات‌های هوش مصنوعی گیر نکنند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "4664779bd9"
+  },
+  {
+   "title": "Why Walmart, United and more are under FTC investigation for surveillance pricing",
+   "url": "https://www.engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing/",
+   "source": "Engadget",
+   "published": "2026-12-05T13:30:00+00:00",
+   "origin": "Engadget",
+   "summary": "Federal regulators want to know if companies are using your data to charge you more. Here's what surveillance pricing is and why it's raising alarms.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-walmart-united-and-more-are-under-ftc-investigation-for-surveillance-pricing/l-intro-1796235920.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-walmart-united-and-more-are-under-ftc-investigation-for-surveillance-pricing/intro-1796235920.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-walmart-united-and-more-are-under-ftc-investigation-for-surveillance-pricing/how-surveillance-pricing-works-1796235922.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-walmart-united-and-more-are-under-ftc-investigation-for-surveillance-pricing/why-regulators-are-stepping-in-1796235923.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "ftc-surveillance-pricing-investigation",
+   "topic_key": "surveillance-pricing",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "قیمت‌گذاری نظارتی با هوش مصنوعی: چرا والمارت، اوبر و یونایتد زیر ذره‌بین FTC رفتند؟",
+   "one_liner_fa": "رگولاتوری آمریکا (FTC) تحقیقاتی گسترده را درباره شرکت‌هایی مثل وال‌مارت آغاز کرده تا مشخص شود آیا با رصد مخفیانه داده‌های کاربران، قیمت کالاها را برای هر فرد دستکاری می‌کنند یا خیر.",
+   "deep": {
+    "id": "db54bf2c2f",
+    "title_fa": "قیمت‌گذاری نظارتی با هوش مصنوعی: چرا والمارت، اوبر و یونایتد زیر ذره‌بین FTC رفتند؟",
+    "summary_fa": "کمیسیون تجارت فدرال آمریکا (FTC) تحقیقات گسترده‌ای را علیه ۹ غول خرده‌فروشی، حمل‌ونقل و خطوط هوایی از جمله والمارت (Walmart)، تارگت (Target)، اوبر (Uber)، لیفت (Lyft)، دوردش (DoorDash) و یونایتد آغاز کرده است. این نهاد می‌خواهد بداند آیا این شرکت‌ها از الگوریتم‌های هوش مصنوعی و اطلاعات شخصی کاربران برای «قیمت‌گذاری نظارتی» (Surveillance Pricing) و تعیین حداکثر قیمتی که یک فرد خاص حاضر است بپردازد استفاده می‌کنند یا خیر. تحقیقات نشان داده تفاوت قیمت یک سفر یا خرید یکسان برای دو فرد مختلف گاهی تا بیش از ۴۰ درصد می‌رسد.",
+    "key_points_fa": [
+     "دریافت دستور شفاف‌سازی توسط ۹ شرکت شامل Uber ،Lyft ،Target ،Walmart ،DoorDash ،Instacart ،Delta ،United و JetBlue از سوی FTC.",
+     "تفاوت قیمت‌گذاری پویا (براساس عرضه و تقاضای کل) با قیمت‌گذاری نظارتی (براساس داده‌های شخصی مثل سن، نژاد، موقعیت و تاریخچه خرید).",
+     "گزارش کانسیومر ریپورتز درباره اختلاف ۴۲.۴ درصدی قیمت سفرهای مشابه در اوبر و لیفت بین کاربران مختلف.",
+     "افزایش تا ۲۳ درصدی قیمت برخی اقلام سوپرمارکتی در اینستاکارت (Instacart) برای کاربران متفاوت.",
+     "ثبت پتنت‌های عجیب توسط والمارت شامل تخمین توان مالی مشتری از روی وزن ماشین، سن فرزند، ضربان قلب و اکسیژن خون در فروشگاه فیزیکی (اگرچه والمارت اجرای آن را رد کرده است).",
+     "تخمین خسارت سالانه ۷۶۵ میلیون دلاری به اقلیت‌ها در نرخ بهره وام‌ها ناشی از تبعیض الگوریتم‌ها بر اساس تحقیق دانشگاه برکلی."
+    ],
+    "why_it_matters_fa": "دیگر با هوش مصنوعی قیمت ثابتی وجود ندارد؛ اپلیکیشن‌ها رفتارهای شخصی و استیصال شما را رصد می‌کنند تا بیشترین هزینه ممکن را از شما بگیرند، پدیده‌ای که به‌زودی در تمام ابزارهای روزمره فراگیر می‌شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چرا هوش مصنوعی برای تو جنس‌ها رو گرون‌تر حساب می‌کنه؟!",
+      "hook_fa": "تا حالا شده با دوستت دقیقا همزمان توی تاکسی اینترنتی یا سایت خرید آنلاین یه مسیر یا جنس رو چک کنید، ولی قیمت واسه تو بالاتر باشه؟ این تصادفی نیست!",
+      "angle_fa": "افشاگری درباره نحوه استفاده شرکت‌ها از هوش مصنوعی برای خالی کردن جیب مشتری بر اساس رفتارهای دیجیتالی او.",
+      "outline_fa": [
+       "توضیح تفاوت قیمت‌گذاری هوشمند بر اساس تقاضا با «قیمت‌گذاری نظارتی» بر اساس هویت شخصی.",
+       "ارائه آمار واقعی تفاوت ۴۲ درصدی قیمت اوبر برای دو شخص مختلف.",
+       "معرفی فاکتورهایی که AI بررسی می‌کنه: شارژ باتری گوشی، سابقه خرید، لوکیشن و حتی پتنت بررسی اکسیژن خون والمارت!",
+       "ماجرای ورود رگولاتوری آمریکا (FTC) به تخلفات اوبر، والمارت و ایرلاین‌ها.",
+       "راهکارها: خرید در حالت Incognito یا مقایسه با گوشی دیگران."
+      ],
+      "visual_tip_fa": "نمایش تصویر دو گوشی موبایل در کنار هم با قیمت‌های متفاوت برای یک سرویس یکسان، اسکرین‌شات از بیانیه FTC و لوگوهای اوبر و والمارت."
+     },
+     {
+      "format": "پست",
+      "title_fa": "کابوس جدید هوش مصنوعی: قیمت‌گذاری نظارتی (Surveillance Pricing)",
+      "hook_fa": "آیا هوش مصنوعی قیمت کالاها را براساس میزان نیازمندی شما تعیین می‌کند؟",
+      "angle_fa": "آموزشی و تحلیلی؛ تفکیک مفهوم Dynamic Pricing از Surveillance Pricing و خطرات تبعیض الگوریتمی.",
+      "outline_fa": [
+       "تعریف پدیده Surveillance Pricing و تفاوت بنیادین آن با قیمت‌گذاری شناور سنتی.",
+       "روش‌های جمع‌آوری دیتا: از باشگاه مشتریان گرفته تا فیشال ریکاگنیشن و برنامه‌های موبایل.",
+       "نمونه‌های بررسی شده در گزارش‌های Consumer Reports.",
+       "خطر سوگیری و تبعیض نژادی یا اقتصادی به دست الگوریتم‌های هوش مصنوعی.",
+       "جمع‌بندی و آینده قوانین مقابله با این فناوری."
+      ],
+      "visual_tip_fa": "طراحی گرافیکی یک بارکد قیمت که تبدیل به زنجیر یا دوربین مداربسته شده است؛ اینفوگرافیک ساده از نحوه محاسبه قیمت سفارشی هر کاربر."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#قیمت_گذاری",
+     "#تکنولوژی",
+     "#اوبر",
+     "#والمارت",
+     "#AI",
+     "#FTC"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "db54bf2c2f"
+  },
+  {
+   "title": "Samsung Galaxy S25 faces US import ban over a single camera feature",
+   "url": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
+   "source": "Engadget",
+   "published": "2026-12-05T14:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Samsung could be barred from importing some Galaxy S25 phones after a patent ruling. Here's what the decision covers and what could happen next for owners.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/samsung-galaxy-s25-faces-us-import-ban-over-a-single-camera-feature/l-intro-1796413537.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/samsung-galaxy-s25-faces-us-import-ban-over-a-single-camera-feature/intro-1796413537.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/samsung-galaxy-s25-faces-us-import-ban-over-a-single-camera-feature/what-the-orders-cover-1796413538.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/samsung-galaxy-s25-faces-us-import-ban-over-a-single-camera-feature/what-happens-next-1796413540.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "galaxy-s25-us-import-ban",
+   "topic_key": "samsung-patent-disputes",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "خطر ممنوعیت واردات سامسونگ گلکسی S25 به آمریکا به خاطر یک ویژگی دوربین!",
+   "one_liner_fa": "در پی یک مناقشه حقوقی و نقض پتنت مربوط به قابلیت دوربین، سامسونگ (Samsung) با خطر ممنوعیت واردات و توقف فروش گوشی‌های گلکسی اس ۲۵ در آمریکا مواجه شده است.",
+   "deep": {
+    "id": "68b88198ff",
+    "title_fa": "خطر ممنوعیت واردات سامسونگ گلکسی S25 به آمریکا به خاطر یک ویژگی دوربین!",
+    "summary_fa": "کمیسیون تجارت بین‌الملل آمریکا (ITC) با صدور حکمی، سامسونگ را به نقض پتنت شرکت ژاپنی مکسل (Maxell) در قابلیت قاب فوکوس دوربین گوشی محکوم کرد. این حکم می‌تواند به ممنوعیت واردات سری گلکسی اس ۲۵ (Galaxy S25) و تبلت‌های این شرکت به بازار آمریکا از اواخر ژانویه ۲۰۲۷ منجر شود. مناقشه بر سر ویژگی ساده‌ای است که هنگام لمس صفحه، کادر سفید فوکوس فعال می‌شود. سامسونگ هنوز فرصت دارد از طریق توافق، دادگاه استیناف یا وتوی نادر رئیس‌جمهور این مشکل را حل کند.",
+    "key_points_fa": [
+     "حکم کمیسیون تجارت بین‌الملل آمریکا (ITC) مبنی بر نقض پتنت شماره 11,490,004 شرکت Maxell.",
+     "قابلیت مورد مناقشه: کادر فوکوس دوربین در منظره‌یاب که با لمس صفحه ظاهر و جابه‌جا می‌شود.",
+     "احتمال مسدود شدن واردات گلکسی S25 و تبلت‌های سامسونگ به آمریکا پس از پایان دوره ۶۰ روزه بازنگری ریاست‌جمهوری (اواخر ژانویه ۲۰۲۷).",
+     "دستگاه‌های خریداری‌شده قبلی هیچ مشکلی نخواهند داشت و آپدیت‌های ۷ ساله نرم‌افزاری و امنیتی پابرجا هستند.",
+     "ممنوعیت فروش شامل خود سامسونگ و نمایندگان رسمی در آمریکا می‌شود، اما خرده‌فروشان مستقل با موجودی قبلی را در بر نمی‌گیرد.",
+     "راهکارهای سامسونگ: خرید لایسنس، فرجام‌خواهی در دادگاه استیناف، یا وتوی ریاست‌جمهوری."
+    ],
+    "why_it_matters_fa": "پرچمدار اصلی بعدی سامسونگ یعنی S25 با خطر جدی توقف فروش در بزرگ‌ترین بازار غربی مواجه شده که می‌تواند برنامه‌های فروش و حتی رابط کاربری دوربین گلکسی‌ها را دستخوش تغییر اساسی کند.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "تحریم واردات گلکسی S25 سامسونگ؟!",
+      "hook_fa": "باورتون میشه آمریکا می‌خواد واردات گلکسی S25 رو به خاطر همین دایره کوچیک فوکوس دوربین ممنوع کنه؟!",
+      "angle_fa": "پوشش فوری و تعاملی خبر با نشان دادن عملکرد فوکوس دوربین و پرسیدن نظر کاربران درباره جنگ پتنت‌ها.",
+      "outline_fa": [
+       "استوری ۱: عکس گلکسی S25 همراه با تیتر جنجالی توقف واردات به آمریکا.",
+       "استوری ۲: ویدیو اسکرین‌رکورد کوتاه از قابلیت لمس و فوکوس دوربین با این توضیح که پتنت متعلق به مکسل ژاپن است.",
+       "استوری ۳: توضیح اینکه خریداران قبلی مشکلی ندارند و آپدیت‌ها ادامه دارد + راه‌های سامسونگ برای فرار از بحران.",
+       "استوری ۴: استیکر نظرسنجی: به نظرت سامسونگ لایسنس رو می‌خره یا قابلیت رو با آپدیت حذف می‌کنه؟"
+      ],
+      "visual_tip_fa": "استفاده از رندرهای واضح گلکسی S25 و هایلایت کردن دایره سفید فوکوس دوربین در اپلیکیشن پیش‌فرض عکاسی سامسونگ."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "چگونه یک پتنت قدیمی گلکسی S25 را در آمریکا به دردسر انداخت؟",
+      "hook_fa": "کابوس سامسونگ درست قبل از فروش جهانی اس ۲۵! چطور یه شرکت ژاپنی جلوی واردات غول جدید سامسونگ رو گرفت؟",
+      "angle_fa": "بررسی عمقی پتنت ترول‌ها، رقابت‌های حقوقی در دنیای موبایل و رویکرد سامسونگ در برابر پتنت مکسل.",
+      "outline_fa": [
+       "ماجرای حکم دادگاه تجارت بین‌الملل آمریکا علیه سامسونگ.",
+       "توضیح اختراع ثبت شده: فقط ویژگی فوکوس لمسی دوربین!",
+       "وضعیت گوشی‌هایی که دست مردم است (خیال کاربران راحت، مشکلی نیست).",
+       "گزینه‌های روی میز سامسونگ: وتوی رئیس‌جمهور، تغییر نرم‌افزاری یا باج مالی سنگین به Maxell.",
+       "کال تو اکشن: به نظر شما حق با مخترعه یا این کارها سوءاستفاده از پتنت برای اخاذیه؟"
+      ],
+      "visual_tip_fa": "تصاویر رسمی گوشی Galaxy S25، برگه پتنت‌های ثبت شده با اسناد حقوقی و ویدیوی مقایسه‌ای تاچ فوکوس دوربین."
+     }
+    ],
+    "hashtags": [
+     "#سامسونگ",
+     "#گلکسیS25",
+     "#تکنولوژی",
+     "#موبایل",
+     "#GalaxyS25",
+     "#Samsung",
+     "#TechNews"
+    ],
+    "caution_fa": "واردات هنوز مسدود نشده و فرآیند منوط به پایان مهلت ۶۰ روزه بررسی ریاست‌جمهوری و احتمالا اقدامات حقوقی/توافقی سامسونگ است؛ به کاربران اطمینان دهید گوشی‌های فعلی از کار نمی‌افتند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "68b88198ff"
+  },
+  {
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "source": "andonlabs.com",
+   "published": "2026-12-05T01:02:50+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 232 امتیاز، 165 کامنت",
+   "signal_value": 232,
+   "discussion_url": "https://news.ycombinator.com/item?id=50769052",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "make-me-a-million-bench",
+   "topic_key": "ai-agent-benchmarks",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "bcd077b20f"
+  }
+ ],
+ "others": [
+  {
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "source": "github.com",
+   "published": "2026-12-05T12:51:07+00:00",
+   "origin": "Hacker News",
+   "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea...",
+   "lang": "en",
+   "signal": "Hacker News: 314 امتیاز، 142 کامنت",
+   "signal_value": 314,
+   "discussion_url": "https://news.ycombinator.com/item?id=50772977",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "openssh-switch-p384-default",
+   "topic_key": "post-quantum-cryptography-transition",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ارتقای امنیتی بزرگ در OpenSSH: کلید پیش‌فرض ارتباطات سروری اینترنت تغییر کرد",
+   "one_liner_fa": "در واکنش به نگرانی‌های امنیتی جدید درباره شکسته‌شدن الگوریتم‌های فعلی، پروژه OpenSSH کلید پیش‌فرض امنیتی خود را به استاندارد قوی‌تر ECDSA NISTP384 منتقل کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6fb3a0fe55"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI",
+   "published": "2026-12-05T09:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "openai-anthropic-crypto-statement",
+   "topic_key": "post-quantum-cryptography-transition",
+   "already_reported": true,
+   "viral": 7,
+   "title_fa": "بیانیه مشترک اوپن‌ای‌آی و آنتروپیک: زنگ خطر رمزنگاری اینترنت به صدا درآمد",
+   "one_liner_fa": "شرکت‌های اوپن‌ای‌آی (OpenAI) و آنتروپیک (Anthropic) در بیانیه‌ای مشترک با اشاره به آسیب‌پذیری‌های کشف‌شده در رمزنگاری فعلی، خواستار تسریع مهاجرت به استانداردهای پسا-کوانتومی شدند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "819f28e69b"
+  },
+  {
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T16:45:11+00:00",
+   "origin": "TechCrunch",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2021/01/vtobb68s1b8yujb2lsfk.jpg?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "huang-congress-testimony-stats",
+   "topic_key": "nvidia-investigation-hearing",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "جنسن هوانگ در کنگره زیر تیغ انتقاد: ۲۶۰ بار ادعای بی‌اطلاعی در پرونده جنجالی انویدیا",
+   "one_liner_fa": "بر اساس جزئیات فاش‌شده از جلسه محرمانه کنگره آمریکا، مدیرعامل انویدیا (NVIDIA) در جریان بازجویی‌ها ۱۳۸ بار گفته «به خاطر نمی‌آورم» و ۱۲۲ بار از گفتن «نمی‌دانم» استفاده کرده است.",
+   "deep": {
+    "id": "7a8762607f",
+    "title_fa": "جنسن هوانگ در کنگره زیر تیغ انتقاد: ۲۶۰ بار ادعای بی‌اطلاعی در پرونده جنجالی انویدیا",
+    "summary_fa": "متن رسمی جلسه بازجویی غیرعلنی جنسن هوانگ (Jensen Huang)، مدیرعامل انویدیا (Nvidia)، در کمیته روابط خارجی مجلس نمایندگان آمریکا منتشر شد. هوانگ در این جلسه ۱۳۸ بار عبارت «به خاطر نمی‌آورم» و ۱۲۲ بار «نمی‌دانم» را تکرار کرده است. این بازجویی درباره مواردی چون مجوزهای دسترسی امنیتی او، رابطه‌اش با آلیس هوانگ (Alice Huang) و ارتباط شرکت مگاسپید (Megaspeed) با تراشه‌های هوش مصنوعی و جاسوسی چین بود. نمایندگان کنگره او را به «نابینایی خودخواسته» در برابر تهدیدات امنیت ملی متهم کردند و انویدیا نیز ارسال گزارش مالی قانونی خود را به تاخیر انداخته است.",
+    "key_points_fa": [
+     "تکرار عبارت «به خاطر نمی‌آورم» (I do not recall) ۱۳۸ بار و «نمی‌دانم» (I don't know) ۱۲۲ بار توسط هوانگ.",
+     "تایید داشتن رابطه شخصی با آلیس هوانگ و احتمال داشتن مجوز امنیتی دولتی در همان دوره زمانی.",
+     "هوانگ ادعا کرد هرگز فکر نمی‌کرده آلیس هوانگ مهره اطلاعاتی یا جاسوس چین باشد.",
+     "حضور هوانگ در جلسات کمیته امور خارجی مجلس و سپس کمیته بانکی سنای آمریکا در روزهای سه‌شنبه و پنج‌شنبه.",
+     "به تعویق افتادن گزارش مالی قانونی انویدیا برای بررسی بیشتر رابطه هوانگ و اقدامات سایر مدیران.",
+     "تاکید کنگره بر ضرورت تصویب قانون جدید کنترل صادرات تراشه‌های هوش مصنوعی تا پایان سال."
+    ],
+    "why_it_matters_fa": "انویدیا ستون اصلی انقلاب هوش مصنوعی در دنیاست و هرگونه رسوایی امنیتی، تغییرات مدیریتی یا محدودیت قانونی علیه جنسن هوانگ، مستقیماً عرضه پردازنده‌های گرافیکی و اکوسیستم جهانی AI را تکان می‌دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وقتی مدیرعامل بزرگ‌ترین غول هوش مصنوعی جهان حافظه‌اش رو از دست میده!",
+      "hook_fa": "باورتون میشه جنسن هوانگ، مرد اول هوش مصنوعی دنیا، ۲۶۰ بار توی کنگره گفته «نمی‌دونم» و «یادم نمیاد»؟! قضیه چیه؟",
+      "angle_fa": "روایت دراماتیک و هیجان‌انگیز از فشار کنگره آمریکا روی مدیر انویدیا و درز اعترافات و روابط جنجالی او با مظنون جاسوسی چین.",
+      "outline_fa": [
+       "شروع با آمار عجیب ۲۶۰ بار فرار از پاسخ در شهادت بسته کنگره.",
+       "داستان چیه؟ رابطه با آلیس هوانگ و فروش چیپ‌ها به شرکت مشکوک به همکاری با اطلاعات چین.",
+       "واکنش عصبانی نمایندگان و پرسیدن سوال تحقیرآمیز: «آقای هوانگ، اختلال حافظه داری؟!»",
+       "تاثیر ماجرا: تعویق گزارش مالی انویدیا و احتمال وضع قوانین فوق‌سخت‌گیرانه صادرات تراشه‌ها.",
+       "کال تو اکشن: به نظرت انویدیا می‌تونه از این بحران بدون تغییر مدیرعامل عبور کنه؟"
+      ],
+      "visual_tip_fa": "استفاده از چهره جنسن هوانگ با کت چرمی مشهورش و سوئیچ به تیتر رسانه‌ها، بولت‌های متنی بزرگ با شماره ۱۳۸ و ۱۲۲ روی تصویر، همراه با افکت‌های صدای بازجویی دادگاه."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "رسوایی بزرگ در انویدیا: جنسن هوانگ چه چیزهایی را لو نداد؟",
+      "hook_fa": "پشت درهای بسته کنگره آمریکا چه گذشت؟ بررسی متن فاش‌شده از بازجویی مدیرعامل انویدیا.",
+      "angle_fa": "تحلیل گام‌به‌گام و اسلایدی پرونده امنیت ملی، تراشه‌های انویدیا و سناریوی احتمالی علیه غول تراشه‌سازی.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی بحران و ماجرای انتشار متن رسمی شهادت جنسن هوانگ.",
+       "اسلاید ۲: شرکت سنگاپوری Megaspeed و پای هوش مصنوعی چین در میان.",
+       "اسلاید ۳: ماجرای آلیس هوانگ و دسترسی‌های امنیتی دولت آمریکا.",
+       "اسلاید ۴: واکاوی اصطلاح «نابینایی خودخواسته» از نگاه نمایندگان کنگره.",
+       "اسلاید ۵: تبعات این اتفاق برای بازار چیپست‌ها و سهام انویدیا."
+      ],
+      "visual_tip_fa": "اسلایدهای تیره با لوگوی سبز انویدیا، استفاده از نقل‌قول‌های مستقیم داخل کوتیشن بزرگ و هایلایت‌شده با رنگ قرمز یا زرد برای جملات نمایندگان."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#جنسن_هوانگ",
+     "#هوش_مصنوعی",
+     "#امنیت_ملی",
+     "#Nvidia",
+     "#JensenHuang",
+     "#AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "7a8762607f"
+  },
+  {
+   "title": "This tool lets you know if your local police department uses Flock cameras",
+   "url": "https://www.engadget.com/2331633/tool-know-of-local-police-uses-flock-cameras/",
+   "source": "Engadget",
+   "published": "2026-12-05T14:30:00+00:00",
+   "origin": "Engadget",
+   "summary": "Free, crowdsourced databases are the best way to spot surveillance cameras in your neighborhood.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-tool-lets-you-know-if-your-local-police-department-uses-flock-cameras/l-intro-1796069356.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "flock-cameras-tracker-tool",
+   "topic_key": "mass-surveillance-tools",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "ba2e484122"
+  },
+  {
+   "title": "Samsung Galaxy S25 faces US import ban over a single camera feature",
+   "url": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
+   "source": "Engadget",
+   "published": "2026-12-05T14:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Samsung could be barred from importing some Galaxy S25 phones after a patent ruling. Here's what the decision covers and what could happen next for owners.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/samsung-galaxy-s25-faces-us-import-ban-over-a-single-camera-feature/l-intro-1796413537.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/samsung-galaxy-s25-faces-us-import-ban-over-a-single-camera-feature/intro-1796413537.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/samsung-galaxy-s25-faces-us-import-ban-over-a-single-camera-feature/what-the-orders-cover-1796413538.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/samsung-galaxy-s25-faces-us-import-ban-over-a-single-camera-feature/what-happens-next-1796413540.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "galaxy-s25-us-import-ban",
+   "topic_key": "samsung-patent-disputes",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "خطر ممنوعیت واردات سامسونگ گلکسی S25 به آمریکا به خاطر یک ویژگی دوربین!",
+   "one_liner_fa": "در پی یک مناقشه حقوقی و نقض پتنت مربوط به قابلیت دوربین، سامسونگ (Samsung) با خطر ممنوعیت واردات و توقف فروش گوشی‌های گلکسی اس ۲۵ در آمریکا مواجه شده است.",
+   "deep": {
+    "id": "68b88198ff",
+    "title_fa": "خطر ممنوعیت واردات سامسونگ گلکسی S25 به آمریکا به خاطر یک ویژگی دوربین!",
+    "summary_fa": "کمیسیون تجارت بین‌الملل آمریکا (ITC) با صدور حکمی، سامسونگ را به نقض پتنت شرکت ژاپنی مکسل (Maxell) در قابلیت قاب فوکوس دوربین گوشی محکوم کرد. این حکم می‌تواند به ممنوعیت واردات سری گلکسی اس ۲۵ (Galaxy S25) و تبلت‌های این شرکت به بازار آمریکا از اواخر ژانویه ۲۰۲۷ منجر شود. مناقشه بر سر ویژگی ساده‌ای است که هنگام لمس صفحه، کادر سفید فوکوس فعال می‌شود. سامسونگ هنوز فرصت دارد از طریق توافق، دادگاه استیناف یا وتوی نادر رئیس‌جمهور این مشکل را حل کند.",
+    "key_points_fa": [
+     "حکم کمیسیون تجارت بین‌الملل آمریکا (ITC) مبنی بر نقض پتنت شماره 11,490,004 شرکت Maxell.",
+     "قابلیت مورد مناقشه: کادر فوکوس دوربین در منظره‌یاب که با لمس صفحه ظاهر و جابه‌جا می‌شود.",
+     "احتمال مسدود شدن واردات گلکسی S25 و تبلت‌های سامسونگ به آمریکا پس از پایان دوره ۶۰ روزه بازنگری ریاست‌جمهوری (اواخر ژانویه ۲۰۲۷).",
+     "دستگاه‌های خریداری‌شده قبلی هیچ مشکلی نخواهند داشت و آپدیت‌های ۷ ساله نرم‌افزاری و امنیتی پابرجا هستند.",
+     "ممنوعیت فروش شامل خود سامسونگ و نمایندگان رسمی در آمریکا می‌شود، اما خرده‌فروشان مستقل با موجودی قبلی را در بر نمی‌گیرد.",
+     "راهکارهای سامسونگ: خرید لایسنس، فرجام‌خواهی در دادگاه استیناف، یا وتوی ریاست‌جمهوری."
+    ],
+    "why_it_matters_fa": "پرچمدار اصلی بعدی سامسونگ یعنی S25 با خطر جدی توقف فروش در بزرگ‌ترین بازار غربی مواجه شده که می‌تواند برنامه‌های فروش و حتی رابط کاربری دوربین گلکسی‌ها را دستخوش تغییر اساسی کند.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "تحریم واردات گلکسی S25 سامسونگ؟!",
+      "hook_fa": "باورتون میشه آمریکا می‌خواد واردات گلکسی S25 رو به خاطر همین دایره کوچیک فوکوس دوربین ممنوع کنه؟!",
+      "angle_fa": "پوشش فوری و تعاملی خبر با نشان دادن عملکرد فوکوس دوربین و پرسیدن نظر کاربران درباره جنگ پتنت‌ها.",
+      "outline_fa": [
+       "استوری ۱: عکس گلکسی S25 همراه با تیتر جنجالی توقف واردات به آمریکا.",
+       "استوری ۲: ویدیو اسکرین‌رکورد کوتاه از قابلیت لمس و فوکوس دوربین با این توضیح که پتنت متعلق به مکسل ژاپن است.",
+       "استوری ۳: توضیح اینکه خریداران قبلی مشکلی ندارند و آپدیت‌ها ادامه دارد + راه‌های سامسونگ برای فرار از بحران.",
+       "استوری ۴: استیکر نظرسنجی: به نظرت سامسونگ لایسنس رو می‌خره یا قابلیت رو با آپدیت حذف می‌کنه؟"
+      ],
+      "visual_tip_fa": "استفاده از رندرهای واضح گلکسی S25 و هایلایت کردن دایره سفید فوکوس دوربین در اپلیکیشن پیش‌فرض عکاسی سامسونگ."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "چگونه یک پتنت قدیمی گلکسی S25 را در آمریکا به دردسر انداخت؟",
+      "hook_fa": "کابوس سامسونگ درست قبل از فروش جهانی اس ۲۵! چطور یه شرکت ژاپنی جلوی واردات غول جدید سامسونگ رو گرفت؟",
+      "angle_fa": "بررسی عمقی پتنت ترول‌ها، رقابت‌های حقوقی در دنیای موبایل و رویکرد سامسونگ در برابر پتنت مکسل.",
+      "outline_fa": [
+       "ماجرای حکم دادگاه تجارت بین‌الملل آمریکا علیه سامسونگ.",
+       "توضیح اختراع ثبت شده: فقط ویژگی فوکوس لمسی دوربین!",
+       "وضعیت گوشی‌هایی که دست مردم است (خیال کاربران راحت، مشکلی نیست).",
+       "گزینه‌های روی میز سامسونگ: وتوی رئیس‌جمهور، تغییر نرم‌افزاری یا باج مالی سنگین به Maxell.",
+       "کال تو اکشن: به نظر شما حق با مخترعه یا این کارها سوءاستفاده از پتنت برای اخاذیه؟"
+      ],
+      "visual_tip_fa": "تصاویر رسمی گوشی Galaxy S25، برگه پتنت‌های ثبت شده با اسناد حقوقی و ویدیوی مقایسه‌ای تاچ فوکوس دوربین."
+     }
+    ],
+    "hashtags": [
+     "#سامسونگ",
+     "#گلکسیS25",
+     "#تکنولوژی",
+     "#موبایل",
+     "#GalaxyS25",
+     "#Samsung",
+     "#TechNews"
+    ],
+    "caution_fa": "واردات هنوز مسدود نشده و فرآیند منوط به پایان مهلت ۶۰ روزه بررسی ریاست‌جمهوری و احتمالا اقدامات حقوقی/توافقی سامسونگ است؛ به کاربران اطمینان دهید گوشی‌های فعلی از کار نمی‌افتند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "68b88198ff"
+  },
+  {
+   "title": "How to access the redesigned ChatGPT app",
+   "url": "https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app/",
+   "source": "Engadget",
+   "published": "2026-12-05T13:45:00+00:00",
+   "origin": "Engadget",
+   "summary": "The redesigned ChatGPT app is reaching more subscribers, and it comes with a new way to get to OpenAI's Dot agents. Here's how to switch it on.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/how-to-access-the-redesigned-chatgpt-app/l-intro-1796333189.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "product_launch",
+   "story_key": "chatgpt-dots-redesign-rollout",
+   "topic_key": "chatgpt-dots-agents",
+   "already_reported": true,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cebc83b1be"
+  },
+  {
+   "title": "Why Walmart, United and more are under FTC investigation for surveillance pricing",
+   "url": "https://www.engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing/",
+   "source": "Engadget",
+   "published": "2026-12-05T13:30:00+00:00",
+   "origin": "Engadget",
+   "summary": "Federal regulators want to know if companies are using your data to charge you more. Here's what surveillance pricing is and why it's raising alarms.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-walmart-united-and-more-are-under-ftc-investigation-for-surveillance-pricing/l-intro-1796235920.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-walmart-united-and-more-are-under-ftc-investigation-for-surveillance-pricing/intro-1796235920.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-walmart-united-and-more-are-under-ftc-investigation-for-surveillance-pricing/how-surveillance-pricing-works-1796235922.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-walmart-united-and-more-are-under-ftc-investigation-for-surveillance-pricing/why-regulators-are-stepping-in-1796235923.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "ftc-surveillance-pricing-investigation",
+   "topic_key": "surveillance-pricing",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "قیمت‌گذاری نظارتی با هوش مصنوعی: چرا والمارت، اوبر و یونایتد زیر ذره‌بین FTC رفتند؟",
+   "one_liner_fa": "رگولاتوری آمریکا (FTC) تحقیقاتی گسترده را درباره شرکت‌هایی مثل وال‌مارت آغاز کرده تا مشخص شود آیا با رصد مخفیانه داده‌های کاربران، قیمت کالاها را برای هر فرد دستکاری می‌کنند یا خیر.",
+   "deep": {
+    "id": "db54bf2c2f",
+    "title_fa": "قیمت‌گذاری نظارتی با هوش مصنوعی: چرا والمارت، اوبر و یونایتد زیر ذره‌بین FTC رفتند؟",
+    "summary_fa": "کمیسیون تجارت فدرال آمریکا (FTC) تحقیقات گسترده‌ای را علیه ۹ غول خرده‌فروشی، حمل‌ونقل و خطوط هوایی از جمله والمارت (Walmart)، تارگت (Target)، اوبر (Uber)، لیفت (Lyft)، دوردش (DoorDash) و یونایتد آغاز کرده است. این نهاد می‌خواهد بداند آیا این شرکت‌ها از الگوریتم‌های هوش مصنوعی و اطلاعات شخصی کاربران برای «قیمت‌گذاری نظارتی» (Surveillance Pricing) و تعیین حداکثر قیمتی که یک فرد خاص حاضر است بپردازد استفاده می‌کنند یا خیر. تحقیقات نشان داده تفاوت قیمت یک سفر یا خرید یکسان برای دو فرد مختلف گاهی تا بیش از ۴۰ درصد می‌رسد.",
+    "key_points_fa": [
+     "دریافت دستور شفاف‌سازی توسط ۹ شرکت شامل Uber ،Lyft ،Target ،Walmart ،DoorDash ،Instacart ،Delta ،United و JetBlue از سوی FTC.",
+     "تفاوت قیمت‌گذاری پویا (براساس عرضه و تقاضای کل) با قیمت‌گذاری نظارتی (براساس داده‌های شخصی مثل سن، نژاد، موقعیت و تاریخچه خرید).",
+     "گزارش کانسیومر ریپورتز درباره اختلاف ۴۲.۴ درصدی قیمت سفرهای مشابه در اوبر و لیفت بین کاربران مختلف.",
+     "افزایش تا ۲۳ درصدی قیمت برخی اقلام سوپرمارکتی در اینستاکارت (Instacart) برای کاربران متفاوت.",
+     "ثبت پتنت‌های عجیب توسط والمارت شامل تخمین توان مالی مشتری از روی وزن ماشین، سن فرزند، ضربان قلب و اکسیژن خون در فروشگاه فیزیکی (اگرچه والمارت اجرای آن را رد کرده است).",
+     "تخمین خسارت سالانه ۷۶۵ میلیون دلاری به اقلیت‌ها در نرخ بهره وام‌ها ناشی از تبعیض الگوریتم‌ها بر اساس تحقیق دانشگاه برکلی."
+    ],
+    "why_it_matters_fa": "دیگر با هوش مصنوعی قیمت ثابتی وجود ندارد؛ اپلیکیشن‌ها رفتارهای شخصی و استیصال شما را رصد می‌کنند تا بیشترین هزینه ممکن را از شما بگیرند، پدیده‌ای که به‌زودی در تمام ابزارهای روزمره فراگیر می‌شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چرا هوش مصنوعی برای تو جنس‌ها رو گرون‌تر حساب می‌کنه؟!",
+      "hook_fa": "تا حالا شده با دوستت دقیقا همزمان توی تاکسی اینترنتی یا سایت خرید آنلاین یه مسیر یا جنس رو چک کنید، ولی قیمت واسه تو بالاتر باشه؟ این تصادفی نیست!",
+      "angle_fa": "افشاگری درباره نحوه استفاده شرکت‌ها از هوش مصنوعی برای خالی کردن جیب مشتری بر اساس رفتارهای دیجیتالی او.",
+      "outline_fa": [
+       "توضیح تفاوت قیمت‌گذاری هوشمند بر اساس تقاضا با «قیمت‌گذاری نظارتی» بر اساس هویت شخصی.",
+       "ارائه آمار واقعی تفاوت ۴۲ درصدی قیمت اوبر برای دو شخص مختلف.",
+       "معرفی فاکتورهایی که AI بررسی می‌کنه: شارژ باتری گوشی، سابقه خرید، لوکیشن و حتی پتنت بررسی اکسیژن خون والمارت!",
+       "ماجرای ورود رگولاتوری آمریکا (FTC) به تخلفات اوبر، والمارت و ایرلاین‌ها.",
+       "راهکارها: خرید در حالت Incognito یا مقایسه با گوشی دیگران."
+      ],
+      "visual_tip_fa": "نمایش تصویر دو گوشی موبایل در کنار هم با قیمت‌های متفاوت برای یک سرویس یکسان، اسکرین‌شات از بیانیه FTC و لوگوهای اوبر و والمارت."
+     },
+     {
+      "format": "پست",
+      "title_fa": "کابوس جدید هوش مصنوعی: قیمت‌گذاری نظارتی (Surveillance Pricing)",
+      "hook_fa": "آیا هوش مصنوعی قیمت کالاها را براساس میزان نیازمندی شما تعیین می‌کند؟",
+      "angle_fa": "آموزشی و تحلیلی؛ تفکیک مفهوم Dynamic Pricing از Surveillance Pricing و خطرات تبعیض الگوریتمی.",
+      "outline_fa": [
+       "تعریف پدیده Surveillance Pricing و تفاوت بنیادین آن با قیمت‌گذاری شناور سنتی.",
+       "روش‌های جمع‌آوری دیتا: از باشگاه مشتریان گرفته تا فیشال ریکاگنیشن و برنامه‌های موبایل.",
+       "نمونه‌های بررسی شده در گزارش‌های Consumer Reports.",
+       "خطر سوگیری و تبعیض نژادی یا اقتصادی به دست الگوریتم‌های هوش مصنوعی.",
+       "جمع‌بندی و آینده قوانین مقابله با این فناوری."
+      ],
+      "visual_tip_fa": "طراحی گرافیکی یک بارکد قیمت که تبدیل به زنجیر یا دوربین مداربسته شده است؛ اینفوگرافیک ساده از نحوه محاسبه قیمت سفارشی هر کاربر."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#قیمت_گذاری",
+     "#تکنولوژی",
+     "#اوبر",
+     "#والمارت",
+     "#AI",
+     "#FTC"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "db54bf2c2f"
+  },
+  {
+   "title": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "source": "tornikeo.com",
+   "published": "2026-12-05T10:41:53+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 817 امتیاز، 373 کامنت",
+   "signal_value": 817,
+   "discussion_url": "https://news.ycombinator.com/item?id=50772169",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "attention-costs-100k-essay",
+   "topic_key": "tech-attention-economy",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3b87dde724"
+  },
+  {
+   "title": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "source": "calmatters.digitaldemocracy.org",
+   "published": "2026-12-05T08:00:58+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 486 امتیاز، 301 کامنت",
+   "signal_value": 486,
+   "discussion_url": "https://news.ycombinator.com/item?id=50771319",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "policy_regulation",
+   "story_key": "california-human-customer-support-law",
+   "topic_key": "ai-customer-support-regulation",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "قانون جدید کالیفرنیا علیه چت‌بات‌ها: پشتیبانی مشتریان حتماً باید انسان باشد!",
+   "one_liner_fa": "کالیفرنیا در حال وضع قانونی است که کسب‌وکارها را مجبور می‌کند امکان دسترسی آسان به اپراتور انسانی را فراهم کنند تا مشتریان در تله بی‌پایان پاسخ‌های ربات‌های هوش مصنوعی گیر نکنند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "4664779bd9"
+  },
+  {
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "source": "github.com",
+   "published": "2026-12-05T12:51:07+00:00",
+   "origin": "Hacker News",
+   "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea...",
+   "lang": "en",
+   "signal": "Hacker News: 314 امتیاز، 142 کامنت",
+   "signal_value": 314,
+   "discussion_url": "https://news.ycombinator.com/item?id=50772977",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "openssh-switch-p384-default",
+   "topic_key": "post-quantum-cryptography-transition",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ارتقای امنیتی بزرگ در OpenSSH: کلید پیش‌فرض ارتباطات سروری اینترنت تغییر کرد",
+   "one_liner_fa": "در واکنش به نگرانی‌های امنیتی جدید درباره شکسته‌شدن الگوریتم‌های فعلی، پروژه OpenSSH کلید پیش‌فرض امنیتی خود را به استاندارد قوی‌تر ECDSA NISTP384 منتقل کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6fb3a0fe55"
+  },
+  {
+   "title": "FreeHand",
+   "url": "https://microsoft.github.io/FreeHand/",
+   "source": "microsoft.github.io",
+   "published": "2026-12-05T05:29:40+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 253 امتیاز، 118 کامنت",
+   "signal_value": 253,
+   "discussion_url": "https://news.ycombinator.com/item?id=50770612",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "microsoft-freehand-project",
+   "topic_key": "microsoft-open-source",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "25d5d3cfc2"
+  },
+  {
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "source": "andonlabs.com",
+   "published": "2026-12-05T01:02:50+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 232 امتیاز، 165 کامنت",
+   "signal_value": 232,
+   "discussion_url": "https://news.ycombinator.com/item?id=50769052",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "make-me-a-million-bench",
+   "topic_key": "ai-agent-benchmarks",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "bcd077b20f"
+  },
+  {
+   "title": "What broke when I enabled PQC for Git and SSH",
+   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+   "source": "nordlenord.github.io",
+   "published": "2026-12-05T04:34:53+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 186 امتیاز، 72 کامنت",
+   "signal_value": 186,
+   "discussion_url": "https://news.ycombinator.com/item?id=50770294",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "pqc-breaking-git-ssh-experience",
+   "topic_key": "post-quantum-cryptography-transition",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c9cb5f3692"
+  },
+  {
+   "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "source": "blog.euhe.eu",
+   "published": "2026-12-05T10:43:18+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 177 امتیاز، 93 کامنت",
+   "signal_value": 177,
+   "discussion_url": "https://news.ycombinator.com/item?id=50772179",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "second-hand-router-tailscale-backdoor",
+   "topic_key": "hardware-security-risks",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "96430dc688"
+  },
+  {
+   "title": "Tinybrowser: A browser running directly in the browser",
+   "url": "https://tinybrowser.ericc.ch/",
+   "source": "tinybrowser.ericc.ch",
+   "published": "2026-12-05T01:48:41+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 162 امتیاز، 60 کامنت",
+   "signal_value": 162,
+   "discussion_url": "https://news.ycombinator.com/item?id=50769304",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "tinybrowser-in-browser",
+   "topic_key": "web-tech-experiments",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "24828f2105"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
