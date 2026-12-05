@@ -1,0 +1,1616 @@
+{
+ "content": [
+  {
+   "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+   "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+   "source": "Engadget",
+   "published": "2026-12-04T10:31:34+00:00",
+   "origin": "Engadget",
+   "summary": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/l-intro-1796380217.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/intro-1796380217.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "jensen-huang-nuclear-security-clearance",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "جنجال دسترسی محرمانه مدیرعامل انویدیا به اسرار هسته‌ای آمریکا",
+   "one_liner_fa": "گزارش‌های جدید فاش کردند که جن‌سن هوانگ، مدیرعامل انویدیا، مجوز امنیتی فوق‌العاده حساسی برای دسترسی به محرمانه‌ترین اسرار هسته‌ای آمریکا داشته است.",
+   "deep": {
+    "id": "1198a5ebb8",
+    "title_fa": "جنجال دسترسی محرمانه مدیرعامل انویدیا به اسرار هسته‌ای آمریکا",
+    "summary_fa": "بر اساس گزارش‌های جدید، مشخص شده که جنسن هوانگ (Jensen Huang)، مدیرعامل انویدیا (NVIDIA)، بین سال‌های ۲۰۱۹ تا ۲۰۲۵ دارای مجوز امنیتی سطح کیو («Q-level») از وزارت انرژی آمریکا بوده که بالاترین سطح دسترسی به اطلاعات فوق‌محرمانه برنامه هسته‌ای این کشور محسوب می‌شود. این مجوز اخیراً لغو شده است؛ موضوعی که ادعای قبلی او در کنگره مبنی بر بی‌اطلاعی از مسائل امنیت ملی را کاملاً زیر سؤال می‌برد. این مجوز جهت همکاری انویدیا با آزمایشگاه ملی لوس آلاموس (Los Alamos) برای شبیه‌سازی آزمایش‌های تسلیحات هسته‌ای صادر شده بود، اما ارتباطات گزارش‌نشده او با مدیرعامل یک شرکت چینی، این پرونده را وارد بحرانی جدی کرده است.",
+    "key_points_fa": [
+     "در اختیار داشتن مجوز امنیتی فوق‌محرمانه سطح Q توسط هوانگ بین سال‌های ۲۰۱۹ تا ۲۰۲۵",
+     "لغو و غیرفعال شدن اخیر این مجوز امنیتی از سوی دولت آمریکا",
+     "همکاری انویدیا با آزمایشگاه لوس آلاموس برای توسعه ابررایانه‌های شبیه‌ساز آزمایش‌های بمب اتمی",
+     "عدم گزارش ارتباط با آلیس هوانگ (مدیرعامل مگاسپید متهم به جاسوسی برای چین) توسط جنسن هوانگ",
+     "وجود قوانین سخت‌گیرانه برای دارا بودن این مجوز، از جمله گزارش شفاف ارتباط با اتباع خارجی"
+    ],
+    "why_it_matters_fa": "انویدیا فقط یک غول کارت گرافیک نیست، بلکه قلب تپنده امنیت ملی و رقابت نظامی ابرقدرت‌هاست و حواشی امنیتی مدیرعاملش می‌تواند بازار کل صنعت تراشه را بلرزاند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "اسرار اتمی آمریکا در دستان رییس انویدیا!",
+      "hook_fa": "باور می‌کنی مدیرعامل انویدیا به کدهای محرمانه بمب اتم آمریکا دسترسی داشته؟",
+      "angle_fa": "روایت هیجان‌انگیز از تبدیل شدن یک شرکت کارت گرافیک گیمینگ به حساس‌ترین مهره امنیت ملی جهان و اتهامات جاسوسی پیرامون آن.",
+      "outline_fa": [
+       "شروع با ماجرای مجوز محرمانه سطح Q جنسن هوانگ",
+       "چرا بهش مجوز دادن؟ استفاده از چیپ‌های انویدیا در شبیه‌سازی اتمی لوس آلاموس",
+       "داستان دسترسی زن متهم به جاسوسی چینی به گوشی رییس انویدیا و لغو مجوز",
+       "جمع‌بندی: آینده انویدیا در سایه فشارهای سیاسی کنگره"
+      ],
+      "visual_tip_fa": "تصاویر جلسه استماع جنسن هوانگ در کنگره همراه با گرافیک‌های ابرکامپیوترها و آزمایشگاه اتمی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پرونده محرمانه جنسن هوانگ: کارت گرافیک یا بمب اتم؟",
+      "hook_fa": "چرا دولت آمریکا ناگهان مجوز اسرار هسته‌ای مدیرعامل انویدیا را باطل کرد؟",
+      "angle_fa": "بررسی اسناد و شواهد در ۵ اسلاید برای مخاطبان جدی‌تر تکنولوژی و ژئوپلیتیک.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی ماجرای لغو مجوز امنیتی سطح Q",
+       "اسلاید ۲: مجوز سطح Q دقیقاً چیست و چه دسترسی‌هایی می‌دهد؟",
+       "اسلاید ۳: چرا آزمایشگاه لوس آلاموس به سخت‌افزار انویدیا وابسته است؟",
+       "اسلاید ۴: پای چین چطور به ماجرا باز شد؟ رابطه با مدیر مگاسپید",
+       "اسلاید ۵: پیامدهای این بحران برای سهام انویدیا و مدیریت هوانگ"
+      ],
+      "visual_tip_fa": "اسلایدهای تیره با ترکیب عکس جنسن هوانگ، اسناد سنا و نمادهای امنیتی آمریکا."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#هوش_مصنوعی",
+     "#Nvidia",
+     "#امنیت_ملی",
+     "#تکنولوژی",
+     "#سخت_افزار"
+    ],
+    "caution_fa": "بخشی از اتهامات مربوط به جاسوسی چین یا روابط شخصی در قالب گزارش‌های رسانه‌ای و اظهارات سنا است و پرونده هنوز در حال بررسی است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1198a5ebb8"
+  },
+  {
+   "title": "YouTube is cutting off AI music from subscription revenue",
+   "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+   "source": "Engadget",
+   "published": "2026-12-04T23:38:51+00:00",
+   "origin": "Engadget",
+   "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/intro-1796426973.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "tools_for_creators",
+   "story_key": "youtube-cuts-ai-music-revenue",
+   "topic_key": "ai-music-copyright",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "یوتیوب درآمد موزیک‌های تماماً هوش مصنوعی را قطع کرد",
+   "one_liner_fa": "یوتیوب (YouTube) اعلام کرد که پرداخت سهم درآمد اشتراک پولی به موسیقی‌های ساخته‌شده با هوش مصنوعی را متوقف می‌کند.",
+   "deep": {
+    "id": "f1aff91752",
+    "title_fa": "یوتیوب درآمد موزیک‌های تماماً هوش مصنوعی را قطع کرد",
+    "summary_fa": "یوتیوب (YouTube) رسماً اعلام کرد که موزیک‌های ساخته‌شده به‌طور کامل توسط هوش مصنوعی، دیگر سهمی از درآمد حق اشتراک‌های یوتیوب پریمیوم (YouTube Premium) در این پلتفرم و یوتیوب موزیک دریافت نخواهند کرد. اگرچه این قطعات از پلتفرم پاک نمی‌شوند، اما درآمدزایی آن‌ها به شدت محدود می‌شود. هم‌زمان، یوتیوب ابزار فناورانه جدیدی معرفی کرده که صدای خوانندگان را اسکن می‌کند تا در صورت شبیه‌سازی و دیپ‌فیک غیرمجاز، به هنرمند هشدار دهد و اختیار حذف یا نگه‌داشتن آن را فراهم کند.",
+    "key_points_fa": [
+     "قطع سهم اشتراک‌های یوتیوب پریمیوم برای موزیک‌های تماماً هوش مصنوعی",
+     "عدم حذف قطعات از پلتفرم (برخلاف سیاست پلتفرم Tidal)",
+     "امکان باقی‌ماندن درآمد تبلیغاتی عادی مشروط به اصیل بودن و اسپم نبودن محتوا",
+     "راه‌اندازی ابزار اسکن خودکار برای تشخیص شبیه‌سازی صدای هنرمندان بدون اجازه",
+     "تداوم اجازه استفاده از ابزارهای هوش مصنوعی ویدئویی مانند Veo برای تولید محتوا"
+    ],
+    "why_it_matters_fa": "برای کسانی که می‌خواستند با ابزارهایی مثل سونو (Suno) و یودیو (Udio) کانال‌های موسیقی هوش مصنوعی بزنند و پول پارو کنند، زنگ خطر جدی به صدا درآمده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پایان درآمدزایی مفت از موزیک‌های هوش مصنوعی!",
+      "hook_fa": "اگه به امید پول درآوردن از آهنگ‌های سونو و هوش مصنوعی بودی، یوتیوب نقشه‌تو خراب کرد!",
+      "angle_fa": "هشدار و راهنمایی برای تولیدکنندگان محتوا درباره قوانین سخت‌گیرانه جدید یوتیوب برای محتوای AI.",
+      "outline_fa": [
+       "اعلام خبر قطع درآمد اشتراک پریمیوم برای آهنگ‌های تولید کامل با AI",
+       "معرفی قابلیت آنتی‌دیپ‌فیک صدای خواننده‌ها",
+       "توضیح تفاوت شرایط درآمد تبلیغات با درآمد پریمیوم",
+       "راهکار درست: چطور از هوش مصنوعی برای تولید اثر کمکی استفاده کنیم نه اسپم صوتی"
+      ],
+      "visual_tip_fa": "نمایش محیط استودیوهای تولید موزیک هوش مصنوعی و آیکون یوتیوب موزیک با علامت ممنوع روی درآمد."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "تغییر قوانین بازی در یوتیوب",
+      "hook_fa": "یوتیوب درآمد کانال‌های موزیک هوش مصنوعی رو بست؟ جزئیات مهم...",
+      "angle_fa": "خلاصه‌سازی سریع خبر در قالب ۳ استوری متوالی و تعاملی.",
+      "outline_fa": [
+       "استوری ۱: خلاصه تصمیم یوتیوب برای قطع سهم پریمیوم",
+       "استوری ۲: محافظت از صدای خواننده‌ها با اسکنر هوشمند",
+       "استوری ۳: نظرسنجی: موافقی که موزیک AI درآمد نداشته باشه؟"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از قوانین یوتیوب و تصویر ابزار تشخیص صدای دیپ‌فیک."
+     }
+    ],
+    "hashtags": [
+     "#یوتیوب",
+     "#هوش_مصنوعی",
+     "#موزیک_هوش_مصنوعی",
+     "#YouTube",
+     "#کسب_درآمد",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "f1aff91752"
+  },
+  {
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source": "reddit.com",
+   "published": "2026-12-04T13:35:38+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 571 امتیاز، 321 کامنت",
+   "signal_value": 571,
+   "discussion_url": "https://news.ycombinator.com/item?id=50760520",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "gcp-delayed-alert-76k-bill",
+   "topic_key": "cloud-ai-billing-disasters",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "فاکتور وحشتناک ۷۶ هزار دلاری هوش مصنوعی به خاطر یک باگ در گوگل!",
+   "one_liner_fa": "تأخیر ۱۰ ساعته سیستم هشدار گوگل کلود باعث ثبت هزینه سرسام‌آور ۷۶ هزار دلاری هوش مصنوعی و ارجاع پرونده این توسعه‌دهنده به شرکت وصول مطالبات شد.",
+   "deep": {
+    "id": "fd55e5d2d0",
+    "title_fa": "فاکتور وحشتناک ۷۶ هزار دلاری هوش مصنوعی به خاطر یک باگ در گوگل!",
+    "summary_fa": "یک توسعه‌دهنده در پلتفرم ردیت افشا کرد که به دلیل تأخیر ۱۰ ساعته سیستم هشدار ابری گوگل کلاد (Google Cloud - GCP)، حسابی به مبلغ ۷۶ هزار دلار برای استفاده از سرویس هوش مصنوعی ورتکس (Vertex AI) برایش صادر شده است. سیستمی که تنظیم شده بود ظرف ۲۰ دقیقه پس از مصرف غیرعادی اخطار دهد، ۱۰ ساعت بعد عمل کرد و دسترسی پروژه قطع نشد. جالب‌تر اینجاست که گوگل به جای حل این باگ، پرونده این بدهی سنگین را به شرکت‌های وصول مطالبات فرستاده است.",
+    "key_points_fa": [
+     "صورتحساب ناگهانی به ارزش ۷۶ هزار دلار برای سرویس Vertex AI",
+     "تأخیر ۱۰ ساعته سیستم هشدار (Alert) که برای ارسال ۲۰ دقیقه‌ای تنظیم شده بود",
+     "عدم لغو بدهی توسط گوگل و ارجاع پرونده کاربر به بخش وصول مطالبات (Collections)",
+     "تبدیل شدن به ترند ردیت و هکر نیوز با صدها کامنت از تجربه‌های تلخ مشابه سایر دولوپرها"
+    ],
+    "why_it_matters_fa": "هزینه‌های محاسباتی هوش مصنوعی شوخی‌بردار نیست و هر دولوپر یا تیمی بدون رعایت پروتکل‌های سخت‌گیرانه لیمیت بودجه، ممکن است با یک اشتباه کوچک ورشکست شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "کابوس ۷۶ هزار دلاری با هوش مصنوعی گوگل!",
+      "hook_fa": "صبح بیدار بشی ببینی گوگل فاکتور ۵ میلیارد تومنی هوش مصنوعی برات فرستاده!",
+      "angle_fa": "روایت یک داستان ترسناک واقعی برای برنامه‌نویس‌ها و استارتاپ‌ها برای یادآوری اهمیت کنترل هزینه‌های ابری.",
+      "outline_fa": [
+       "شروع با رقم ۷۶ هزار دلار و شوکه شدن توسعه‌دهنده",
+       "داستان باگ مسخره: آلرت ۲۰ دقیقه‌ای که بعد ۱۰ ساعت اومد!",
+       "رفتار بد گوگل: فرستادن شرخر برای وصول قبض!",
+       "نکته فنی حیاتی: چرا آلرت کافی نیست و باید سقف مصرف خودکار (Hard Limit) ست کرد"
+      ],
+      "visual_tip_fa": "نمایش تصویر فاکتور ارسالی و اسکرین‌شات پست ردیت با المان‌های گرافیکی هشدار."
+     },
+     {
+      "format": "پست",
+      "title_fa": "چگونه با هوش مصنوعی ورشکست نشویم؟",
+      "hook_fa": "درس بزرگی که فاجعه ۷۶ هزار دلاری گوگل کلاد به ما داد.",
+      "angle_fa": "پست متنی-آموزشی با هدف آموزش تنظیم درست بودجه روی سرویس‌های کلاد مثل AWS و GCP و Azure.",
+      "outline_fa": [
+       "شرح خلاصه حادثه اخیر سرویس ورتکس گوگل",
+       "فرق بین Alert (هشدار متنی) و Hard Stop (قطع خودکار سرویس)",
+       "معرفی ترفندهای کنترل مصرف API مدل‌های زبانی",
+       "چک‌لیست امنیتی قبل از اتصال کارت اعتباری به کلادها"
+      ],
+      "visual_tip_fa": "کاور جذاب با لوگوی گوگل کلاد که آتش گرفته، همراه با اسلایدهای چک‌لیست کاربردی."
+     }
+    ],
+    "hashtags": [
+     "#برنامه_نویسی",
+     "#گوگل_کلاد",
+     "#هوش_مصنوعی",
+     "#دولوپر",
+     "#GCP",
+     "#توسعه_دهنده"
+    ],
+    "caution_fa": "این گزارش بر اساس تجربه و مدارک ارائه شده توسط یک کاربر ردیت است و پاسخ رسمی کمپانی گوگل تا این لحظه به متن اضافه نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "fd55e5d2d0"
+  },
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T22:07:35+00:00",
+   "origin": "TechCrunch",
+   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=1wjlJqF8XK0",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2021/08/Screen-Shot-2021-08-18-at-12.33.03-PM.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/1wjlJqF8XK0/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "hardware_chips",
+   "story_key": "tsmc-arizona-investment-100b",
+   "topic_key": "global-chip-war",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "تزریق ۱۰۰ میلیارد دلار دیگر به کارخانه‌های آریزونا توسط TSMC",
+   "one_liner_fa": "شرکت تایوانی TSMC برای تأمین تقاضای بی‌سابقه پردازنده‌ها، ۱۰۰ میلیارد دلار دیگر به ساخت کارخانه عظیم خود در آریزونا اختصاص می‌دهد.",
+   "deep": {
+    "id": "552772799c",
+    "title_fa": "تزریق ۱۰۰ میلیارد دلار دیگر به کارخانه‌های آریزونا توسط TSMC",
+    "summary_fa": "شرکت تایوانی تی‌اس‌ام‌سی (TSMC)، پیشروترین تولیدکننده تراشه‌های فوق‌پیشرفته جهان، از سرمایه‌گذاری جدید ۱۰۰ میلیارد دلاری در پردیس تراشه‌سازی خود در ایالت آریزونای آمریکا خبر داد. با ساخت کارخانه پنجم، مجموع سرمایه‌گذاری این غول تایوانی در آمریکا به ۲۶۵ میلیارد دلار رسید. در جشن کلنگ‌زنی این فاز، سران بزرگ دنیای فناوری مانند تیم کوک (مدیرعامل اپل)، لیسا سو (مدیرعامل AMD) و مدیران عامل کوالکام و برودکام حضور داشتند، در حالی که غیبت جنسن هوانگ، مدیرعامل انویدیا، در این جمع بسیار جلب توجه می‌کرد.",
+    "key_points_fa": [
+     "سرمایه‌گذاری ۱۰۰ میلیارد دلاری جدید برای ساخت پنجمین کارخانه ویفر در آریزونا",
+     "رسیدن کل تعهد سرمایه‌گذاری TSMC در آمریکا از ۱۲ میلیارد دلار در ۲۰۲۰ به ۲۶۵ میلیارد دلار",
+     "حضور رهبران تکنولوژی: تیم کوک (Apple)، لیسا سو (AMD)، هاک تان (Broadcom) و کریستیانو آمون (Qualcomm)",
+     "غیبت معنادار جنسن هوانگ در میان مشتریان بزرگ تراشه همزمان با بحران‌های کنگره",
+     "تلاش همه‌جانبه TSMC برای پاسخ به عطش بی‌پایان بازار هوش مصنوعی و سخت‌افزار"
+    ],
+    "why_it_matters_fa": "جنگ آینده هوش مصنوعی در کارخانه‌های نیمه‌رسانا رقم می‌خورد و انتقال تولید تراشه‌های مدرن به خاک آمریکا مستقیماً بر عرضه و قیمت آیفون‌ها، کارت‌های گرافیک و سرورهای هوش مصنوعی آینده تأثیر می‌گذارد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "خرج ۱۰۰ میلیارد دلاری تایوان در خاک آمریکا!",
+      "hook_fa": "می‌دونی چه شرکتی تونسته تیم کوک، مدیر AMD و کوالکام رو یکجا دور هم جمع کنه؟",
+      "angle_fa": "بررسی اهمیت باورنکردنی TSMC برای کل اقتصاد جهان و چرایی صف کشیدن مدیران ارشد برای تراشه‌های آن.",
+      "outline_fa": [
+       "معرفی خبر سرمایه‌گذاری نجومی ۱۰۰ میلیارد دلاری TSMC",
+       "نمایش حضور همزمان مدیران عامل اپل و AMD در جشن کلنگ‌زنی",
+       "اشاره به غیبت مشکوک مدیر انویدیا به خاطر حواشی اخیرش",
+       "جمع‌بندی: چرا هرچی چیپ هوش مصنوعی تولید بشه باز هم دنیا تشنه‌شه"
+      ],
+      "visual_tip_fa": "ویدیو و تصاویر مراسم افتتاحیه با حضور تیم کوک و لیسا سو و کارخانه‌های عظیم فینیکس آریزونا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت پرده امپراتوری ۲۶۵ میلیارد دلاری TSMC در آمریکا",
+      "hook_fa": "چرا آینده هوش مصنوعی و گوشی‌های هوشمند به این بیابان آریزونا گره خورده؟",
+      "angle_fa": "بررسی نقشه استراتژیک غول‌های سیلیکون ولی برای فرار از بحران تایوان و تأمین تراشه‌های هوش مصنوعی.",
+      "outline_fa": [
+       "اسلاید ۱: اعلام افزایش سرمایه‌گذاری به ۲۶۵ میلیارد دلار",
+       "اسلاید ۲: شرکت TSMC دقیقاً چه کاره است و چرا هیچ‌کس به پایش نمی‌رسد؟",
+       "اسلاید ۳: خریداران اصلی: چه تراشه‌هایی در این کارخانه‌ها تولید می‌شوند؟",
+       "اسلاید ۴: حاشیه مراسم: جای خالی جنسن هوانگ کجاست؟",
+       "اسلاید ۵: نتیجه‌گیری درباره کاهش تنش ژئوپلیتیک با تولید محلی چیپ"
+      ],
+      "visual_tip_fa": "نقشه کارخانه‌ها در فینیکس آریزونا و اینفوگرافیک سهم TSMC در بازار تراشه‌های مدرن جهان."
+     }
+    ],
+    "hashtags": [
+     "#تراشه",
+     "#اپل",
+     "#TSMC",
+     "#سخت_افزار",
+     "#تکنولوژی",
+     "#هوش_مصنوعی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "552772799c"
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source": "an.dywa.ng",
+   "published": "2026-12-04T16:00:11+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 782 امتیاز، 549 کامنت",
+   "signal_value": 782,
+   "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "ai-rediscovering-nsa-crypto-attack",
+   "topic_key": "ai-cryptanalysis-breakthroughs",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "آیا هوش مصنوعی راز ۱۰ ساله آژانس امنیت ملی آمریکا را لو داده است؟",
+   "one_liner_fa": "تحقیقات جدید نشان می‌دهد یک مدل هوش مصنوعی توانسته روش نفوذ به رمزنگاری را بازکشف کند که سازمان امنیت ملی آمریکا (NSA) از سال ۲۰۱۵ آن را محرمانه نگه داشته بود.",
+   "deep": {
+    "id": "28b623dd60",
+    "title_fa": "آیا هوش مصنوعی راز ۱۰ ساله آژانس امنیت ملی آمریکا را لو داده است؟",
+    "summary_fa": "آژانس امنیت ملی آمریکا (NSA) اخیراً هشداری فوری درباره ضعف در سیستم‌های رمزنگاری منحنی بیضوی (ECC) به ویژه کلیدهای ۲۵۶ بیتی صادر کرده است؛ یعنی همان پروتکلی که امنیت واتساپ، سیگنال و مرورگرها را تأمین می‌کند. تحلیل‌گران بر این باورند که NSA از سال ۲۰۱۵ از این نقطه‌ضعف آگاه بوده و از آن برای جاسوسی استفاده می‌کرده است، اما اکنون توانایی پیشرفته مدل‌های بزرگ زبانی هوش مصنوعی (LLM) در کشف مجدد مسائل پیچیده ریاضی، آن‌ها را مجبور کرده تا پیش از افشای عمومی یا استفاده رقبا، پایان امنیت این الگوریتم‌ها را اعلام کنند.",
+    "key_points_fa": [
+     "هشدار امنیتی جدید NSA درباره آسیب‌پذیری الگوریتم‌های رمزنگاری منحنی بیضوی ۲۵۶ بیتی (مانند Curve25519)",
+     "استفاده همه‌گیر از این رمزنگاری در سیگنال، واتساپ، کروم، فایرفاکس و وایرگارد",
+     "شواهد تاریخی مبنی بر اطلاع داشتن NSA از این ضعف از سال ۲۰۱۵ و نادیده گرفتن تدریجی آن در اسناد محرمانه",
+     "فرضیه قوی مطرح‌شده: مدل‌های مرزی هوش مصنوعی این حمله ریاضیاتی را مجدداً حل و کشف کرده‌اند",
+     "امن بودن نسبی الگوریتم‌های سنتی مثل RSA و عدم امکان مخفی نگه‌داشتن ریاضیات در عصر هوش مصنوعی"
+    ],
+    "why_it_matters_fa": "اگر هوش مصنوعی بتواند الگوریتم‌های رمزنگاری شده جهان را یکی پس از دیگری بشکند، مفهوم حریم خصوصی، امنیت اینترنت و پیام‌رسان‌های امن به کلی دگرگون خواهد شد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی واتساپ و سیگنال را ناامن کرد؟!",
+      "hook_fa": "اگر هوش مصنوعی بتونه قوی‌ترین قفل‌های اینترنت رو باز کنه، چت‌های خصوصی‌مون چی میشه؟",
+      "angle_fa": "ترکیب علم رمزنگاری و هیجان هوش مصنوعی برای نشان دادن عمق نفوذ الگوریتم‌های جدید به دنیای امنیت.",
+      "outline_fa": [
+       "شروع با هشدار عجیب سازمان امنیت ملی آمریکا درباره رمزنگاری معروف ۲۵۶ بیتی",
+       "کجا ازش استفاده میشه؟ تقریباً همه جا از مرورگر کروم تا واتساپ",
+       "تئوری هولناک: مدل‌های هوش مصنوعی بدون خبر این ضعف ریاضی رو دوباره حل کردن!",
+       "نتیجه‌گیری: چرا در عصر هوش مصنوعی هیچ فرمول ریاضی تا ابد پنهان نمی‌مونه"
+      ],
+      "visual_tip_fa": "انیمیشن نمادین قفل‌های دیجیتال، کد منبع رمزنگاری و لوگوی NSA و پیام‌رسان‌های امنیتی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پایان دوران رمزنگاری سنتی با هوش مصنوعی؟",
+      "hook_fa": "پشت پرده بیانیه محرمانه NSA: آیا مدل‌های زبانی به دانش رمزگشایی مطلق رسیده‌اند؟",
+      "angle_fa": "بررسی فنی اما بسیار ساده‌فهم از بحران رمزنگاری ECC و ورود به عصر پسا-کوانتوم با اهرم هوش مصنوعی.",
+      "outline_fa": [
+       "اسلاید ۱: هشدار عجیب NSA چه بود و چرا زنگ خطر به صدا درآمد؟",
+       "اسلاید ۲: منحنی بیضوی (ECC) چطور کار می‌کرد و چرا محبوب بود؟",
+       "اسلاید ۳: راز سال ۲۰۱۵: آیا آمریکا سال‌ها با این ترفند مکالمات را شنود می‌کرد؟",
+       "اسلاید ۴: نقش هوش مصنوعی: فرضیه کشف دوباره کدهای محرمانه توسط AI",
+       "اسلاید ۵: پیام‌رسان‌ها چه واکنشی نشان می‌دهند و ما چه کار باید بکنیم؟"
+      ],
+      "visual_tip_fa": "نمودارهای شماتیک منحنی بیضوی رمزنگاری، اسکرین‌شات از بیانیه رسمی NSA و توضیحات گام‌به‌گام تصویری."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#رمزنگاری",
+     "#هوش_مصنوعی",
+     "#امنیت",
+     "#Cryptography",
+     "#تکنولوژی"
+    ],
+    "caution_fa": "کشف مستقیم این نقص ریاضی توسط مدل‌های مرزی هوش مصنوعی یک تحلیل و نظریه قوی تخصصی در محافل رمزنگاری است و هنوز به صورت علنی و رسمی توسط سازندگان هوش مصنوعی تأیید نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "28b623dd60"
+  }
+ ],
+ "others": [
+  {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T01:29:08+00:00",
+   "origin": "TechCrunch",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "nvidia-sec-filing-bosses-faulted",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "بحران در انویدیا بالا گرفت: مقصر شناختن مدیران ارشد در گزارش رسمی به بورس آمریکا!",
+   "one_liner_fa": "انویدیا در پرونده جدید ارسالی به کمیسیون بورس آمریکا، تأخیر در انتشار گزارش مالی خود را ناشی از مشکلات رفتاری مدیران ارشد همزمان با ادامه تحقیقات از جن‌سن هوانگ اعلام کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1df613d9bd"
+  },
+  {
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "huggingface.co",
+   "published": "2026-12-04T02:12:12+00:00",
+   "origin": "Hacker News",
+   "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+   "lang": "en",
+   "signal": "Hacker News: 972 امتیاز، 238 کامنت",
+   "signal_value": 972,
+   "discussion_url": "https://news.ycombinator.com/item?id=50755448",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "qwen4-35b-a3b-release",
+   "topic_key": "qwen-4-saga",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "عرضه مدل سبک و پرقدرت Qwen4-35B-A3B برای توسعه‌دهندگان",
+   "one_liner_fa": "نسخه بهینه‌شده و کارآمد ۳۵ میلیاردی مدل Qwen 4 با عملکرد فوق‌العاده برای استقرار روی سرورهای محلی در هاگینگ‌فیس منتشر شد.",
+   "deep": {},
+   "alert": {},
+   "alerted": true,
+   "id": "d7c31a9336"
+  },
+  {
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "source": "schneier.com",
+   "published": "2026-12-04T21:25:29+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 298 امتیاز، 134 کامنت",
+   "signal_value": 298,
+   "discussion_url": "https://news.ycombinator.com/item?id=50767100",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "ecc-p256-broken-rumor",
+   "topic_key": "post-quantum-transition",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "شایعه زلزله‌آسا در دنیای امنیت: آیا الگوریتم پایه اینترنت (ECC P-256) شکسته شد؟",
+   "one_liner_fa": "بروس اشنایر، کارشناس برجسته امنیت، از وجود شایعات جدی درباره شکسته شدن استاندارد حیاتی رمزنگاری ECC P-256 خبر داد که می‌تواند امنیت وب را تهدید کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "47508f0a0e"
+  },
+  {
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T00:14:47+00:00",
+   "origin": "TechCrunch",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "business_funding",
+   "story_key": "openai-revenue-plateau-50b",
+   "topic_key": "openai-finances",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "درآمد سالانه ۵۰ میلیارد دلاری اوپن‌ای‌آی؛ توقف رشد سریع و چالش‌های مالی جدی",
+   "one_liner_fa": "بر اساس گزارش‌ها درآمد سالانه اوپن‌ای‌آی (OpenAI) به ۵۰ میلیارد دلار رسیده اما با توقف رشد در فصل اخیر و بروز اختلال در سیستم پرداخت مدل‌های پیشرفته جدید روبه‌رو شده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c41741ad76"
+  },
+  {
+   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "source": "melurna.com",
+   "published": "2026-12-04T12:37:52+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 667 امتیاز، 258 کامنت",
+   "signal_value": 667,
+   "discussion_url": "https://news.ycombinator.com/item?id=50759957",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "bank-forms-leaking-ssn-reddit-x",
+   "topic_key": "data-privacy-scandals",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "فاجعه حریم خصوصی در بانک‌های آمریکا: ارسال کد ملی و داده‌های کاربران به ردیت و ایکس!",
+   "one_liner_fa": "گزارش امنیتی جدید نشان می‌دهد فرم‌های اینترنتی برخی بانک‌های آمریکایی، داده‌های حساس هش‌شده از جمله شماره امنیت اجتماعی کاربران را به ردیت و ایکس ارسال می‌کرده‌اند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c2802f3d8a"
+  },
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source": "futurism.com",
+   "published": "2026-12-04T04:14:12+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 359 امتیاز، 323 کامنت",
+   "signal_value": 359,
+   "discussion_url": "https://news.ycombinator.com/item?id=50756365",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "openai-funding-slowdown-bubble",
+   "topic_key": "openai-finances",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "خروج باد حباب هوش مصنوعی؟ چالش جدید اوپن‌ای‌آی در جذب سرمایه میلیارد دلاری",
+   "one_liner_fa": "گزارش‌ها حاکی از آن است که اوپن‌ای‌آی (OpenAI) به دلیل محتاط شدن سرمایه‌گذاران و ترس از افت رشد، با دشواری‌هایی در جذب سرمایه‌های جدید روبه‌رو شده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0f95fa92ee"
+  },
+  {
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "source": "theguardian.com",
+   "published": "2026-12-04T13:52:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 251 امتیاز، 146 کامنت",
+   "signal_value": 251,
+   "discussion_url": "https://news.ycombinator.com/item?id=50760716",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "openai-revenue-miss-market-selloff",
+   "topic_key": "openai-finances",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "سقوط سهام شرکت‌های فناوری در پی نگرانی از کاهش درآمدهای اوپن‌ای‌آی",
+   "one_liner_fa": "نگرانی از عدم تحقق اهداف درآمدی اوپن‌ای‌آی (OpenAI) موجی از فروش و افت ارزش سهام را در وال‌استریت و شرکت‌های حوزه فناوری به راه انداخت.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f51f5f4dfa"
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T21:02:42+00:00",
+   "origin": "TechCrunch",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "openai-restricting-independent-evaluators",
+   "topic_key": "ai-safety-audits",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "جنجال در ایمنی هوش مصنوعی: اتهام محدود کردن ناظران مستقل توسط اوپن‌ای‌آی",
+   "one_liner_fa": "مدیر مؤسسه پژوهشی آپولو اعلام کرد که اوپن‌ای‌آی (OpenAI) دسترسی ارزیابان مستقل هوش مصنوعی را در پروژه‌های نظارتی محدود کرده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "de80ce686b"
+  }
+ ],
+ "scored": [
+  {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T01:29:08+00:00",
+   "origin": "TechCrunch",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "nvidia-sec-filing-bosses-faulted",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "بحران در انویدیا بالا گرفت: مقصر شناختن مدیران ارشد در گزارش رسمی به بورس آمریکا!",
+   "one_liner_fa": "انویدیا در پرونده جدید ارسالی به کمیسیون بورس آمریکا، تأخیر در انتشار گزارش مالی خود را ناشی از مشکلات رفتاری مدیران ارشد همزمان با ادامه تحقیقات از جن‌سن هوانگ اعلام کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1df613d9bd"
+  },
+  {
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T00:14:47+00:00",
+   "origin": "TechCrunch",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "business_funding",
+   "story_key": "openai-revenue-plateau-50b",
+   "topic_key": "openai-finances",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "درآمد سالانه ۵۰ میلیارد دلاری اوپن‌ای‌آی؛ توقف رشد سریع و چالش‌های مالی جدی",
+   "one_liner_fa": "بر اساس گزارش‌ها درآمد سالانه اوپن‌ای‌آی (OpenAI) به ۵۰ میلیارد دلار رسیده اما با توقف رشد در فصل اخیر و بروز اختلال در سیستم پرداخت مدل‌های پیشرفته جدید روبه‌رو شده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c41741ad76"
+  },
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T22:07:35+00:00",
+   "origin": "TechCrunch",
+   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=1wjlJqF8XK0",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2021/08/Screen-Shot-2021-08-18-at-12.33.03-PM.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/1wjlJqF8XK0/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "hardware_chips",
+   "story_key": "tsmc-arizona-investment-100b",
+   "topic_key": "global-chip-war",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "تزریق ۱۰۰ میلیارد دلار دیگر به کارخانه‌های آریزونا توسط TSMC",
+   "one_liner_fa": "شرکت تایوانی TSMC برای تأمین تقاضای بی‌سابقه پردازنده‌ها، ۱۰۰ میلیارد دلار دیگر به ساخت کارخانه عظیم خود در آریزونا اختصاص می‌دهد.",
+   "deep": {
+    "id": "552772799c",
+    "title_fa": "تزریق ۱۰۰ میلیارد دلار دیگر به کارخانه‌های آریزونا توسط TSMC",
+    "summary_fa": "شرکت تایوانی تی‌اس‌ام‌سی (TSMC)، پیشروترین تولیدکننده تراشه‌های فوق‌پیشرفته جهان، از سرمایه‌گذاری جدید ۱۰۰ میلیارد دلاری در پردیس تراشه‌سازی خود در ایالت آریزونای آمریکا خبر داد. با ساخت کارخانه پنجم، مجموع سرمایه‌گذاری این غول تایوانی در آمریکا به ۲۶۵ میلیارد دلار رسید. در جشن کلنگ‌زنی این فاز، سران بزرگ دنیای فناوری مانند تیم کوک (مدیرعامل اپل)، لیسا سو (مدیرعامل AMD) و مدیران عامل کوالکام و برودکام حضور داشتند، در حالی که غیبت جنسن هوانگ، مدیرعامل انویدیا، در این جمع بسیار جلب توجه می‌کرد.",
+    "key_points_fa": [
+     "سرمایه‌گذاری ۱۰۰ میلیارد دلاری جدید برای ساخت پنجمین کارخانه ویفر در آریزونا",
+     "رسیدن کل تعهد سرمایه‌گذاری TSMC در آمریکا از ۱۲ میلیارد دلار در ۲۰۲۰ به ۲۶۵ میلیارد دلار",
+     "حضور رهبران تکنولوژی: تیم کوک (Apple)، لیسا سو (AMD)، هاک تان (Broadcom) و کریستیانو آمون (Qualcomm)",
+     "غیبت معنادار جنسن هوانگ در میان مشتریان بزرگ تراشه همزمان با بحران‌های کنگره",
+     "تلاش همه‌جانبه TSMC برای پاسخ به عطش بی‌پایان بازار هوش مصنوعی و سخت‌افزار"
+    ],
+    "why_it_matters_fa": "جنگ آینده هوش مصنوعی در کارخانه‌های نیمه‌رسانا رقم می‌خورد و انتقال تولید تراشه‌های مدرن به خاک آمریکا مستقیماً بر عرضه و قیمت آیفون‌ها، کارت‌های گرافیک و سرورهای هوش مصنوعی آینده تأثیر می‌گذارد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "خرج ۱۰۰ میلیارد دلاری تایوان در خاک آمریکا!",
+      "hook_fa": "می‌دونی چه شرکتی تونسته تیم کوک، مدیر AMD و کوالکام رو یکجا دور هم جمع کنه؟",
+      "angle_fa": "بررسی اهمیت باورنکردنی TSMC برای کل اقتصاد جهان و چرایی صف کشیدن مدیران ارشد برای تراشه‌های آن.",
+      "outline_fa": [
+       "معرفی خبر سرمایه‌گذاری نجومی ۱۰۰ میلیارد دلاری TSMC",
+       "نمایش حضور همزمان مدیران عامل اپل و AMD در جشن کلنگ‌زنی",
+       "اشاره به غیبت مشکوک مدیر انویدیا به خاطر حواشی اخیرش",
+       "جمع‌بندی: چرا هرچی چیپ هوش مصنوعی تولید بشه باز هم دنیا تشنه‌شه"
+      ],
+      "visual_tip_fa": "ویدیو و تصاویر مراسم افتتاحیه با حضور تیم کوک و لیسا سو و کارخانه‌های عظیم فینیکس آریزونا."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت پرده امپراتوری ۲۶۵ میلیارد دلاری TSMC در آمریکا",
+      "hook_fa": "چرا آینده هوش مصنوعی و گوشی‌های هوشمند به این بیابان آریزونا گره خورده؟",
+      "angle_fa": "بررسی نقشه استراتژیک غول‌های سیلیکون ولی برای فرار از بحران تایوان و تأمین تراشه‌های هوش مصنوعی.",
+      "outline_fa": [
+       "اسلاید ۱: اعلام افزایش سرمایه‌گذاری به ۲۶۵ میلیارد دلار",
+       "اسلاید ۲: شرکت TSMC دقیقاً چه کاره است و چرا هیچ‌کس به پایش نمی‌رسد؟",
+       "اسلاید ۳: خریداران اصلی: چه تراشه‌هایی در این کارخانه‌ها تولید می‌شوند؟",
+       "اسلاید ۴: حاشیه مراسم: جای خالی جنسن هوانگ کجاست؟",
+       "اسلاید ۵: نتیجه‌گیری درباره کاهش تنش ژئوپلیتیک با تولید محلی چیپ"
+      ],
+      "visual_tip_fa": "نقشه کارخانه‌ها در فینیکس آریزونا و اینفوگرافیک سهم TSMC در بازار تراشه‌های مدرن جهان."
+     }
+    ],
+    "hashtags": [
+     "#تراشه",
+     "#اپل",
+     "#TSMC",
+     "#سخت_افزار",
+     "#تکنولوژی",
+     "#هوش_مصنوعی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "552772799c"
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T21:02:42+00:00",
+   "origin": "TechCrunch",
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "openai-restricting-independent-evaluators",
+   "topic_key": "ai-safety-audits",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "جنجال در ایمنی هوش مصنوعی: اتهام محدود کردن ناظران مستقل توسط اوپن‌ای‌آی",
+   "one_liner_fa": "مدیر مؤسسه پژوهشی آپولو اعلام کرد که اوپن‌ای‌آی (OpenAI) دسترسی ارزیابان مستقل هوش مصنوعی را در پروژه‌های نظارتی محدود کرده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "de80ce686b"
+  },
+  {
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T18:52:15+00:00",
+   "origin": "TechCrunch",
+   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "jensen-huang-senate-fallout",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": true,
+   "viral": 7,
+   "title_fa": "شهادت جن‌سن هوانگ کار دست انویدیا داد: تشدید بحران قاچاق تراشه پس از جلسه کنگره",
+   "one_liner_fa": "حضور جن‌سن هوانگ در کنگره برای مهار رسوایی قاچاق تراشه‌ها، نتیجه عکس داد و بحران انویدیا را عمیق‌تر کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7bbc7bca5d"
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch",
+   "published": "2026-12-04T13:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "ai-agent-compute-bottleneck",
+   "topic_key": "ai-scaling-limits",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0acf9cc3b8"
+  },
+  {
+   "title": "YouTube is cutting off AI music from subscription revenue",
+   "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+   "source": "Engadget",
+   "published": "2026-12-04T23:38:51+00:00",
+   "origin": "Engadget",
+   "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/intro-1796426973.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "tools_for_creators",
+   "story_key": "youtube-cuts-ai-music-revenue",
+   "topic_key": "ai-music-copyright",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "یوتیوب درآمد موزیک‌های تماماً هوش مصنوعی را قطع کرد",
+   "one_liner_fa": "یوتیوب (YouTube) اعلام کرد که پرداخت سهم درآمد اشتراک پولی به موسیقی‌های ساخته‌شده با هوش مصنوعی را متوقف می‌کند.",
+   "deep": {
+    "id": "f1aff91752",
+    "title_fa": "یوتیوب درآمد موزیک‌های تماماً هوش مصنوعی را قطع کرد",
+    "summary_fa": "یوتیوب (YouTube) رسماً اعلام کرد که موزیک‌های ساخته‌شده به‌طور کامل توسط هوش مصنوعی، دیگر سهمی از درآمد حق اشتراک‌های یوتیوب پریمیوم (YouTube Premium) در این پلتفرم و یوتیوب موزیک دریافت نخواهند کرد. اگرچه این قطعات از پلتفرم پاک نمی‌شوند، اما درآمدزایی آن‌ها به شدت محدود می‌شود. هم‌زمان، یوتیوب ابزار فناورانه جدیدی معرفی کرده که صدای خوانندگان را اسکن می‌کند تا در صورت شبیه‌سازی و دیپ‌فیک غیرمجاز، به هنرمند هشدار دهد و اختیار حذف یا نگه‌داشتن آن را فراهم کند.",
+    "key_points_fa": [
+     "قطع سهم اشتراک‌های یوتیوب پریمیوم برای موزیک‌های تماماً هوش مصنوعی",
+     "عدم حذف قطعات از پلتفرم (برخلاف سیاست پلتفرم Tidal)",
+     "امکان باقی‌ماندن درآمد تبلیغاتی عادی مشروط به اصیل بودن و اسپم نبودن محتوا",
+     "راه‌اندازی ابزار اسکن خودکار برای تشخیص شبیه‌سازی صدای هنرمندان بدون اجازه",
+     "تداوم اجازه استفاده از ابزارهای هوش مصنوعی ویدئویی مانند Veo برای تولید محتوا"
+    ],
+    "why_it_matters_fa": "برای کسانی که می‌خواستند با ابزارهایی مثل سونو (Suno) و یودیو (Udio) کانال‌های موسیقی هوش مصنوعی بزنند و پول پارو کنند، زنگ خطر جدی به صدا درآمده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پایان درآمدزایی مفت از موزیک‌های هوش مصنوعی!",
+      "hook_fa": "اگه به امید پول درآوردن از آهنگ‌های سونو و هوش مصنوعی بودی، یوتیوب نقشه‌تو خراب کرد!",
+      "angle_fa": "هشدار و راهنمایی برای تولیدکنندگان محتوا درباره قوانین سخت‌گیرانه جدید یوتیوب برای محتوای AI.",
+      "outline_fa": [
+       "اعلام خبر قطع درآمد اشتراک پریمیوم برای آهنگ‌های تولید کامل با AI",
+       "معرفی قابلیت آنتی‌دیپ‌فیک صدای خواننده‌ها",
+       "توضیح تفاوت شرایط درآمد تبلیغات با درآمد پریمیوم",
+       "راهکار درست: چطور از هوش مصنوعی برای تولید اثر کمکی استفاده کنیم نه اسپم صوتی"
+      ],
+      "visual_tip_fa": "نمایش محیط استودیوهای تولید موزیک هوش مصنوعی و آیکون یوتیوب موزیک با علامت ممنوع روی درآمد."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "تغییر قوانین بازی در یوتیوب",
+      "hook_fa": "یوتیوب درآمد کانال‌های موزیک هوش مصنوعی رو بست؟ جزئیات مهم...",
+      "angle_fa": "خلاصه‌سازی سریع خبر در قالب ۳ استوری متوالی و تعاملی.",
+      "outline_fa": [
+       "استوری ۱: خلاصه تصمیم یوتیوب برای قطع سهم پریمیوم",
+       "استوری ۲: محافظت از صدای خواننده‌ها با اسکنر هوشمند",
+       "استوری ۳: نظرسنجی: موافقی که موزیک AI درآمد نداشته باشه؟"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از قوانین یوتیوب و تصویر ابزار تشخیص صدای دیپ‌فیک."
+     }
+    ],
+    "hashtags": [
+     "#یوتیوب",
+     "#هوش_مصنوعی",
+     "#موزیک_هوش_مصنوعی",
+     "#YouTube",
+     "#کسب_درآمد",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "f1aff91752"
+  },
+  {
+   "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+   "url": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
+   "source": "Engadget",
+   "published": "2026-12-04T22:16:37+00:00",
+   "origin": "Engadget",
+   "summary": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/l-intro-1796422454.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "paramount-employee-data-breach",
+   "topic_key": "corporate-cybersecurity",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c2d3f91931"
+  },
+  {
+   "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
+   "url": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+   "source": "Engadget",
+   "published": "2026-12-04T17:04:48+00:00",
+   "origin": "Engadget",
+   "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796428616.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "instagram-following-feed-teens",
+   "topic_key": "social-media-teen-safety",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "تغییر مهم اینستاگرام: فید پیش‌فرض Following برای نوجوانان فعال شد",
+   "one_liner_fa": "متا در پی توافق چند میلیارد دلاری با دادستان‌های آمریکا، فید مبتنی بر افراد دنبال‌شده (Following) را به حالت پیش‌فرض برای نوجوانان تبدیل کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "11da887135"
+  },
+  {
+   "title": "Meta opens up WhatsApp group chats to third-party EU message apps",
+   "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+   "source": "Engadget",
+   "published": "2026-12-04T11:32:04+00:00",
+   "origin": "Engadget",
+   "summary": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/l-intro-1796383578.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "whatsapp-cross-platform-group-chats",
+   "topic_key": "eu-dma-interoperability",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "انقلاب در پیام‌رسان‌ها: امکان عضویت برنامه‌های دیگر در گروه‌های واتساپ!",
+   "one_liner_fa": "متا برای اولین‌بار و طبق قوانین اتحادیه اروپا، امکان پیوستن کاربران سایر اپلیکیشن‌های پیام‌رسان به گروه‌های واتساپ (WhatsApp) را فراهم کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "66ac279edd"
+  },
+  {
+   "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+   "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+   "source": "Engadget",
+   "published": "2026-12-04T10:31:34+00:00",
+   "origin": "Engadget",
+   "summary": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/l-intro-1796380217.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/intro-1796380217.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "jensen-huang-nuclear-security-clearance",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "جنجال دسترسی محرمانه مدیرعامل انویدیا به اسرار هسته‌ای آمریکا",
+   "one_liner_fa": "گزارش‌های جدید فاش کردند که جن‌سن هوانگ، مدیرعامل انویدیا، مجوز امنیتی فوق‌العاده حساسی برای دسترسی به محرمانه‌ترین اسرار هسته‌ای آمریکا داشته است.",
+   "deep": {
+    "id": "1198a5ebb8",
+    "title_fa": "جنجال دسترسی محرمانه مدیرعامل انویدیا به اسرار هسته‌ای آمریکا",
+    "summary_fa": "بر اساس گزارش‌های جدید، مشخص شده که جنسن هوانگ (Jensen Huang)، مدیرعامل انویدیا (NVIDIA)، بین سال‌های ۲۰۱۹ تا ۲۰۲۵ دارای مجوز امنیتی سطح کیو («Q-level») از وزارت انرژی آمریکا بوده که بالاترین سطح دسترسی به اطلاعات فوق‌محرمانه برنامه هسته‌ای این کشور محسوب می‌شود. این مجوز اخیراً لغو شده است؛ موضوعی که ادعای قبلی او در کنگره مبنی بر بی‌اطلاعی از مسائل امنیت ملی را کاملاً زیر سؤال می‌برد. این مجوز جهت همکاری انویدیا با آزمایشگاه ملی لوس آلاموس (Los Alamos) برای شبیه‌سازی آزمایش‌های تسلیحات هسته‌ای صادر شده بود، اما ارتباطات گزارش‌نشده او با مدیرعامل یک شرکت چینی، این پرونده را وارد بحرانی جدی کرده است.",
+    "key_points_fa": [
+     "در اختیار داشتن مجوز امنیتی فوق‌محرمانه سطح Q توسط هوانگ بین سال‌های ۲۰۱۹ تا ۲۰۲۵",
+     "لغو و غیرفعال شدن اخیر این مجوز امنیتی از سوی دولت آمریکا",
+     "همکاری انویدیا با آزمایشگاه لوس آلاموس برای توسعه ابررایانه‌های شبیه‌ساز آزمایش‌های بمب اتمی",
+     "عدم گزارش ارتباط با آلیس هوانگ (مدیرعامل مگاسپید متهم به جاسوسی برای چین) توسط جنسن هوانگ",
+     "وجود قوانین سخت‌گیرانه برای دارا بودن این مجوز، از جمله گزارش شفاف ارتباط با اتباع خارجی"
+    ],
+    "why_it_matters_fa": "انویدیا فقط یک غول کارت گرافیک نیست، بلکه قلب تپنده امنیت ملی و رقابت نظامی ابرقدرت‌هاست و حواشی امنیتی مدیرعاملش می‌تواند بازار کل صنعت تراشه را بلرزاند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "اسرار اتمی آمریکا در دستان رییس انویدیا!",
+      "hook_fa": "باور می‌کنی مدیرعامل انویدیا به کدهای محرمانه بمب اتم آمریکا دسترسی داشته؟",
+      "angle_fa": "روایت هیجان‌انگیز از تبدیل شدن یک شرکت کارت گرافیک گیمینگ به حساس‌ترین مهره امنیت ملی جهان و اتهامات جاسوسی پیرامون آن.",
+      "outline_fa": [
+       "شروع با ماجرای مجوز محرمانه سطح Q جنسن هوانگ",
+       "چرا بهش مجوز دادن؟ استفاده از چیپ‌های انویدیا در شبیه‌سازی اتمی لوس آلاموس",
+       "داستان دسترسی زن متهم به جاسوسی چینی به گوشی رییس انویدیا و لغو مجوز",
+       "جمع‌بندی: آینده انویدیا در سایه فشارهای سیاسی کنگره"
+      ],
+      "visual_tip_fa": "تصاویر جلسه استماع جنسن هوانگ در کنگره همراه با گرافیک‌های ابرکامپیوترها و آزمایشگاه اتمی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پرونده محرمانه جنسن هوانگ: کارت گرافیک یا بمب اتم؟",
+      "hook_fa": "چرا دولت آمریکا ناگهان مجوز اسرار هسته‌ای مدیرعامل انویدیا را باطل کرد؟",
+      "angle_fa": "بررسی اسناد و شواهد در ۵ اسلاید برای مخاطبان جدی‌تر تکنولوژی و ژئوپلیتیک.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی ماجرای لغو مجوز امنیتی سطح Q",
+       "اسلاید ۲: مجوز سطح Q دقیقاً چیست و چه دسترسی‌هایی می‌دهد؟",
+       "اسلاید ۳: چرا آزمایشگاه لوس آلاموس به سخت‌افزار انویدیا وابسته است؟",
+       "اسلاید ۴: پای چین چطور به ماجرا باز شد؟ رابطه با مدیر مگاسپید",
+       "اسلاید ۵: پیامدهای این بحران برای سهام انویدیا و مدیریت هوانگ"
+      ],
+      "visual_tip_fa": "اسلایدهای تیره با ترکیب عکس جنسن هوانگ، اسناد سنا و نمادهای امنیتی آمریکا."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#هوش_مصنوعی",
+     "#Nvidia",
+     "#امنیت_ملی",
+     "#تکنولوژی",
+     "#سخت_افزار"
+    ],
+    "caution_fa": "بخشی از اتهامات مربوط به جاسوسی چین یا روابط شخصی در قالب گزارش‌های رسانه‌ای و اظهارات سنا است و پرونده هنوز در حال بررسی است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1198a5ebb8"
+  },
+  {
+   "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+   "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+   "source": "Engadget",
+   "published": "2026-12-04T09:20:18+00:00",
+   "origin": "Engadget",
+   "summary": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/l-intro-1796375711.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "doordash-ai-hack-data-breach",
+   "topic_key": "ai-driven-cyberattacks",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "نفوذ هکرها با هوش مصنوعی به دوردش: اطلاعات کاربران به سرقت رفت!",
+   "one_liner_fa": "شرکت دلیوری دوردش (DoorDash) تأیید کرد بخشی از اطلاعات کاربرانش در پی یک حمله سایبری پیشرفته با ابزارهای هوش مصنوعی به سرقت رفته است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d207955c16"
+  },
+  {
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "huggingface.co",
+   "published": "2026-12-04T02:12:12+00:00",
+   "origin": "Hacker News",
+   "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+   "lang": "en",
+   "signal": "Hacker News: 972 امتیاز، 238 کامنت",
+   "signal_value": 972,
+   "discussion_url": "https://news.ycombinator.com/item?id=50755448",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "qwen4-35b-a3b-release",
+   "topic_key": "qwen-4-saga",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "عرضه مدل سبک و پرقدرت Qwen4-35B-A3B برای توسعه‌دهندگان",
+   "one_liner_fa": "نسخه بهینه‌شده و کارآمد ۳۵ میلیاردی مدل Qwen 4 با عملکرد فوق‌العاده برای استقرار روی سرورهای محلی در هاگینگ‌فیس منتشر شد.",
+   "deep": {},
+   "alert": {},
+   "alerted": true,
+   "id": "d7c31a9336"
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source": "an.dywa.ng",
+   "published": "2026-12-04T16:00:11+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 782 امتیاز، 549 کامنت",
+   "signal_value": 782,
+   "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "ai-rediscovering-nsa-crypto-attack",
+   "topic_key": "ai-cryptanalysis-breakthroughs",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "آیا هوش مصنوعی راز ۱۰ ساله آژانس امنیت ملی آمریکا را لو داده است؟",
+   "one_liner_fa": "تحقیقات جدید نشان می‌دهد یک مدل هوش مصنوعی توانسته روش نفوذ به رمزنگاری را بازکشف کند که سازمان امنیت ملی آمریکا (NSA) از سال ۲۰۱۵ آن را محرمانه نگه داشته بود.",
+   "deep": {
+    "id": "28b623dd60",
+    "title_fa": "آیا هوش مصنوعی راز ۱۰ ساله آژانس امنیت ملی آمریکا را لو داده است؟",
+    "summary_fa": "آژانس امنیت ملی آمریکا (NSA) اخیراً هشداری فوری درباره ضعف در سیستم‌های رمزنگاری منحنی بیضوی (ECC) به ویژه کلیدهای ۲۵۶ بیتی صادر کرده است؛ یعنی همان پروتکلی که امنیت واتساپ، سیگنال و مرورگرها را تأمین می‌کند. تحلیل‌گران بر این باورند که NSA از سال ۲۰۱۵ از این نقطه‌ضعف آگاه بوده و از آن برای جاسوسی استفاده می‌کرده است، اما اکنون توانایی پیشرفته مدل‌های بزرگ زبانی هوش مصنوعی (LLM) در کشف مجدد مسائل پیچیده ریاضی، آن‌ها را مجبور کرده تا پیش از افشای عمومی یا استفاده رقبا، پایان امنیت این الگوریتم‌ها را اعلام کنند.",
+    "key_points_fa": [
+     "هشدار امنیتی جدید NSA درباره آسیب‌پذیری الگوریتم‌های رمزنگاری منحنی بیضوی ۲۵۶ بیتی (مانند Curve25519)",
+     "استفاده همه‌گیر از این رمزنگاری در سیگنال، واتساپ، کروم، فایرفاکس و وایرگارد",
+     "شواهد تاریخی مبنی بر اطلاع داشتن NSA از این ضعف از سال ۲۰۱۵ و نادیده گرفتن تدریجی آن در اسناد محرمانه",
+     "فرضیه قوی مطرح‌شده: مدل‌های مرزی هوش مصنوعی این حمله ریاضیاتی را مجدداً حل و کشف کرده‌اند",
+     "امن بودن نسبی الگوریتم‌های سنتی مثل RSA و عدم امکان مخفی نگه‌داشتن ریاضیات در عصر هوش مصنوعی"
+    ],
+    "why_it_matters_fa": "اگر هوش مصنوعی بتواند الگوریتم‌های رمزنگاری شده جهان را یکی پس از دیگری بشکند، مفهوم حریم خصوصی، امنیت اینترنت و پیام‌رسان‌های امن به کلی دگرگون خواهد شد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هوش مصنوعی واتساپ و سیگنال را ناامن کرد؟!",
+      "hook_fa": "اگر هوش مصنوعی بتونه قوی‌ترین قفل‌های اینترنت رو باز کنه، چت‌های خصوصی‌مون چی میشه؟",
+      "angle_fa": "ترکیب علم رمزنگاری و هیجان هوش مصنوعی برای نشان دادن عمق نفوذ الگوریتم‌های جدید به دنیای امنیت.",
+      "outline_fa": [
+       "شروع با هشدار عجیب سازمان امنیت ملی آمریکا درباره رمزنگاری معروف ۲۵۶ بیتی",
+       "کجا ازش استفاده میشه؟ تقریباً همه جا از مرورگر کروم تا واتساپ",
+       "تئوری هولناک: مدل‌های هوش مصنوعی بدون خبر این ضعف ریاضی رو دوباره حل کردن!",
+       "نتیجه‌گیری: چرا در عصر هوش مصنوعی هیچ فرمول ریاضی تا ابد پنهان نمی‌مونه"
+      ],
+      "visual_tip_fa": "انیمیشن نمادین قفل‌های دیجیتال، کد منبع رمزنگاری و لوگوی NSA و پیام‌رسان‌های امنیتی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پایان دوران رمزنگاری سنتی با هوش مصنوعی؟",
+      "hook_fa": "پشت پرده بیانیه محرمانه NSA: آیا مدل‌های زبانی به دانش رمزگشایی مطلق رسیده‌اند؟",
+      "angle_fa": "بررسی فنی اما بسیار ساده‌فهم از بحران رمزنگاری ECC و ورود به عصر پسا-کوانتوم با اهرم هوش مصنوعی.",
+      "outline_fa": [
+       "اسلاید ۱: هشدار عجیب NSA چه بود و چرا زنگ خطر به صدا درآمد؟",
+       "اسلاید ۲: منحنی بیضوی (ECC) چطور کار می‌کرد و چرا محبوب بود؟",
+       "اسلاید ۳: راز سال ۲۰۱۵: آیا آمریکا سال‌ها با این ترفند مکالمات را شنود می‌کرد؟",
+       "اسلاید ۴: نقش هوش مصنوعی: فرضیه کشف دوباره کدهای محرمانه توسط AI",
+       "اسلاید ۵: پیام‌رسان‌ها چه واکنشی نشان می‌دهند و ما چه کار باید بکنیم؟"
+      ],
+      "visual_tip_fa": "نمودارهای شماتیک منحنی بیضوی رمزنگاری، اسکرین‌شات از بیانیه رسمی NSA و توضیحات گام‌به‌گام تصویری."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#رمزنگاری",
+     "#هوش_مصنوعی",
+     "#امنیت",
+     "#Cryptography",
+     "#تکنولوژی"
+    ],
+    "caution_fa": "کشف مستقیم این نقص ریاضی توسط مدل‌های مرزی هوش مصنوعی یک تحلیل و نظریه قوی تخصصی در محافل رمزنگاری است و هنوز به صورت علنی و رسمی توسط سازندگان هوش مصنوعی تأیید نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "28b623dd60"
+  },
+  {
+   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "source": "melurna.com",
+   "published": "2026-12-04T12:37:52+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 667 امتیاز، 258 کامنت",
+   "signal_value": 667,
+   "discussion_url": "https://news.ycombinator.com/item?id=50759957",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "bank-forms-leaking-ssn-reddit-x",
+   "topic_key": "data-privacy-scandals",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "فاجعه حریم خصوصی در بانک‌های آمریکا: ارسال کد ملی و داده‌های کاربران به ردیت و ایکس!",
+   "one_liner_fa": "گزارش امنیتی جدید نشان می‌دهد فرم‌های اینترنتی برخی بانک‌های آمریکایی، داده‌های حساس هش‌شده از جمله شماره امنیت اجتماعی کاربران را به ردیت و ایکس ارسال می‌کرده‌اند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c2802f3d8a"
+  },
+  {
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source": "reddit.com",
+   "published": "2026-12-04T13:35:38+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 571 امتیاز، 321 کامنت",
+   "signal_value": 571,
+   "discussion_url": "https://news.ycombinator.com/item?id=50760520",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "gcp-delayed-alert-76k-bill",
+   "topic_key": "cloud-ai-billing-disasters",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "فاکتور وحشتناک ۷۶ هزار دلاری هوش مصنوعی به خاطر یک باگ در گوگل!",
+   "one_liner_fa": "تأخیر ۱۰ ساعته سیستم هشدار گوگل کلود باعث ثبت هزینه سرسام‌آور ۷۶ هزار دلاری هوش مصنوعی و ارجاع پرونده این توسعه‌دهنده به شرکت وصول مطالبات شد.",
+   "deep": {
+    "id": "fd55e5d2d0",
+    "title_fa": "فاکتور وحشتناک ۷۶ هزار دلاری هوش مصنوعی به خاطر یک باگ در گوگل!",
+    "summary_fa": "یک توسعه‌دهنده در پلتفرم ردیت افشا کرد که به دلیل تأخیر ۱۰ ساعته سیستم هشدار ابری گوگل کلاد (Google Cloud - GCP)، حسابی به مبلغ ۷۶ هزار دلار برای استفاده از سرویس هوش مصنوعی ورتکس (Vertex AI) برایش صادر شده است. سیستمی که تنظیم شده بود ظرف ۲۰ دقیقه پس از مصرف غیرعادی اخطار دهد، ۱۰ ساعت بعد عمل کرد و دسترسی پروژه قطع نشد. جالب‌تر اینجاست که گوگل به جای حل این باگ، پرونده این بدهی سنگین را به شرکت‌های وصول مطالبات فرستاده است.",
+    "key_points_fa": [
+     "صورتحساب ناگهانی به ارزش ۷۶ هزار دلار برای سرویس Vertex AI",
+     "تأخیر ۱۰ ساعته سیستم هشدار (Alert) که برای ارسال ۲۰ دقیقه‌ای تنظیم شده بود",
+     "عدم لغو بدهی توسط گوگل و ارجاع پرونده کاربر به بخش وصول مطالبات (Collections)",
+     "تبدیل شدن به ترند ردیت و هکر نیوز با صدها کامنت از تجربه‌های تلخ مشابه سایر دولوپرها"
+    ],
+    "why_it_matters_fa": "هزینه‌های محاسباتی هوش مصنوعی شوخی‌بردار نیست و هر دولوپر یا تیمی بدون رعایت پروتکل‌های سخت‌گیرانه لیمیت بودجه، ممکن است با یک اشتباه کوچک ورشکست شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "کابوس ۷۶ هزار دلاری با هوش مصنوعی گوگل!",
+      "hook_fa": "صبح بیدار بشی ببینی گوگل فاکتور ۵ میلیارد تومنی هوش مصنوعی برات فرستاده!",
+      "angle_fa": "روایت یک داستان ترسناک واقعی برای برنامه‌نویس‌ها و استارتاپ‌ها برای یادآوری اهمیت کنترل هزینه‌های ابری.",
+      "outline_fa": [
+       "شروع با رقم ۷۶ هزار دلار و شوکه شدن توسعه‌دهنده",
+       "داستان باگ مسخره: آلرت ۲۰ دقیقه‌ای که بعد ۱۰ ساعت اومد!",
+       "رفتار بد گوگل: فرستادن شرخر برای وصول قبض!",
+       "نکته فنی حیاتی: چرا آلرت کافی نیست و باید سقف مصرف خودکار (Hard Limit) ست کرد"
+      ],
+      "visual_tip_fa": "نمایش تصویر فاکتور ارسالی و اسکرین‌شات پست ردیت با المان‌های گرافیکی هشدار."
+     },
+     {
+      "format": "پست",
+      "title_fa": "چگونه با هوش مصنوعی ورشکست نشویم؟",
+      "hook_fa": "درس بزرگی که فاجعه ۷۶ هزار دلاری گوگل کلاد به ما داد.",
+      "angle_fa": "پست متنی-آموزشی با هدف آموزش تنظیم درست بودجه روی سرویس‌های کلاد مثل AWS و GCP و Azure.",
+      "outline_fa": [
+       "شرح خلاصه حادثه اخیر سرویس ورتکس گوگل",
+       "فرق بین Alert (هشدار متنی) و Hard Stop (قطع خودکار سرویس)",
+       "معرفی ترفندهای کنترل مصرف API مدل‌های زبانی",
+       "چک‌لیست امنیتی قبل از اتصال کارت اعتباری به کلادها"
+      ],
+      "visual_tip_fa": "کاور جذاب با لوگوی گوگل کلاد که آتش گرفته، همراه با اسلایدهای چک‌لیست کاربردی."
+     }
+    ],
+    "hashtags": [
+     "#برنامه_نویسی",
+     "#گوگل_کلاد",
+     "#هوش_مصنوعی",
+     "#دولوپر",
+     "#GCP",
+     "#توسعه_دهنده"
+    ],
+    "caution_fa": "این گزارش بر اساس تجربه و مدارک ارائه شده توسط یک کاربر ردیت است و پاسخ رسمی کمپانی گوگل تا این لحظه به متن اضافه نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "fd55e5d2d0"
+  },
+  {
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "source": "blog.google",
+   "published": "2026-12-04T05:16:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 507 امتیاز، 278 کامنت",
+   "signal_value": 507,
+   "discussion_url": "https://news.ycombinator.com/item?id=50756729",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "chrome-https-security-enhancements",
+   "topic_key": "post-quantum-transition",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "abb531f43e"
+  },
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source": "futurism.com",
+   "published": "2026-12-04T04:14:12+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 359 امتیاز، 323 کامنت",
+   "signal_value": 359,
+   "discussion_url": "https://news.ycombinator.com/item?id=50756365",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "openai-funding-slowdown-bubble",
+   "topic_key": "openai-finances",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "خروج باد حباب هوش مصنوعی؟ چالش جدید اوپن‌ای‌آی در جذب سرمایه میلیارد دلاری",
+   "one_liner_fa": "گزارش‌ها حاکی از آن است که اوپن‌ای‌آی (OpenAI) به دلیل محتاط شدن سرمایه‌گذاران و ترس از افت رشد، با دشواری‌هایی در جذب سرمایه‌های جدید روبه‌رو شده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0f95fa92ee"
+  },
+  {
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source": "spectrum.ieee.org",
+   "published": "2026-12-04T18:03:19+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 316 امتیاز، 176 کامنت",
+   "signal_value": 316,
+   "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "claude-jailbreak-vulnerabilities",
+   "topic_key": "llm-jailbreaking",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "977b13d55e"
+  },
+  {
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "source": "schneier.com",
+   "published": "2026-12-04T21:25:29+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 298 امتیاز، 134 کامنت",
+   "signal_value": 298,
+   "discussion_url": "https://news.ycombinator.com/item?id=50767100",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "ecc-p256-broken-rumor",
+   "topic_key": "post-quantum-transition",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "شایعه زلزله‌آسا در دنیای امنیت: آیا الگوریتم پایه اینترنت (ECC P-256) شکسته شد؟",
+   "one_liner_fa": "بروس اشنایر، کارشناس برجسته امنیت، از وجود شایعات جدی درباره شکسته شدن استاندارد حیاتی رمزنگاری ECC P-256 خبر داد که می‌تواند امنیت وب را تهدید کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "47508f0a0e"
+  },
+  {
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "source": "theguardian.com",
+   "published": "2026-12-04T13:52:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 251 امتیاز، 146 کامنت",
+   "signal_value": 251,
+   "discussion_url": "https://news.ycombinator.com/item?id=50760716",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "openai-revenue-miss-market-selloff",
+   "topic_key": "openai-finances",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "سقوط سهام شرکت‌های فناوری در پی نگرانی از کاهش درآمدهای اوپن‌ای‌آی",
+   "one_liner_fa": "نگرانی از عدم تحقق اهداف درآمدی اوپن‌ای‌آی (OpenAI) موجی از فروش و افت ارزش سهام را در وال‌استریت و شرکت‌های حوزه فناوری به راه انداخت.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f51f5f4dfa"
+  },
+  {
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "url": "https://huggingface.co/papers/2612.05086",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-02T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route ",
+   "lang": "en",
+   "signal": "Hugging Face: 86 رأی",
+   "signal_value": 86,
+   "discussion_url": "https://github.com/naver-ai/seoul-world-model-2",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05086.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "seoul-world-model-2-launch",
+   "topic_key": "world-models-ai",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d553d0b8be"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
