@@ -1121,7 +1121,15 @@
   "https://dreamstation.systems/personal/dkimdebian.html": "2026-12-06",
   "https://cell.com/iscience/fulltext/S2589-0042(26)03807-1": "2026-12-06",
   "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario": "2026-12-06",
-  "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors": "2026-12-06"
+  "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors": "2026-12-06",
+  "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": "2026-12-06",
+  "https://blog.ovalerio.net/archives/3359": "2026-12-06",
+  "https://microsoft.ai/news/mai-transcribe-2-5": "2026-12-06",
+  "https://johndcook.com/blog/2026/12/05/dlp-attack": "2026-12-06",
+  "https://oleksgorpynich.com/blog/claude-drone": "2026-12-06",
+  "https://esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond": "2026-12-06",
+  "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94": "2026-12-06",
+  "https://viva.pressbooks.pub/openmusictheory": "2026-12-06"
  },
  "reported": [
   {
@@ -1669,6 +1677,30 @@
    "title": "Why the Raspberry Pi 5 now costs three times its launch price",
    "title_fa": "جهش بیش از ۳ برابری قیمت رزبری پای ۵؛ قربانی غیرمنتظره تب هوش مصنوعی!",
    "url": "https://engadget.com/2332116/raspberry-pi-5-price-increase"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "title_fa": "سپردن کنترل یک پهپاد ۱۰۰ دلاری به هوش مصنوعی کلود!",
+   "url": "https://oleksgorpynich.com/blog/claude-drone"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "title_fa": "رونمایی مایکروسافت از مدل تبدیل گفتار به متن MAI Transcribe 2.5",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "title_fa": "انتشار نقشه ۲ میلیارد ستاره کهکشان راه شیری توسط تلسکوپ فضایی گایا",
+   "url": "https://esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "title_fa": "گام جدید OpenSSH برای مقاومت در برابر هک کوانتومی: پشتیبانی از ML-DSA",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
   }
  ],
  "telegram_chat_id": "925911315"

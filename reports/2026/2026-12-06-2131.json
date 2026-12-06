@@ -1,0 +1,701 @@
+{
+ "content": [
+  {
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "source": "oleksgorpynich.com",
+   "published": "2026-12-05T23:13:03+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 204 امتیاز، 69 کامنت",
+   "signal_value": 204,
+   "discussion_url": "https://news.ycombinator.com/item?id=50778976",
+   "media": [
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=37oPKedHoZQ",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=1Y4wsK6StJg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://oleksgorpynich.com/blog/claude-drone/02.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://oleksgorpynich.com/blog/claude-drone/03.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://oleksgorpynich.com/blog/claude-drone/04.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://oleksgorpynich.com/blog/claude-drone/05.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/37oPKedHoZQ/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/1Y4wsK6StJg/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 8,
+   "category": "other_tech",
+   "story_key": "claude-ai-controlling-drone",
+   "topic_key": "claude-physical-agents",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "سپردن کنترل یک پهپاد ۱۰۰ دلاری به هوش مصنوعی کلود!",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "4067f4c792",
+    "title_fa": "سپردن کنترل یک پهپاد ۱۰۰ دلاری به هوش مصنوعی کلود!",
+    "summary_fa": "یک توسعه‌دهنده در پروژه‌ای جذاب، مدل زبانی کلود (Claude) را به یک پهپاد ارزان‌قیمت ۱۰۰ دلاری رایز تلو متصل کرده تا بدون دخالت انسان در اتاق پرواز کند. او با بهره‌گیری از یک سیستم ایمنی، مدل تخمین عمق Depth Anything V2 و چند ابزار فراخوانی تابع (Tool Calling)، به کلود ماموریت داد تصویری مشخص را روی دیوار اتاق جستجو کند و پیدا کند. تصمیم‌گیری کامل هوش مصنوعی بر اساس فریم‌های ارسالی دوربین انجام شد که نشان‌دهنده ورود مدل‌های زبانی بزرگ به دنیای هوش فیزیکی و هدایت هوایی (Aerial Intelligence) است.",
+    "key_points_fa": [
+     "پهپاد استفاده‌شده Ryze Tello با قیمت حدود ۱۰۰ دلار است که سنسور تشخیص مانع ندارد.",
+     "ارتباط پهپاد و مک‌بوک M3 Pro از طریق وای‌فای داخلی و پروتکل UDP با ۳ پورت فرمان، تله‌متری و استریم ویدیو انجام شده است.",
+     "مدل Depth Anything V2 با زمان پردازش ۰.۱ ثانیه فریم‌ها را به نقشه فاصله‌سنجی متری تبدیل می‌کند.",
+     "یک سیستم امنیتی مانع از هر حرکتی می‌شود که پهپاد را به کمتر از ۰.۳۵ متری اشیاء برساند.",
+     "چرخه کامل تصمیم‌گیری حدود ۹ ثانیه طول می‌کشد (بیش از ۵.۵ ثانیه زمان فکر کردن کلود و ۲ تا ۳ ثانیه اجرای فیزیکی توسط پهپاد).",
+     "ماموریت پهپاد: پرواز خودکار در اتاق، جستجوی یک تابلو بر اساس تصویر مرجع و قرار دادن آن در مرکز کادر دوربین."
+    ],
+    "why_it_matters_fa": "این پروژه اثبات می‌کند مدل‌های زبانی عمومی می‌توانند به عنوان مغز ربات‌ها و پهپادهای ارزان‌قیمت عمل کنند و آینده عملیات امداد و نجات یا انبارداری را دگرگون سازند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "دادم هوش مصنوعی کلود یک پهپاد رو هدایت کنه!",
+      "hook_fa": "چی میشه اگه یه پهپاد ۱۰۰ دلاری رو بدی دست کلود و بگی خودت پرواز کن و این عکس رو پیدا کن؟",
+      "angle_fa": "روایت آزمایش عملی و جذاب کنترل فیزیکی ربات توسط یک مدل زبانی بدون دخالت دست انسان.",
+      "outline_fa": [
+       "معرفی قطعات: پهپاد ساده ۱۰۰ دلاری و لپ‌تاپ متصل به مدل Claude",
+       "توضیح چالش‌ها و سیستم ایمنی (استفاده از مدل Depth Anything V2 برای ندادن به دیوار)",
+       "نمایش پروسه تصمیم‌گیری ۹ ثانیه‌ای و تفکر کلود برای تحلیل هر فریم",
+       "نتیجه نهایی: پیدا کردن عکس روی دیوار و کاربرد این فناوری در نجات مصدومان و بلایای طبیعی"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوهای یوتیوب پیوست‌شده در پروژه که پرواز تلو و نحوه نگاه کردن به اتاق را نشان می‌دهد همراه با اسکرین‌شات از لاگ‌های پایتون و پرامپت ارسالی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "چگونه به هوش مصنوعی بال پرواز بدهیم؟ معماری پروژه پهپاد با کلود",
+      "hook_fa": "هوش فیزیکی چطور کار می‌کنه؟ ساخت پهپاد هوشمند خودکار با پایتون و Claude!",
+      "angle_fa": "کالبدشکافی فنی معماری کنترل بلادرنگ، ارتباط UDP و سیستم ایمنی پهپاد برای علاقه‌مندان به برنامه‌نویسی و رباتیک.",
+      "outline_fa": [
+       "معرفی معماری پروژه و نحوه ارسال دستورات با سوکت UDP",
+       "جلوگیری از تصادف: ساخت سیستم محافظ برخورد ۳۵ سانتی‌متری با مدل Depth Anything V2",
+       "معماری تصمیم‌گیری: از دریافت فریم تا پرامپت و ابزارهای کلود",
+       "چالش اصلی: تأخیر زمانی (Latency) مدل‌ها و آینده اجرای محلی (Local Inference) روی بردهایی مثل Jetson"
+      ],
+      "visual_tip_fa": "اسلایدهای گام‌به‌گام دیاگرام جریان داده (تصویر دوربین -> مدل عمق -> تصمیم کلود -> فرمان حرکتی) و عکس‌های محیط اتاق."
+     }
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "کلود",
+     "رباتیک",
+     "پایتون",
+     "ClaudeAI",
+     "Drones",
+     "AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "4067f4c792"
+  },
+  {
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "source": "microsoft.ai",
+   "published": "2026-12-06T04:03:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 232 امتیاز، 68 کامنت",
+   "signal_value": 232,
+   "discussion_url": "https://news.ycombinator.com/item?id=50780836",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://microsoft.ai/wp-content/uploads/2026/09/Transcribe-2_Final_No_Text-2880x1615.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "model_release",
+   "story_key": "mai-transcribe-2-5-launch",
+   "topic_key": "microsoft-ai-releases",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "رونمایی مایکروسافت از مدل تبدیل گفتار به متن MAI Transcribe 2.5",
+   "one_liner_fa": "واحد هوش مصنوعی مایکروسافت از مدل جدید MAI Transcribe 2.5 رونمایی کرد که دقت و سرعت پردازش صدا و پیاده‌سازی گفتار را به سطح کاملاً جدیدی می‌رساند.",
+   "deep": {
+    "id": "6a7d365698",
+    "title_fa": "رونمایی مایکروسافت از مدل تبدیل گفتار به متن MAI Transcribe 2.5",
+    "summary_fa": "مایکروسافت در وبلاگ رسمی هوش مصنوعی خود خبر از مدل جدیدی به نام MAI Transcribe 2.5 داده است. طبق ادعای مایکروسافت، این نسخه و خانواده MAI Transcribe 2 سریع‌ترین، دقیق‌ترین و اقتصادی‌ترین مدل‌های بازشناسی گفتار (Speech Recognition) در جهان به حساب می‌آیند. این فناوری برای تبدیل صدا به متن در انواع کاربردها توسعه یافته است.",
+    "key_points_fa": [
+     "معرفی نسخه جدید MAI Transcribe 2.5 توسط تیم هوش مصنوعی مایکروسافت (microsoft.ai).",
+     "مایکروسافت این مدل را سریع‌ترین و ارزان‌ترین مدل رونویسی گفتار در جهان معرفی کرده است.",
+     "تمرکز اصلی روی بیشترین میزان دقت بازشناسی گفتار (Speech Recognition) است."
+    ],
+    "why_it_matters_fa": "رقابت در حوزه تبدیل صوت به متن وارد فاز قیمت بسیار پایین و سرعت بالا شده که می‌تواند ابزارهای زیرنویس، رونویسی جلسات و دستیارهای صوتی را متحول کند.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "خط و نشان مایکروسافت برای مدل ویسپر اوپن‌ای‌آی",
+      "hook_fa": "مدعی سریع‌ترین، دقیق‌ترین و ارزون‌ترین مدل هوش مصنوعی تبدیل صدا به متن معرفی شد!",
+      "angle_fa": "بررسی ادعای بزرگ مایکروسافت در برابر پیشتازان حوزه گفتار مانند Whisper.",
+      "outline_fa": [
+       "معرفی خبر انتشار مدل MAI Transcribe 2.5 مایکروسافت",
+       "بررسی ادعای سریع‌ترین و ارزان‌ترین بودن مدل در دنیا",
+       "نظرسنجی از کاربران درباره بهترین ابزار فعلی که برای پیاده‌سازی ویس استفاده می‌کنند"
+      ],
+      "visual_tip_fa": "طراحی تصویر لوگوی بخش هوش مصنوعی مایکروسافت در کنار نماد موج صوتی و جدول مقایسه سرعتی."
+     },
+     {
+      "format": "پست",
+      "title_fa": "جنگ رونویسی صدا: رونمایی از MAI Transcribe 2.5",
+      "hook_fa": "مایکروسافت می‌گه ارزون‌ترین و دقیق‌ترین تبدیل ویس به متن دنیا رو ساخته!",
+      "angle_fa": "تحلیل رقابت شرکت‌های بزرگ در زمینه ابزارهای پردازش صدا و نقش مایکروسافت در کاهش هزینه‌ها.",
+      "outline_fa": [
+       "معرفی محصول جدید MAI Transcribe 2.5 از مایکروسافت",
+       "تأکید مایکروسافت بر مثلث: سرعت، دقت بالا و کمترین هزینه",
+       "چرا پردازش ارزان گفتار برای کسب‌وکارها و تولیدکنندگان محتوا حیاتی است؟"
+      ],
+      "visual_tip_fa": "طراحی گرافیکی مدرن با هویت بصری مایکروسافت و تایپوگرافی چشمگیر."
+     }
+    ],
+    "hashtags": [
+     "مایکروسافت",
+     "تبدیل_صوت_به_متن",
+     "هوش_مصنوعی",
+     "MicrosoftAI",
+     "SpeechRecognition",
+     "TechNews"
+    ],
+    "caution_fa": "متن رسمی منتشرشده بسیار کوتاه است و جزئیات بنچمارک‌ها یا قیمت دقیق هنوز ذکر نشده؛ از بزرگ‌نمایی ادعاها بدون ذکر ادعای خود مایکروسافت خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "6a7d365698"
+  },
+  {
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "source": "esa.int",
+   "published": "2026-12-06T02:14:12+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 175 امتیاز، 68 کامنت",
+   "signal_value": 175,
+   "discussion_url": "https://news.ycombinator.com/item?id=50780204",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://media.esa.int/global/public/common/image/2026/11/402851/image-thumb__402851__frame_card/milkywayvisual-edgeon@2x.22ef464f.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "other_tech",
+   "story_key": "esa-gaia-two-billion-star-map",
+   "topic_key": "space-astronomy-milestones",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "انتشار نقشه ۲ میلیارد ستاره کهکشان راه شیری توسط تلسکوپ فضایی گایا",
+   "one_liner_fa": "آژانس فضایی اروپا دقیق‌ترین و گسترده‌ترین نقشه سه‌بعدی تاریخ را با ثبت موقعیت و جزییات بیش از ۲ میلیارد ستاره به نمایش گذاشت.",
+   "deep": {
+    "id": "27060206fb",
+    "title_fa": "انتشار نقشه ۲ میلیارد ستاره کهکشان راه شیری توسط تلسکوپ فضایی گایا",
+    "summary_fa": "آژانس فضایی اروپا (ESA) گنجینه‌ای عظیم از داده‌های کیهانی جمع‌آوری‌شده توسط فضاپیمای نقشه‌بردار «گایا» (Gaia) را منتشر کرد. این مجموعه شامل داده‌های حاصل از نیمی از مشاهدات ۱۱ سال فعالیت این ماموریت است که کامل‌ترین نقشه از دو میلیارد ستاره کهکشان راه شیری و نواحی فراتر از آن را ترسیم می‌کند. این داده‌ها هزاران سیاره فراخورشیدی بالقوه و بیشترین تعداد سیاه‌چاله‌های خفته کشف‌شده در اطراف ستاره‌ها را فاش کرده‌اند.",
+    "key_points_fa": [
+     "نقشه‌برداری دقیق از بیش از ۲ میلیارد ستاره در کهکشان راه شیری و مناطق پیرامونی.",
+     "انتشار داده‌های نیمی از مشاهدات کل دوره ماموریت ۱۱ ساله فضاپیمای گایا (Gaia).",
+     "کشف هزاران سیاره فراخورشیدی جدید و بالقوه در میان داده‌های کیهانی.",
+     "شناسایی بیشترین تعداد سیاه‌چاله‌های خفته (Dormant Black Holes) که در مدار ستارگان پنهان شده بودند.",
+     "ثبت توسط آژانس فضایی اروپا (ESA) به صورت لبه‌ای و سراسری از پهنه کهکشان."
+    ],
+    "why_it_matters_fa": "دسترسی به بزرگ‌ترین نقشه فضایی تاریخ، امکان درک دقیق‌تر شکل‌گیری کهکشان، موقعیت سیارات میزبان حیات و شناسایی تهدیدها و پدیده‌های ناشناخته کیهانی را فراهم می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "کشف ۲ میلیارد ستاره و سیاه‌چاله‌های پنهان توسط فضاپیمای گایا!",
+      "hook_fa": "بزرگ‌ترین نقشه تاریخ کهکشان راه شیری با ۲ میلیارد ستاره بالاخره منتشر شد!",
+      "angle_fa": "نمایش شگفتی‌های کیهان‌شناسی، داده‌های نجومی و کشف سیاه‌چاله‌های خفته از زاویه علم و فناوری فضایی.",
+      "outline_fa": [
+       "افتتاحیه با تصویر پانورامای کهکشان راه شیری و معرفی دستاورد ۱۱ ساله تلسکوپ Gaia",
+       "توضیح وسعت عدد: دو میلیارد ستاره با موقعیت دقیق و داده‌های طیفی",
+       "شکار مخفی: کشف سیاه‌چاله‌های خاموش و خفته که هیچ نوری ندارند اما گایا پیدایشان کرده",
+       "هزاران سیاره فراخورشیدی که حالا منتظر بررسی احتمال وجود حیات هستند"
+      ],
+      "visual_tip_fa": "استفاده از تصویر فوق‌العاده باکیفیت ارائه‌شده توسط ESA از کهکشان راه شیری و همسایگانش در حالت Edge-on و زوم روی خوشه‌های ستاره‌ای."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "گنجینه عظیم آژانس فضایی اروپا: نقشه ۲ میلیارد ستاره",
+      "hook_fa": "تلسکوپ گایا ۱۱ سال به آسمان خیره شد تا این تصویر بی‌نظیر رو ثبت کنه!",
+      "angle_fa": "بررسی جذابیت‌های آماری و علمی کشفیات جدید گایا به صورت ورق‌زدنی آموزشی.",
+      "outline_fa": [
+       "معرفی ماهواره گایا و ماموریت ۱۱ ساله آن برای نقشه‌برداری ۳بعدی آسمان",
+       "جزئیات داده‌های جدید: ثبت داده‌های ۲ میلیارد ستاره",
+       "سیاه‌چاله‌های خفته چیستند و گایا چطور آن‌ها را بدون دیدن نورشان پیدا کرد؟",
+       "سیارات فراخورشیدی جدید؛ گام بعدی ستاره‌شناسان چیست؟"
+      ],
+      "visual_tip_fa": "اسلایدهای تصویری از نقشه‌های رنگی گایا، شبیه‌سازی سیاه‌چاله‌های دوتایی و تصاویر فروسرخ نجومی."
+     }
+    ],
+    "hashtags": [
+     "نجوم",
+     "فضا",
+     "کهکشان_راه_شیری",
+     "تکنولوژی",
+     "ESA",
+     "Gaia",
+     "Astronomy"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "27060206fb"
+  }
+ ],
+ "others": [
+  {
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "source": "github.com",
+   "published": "2026-12-06T05:37:18+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 170 امتیاز، 31 کامنت",
+   "signal_value": 170,
+   "discussion_url": "https://news.ycombinator.com/item?id=50781297",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "openssh-composite-ml-dsa-ecdsa",
+   "topic_key": "post-quantum-migration",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "گام جدید OpenSSH برای مقاومت در برابر هک کوانتومی: پشتیبانی از ML-DSA",
+   "one_liner_fa": "پروژه بنیادین OpenSSH پشتیبانی از امضاهای ترکیبی پسا-کوانتومی ML-DSA را آغاز کرد تا راه نفوذ کامپیوترهای کوانتومی به سرورها بسته شود.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5995cf01a4"
+  }
+ ],
+ "scored": [
+  {
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "source": "hatchery.build",
+   "published": "2026-12-06T00:06:28+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 339 امتیاز، 113 کامنت",
+   "signal_value": 339,
+   "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "bitter-lesson-agent-memory",
+   "topic_key": "ai-agent-architectures",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "25ccf90f4c"
+  },
+  {
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "source": "microsoft.ai",
+   "published": "2026-12-06T04:03:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 232 امتیاز، 68 کامنت",
+   "signal_value": 232,
+   "discussion_url": "https://news.ycombinator.com/item?id=50780836",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://microsoft.ai/wp-content/uploads/2026/09/Transcribe-2_Final_No_Text-2880x1615.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "model_release",
+   "story_key": "mai-transcribe-2-5-launch",
+   "topic_key": "microsoft-ai-releases",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "رونمایی مایکروسافت از مدل تبدیل گفتار به متن MAI Transcribe 2.5",
+   "one_liner_fa": "واحد هوش مصنوعی مایکروسافت از مدل جدید MAI Transcribe 2.5 رونمایی کرد که دقت و سرعت پردازش صدا و پیاده‌سازی گفتار را به سطح کاملاً جدیدی می‌رساند.",
+   "deep": {
+    "id": "6a7d365698",
+    "title_fa": "رونمایی مایکروسافت از مدل تبدیل گفتار به متن MAI Transcribe 2.5",
+    "summary_fa": "مایکروسافت در وبلاگ رسمی هوش مصنوعی خود خبر از مدل جدیدی به نام MAI Transcribe 2.5 داده است. طبق ادعای مایکروسافت، این نسخه و خانواده MAI Transcribe 2 سریع‌ترین، دقیق‌ترین و اقتصادی‌ترین مدل‌های بازشناسی گفتار (Speech Recognition) در جهان به حساب می‌آیند. این فناوری برای تبدیل صدا به متن در انواع کاربردها توسعه یافته است.",
+    "key_points_fa": [
+     "معرفی نسخه جدید MAI Transcribe 2.5 توسط تیم هوش مصنوعی مایکروسافت (microsoft.ai).",
+     "مایکروسافت این مدل را سریع‌ترین و ارزان‌ترین مدل رونویسی گفتار در جهان معرفی کرده است.",
+     "تمرکز اصلی روی بیشترین میزان دقت بازشناسی گفتار (Speech Recognition) است."
+    ],
+    "why_it_matters_fa": "رقابت در حوزه تبدیل صوت به متن وارد فاز قیمت بسیار پایین و سرعت بالا شده که می‌تواند ابزارهای زیرنویس، رونویسی جلسات و دستیارهای صوتی را متحول کند.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "خط و نشان مایکروسافت برای مدل ویسپر اوپن‌ای‌آی",
+      "hook_fa": "مدعی سریع‌ترین، دقیق‌ترین و ارزون‌ترین مدل هوش مصنوعی تبدیل صدا به متن معرفی شد!",
+      "angle_fa": "بررسی ادعای بزرگ مایکروسافت در برابر پیشتازان حوزه گفتار مانند Whisper.",
+      "outline_fa": [
+       "معرفی خبر انتشار مدل MAI Transcribe 2.5 مایکروسافت",
+       "بررسی ادعای سریع‌ترین و ارزان‌ترین بودن مدل در دنیا",
+       "نظرسنجی از کاربران درباره بهترین ابزار فعلی که برای پیاده‌سازی ویس استفاده می‌کنند"
+      ],
+      "visual_tip_fa": "طراحی تصویر لوگوی بخش هوش مصنوعی مایکروسافت در کنار نماد موج صوتی و جدول مقایسه سرعتی."
+     },
+     {
+      "format": "پست",
+      "title_fa": "جنگ رونویسی صدا: رونمایی از MAI Transcribe 2.5",
+      "hook_fa": "مایکروسافت می‌گه ارزون‌ترین و دقیق‌ترین تبدیل ویس به متن دنیا رو ساخته!",
+      "angle_fa": "تحلیل رقابت شرکت‌های بزرگ در زمینه ابزارهای پردازش صدا و نقش مایکروسافت در کاهش هزینه‌ها.",
+      "outline_fa": [
+       "معرفی محصول جدید MAI Transcribe 2.5 از مایکروسافت",
+       "تأکید مایکروسافت بر مثلث: سرعت، دقت بالا و کمترین هزینه",
+       "چرا پردازش ارزان گفتار برای کسب‌وکارها و تولیدکنندگان محتوا حیاتی است؟"
+      ],
+      "visual_tip_fa": "طراحی گرافیکی مدرن با هویت بصری مایکروسافت و تایپوگرافی چشمگیر."
+     }
+    ],
+    "hashtags": [
+     "مایکروسافت",
+     "تبدیل_صوت_به_متن",
+     "هوش_مصنوعی",
+     "MicrosoftAI",
+     "SpeechRecognition",
+     "TechNews"
+    ],
+    "caution_fa": "متن رسمی منتشرشده بسیار کوتاه است و جزئیات بنچمارک‌ها یا قیمت دقیق هنوز ذکر نشده؛ از بزرگ‌نمایی ادعاها بدون ذکر ادعای خود مایکروسافت خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "6a7d365698"
+  },
+  {
+   "title": "Cryptography rumors are getting more specific",
+   "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+   "source": "johndcook.com",
+   "published": "2026-12-05T20:59:58+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 204 امتیاز، 135 کامنت",
+   "signal_value": 204,
+   "discussion_url": "https://news.ycombinator.com/item?id=50777765",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "ecc-p256-rumor-break",
+   "topic_key": "cryptography-post-quantum",
+   "already_reported": true,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a5f16e9eb6"
+  },
+  {
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "source": "oleksgorpynich.com",
+   "published": "2026-12-05T23:13:03+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 204 امتیاز، 69 کامنت",
+   "signal_value": 204,
+   "discussion_url": "https://news.ycombinator.com/item?id=50778976",
+   "media": [
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=37oPKedHoZQ",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=1Y4wsK6StJg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://oleksgorpynich.com/blog/claude-drone/02.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://oleksgorpynich.com/blog/claude-drone/03.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://oleksgorpynich.com/blog/claude-drone/04.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://oleksgorpynich.com/blog/claude-drone/05.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/37oPKedHoZQ/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/1Y4wsK6StJg/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 8,
+   "category": "other_tech",
+   "story_key": "claude-ai-controlling-drone",
+   "topic_key": "claude-physical-agents",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "سپردن کنترل یک پهپاد ۱۰۰ دلاری به هوش مصنوعی کلود!",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "4067f4c792",
+    "title_fa": "سپردن کنترل یک پهپاد ۱۰۰ دلاری به هوش مصنوعی کلود!",
+    "summary_fa": "یک توسعه‌دهنده در پروژه‌ای جذاب، مدل زبانی کلود (Claude) را به یک پهپاد ارزان‌قیمت ۱۰۰ دلاری رایز تلو متصل کرده تا بدون دخالت انسان در اتاق پرواز کند. او با بهره‌گیری از یک سیستم ایمنی، مدل تخمین عمق Depth Anything V2 و چند ابزار فراخوانی تابع (Tool Calling)، به کلود ماموریت داد تصویری مشخص را روی دیوار اتاق جستجو کند و پیدا کند. تصمیم‌گیری کامل هوش مصنوعی بر اساس فریم‌های ارسالی دوربین انجام شد که نشان‌دهنده ورود مدل‌های زبانی بزرگ به دنیای هوش فیزیکی و هدایت هوایی (Aerial Intelligence) است.",
+    "key_points_fa": [
+     "پهپاد استفاده‌شده Ryze Tello با قیمت حدود ۱۰۰ دلار است که سنسور تشخیص مانع ندارد.",
+     "ارتباط پهپاد و مک‌بوک M3 Pro از طریق وای‌فای داخلی و پروتکل UDP با ۳ پورت فرمان، تله‌متری و استریم ویدیو انجام شده است.",
+     "مدل Depth Anything V2 با زمان پردازش ۰.۱ ثانیه فریم‌ها را به نقشه فاصله‌سنجی متری تبدیل می‌کند.",
+     "یک سیستم امنیتی مانع از هر حرکتی می‌شود که پهپاد را به کمتر از ۰.۳۵ متری اشیاء برساند.",
+     "چرخه کامل تصمیم‌گیری حدود ۹ ثانیه طول می‌کشد (بیش از ۵.۵ ثانیه زمان فکر کردن کلود و ۲ تا ۳ ثانیه اجرای فیزیکی توسط پهپاد).",
+     "ماموریت پهپاد: پرواز خودکار در اتاق، جستجوی یک تابلو بر اساس تصویر مرجع و قرار دادن آن در مرکز کادر دوربین."
+    ],
+    "why_it_matters_fa": "این پروژه اثبات می‌کند مدل‌های زبانی عمومی می‌توانند به عنوان مغز ربات‌ها و پهپادهای ارزان‌قیمت عمل کنند و آینده عملیات امداد و نجات یا انبارداری را دگرگون سازند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "دادم هوش مصنوعی کلود یک پهپاد رو هدایت کنه!",
+      "hook_fa": "چی میشه اگه یه پهپاد ۱۰۰ دلاری رو بدی دست کلود و بگی خودت پرواز کن و این عکس رو پیدا کن؟",
+      "angle_fa": "روایت آزمایش عملی و جذاب کنترل فیزیکی ربات توسط یک مدل زبانی بدون دخالت دست انسان.",
+      "outline_fa": [
+       "معرفی قطعات: پهپاد ساده ۱۰۰ دلاری و لپ‌تاپ متصل به مدل Claude",
+       "توضیح چالش‌ها و سیستم ایمنی (استفاده از مدل Depth Anything V2 برای ندادن به دیوار)",
+       "نمایش پروسه تصمیم‌گیری ۹ ثانیه‌ای و تفکر کلود برای تحلیل هر فریم",
+       "نتیجه نهایی: پیدا کردن عکس روی دیوار و کاربرد این فناوری در نجات مصدومان و بلایای طبیعی"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوهای یوتیوب پیوست‌شده در پروژه که پرواز تلو و نحوه نگاه کردن به اتاق را نشان می‌دهد همراه با اسکرین‌شات از لاگ‌های پایتون و پرامپت ارسالی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "چگونه به هوش مصنوعی بال پرواز بدهیم؟ معماری پروژه پهپاد با کلود",
+      "hook_fa": "هوش فیزیکی چطور کار می‌کنه؟ ساخت پهپاد هوشمند خودکار با پایتون و Claude!",
+      "angle_fa": "کالبدشکافی فنی معماری کنترل بلادرنگ، ارتباط UDP و سیستم ایمنی پهپاد برای علاقه‌مندان به برنامه‌نویسی و رباتیک.",
+      "outline_fa": [
+       "معرفی معماری پروژه و نحوه ارسال دستورات با سوکت UDP",
+       "جلوگیری از تصادف: ساخت سیستم محافظ برخورد ۳۵ سانتی‌متری با مدل Depth Anything V2",
+       "معماری تصمیم‌گیری: از دریافت فریم تا پرامپت و ابزارهای کلود",
+       "چالش اصلی: تأخیر زمانی (Latency) مدل‌ها و آینده اجرای محلی (Local Inference) روی بردهایی مثل Jetson"
+      ],
+      "visual_tip_fa": "اسلایدهای گام‌به‌گام دیاگرام جریان داده (تصویر دوربین -> مدل عمق -> تصمیم کلود -> فرمان حرکتی) و عکس‌های محیط اتاق."
+     }
+    ],
+    "hashtags": [
+     "هوش_مصنوعی",
+     "کلود",
+     "رباتیک",
+     "پایتون",
+     "ClaudeAI",
+     "Drones",
+     "AI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "4067f4c792"
+  },
+  {
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "source": "esa.int",
+   "published": "2026-12-06T02:14:12+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 175 امتیاز، 68 کامنت",
+   "signal_value": 175,
+   "discussion_url": "https://news.ycombinator.com/item?id=50780204",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://media.esa.int/global/public/common/image/2026/11/402851/image-thumb__402851__frame_card/milkywayvisual-edgeon@2x.22ef464f.webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "other_tech",
+   "story_key": "esa-gaia-two-billion-star-map",
+   "topic_key": "space-astronomy-milestones",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "انتشار نقشه ۲ میلیارد ستاره کهکشان راه شیری توسط تلسکوپ فضایی گایا",
+   "one_liner_fa": "آژانس فضایی اروپا دقیق‌ترین و گسترده‌ترین نقشه سه‌بعدی تاریخ را با ثبت موقعیت و جزییات بیش از ۲ میلیارد ستاره به نمایش گذاشت.",
+   "deep": {
+    "id": "27060206fb",
+    "title_fa": "انتشار نقشه ۲ میلیارد ستاره کهکشان راه شیری توسط تلسکوپ فضایی گایا",
+    "summary_fa": "آژانس فضایی اروپا (ESA) گنجینه‌ای عظیم از داده‌های کیهانی جمع‌آوری‌شده توسط فضاپیمای نقشه‌بردار «گایا» (Gaia) را منتشر کرد. این مجموعه شامل داده‌های حاصل از نیمی از مشاهدات ۱۱ سال فعالیت این ماموریت است که کامل‌ترین نقشه از دو میلیارد ستاره کهکشان راه شیری و نواحی فراتر از آن را ترسیم می‌کند. این داده‌ها هزاران سیاره فراخورشیدی بالقوه و بیشترین تعداد سیاه‌چاله‌های خفته کشف‌شده در اطراف ستاره‌ها را فاش کرده‌اند.",
+    "key_points_fa": [
+     "نقشه‌برداری دقیق از بیش از ۲ میلیارد ستاره در کهکشان راه شیری و مناطق پیرامونی.",
+     "انتشار داده‌های نیمی از مشاهدات کل دوره ماموریت ۱۱ ساله فضاپیمای گایا (Gaia).",
+     "کشف هزاران سیاره فراخورشیدی جدید و بالقوه در میان داده‌های کیهانی.",
+     "شناسایی بیشترین تعداد سیاه‌چاله‌های خفته (Dormant Black Holes) که در مدار ستارگان پنهان شده بودند.",
+     "ثبت توسط آژانس فضایی اروپا (ESA) به صورت لبه‌ای و سراسری از پهنه کهکشان."
+    ],
+    "why_it_matters_fa": "دسترسی به بزرگ‌ترین نقشه فضایی تاریخ، امکان درک دقیق‌تر شکل‌گیری کهکشان، موقعیت سیارات میزبان حیات و شناسایی تهدیدها و پدیده‌های ناشناخته کیهانی را فراهم می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "کشف ۲ میلیارد ستاره و سیاه‌چاله‌های پنهان توسط فضاپیمای گایا!",
+      "hook_fa": "بزرگ‌ترین نقشه تاریخ کهکشان راه شیری با ۲ میلیارد ستاره بالاخره منتشر شد!",
+      "angle_fa": "نمایش شگفتی‌های کیهان‌شناسی، داده‌های نجومی و کشف سیاه‌چاله‌های خفته از زاویه علم و فناوری فضایی.",
+      "outline_fa": [
+       "افتتاحیه با تصویر پانورامای کهکشان راه شیری و معرفی دستاورد ۱۱ ساله تلسکوپ Gaia",
+       "توضیح وسعت عدد: دو میلیارد ستاره با موقعیت دقیق و داده‌های طیفی",
+       "شکار مخفی: کشف سیاه‌چاله‌های خاموش و خفته که هیچ نوری ندارند اما گایا پیدایشان کرده",
+       "هزاران سیاره فراخورشیدی که حالا منتظر بررسی احتمال وجود حیات هستند"
+      ],
+      "visual_tip_fa": "استفاده از تصویر فوق‌العاده باکیفیت ارائه‌شده توسط ESA از کهکشان راه شیری و همسایگانش در حالت Edge-on و زوم روی خوشه‌های ستاره‌ای."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "گنجینه عظیم آژانس فضایی اروپا: نقشه ۲ میلیارد ستاره",
+      "hook_fa": "تلسکوپ گایا ۱۱ سال به آسمان خیره شد تا این تصویر بی‌نظیر رو ثبت کنه!",
+      "angle_fa": "بررسی جذابیت‌های آماری و علمی کشفیات جدید گایا به صورت ورق‌زدنی آموزشی.",
+      "outline_fa": [
+       "معرفی ماهواره گایا و ماموریت ۱۱ ساله آن برای نقشه‌برداری ۳بعدی آسمان",
+       "جزئیات داده‌های جدید: ثبت داده‌های ۲ میلیارد ستاره",
+       "سیاه‌چاله‌های خفته چیستند و گایا چطور آن‌ها را بدون دیدن نورشان پیدا کرد؟",
+       "سیارات فراخورشیدی جدید؛ گام بعدی ستاره‌شناسان چیست؟"
+      ],
+      "visual_tip_fa": "اسلایدهای تصویری از نقشه‌های رنگی گایا، شبیه‌سازی سیاه‌چاله‌های دوتایی و تصاویر فروسرخ نجومی."
+     }
+    ],
+    "hashtags": [
+     "نجوم",
+     "فضا",
+     "کهکشان_راه_شیری",
+     "تکنولوژی",
+     "ESA",
+     "Gaia",
+     "Astronomy"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "27060206fb"
+  },
+  {
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "source": "github.com",
+   "published": "2026-12-06T05:37:18+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 170 امتیاز، 31 کامنت",
+   "signal_value": 170,
+   "discussion_url": "https://news.ycombinator.com/item?id=50781297",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "openssh-composite-ml-dsa-ecdsa",
+   "topic_key": "post-quantum-migration",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "گام جدید OpenSSH برای مقاومت در برابر هک کوانتومی: پشتیبانی از ML-DSA",
+   "one_liner_fa": "پروژه بنیادین OpenSSH پشتیبانی از امضاهای ترکیبی پسا-کوانتومی ML-DSA را آغاز کرد تا راه نفوذ کامپیوترهای کوانتومی به سرورها بسته شود.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5995cf01a4"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
