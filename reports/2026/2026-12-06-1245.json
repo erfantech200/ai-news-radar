@@ -1,0 +1,794 @@
+{
+ "content": [
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "source": "mistral.ai",
+   "published": "2026-12-05T15:38:36+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 324 امتیاز، 119 کامنت",
+   "signal_value": 324,
+   "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-meetings-report_ZvzV6w.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-ship-code_2uFpNl.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-automate-find-cause-fix_pNzzP.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-model-customization_GQb6q.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-daily-summary_a01ey.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-data-analysis_1v0BzM.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "mistral-vibe-launch",
+   "topic_key": "mistral-ai-agents",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "رونمایی میسترال از Vibe؛ ایجنت هوش مصنوعی برای پروژه‌های بزرگ برنامه‌نویسی",
+   "one_liner_fa": "شرکت میسترال (Mistral AI) از ابزار جدید خود به نام Mistral Vibe پرده برداشت؛ ایجنت هوشمندی که به صورت ویژه برای درک و کدنویسی در مخازن کد بسیار حجیم طراحی شده است.",
+   "deep": {
+    "id": "5e0b8e7384",
+    "title_fa": "رونمایی میسترال از Vibe؛ ایجنت هوش مصنوعی برای پروژه‌های بزرگ برنامه‌نویسی",
+    "summary_fa": "شرکت میسترال (Mistral AI) از محصول جدید خود به نام «وایب (Vibe)» رونمایی کرد؛ ایجنتی تخصصی که برای کار روی کدهای بسیار حجیم و پیچیده توسعه یافته است. وایب می‌تواند تسک‌های بلندمدت و نیازمند تحلیل عمیق را مدیریت کند، با ابزارهای سازمانی ادغام شود و خودش پچ‌های نرم‌افزاری، تست‌های رگرسیون و پول‌ریکوئست‌ها (Pull Requests) را بسازد. میسترال تمرکز ویژه‌ای روی حفظ حریم خصوصی داده‌ها داشته و امکان اجرای این ایجنت را در فضای ابری اختصاصی یا دیتاسنترهای داخلی شرکت‌ها فراهم کرده است.",
+    "key_points_fa": [
+     "معرفی ایجنت برنامه‌نویسی وایب (Vibe) توسط شرکت میسترال برای پایگاه‌های کدی حجیم (chonky codebases)",
+     "توانایی مدیریت تسک‌های پیچیده و بلندمدت و درک ساختار زیرساخت و لاگ‌ها",
+     "ارائه نمونه زنده از شناسایی آسیب‌پذیری بحرانی SSRF در AWS، نوشتن تست‌ها و ایجاد PR شماره ۴۸۱",
+     "امکان اجرای مدل‌های شخصی‌سازی‌شده (Fine-tuned) روی داده‌های بومی سازمان",
+     "تضمین ماندگاری و محرمانگی داده‌ها در کلاود یا دیتاسنتر اختصاصی کاربر"
+    ],
+    "why_it_matters_fa": "ابزارهای هوش مصنوعی کدنویسی در حال خروج از نقش چت‌بات‌های کمکی و ورود به قالب مهندسان نرم‌افزار خودکار هستند که مستقیماً روی امنیت و معماری سیستم اثر می‌گذارند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وایب میسترال؛ ایجنتی که برای پروژه‌ات پول‌ریکوئست می‌زند!",
+      "hook_fa": "میسترال یه هوش مصنوعی داده بیرون که دیگه بهت قطعه کد نمیده، خودش کل پروژه‌ت رو می‌خونه، باگ رو می‌گیره و PR می‌فرسته!",
+      "angle_fa": "مقایسه هوش مصنوعی چت‌محور (مثل ChatGPT) با ایجنت‌های نرم‌افزاری تمام‌عیار مثل Vibe.",
+      "outline_fa": [
+       "معرفی معضل کار با کدهای بزرگ برای ابزارهای هوش مصنوعی فعلی",
+       "نحوه عملکرد Vibe و دسترسی کامل به ابزارها و لاگ‌های سرور",
+       "بررسی مثال واقعی پچ امنیتی SSRF و ساخت پول‌ریکوئست خودکار",
+       "نتیجه‌گیری درباره آینده برنامه‌نویسی سازمانی و کنترل داده‌ها"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات‌های معرفی وب‌سایت میسترال، نمایش روند بررسی کد، تست‌ها و صفحه ساخت PR."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "Vibe چیست و چرا بازی برنامه‌نویسی سازمانی را عوض می‌کند؟",
+      "hook_fa": "آیا ایجنت‌های هوش مصنوعی جای توسعه‌دهنده‌های ارشد را می‌گیرند؟ بررسی Vibe از Mistral.",
+      "angle_fa": "راهنمای فنی اما ساده برای درک قابلیت‌های این ایجنت جدید میسترال.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی Mistral Vibe و مأموریت آن برای کدهای سنگین",
+       "اسلاید ۲: تفاوت ایجنت با چت‌بات معمولی (حل تسک‌های Long-horizon)",
+       "اسلاید ۳: مطالعه موردی رفع باگ امنیتی در AWS بدون دخالت مستقیم انسان",
+       "اسلاید ۴: موضوع حریم خصوصی و نگهداری دیتا در زیرساخت خودتان",
+       "اسلاید ۵: جمع‌بندی: آینده برنامه‌نویسی تیمی با حضور هوش مصنوعی"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهایی تمیز با تم مشکی-نارنجی میسترال و قطعه کدهای نمونه درج‌شده در وب‌سایت محصول."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#میسترال",
+     "#برنامه_نویسی",
+     "#MistralAI",
+     "#کدنویسی",
+     "#توسعه_دهنده",
+     "#MistralVibe"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "5e0b8e7384"
+  },
+  {
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "source": "latinamericanpost.com",
+   "published": "2026-12-05T21:20:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 155 امتیاز، 50 کامنت",
+   "signal_value": 155,
+   "discussion_url": "https://news.ycombinator.com/item?id=50777949",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "brazil-google-fake-ai-doctors",
+   "topic_key": "ai-health-scams",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "برزیل علیه پزشکان جعلی هوش مصنوعی؛ ارسال صورت‌حساب جریمه برای گوگل",
+   "one_liner_fa": "دولت برزیل گوگل (Google) را به خاطر انتشار گسترده ویدیوها و تبلیغات فریبکارانه پزشکی توسط کاراکترهای جعلی هوش مصنوعی در یوتیوب جریمه کرد.",
+   "deep": {
+    "id": "94cee7c058",
+    "title_fa": "برزیل علیه پزشکان جعلی هوش مصنوعی؛ ارسال صورت‌حساب جریمه برای گوگل",
+    "summary_fa": "کشور برزیل در پی انتشار گسترده ویدیوها و تبلیغات مرتبط با پزشکان قلابی ساخته‌شده توسط هوش مصنوعی در یوتیوب (YouTube)، دست به اقدام قانونی علیه گوگل (Google) زده است. این ماجرا بر مقابله با سوءاستفاده از چهره‌ها و آواتارهای ساختگی هوش مصنوعی که مشاوره‌های پزشکی نادرست ارائه می‌دهند تمرکز دارد. نهادهای برزیلی خواهان پاسخگویی و پرداخت خسارت از سوی این غول فناوری به دلیل عدم نظارت کافی شده‌اند.",
+    "key_points_fa": [
+     "اقدام قانونی مقامات برزیل علیه شرکت گوگل و پلتفرم یوتیوب",
+     "تمرکز پرونده بر مقابله با آواتارها و پزشکان قلابی تولیدشده با هوش مصنوعی (Fake AI Doctors)",
+     "مسئول دانستن پلتفرم‌ها در انتشار محتواهای کلاهبرداری و پزشکی گمراه‌کننده",
+     "عدم انتشار جزییات کامل و رقم ریالی صورت‌حساب در متن اولیه خبر"
+    ],
+    "why_it_matters_fa": "مسئولیت پلتفرم‌ها در انتشار دیپ‌فیک‌های بهداشتی و درمانی رو به افزایش است و زنگ خطری جدی درباره اعتماد به توصیه‌های پزشکی در شبکه‌های اجتماعی به حساب می‌آید.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "خطر پزشکان فیک هوش مصنوعی در یوتیوب!",
+      "hook_fa": "این دکتری که تو ویدیو بهت نسخه میده اصلاً وجود خارجی نداره و ساخته هوش مصنوعیه!",
+      "angle_fa": "هشدار عمومی در مورد دیپ‌فیک‌های پزشکی و جریمه شدن گوگل در برزیل.",
+      "outline_fa": [
+       "طرح موضوع دیپ‌فیک‌های درمانی و دارویی ساخته‌شده با AI",
+       "اقدام برزیل برای ارسال جریمه و صورت‌حساب به گوگل",
+       "نکاتی برای تشخیص محتوای پزشکی معتبر از آواتارهای جعلی هوش مصنوعی"
+      ],
+      "visual_tip_fa": "استفاده از آیکون‌های هشدار و تصاویر مفهومی آواتارهای پزشکی هوش مصنوعی همراه با لوگوی یوتیوب."
+     },
+     {
+      "format": "پست",
+      "title_fa": "هزینه سنگین جعل پزشکان با هوش مصنوعی برای گوگل",
+      "hook_fa": "وقتی هوش مصنوعی جان بیماران را به خطر می‌اندازد؛ پای گوگل به دادگاه باز شد.",
+      "angle_fa": "بررسی مسئولیت پلتفرم‌ها در برابر کلاهبرداری‌های بهداشتی ناشی از هوش مصنوعی مولد.",
+      "outline_fa": [
+       "توضیح شیوه سوءاستفاده کلاهبرداران از آواتارهای AI برای تبلیغ داروهای قلابی",
+       "شکایت و ارسال جریمه از سمت برزیل برای گوگل",
+       "چالش‌های فیلترینگ خودکار محتوای دیپ‌فیک در یوتیوب",
+       "پرسش از مخاطب درباره تجربه مواجهه با این ویدیوها"
+      ],
+      "visual_tip_fa": "ترکیب تصویر نمادین آواتار دکتر با زمینه دادگاه یا لوگوی گوگل/یوتیوب."
+     }
+    ],
+    "hashtags": [
+     "#گوگل",
+     "#یوتیوب",
+     "#دیپ_فیک",
+     "#هوش_مصنوعی",
+     "#امنیت_دیجیتال",
+     "#اخبار_تکنولوژی"
+    ],
+    "caution_fa": "متن تفصیلی این گزارش در منبع خالی بود و ارقام دقیق جریمه یا مفاد دادگاه در این متن نیامده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "94cee7c058"
+  },
+  {
+   "title": "Why the Raspberry Pi 5 now costs three times its launch price",
+   "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+   "source": "Engadget",
+   "published": "2026-12-05T20:45:00+00:00",
+   "origin": "Engadget",
+   "summary": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/l-intro-1796136259.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/intro-1796136259.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/why-memory-costs-so-much-1796136261.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "hardware_chips",
+   "story_key": "raspberry-pi-price-surge-ai-ram",
+   "topic_key": "ai-hardware-supply-chain",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "جهش بیش از ۳ برابری قیمت رزبری پای ۵؛ قربانی غیرمنتظره تب هوش مصنوعی!",
+   "one_liner_fa": "به دلیل هجوم غول‌های هوش مصنوعی برای خرید رم و ایجاد کمبود شدید در بازار جهانی، قیمت برد محبوب رزبری‌پای ۵ (Raspberry Pi 5) به بیش از سه برابر قیمت اولیه رسیده است.",
+   "deep": {
+    "id": "5f6c6819e2",
+    "title_fa": "جهش بیش از ۳ برابری قیمت رزبری پای ۵؛ قربانی غیرمنتظره تب هوش مصنوعی!",
+    "summary_fa": "قیمت نسخه ۱۶ گیگابایتی رزبری پای ۵ (Raspberry Pi 5) که در ژانویه ۲۰۲۵ با قیمت ۱۲۰ دلار عرضه شده بود، با بیش از سه برابر افزایش به ۳۸۵ دلار رسیده است. علت اصلی این اتفاق، هجوم شرکت‌ها به ساخت دیتاسنترهای هوش مصنوعی و تغییر خطوط تولید حافظه‌سازان به سمت حافظه‌های پهن‌باند بالا (HBM) است که باعث افزایش هفت‌برابری قیمت رم‌های LPDDR4X شده است. از آنجا که رم این بردها لحیم شده و غیرقابل ارتقا است، بنیاد رزبری پای به کاربران پیشنهاد داده تنها به اندازه نیاز واقعی خود رم بخرند.",
+    "key_points_fa": [
+     "افزایش قیمت نسخه ۱۶ گیگابایت پای ۵ از ۱۲۰ دلار به ۳۸۵ دلار طی چهار مرحله افزایش پی‌درپی",
+     "افزایش قیمت سایر مدل‌ها: مدل ۸ گیگابایت به ۱۷۵ دلار و مدل ۴ گیگابایت به ۱۱۰ دلار (مدل ۱ گیگابایت پای ۴ همچنان ۳۵ دلار)",
+     "۷ برابر شدن قیمت حافظه LPDDR4X ظرف یک سال در بازار جهانی",
+     "تغییر تمرکز سازندگان حافظه به HBM که برای هر چیپ تقریباً ۳ برابر بیشتر ویفر سیلیکونی مصرف می‌کند",
+     "اعلام پایان عمر (End-of-life) حافظه‌های LPDDR4 توسط شرکت مایکرون (Micron) از ژوئن ۲۰۲۵",
+     "غیرقابل تعویض بودن رم به دلیل لحیم شدن آن روی بُرد و پیش‌بینی مدیرعامل مبنی بر ثبات قیمت‌ها تا سال ۲۰۲۸"
+    ],
+    "why_it_matters_fa": "این خبر نشان می‌دهد چگونه رونق هوش مصنوعی حتی کامپیوترهای کوچک و ارزان‌قیمت آموزشی را هم به شدت گران کرده و بازار گیک‌ها و دانشجویان را زیر فشار قرار داده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چرا رزبری پای دیگه ارزان نیست؟! تقصیر هوش مصنوعی چیه؟",
+      "hook_fa": "باورتون میشه کامپیوتر ۳۵ دلاری معروف الان نسخه جدیدش به ۳۸۵ دلار رسیده؟! مقصر اصلی دیتاسنترهای هوش مصنوعیه!",
+      "angle_fa": "روایت داستانی و مقایسه‌ای از تأثیر ناخواسته تب هوش مصنوعی روی قطعات کامپیوتری ارزان.",
+      "outline_fa": [
+       "معرفی تاریخچه رزبری پای و نماد ارزان بودن آن (۳۵ دلار از سال ۲۰۱۲)",
+       "نمایش قیمت ۳۸۵ دلاری فعلی برای نسخه ۱۶ گیگابایت",
+       "توضیح پشت‌پرده: مهاجرت کارخانه‌ها به تولید حافظه HBM برای پردازنده‌های هوش مصنوعی",
+       "توصیه خرید: رم بیشتر نخرید چون لحیم شده و قیمت‌ها فعلاً پایین نمی‌آید"
+      ],
+      "visual_tip_fa": "نمایش تصویر برد رزبری پای ۵، چیپ‌های رم لحیم شده روی برد و نمودار گرافیکی افزایش قیمت از ۱۲۰ به ۳۸۵ دلار."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "بحران حافظه؛ هوش مصنوعی چگونه رزبری پای را گران کرد؟",
+      "hook_fa": "اگر قصد خرید برد توسعه یا قطعات سخت‌افزاری دارید، دست نگه دارید و این پست را بخوانید.",
+      "angle_fa": "بررسی زنجیره تأمین سیلیکون و دلایل انفجار قیمت رم در بازار سخت‌افزار.",
+      "outline_fa": [
+       "اسلاید ۱: شوک قیمتی جدید رزبری پای ۵ و مقایسه قیمت‌ها",
+       "اسلاید ۲: مفهوم حافظه HBM و چرایی نیاز سیری‌ناپذیر تراشه‌های هوش مصنوعی به آن",
+       "اسلاید ۳: پایان تولید رم‌های LPDDR4 توسط شرکت‌هایی مثل Micron",
+       "اسلاید ۴: چرا نمی‌توانید رزبری پای ارزان بخرید و بعداً رم آن را ارتقا دهید؟",
+       "اسلاید ۵: راهکارها و مدل‌های اقتصادی‌تر برای پروژه‌های دانشجویی و گیک‌ها"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر ماکرو باکیفیت از برد Raspberry Pi 5 و ویفرهای سیلیکونی دیتاسنتر."
+     }
+    ],
+    "hashtags": [
+     "#رزبری_پای",
+     "#سخت_افزار",
+     "#هوش_مصنوعی",
+     "#RaspberryPi5",
+     "#تکنولوژی",
+     "#کامپیوتر",
+     "#RaspberryPi"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "5f6c6819e2"
+  }
+ ],
+ "others": [],
+ "scored": [
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T20:22:40+00:00",
+   "origin": "TechCrunch",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "openai-anthropic-crypto-joint-statement",
+   "topic_key": "ai-cryptography-crisis",
+   "already_reported": true,
+   "viral": 7,
+   "title_fa": "بیانیه مشترک اوپن‌ای‌آی و آنتروپیک: آسیب‌پذیری‌های جدید رمزنگاری خطر فوری ندارند",
+   "one_liner_fa": "اوپن‌ای‌آی (OpenAI) و آنتروپیک (Anthropic) در بیانیه‌ای مشترک اعلام کردند کشف آسیب‌پذیری‌های رمزنگاری توسط مدل‌های هوش مصنوعی خطری فوری نیست، اما گذار به استانداردهای جدید ضروری است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "4e3a8ed43e"
+  },
+  {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T18:51:03+00:00",
+   "origin": "TechCrunch",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "youtube-cuts-ai-music-revenue",
+   "topic_key": "ai-generated-music-monetization",
+   "already_reported": true,
+   "viral": 6,
+   "title_fa": "یوتیوب درآمد موسیقی‌های تماماً هوش مصنوعی را قطع می‌کند",
+   "one_liner_fa": "یوتیوب (YouTube) اعلام کرد که قطعات موسیقی تولیدشده به طور کامل توسط هوش مصنوعی دیگر سهمی از پرداخت‌های اشتراکی نخواهند داشت.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7a276583ac"
+  },
+  {
+   "title": "Why the Raspberry Pi 5 now costs three times its launch price",
+   "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+   "source": "Engadget",
+   "published": "2026-12-05T20:45:00+00:00",
+   "origin": "Engadget",
+   "summary": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/l-intro-1796136259.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/intro-1796136259.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/why-memory-costs-so-much-1796136261.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "hardware_chips",
+   "story_key": "raspberry-pi-price-surge-ai-ram",
+   "topic_key": "ai-hardware-supply-chain",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "جهش بیش از ۳ برابری قیمت رزبری پای ۵؛ قربانی غیرمنتظره تب هوش مصنوعی!",
+   "one_liner_fa": "به دلیل هجوم غول‌های هوش مصنوعی برای خرید رم و ایجاد کمبود شدید در بازار جهانی، قیمت برد محبوب رزبری‌پای ۵ (Raspberry Pi 5) به بیش از سه برابر قیمت اولیه رسیده است.",
+   "deep": {
+    "id": "5f6c6819e2",
+    "title_fa": "جهش بیش از ۳ برابری قیمت رزبری پای ۵؛ قربانی غیرمنتظره تب هوش مصنوعی!",
+    "summary_fa": "قیمت نسخه ۱۶ گیگابایتی رزبری پای ۵ (Raspberry Pi 5) که در ژانویه ۲۰۲۵ با قیمت ۱۲۰ دلار عرضه شده بود، با بیش از سه برابر افزایش به ۳۸۵ دلار رسیده است. علت اصلی این اتفاق، هجوم شرکت‌ها به ساخت دیتاسنترهای هوش مصنوعی و تغییر خطوط تولید حافظه‌سازان به سمت حافظه‌های پهن‌باند بالا (HBM) است که باعث افزایش هفت‌برابری قیمت رم‌های LPDDR4X شده است. از آنجا که رم این بردها لحیم شده و غیرقابل ارتقا است، بنیاد رزبری پای به کاربران پیشنهاد داده تنها به اندازه نیاز واقعی خود رم بخرند.",
+    "key_points_fa": [
+     "افزایش قیمت نسخه ۱۶ گیگابایت پای ۵ از ۱۲۰ دلار به ۳۸۵ دلار طی چهار مرحله افزایش پی‌درپی",
+     "افزایش قیمت سایر مدل‌ها: مدل ۸ گیگابایت به ۱۷۵ دلار و مدل ۴ گیگابایت به ۱۱۰ دلار (مدل ۱ گیگابایت پای ۴ همچنان ۳۵ دلار)",
+     "۷ برابر شدن قیمت حافظه LPDDR4X ظرف یک سال در بازار جهانی",
+     "تغییر تمرکز سازندگان حافظه به HBM که برای هر چیپ تقریباً ۳ برابر بیشتر ویفر سیلیکونی مصرف می‌کند",
+     "اعلام پایان عمر (End-of-life) حافظه‌های LPDDR4 توسط شرکت مایکرون (Micron) از ژوئن ۲۰۲۵",
+     "غیرقابل تعویض بودن رم به دلیل لحیم شدن آن روی بُرد و پیش‌بینی مدیرعامل مبنی بر ثبات قیمت‌ها تا سال ۲۰۲۸"
+    ],
+    "why_it_matters_fa": "این خبر نشان می‌دهد چگونه رونق هوش مصنوعی حتی کامپیوترهای کوچک و ارزان‌قیمت آموزشی را هم به شدت گران کرده و بازار گیک‌ها و دانشجویان را زیر فشار قرار داده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چرا رزبری پای دیگه ارزان نیست؟! تقصیر هوش مصنوعی چیه؟",
+      "hook_fa": "باورتون میشه کامپیوتر ۳۵ دلاری معروف الان نسخه جدیدش به ۳۸۵ دلار رسیده؟! مقصر اصلی دیتاسنترهای هوش مصنوعیه!",
+      "angle_fa": "روایت داستانی و مقایسه‌ای از تأثیر ناخواسته تب هوش مصنوعی روی قطعات کامپیوتری ارزان.",
+      "outline_fa": [
+       "معرفی تاریخچه رزبری پای و نماد ارزان بودن آن (۳۵ دلار از سال ۲۰۱۲)",
+       "نمایش قیمت ۳۸۵ دلاری فعلی برای نسخه ۱۶ گیگابایت",
+       "توضیح پشت‌پرده: مهاجرت کارخانه‌ها به تولید حافظه HBM برای پردازنده‌های هوش مصنوعی",
+       "توصیه خرید: رم بیشتر نخرید چون لحیم شده و قیمت‌ها فعلاً پایین نمی‌آید"
+      ],
+      "visual_tip_fa": "نمایش تصویر برد رزبری پای ۵، چیپ‌های رم لحیم شده روی برد و نمودار گرافیکی افزایش قیمت از ۱۲۰ به ۳۸۵ دلار."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "بحران حافظه؛ هوش مصنوعی چگونه رزبری پای را گران کرد؟",
+      "hook_fa": "اگر قصد خرید برد توسعه یا قطعات سخت‌افزاری دارید، دست نگه دارید و این پست را بخوانید.",
+      "angle_fa": "بررسی زنجیره تأمین سیلیکون و دلایل انفجار قیمت رم در بازار سخت‌افزار.",
+      "outline_fa": [
+       "اسلاید ۱: شوک قیمتی جدید رزبری پای ۵ و مقایسه قیمت‌ها",
+       "اسلاید ۲: مفهوم حافظه HBM و چرایی نیاز سیری‌ناپذیر تراشه‌های هوش مصنوعی به آن",
+       "اسلاید ۳: پایان تولید رم‌های LPDDR4 توسط شرکت‌هایی مثل Micron",
+       "اسلاید ۴: چرا نمی‌توانید رزبری پای ارزان بخرید و بعداً رم آن را ارتقا دهید؟",
+       "اسلاید ۵: راهکارها و مدل‌های اقتصادی‌تر برای پروژه‌های دانشجویی و گیک‌ها"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر ماکرو باکیفیت از برد Raspberry Pi 5 و ویفرهای سیلیکونی دیتاسنتر."
+     }
+    ],
+    "hashtags": [
+     "#رزبری_پای",
+     "#سخت_افزار",
+     "#هوش_مصنوعی",
+     "#RaspberryPi5",
+     "#تکنولوژی",
+     "#کامپیوتر",
+     "#RaspberryPi"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "5f6c6819e2"
+  },
+  {
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison",
+   "published": "2026-12-05T23:57:34+00:00",
+   "origin": "Simon Willison",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've ",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "datasette-agent-sqlite-ai",
+   "topic_key": "datasette-ecosystem",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "34ef841fbb"
+  },
+  {
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source": "Simon Willison",
+   "published": "2026-12-05T18:13:53+00:00",
+   "origin": "Simon Willison",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rece",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "openai-anthropic-crypto-joint-statement",
+   "topic_key": "ai-cryptography-crisis",
+   "already_reported": true,
+   "viral": 7,
+   "title_fa": "متن بیانیه مشترک اوپن‌ای‌آی و آنتروپیک درباره کشف رخنه در رمزنگاری اینترنت",
+   "one_liner_fa": "پژوهشگران اوپن‌ای‌آی و آنتروپیک در مدل‌های منتشرنشده خود ضعف‌های بنیادین در ریاضیات رمزنگاری اینترنت پیدا کرده‌اند که البته استانداردهای مدرن NIST را تحت تأثیر قرار نمی‌دهد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9ed20d42d1"
+  },
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "source": "anthropic.com",
+   "published": "2026-12-05T17:22:31+00:00",
+   "origin": "Hacker News",
+   "summary": "https://openai.com/index/joint-statement-recent-advances-cry...",
+   "lang": "en",
+   "signal": "Hacker News: 891 امتیاز، 653 کامنت",
+   "signal_value": 891,
+   "discussion_url": "https://news.ycombinator.com/item?id=50775641",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "openai-anthropic-crypto-joint-statement",
+   "topic_key": "ai-cryptography-crisis",
+   "already_reported": true,
+   "viral": 8,
+   "title_fa": "همکاری تاریخی اوپن‌ای‌آی و آنتروپیک برای مدیریت بحران رمزنگاری با هوش مصنوعی",
+   "one_liner_fa": "آنتروپیک و اوپن‌ای‌آی با انتشار بیانیه‌ای رسمی تأیید کردند پیشرفت‌های اخیر هوش مصنوعی ضعف‌هایی در زیرساخت‌های رمزنگاری اینترنت برملا کرده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cf520d8e4c"
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "source": "mistral.ai",
+   "published": "2026-12-05T15:38:36+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 324 امتیاز، 119 کامنت",
+   "signal_value": 324,
+   "discussion_url": "https://news.ycombinator.com/item?id=50774578",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-meetings-report_ZvzV6w.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-ship-code_2uFpNl.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-automate-find-cause-fix_pNzzP.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-model-customization_GQb6q.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-daily-summary_a01ey.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mistral.ai/_astro/graphic-vibe-data-analysis_1v0BzM.webp?dpl=6b133de55fb4ce41e6be4c81",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "mistral-vibe-launch",
+   "topic_key": "mistral-ai-agents",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "رونمایی میسترال از Vibe؛ ایجنت هوش مصنوعی برای پروژه‌های بزرگ برنامه‌نویسی",
+   "one_liner_fa": "شرکت میسترال (Mistral AI) از ابزار جدید خود به نام Mistral Vibe پرده برداشت؛ ایجنت هوشمندی که به صورت ویژه برای درک و کدنویسی در مخازن کد بسیار حجیم طراحی شده است.",
+   "deep": {
+    "id": "5e0b8e7384",
+    "title_fa": "رونمایی میسترال از Vibe؛ ایجنت هوش مصنوعی برای پروژه‌های بزرگ برنامه‌نویسی",
+    "summary_fa": "شرکت میسترال (Mistral AI) از محصول جدید خود به نام «وایب (Vibe)» رونمایی کرد؛ ایجنتی تخصصی که برای کار روی کدهای بسیار حجیم و پیچیده توسعه یافته است. وایب می‌تواند تسک‌های بلندمدت و نیازمند تحلیل عمیق را مدیریت کند، با ابزارهای سازمانی ادغام شود و خودش پچ‌های نرم‌افزاری، تست‌های رگرسیون و پول‌ریکوئست‌ها (Pull Requests) را بسازد. میسترال تمرکز ویژه‌ای روی حفظ حریم خصوصی داده‌ها داشته و امکان اجرای این ایجنت را در فضای ابری اختصاصی یا دیتاسنترهای داخلی شرکت‌ها فراهم کرده است.",
+    "key_points_fa": [
+     "معرفی ایجنت برنامه‌نویسی وایب (Vibe) توسط شرکت میسترال برای پایگاه‌های کدی حجیم (chonky codebases)",
+     "توانایی مدیریت تسک‌های پیچیده و بلندمدت و درک ساختار زیرساخت و لاگ‌ها",
+     "ارائه نمونه زنده از شناسایی آسیب‌پذیری بحرانی SSRF در AWS، نوشتن تست‌ها و ایجاد PR شماره ۴۸۱",
+     "امکان اجرای مدل‌های شخصی‌سازی‌شده (Fine-tuned) روی داده‌های بومی سازمان",
+     "تضمین ماندگاری و محرمانگی داده‌ها در کلاود یا دیتاسنتر اختصاصی کاربر"
+    ],
+    "why_it_matters_fa": "ابزارهای هوش مصنوعی کدنویسی در حال خروج از نقش چت‌بات‌های کمکی و ورود به قالب مهندسان نرم‌افزار خودکار هستند که مستقیماً روی امنیت و معماری سیستم اثر می‌گذارند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وایب میسترال؛ ایجنتی که برای پروژه‌ات پول‌ریکوئست می‌زند!",
+      "hook_fa": "میسترال یه هوش مصنوعی داده بیرون که دیگه بهت قطعه کد نمیده، خودش کل پروژه‌ت رو می‌خونه، باگ رو می‌گیره و PR می‌فرسته!",
+      "angle_fa": "مقایسه هوش مصنوعی چت‌محور (مثل ChatGPT) با ایجنت‌های نرم‌افزاری تمام‌عیار مثل Vibe.",
+      "outline_fa": [
+       "معرفی معضل کار با کدهای بزرگ برای ابزارهای هوش مصنوعی فعلی",
+       "نحوه عملکرد Vibe و دسترسی کامل به ابزارها و لاگ‌های سرور",
+       "بررسی مثال واقعی پچ امنیتی SSRF و ساخت پول‌ریکوئست خودکار",
+       "نتیجه‌گیری درباره آینده برنامه‌نویسی سازمانی و کنترل داده‌ها"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات‌های معرفی وب‌سایت میسترال، نمایش روند بررسی کد، تست‌ها و صفحه ساخت PR."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "Vibe چیست و چرا بازی برنامه‌نویسی سازمانی را عوض می‌کند؟",
+      "hook_fa": "آیا ایجنت‌های هوش مصنوعی جای توسعه‌دهنده‌های ارشد را می‌گیرند؟ بررسی Vibe از Mistral.",
+      "angle_fa": "راهنمای فنی اما ساده برای درک قابلیت‌های این ایجنت جدید میسترال.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی Mistral Vibe و مأموریت آن برای کدهای سنگین",
+       "اسلاید ۲: تفاوت ایجنت با چت‌بات معمولی (حل تسک‌های Long-horizon)",
+       "اسلاید ۳: مطالعه موردی رفع باگ امنیتی در AWS بدون دخالت مستقیم انسان",
+       "اسلاید ۴: موضوع حریم خصوصی و نگهداری دیتا در زیرساخت خودتان",
+       "اسلاید ۵: جمع‌بندی: آینده برنامه‌نویسی تیمی با حضور هوش مصنوعی"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهایی تمیز با تم مشکی-نارنجی میسترال و قطعه کدهای نمونه درج‌شده در وب‌سایت محصول."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#میسترال",
+     "#برنامه_نویسی",
+     "#MistralAI",
+     "#کدنویسی",
+     "#توسعه_دهنده",
+     "#MistralVibe"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "5e0b8e7384"
+  },
+  {
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "source": "lesswrong.com",
+   "published": "2026-12-05T20:43:01+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 274 امتیاز، 183 کامنت",
+   "signal_value": 274,
+   "discussion_url": "https://news.ycombinator.com/item?id=50777628",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "criticism-anthropic-ideals-lesswrong",
+   "topic_key": "anthropic-safety-scrutiny",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3cf354dfaa"
+  },
+  {
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "source": "int08h.com",
+   "published": "2026-12-05T17:37:21+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 218 امتیاز، 110 کامنت",
+   "signal_value": 218,
+   "discussion_url": "https://news.ycombinator.com/item?id=50775795",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "ai-breaks-p256-crypto",
+   "topic_key": "ai-cryptography-crisis",
+   "already_reported": true,
+   "viral": 6,
+   "title_fa": "تأیید متخصصان امنیت سایبری: رمزنگاری حیاتی اینترنت (P-256) رسماً شکست خورد",
+   "one_liner_fa": "تحلیل‌های فنی نشان می‌دهند که الگوریتم رمزنگاری پایه P-256 با پیشرفت‌های اخیر مدل‌های هوش مصنوعی دیگر امن نیست و تاریخ مصرفش به سر آمده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "550b528254"
+  },
+  {
+   "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "source": "eff.org",
+   "published": "2026-12-05T17:09:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 190 امتیاز، 45 کامنت",
+   "signal_value": 190,
+   "discussion_url": "https://news.ycombinator.com/item?id=50775540",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "policy_regulation",
+   "story_key": "us-congress-defense-vote-encryption-risk",
+   "topic_key": "encryption-backdoors-legislation",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "dd3c6474a2"
+  },
+  {
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "source": "latinamericanpost.com",
+   "published": "2026-12-05T21:20:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 155 امتیاز، 50 کامنت",
+   "signal_value": 155,
+   "discussion_url": "https://news.ycombinator.com/item?id=50777949",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "brazil-google-fake-ai-doctors",
+   "topic_key": "ai-health-scams",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "برزیل علیه پزشکان جعلی هوش مصنوعی؛ ارسال صورت‌حساب جریمه برای گوگل",
+   "one_liner_fa": "دولت برزیل گوگل (Google) را به خاطر انتشار گسترده ویدیوها و تبلیغات فریبکارانه پزشکی توسط کاراکترهای جعلی هوش مصنوعی در یوتیوب جریمه کرد.",
+   "deep": {
+    "id": "94cee7c058",
+    "title_fa": "برزیل علیه پزشکان جعلی هوش مصنوعی؛ ارسال صورت‌حساب جریمه برای گوگل",
+    "summary_fa": "کشور برزیل در پی انتشار گسترده ویدیوها و تبلیغات مرتبط با پزشکان قلابی ساخته‌شده توسط هوش مصنوعی در یوتیوب (YouTube)، دست به اقدام قانونی علیه گوگل (Google) زده است. این ماجرا بر مقابله با سوءاستفاده از چهره‌ها و آواتارهای ساختگی هوش مصنوعی که مشاوره‌های پزشکی نادرست ارائه می‌دهند تمرکز دارد. نهادهای برزیلی خواهان پاسخگویی و پرداخت خسارت از سوی این غول فناوری به دلیل عدم نظارت کافی شده‌اند.",
+    "key_points_fa": [
+     "اقدام قانونی مقامات برزیل علیه شرکت گوگل و پلتفرم یوتیوب",
+     "تمرکز پرونده بر مقابله با آواتارها و پزشکان قلابی تولیدشده با هوش مصنوعی (Fake AI Doctors)",
+     "مسئول دانستن پلتفرم‌ها در انتشار محتواهای کلاهبرداری و پزشکی گمراه‌کننده",
+     "عدم انتشار جزییات کامل و رقم ریالی صورت‌حساب در متن اولیه خبر"
+    ],
+    "why_it_matters_fa": "مسئولیت پلتفرم‌ها در انتشار دیپ‌فیک‌های بهداشتی و درمانی رو به افزایش است و زنگ خطری جدی درباره اعتماد به توصیه‌های پزشکی در شبکه‌های اجتماعی به حساب می‌آید.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "خطر پزشکان فیک هوش مصنوعی در یوتیوب!",
+      "hook_fa": "این دکتری که تو ویدیو بهت نسخه میده اصلاً وجود خارجی نداره و ساخته هوش مصنوعیه!",
+      "angle_fa": "هشدار عمومی در مورد دیپ‌فیک‌های پزشکی و جریمه شدن گوگل در برزیل.",
+      "outline_fa": [
+       "طرح موضوع دیپ‌فیک‌های درمانی و دارویی ساخته‌شده با AI",
+       "اقدام برزیل برای ارسال جریمه و صورت‌حساب به گوگل",
+       "نکاتی برای تشخیص محتوای پزشکی معتبر از آواتارهای جعلی هوش مصنوعی"
+      ],
+      "visual_tip_fa": "استفاده از آیکون‌های هشدار و تصاویر مفهومی آواتارهای پزشکی هوش مصنوعی همراه با لوگوی یوتیوب."
+     },
+     {
+      "format": "پست",
+      "title_fa": "هزینه سنگین جعل پزشکان با هوش مصنوعی برای گوگل",
+      "hook_fa": "وقتی هوش مصنوعی جان بیماران را به خطر می‌اندازد؛ پای گوگل به دادگاه باز شد.",
+      "angle_fa": "بررسی مسئولیت پلتفرم‌ها در برابر کلاهبرداری‌های بهداشتی ناشی از هوش مصنوعی مولد.",
+      "outline_fa": [
+       "توضیح شیوه سوءاستفاده کلاهبرداران از آواتارهای AI برای تبلیغ داروهای قلابی",
+       "شکایت و ارسال جریمه از سمت برزیل برای گوگل",
+       "چالش‌های فیلترینگ خودکار محتوای دیپ‌فیک در یوتیوب",
+       "پرسش از مخاطب درباره تجربه مواجهه با این ویدیوها"
+      ],
+      "visual_tip_fa": "ترکیب تصویر نمادین آواتار دکتر با زمینه دادگاه یا لوگوی گوگل/یوتیوب."
+     }
+    ],
+    "hashtags": [
+     "#گوگل",
+     "#یوتیوب",
+     "#دیپ_فیک",
+     "#هوش_مصنوعی",
+     "#امنیت_دیجیتال",
+     "#اخبار_تکنولوژی"
+    ],
+    "caution_fa": "متن تفصیلی این گزارش در منبع خالی بود و ارقام دقیق جریمه یا مفاد دادگاه در این متن نیامده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "94cee7c058"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
