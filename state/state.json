@@ -1090,7 +1090,36 @@
   "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m": "2026-12-07",
   "https://github.com/ActionRetro/nugget-linux": "2026-12-07",
   "https://twitter.com/ns123abc/status/2128911006709457268": "2026-12-07",
-  "https://00f.net/2026/12/04/minisign2": "2026-12-07"
+  "https://00f.net/2026/12/04/minisign2": "2026-12-07",
+  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": "2026-12-07",
+  "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing": "2026-12-07",
+  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes": "2026-12-07",
+  "https://engadget.com/2335099/why-its-important-to-change-pc-thermal-paste": "2026-12-07",
+  "https://engadget.com/2335037/what-is-screen-discoloration-fixes": "2026-12-07",
+  "https://engadget.com/2334902/never-buy-used-refurbished-psu-pc-part": "2026-12-07",
+  "https://engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences": "2026-12-07",
+  "https://engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset": "2026-12-07",
+  "https://engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute": "2026-12-07",
+  "https://engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using": "2026-12-07",
+  "https://engadget.com/2335031/ios-vs-android-security-differences": "2026-12-07",
+  "https://engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix": "2026-12-07",
+  "https://engadget.com/2334804/ways-make-old-ipad-feel-faster": "2026-12-07",
+  "https://engadget.com/2334619/iphone-duo-cool-apps-to-try": "2026-12-07",
+  "https://engadget.com/2334468/google-pixel-best-take-camera-feature": "2026-12-07",
+  "https://engadget.com/2334454/how-to-test-your-pc-power-supply": "2026-12-07",
+  "https://engadget.com/2334573/why-tvs-use-hdmi-not-displayport": "2026-12-07",
+  "https://engadget.com/2334483/how-google-maps-uses-ai-for-traffic": "2026-12-07",
+  "https://engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch": "2026-12-07",
+  "https://engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026": "2026-12-07",
+  "https://engadget.com/2334032/how-to-clear-cache-instagram": "2026-12-07",
+  "https://engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning": "2026-12-07",
+  "https://engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars": "2026-12-07",
+  "https://simonwillison.net/2026/Dec/6/datasette-apps": "2026-12-07",
+  "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": "2026-12-07",
+  "https://dogatekin.com/blog/zurich-cryptogram": "2026-12-07",
+  "https://blog.everstrike.io/mt-gox-repayment-timeline": "2026-12-07",
+  "https://ecdlp.live/": "2026-12-07",
+  "https://nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html": "2026-12-07"
  },
  "reported": [
   {
@@ -1554,6 +1583,30 @@
    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
    "title_fa": "اعتراف بزرگ مدیر پنگرام: ابزار تشخیص متن هوش مصنوعی ما بی‌نقص نیست!",
    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "title_fa": "رسوایی سیاسی-امنیتی انویدیا؛ مداخله وزیر بازرگانی آمریکا در پرونده قاچاق تراشه‌ها به چین",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "title_fa": "سقوط استارتاپ ۱۰۰ میلیون دلاری Anything؛ تب و تاب «وایب‌کدینگ» رو به افول است؟",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+   "title_fa": "رقیب متن‌باز و همه‌فن‌حریف DLSS انویدیا وارد میدان شد: افزایش فریم‌ریت روی همه کارت‌ها!",
+   "url": "https://engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "title_fa": "حمایت دادستان کل آمریکا از انویدیا: جرمی رخ نداده است",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes"
   }
  ],
  "telegram_chat_id": "925911315"

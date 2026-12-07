@@ -1,0 +1,867 @@
+{
+ "content": [
+  {
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "source": "newrepublic.com",
+   "published": "2026-12-06T20:21:36+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 449 امتیاز، 266 کامنت",
+   "signal_value": 449,
+   "discussion_url": "https://news.ycombinator.com/item?id=50787332",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/clashreport/status/2128520120754729271?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/Acyn/status/2128521225047790006?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/atrupar/status/2128516877869597100?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/a693001f6a2e03917b066fa60c1f099ffa2decb3.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/d63fa872e1c3c7fdcb4e0b6785abf75803738f59.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/ce79a522a748c0db153e9a01d74ec659e5feb06e.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/37fffeb264f371a2edea8f7c3dad23a6e90399f4.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "lutnick-nvidia-probe-fbi",
+   "topic_key": "nvidia-investigation-saga",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "رسوایی سیاسی-امنیتی انویدیا؛ مداخله وزیر بازرگانی آمریکا در پرونده قاچاق تراشه‌ها به چین",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهد مداخلات هاوارد لوتنیک در تحقیقات مربوط به پرونده انویدیا آن‌قدر بالا گرفته که معاونانش مستقیماً به اف‌بی‌آی پناه برده‌اند.",
+   "deep": {
+    "id": "9365393c5c",
+    "title_fa": "رسوایی سیاسی-امنیتی انویدیا؛ مداخله وزیر بازرگانی آمریکا در پرونده قاچاق تراشه‌ها به چین",
+    "summary_fa": "بر اساس گزارش CBS News، هاوارد لاتنیک، وزیر بازرگانی آمریکا، بارها در روند بررسی پرونده‌های قاچاق تراشه‌های پیشرفته انویدیا (Nvidia) به چین دخالت و مانع‌تراشی کرده است؛ اقدامی که باعث شد بازرسان پرونده در اقدامی کم‌سابقه شواهد خود را مستقیماً به اف‌بی‌آی (FBI) ارسال کنند. گزارش‌ها حاکی از آن است که حدود ۵۰ تا ۶۰ تحقیق پیرامون انویدیا به‌ویژه پرونده شرکت Megaspeed که میلیاردها دلار سرور خریداری کرده، متوقف شده است. جن‌سن هوانگ، مدیرعامل انویدیا، در جلسه استماع سنا شهادت داده که دونالد ترامپ و جی‌دی ونس پس از افشای رسوایی‌ها با او تماس گرفته و خواستار بازگشتش به این شرکت شده بودند.",
+    "key_points_fa": [
+     "اف‌بی‌آی (FBI) پس از نادیده گرفته شدن پرونده‌ها در وزارت بازرگانی، بررسی قاچاق میلیاردی تراشه‌های انویدیا را آغاز کرده است.",
+     "هاوارد لاتنیک و جفری کسلر متهم هستند بین ۵۰ تا ۶۰ تحقیق مربوط به صادرات غیرقانونی تراشه‌های انویدیا به چین را متوقف کرده‌اند.",
+     "شرکت Megaspeed که مدیرعاملش رابطه پنهانی با جن‌سن هوانگ داشته، حدود ۱۳ میلیارد دلار سرورهای انویدیا را خریداری کرده است.",
+     "جن‌سن هوانگ در جلسه استماع سنا اعتراف کرد که ترامپ و معاونش جی‌دی ونس با او تماس تلفنی داشته و قول حمایت همه‌جانبه داده بودند.",
+     "سخنگوی لاتنیک تمامی این اتهامات را کاملاً رد کرده و دروغین خوانده است."
+    ],
+    "why_it_matters_fa": "این اتفاق اوج پیوند خطرناک غول‌های هوش مصنوعی با بازی‌های سیاسی و امنیت ملی را نشان می‌دهد و می‌تواند بازار تراشه‌ها و انحصار انویدیا را وارد بحران حقوقی کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پشت‌پرده تماس ترامپ با مدیرعامل انویدیا و رسوایی قاچاق به چین",
+      "hook_fa": "پشت صحنه صنعت هوش مصنوعی کثیف‌تر از چیزیه که فکرش رو می‌کنید؛ پای FBI به انویدیا باز شد!",
+      "angle_fa": "بررسی تداخل غول سخت‌افزاری جهان با پرونده‌های امنیتی و نفوذ سیاسی برای فرار از قانون",
+      "outline_fa": [
+       "طرح موضوع قاچاق تراشه‌های هوش مصنوعی انویدیا به چین و ماجرای اف‌بی‌آی",
+       "افشای معامله ۱۳ میلیارد دلاری شرکت Megaspeed و ارتباط‌های پنهانی",
+       "پخش بریده ویدیو از جلسه استماع جن‌سن هوانگ در سنا درباره تماس‌های ترامپ",
+       "نتیجه‌گیری درباره آینده انحصار انویدیا در آمریکا"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوهای توییتر الصاق شده در خبر از جلسه استماع جن‌سن هوانگ در سنا همراه با عکس‌های خبری هاوارد لاتنیک و هوانگ."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "ماجرای سقوط اخلاقی در راس انویدیا؛ تراشه‌ها چگونه به چین رفتند؟",
+      "hook_fa": "پرونده ۱۳ میلیارد دلاری قاچاق تراشه که نزدیک بود مدیرعامل انویدیا را کله‌پا کند!",
+      "angle_fa": "بررسی اسناد و فکت‌های پرونده به شکل تایم‌لاین روایی و گام‌به‌گام",
+      "outline_fa": [
+       "اسلاید ۱: خلاصه شوکه‌کننده مداخله وزیر بازرگانی در کار بازرسان",
+       "اسلاید ۲: ماجرای شرکت مگاسپید و رابطه ادعایی جن‌سن هوانگ",
+       "اسلاید ۳: دور زدن تحریم‌های چین با محموله‌های میلیارد دلاری",
+       "اسلاید ۴: تماس ترامپ و معاونش برای بیمه کردن موقعیت هوانگ",
+       "اسلاید ۵: تاثیر این رسوایی بر آینده تحریم‌های تکنولوژی و انحصار چیپ‌ها"
+      ],
+      "visual_tip_fa": "استفاده از ترکیب گرافیکی ترامپ، هوانگ و نماد شرکت انویدیا روی تم تیره با برجسته‌سازی ارقام ۱۳ میلیارد دلار و ۵۰ پرونده مختومه."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#هوش_مصنوعی",
+     "#تکنولوژی",
+     "#Nvidia",
+     "#JensenHuang",
+     "#اخبار_تکنولوژی",
+     "#سخت_افزار"
+    ],
+    "caution_fa": "موضوع شامل اتهامات و گزارش‌های رسانه‌ای در جریان است و سخنگوی وزیر بازرگانی این ادعاها را تکذیب کرده است؛ بنابراین باید با برچسب ادعا و گزارش خبری بیان شود."
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "9365393c5c"
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T21:42:49+00:00",
+   "origin": "TechCrunch",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/01/7a9bd5727569147c3025b40e3775fc64.png?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "business_funding",
+   "story_key": "anything-ai-shuts-down",
+   "topic_key": "vibe-coding-market",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "سقوط استارتاپ ۱۰۰ میلیون دلاری Anything؛ تب و تاب «وایب‌کدینگ» رو به افول است؟",
+   "one_liner_fa": "استارتاپ کدنویسی حسی Anything با وجود ارزش‌گذاری ۱۰۰ میلیون دلاری، ابزار ساخت اپلیکیشن مبتنی بر هوش مصنوعی خود را خاموش کرد و کاربرانش را به رقیبش ریپلیت ارجاع داد.",
+   "deep": {
+    "id": "7e6dd98f87",
+    "title_fa": "سقوط استارتاپ ۱۰۰ میلیون دلاری Anything؛ تب و تاب «وایب‌کدینگ» رو به افول است؟",
+    "summary_fa": "استارتاپ Anything که در حوزه ساخت اپلیکیشن با هوش مصنوعی از طریق پرامپت متنی (معروف به وایب‌کدینگ / Vibe-coding) فعالیت می‌کرد، تنها یک سال پس از رسیدن به ارزش ۱۰۰ میلیون دلار سرویس خود را خاموش می‌کند. این پلتفرم ادیتور خود را در ۱۱ دسامبر از دسترس خارج کرده و تا ۴ ژانویه تمامی هاستینگ‌ها را متوقف می‌کند. این اتفاق پس از چالش‌های حقوقی این شرکت با اپل (Apple) و تعطیلی اخیر یک استارتاپ هندی دیگر در این حوزه رخ می‌دهد.",
+    "key_points_fa": [
+     "پلتفرم اپ‌ساز Anything با ارزش‌گذاری ۱۰۰ میلیون دلاری و جذب ۱۱ میلیون دلار سرمایه تعطیل شد.",
+     "ادیتور اپلیکیشن در ۱۱ دسامبر غیرفعال شده و میزبانی اپ‌ها از ۴ ژانویه ۲۰۲۷ قطع خواهد شد.",
+     "کاربران تا ۴ مارس مهلت دارند پروژه‌ها، پایگاه‌های داده و کدها را دانلود یا به رقیب آن Replit منتقل کنند.",
+     "این استارتاپ ۱.۵ میلیون کاربر داشت و در آغاز اعلام کرده بود به درآمد ۲ میلیون دلاری رسیده است.",
+     "این دومین شکست بزرگ استارتاپ‌های وایب‌کدینگ پس از تعطیلی استارتاپ Rocket در هند طی روزهای اخیر است."
+    ],
+    "why_it_matters_fa": "نشان می‌دهد که تب ساخت برنامه بدون کدنویسی (Vibe Coding) در بازار واقعی چقدر ناپایدار است و توسعه‌دهندگان باید مراقب انتخاب ابزارهای ابری برای کسب‌وکار خود باشند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "ترکیدن حباب وایب‌کدینگ؛ چرا پلتفرم ۱۰۰ میلیون دلاری خاموش شد؟",
+      "hook_fa": "اگه کل پروژه‌ت رو با هوش مصنوعی و این ابزار ساختی، بدو که فقط تا ماه بعد وقت داری نجاتش بدی!",
+      "angle_fa": "هشدار و تحلیل بیزینسی از پشت پرده ابزارهای کپی‌کارِ هوش مصنوعی که دوام نمی‌آورند",
+      "outline_fa": [
+       "معرفی وایب‌کدینگ و ماجرای پلتفرم پر سر و صدای Anything",
+       "اعلام ناگهانی تعطیلی با وجود جذب سرمایه ۱۰۰ میلیون دلاری و خرید دامنه ۲ میلیون دلاری",
+       "مشکلات پایداری بیزینس مدل در برابر رقبایی مثل Replit یا Lovable",
+       "درس مهم برای برنامه‌نویس‌ها: هیچ‌وقت کامل وابسته به ابزارهای ابری تازه تاسیس نشوید"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از ایمیل اخطار تعطیلی Anything و لوگوی پلتفرم، همراه با اسکرین‌ریکورد محیط برنامه‌سازی آن."
+     },
+     {
+      "format": "پست",
+      "title_fa": "مرگ زودهنگام یک غول هوش مصنوعی؛ پایان کار Anything",
+      "hook_fa": "۱۰۰ میلیون دلار ارزش‌گذاری، ۱.۵ میلیون کاربر و حالا هیچ!",
+      "angle_fa": "بررسی دلایل فنی و اقتصادی شکست ابزارهای ساخت سریع اپ با پرامپت",
+      "outline_fa": [
+       "بیان خبر تعطیلی و بازه زمانی خروج داده‌ها",
+       "بررسی درگیری‌های این شرکت با اپ‌استور اپل",
+       "رقابت فشرده با Cursor و Replit و کمبود مدل درآمدی پایدار",
+       "توصیه به مخاطبان برای بکاپ‌گیری از دارایی‌های دیجیتال"
+      ],
+      "visual_tip_fa": "طراحی اسلاید جذاب با تصویر سایت Anything.com که روی آن برچسب Shut Down خورده است."
+     }
+    ],
+    "hashtags": [
+     "#کدنویسی",
+     "#وایب_کدینگ",
+     "#هوش_مصنوعی",
+     "#استارتاپ",
+     "#برنامه_نویسی",
+     "#Replit",
+     "#VibeCoding"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "7e6dd98f87"
+  },
+  {
+   "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+   "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+   "source": "Engadget",
+   "published": "2026-12-07T00:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=xhzNx3seocQ",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=fIm5v-WK054",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=SWVHtzic_h0",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/intro-1795766522.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/how-apex-neural-rendering-compares-to-dlss-1795766524.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/anr-is-far-from-the-finished-article-1795766525.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/xhzNx3seocQ/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/fIm5v-WK054/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/SWVHtzic_h0/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "open-source-dlss-alternative",
+   "topic_key": "open-source-ai-graphics",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "رقیب متن‌باز و همه‌فن‌حریف DLSS انویدیا وارد میدان شد: افزایش فریم‌ریت روی همه کارت‌ها!",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "1825ed6bf3",
+    "title_fa": "رقیب متن‌باز و همه‌فن‌حریف DLSS انویدیا وارد میدان شد: افزایش فریم‌ریت روی همه کارت‌ها!",
+    "summary_fa": "شرکت Apex Compute نسخه بتای فناوری جدیدی به نام Apex Neural Rendering را به صورت متن‌باز (Open-Source) روی گیت‌هاب منتشر کرده که رقیب مستقیم فناوری فریم‌ژنریشن DLSS انویدیا (NVIDIA) به شمار می‌رود. ویژگی انقلابی این ابزار، عدم وابستگی به سخت‌افزار خاص است؛ به طوری که علاوه بر کارت‌های قدیمی‌تر انویدیا مثل GTX 16 و سری RTX 20، روی کارت‌های AMD، گرافیک مجتمع استیم‌دک (Steam Deck)، پردازنده‌های گرافیکی اینتل و حتی تراشه‌های M1 به بعد اپل نیز قابل اجراست.",
+    "key_points_fa": [
+     "پروژه Apex Neural Rendering (ANR) یک جایگزین متن‌باز و رایگان برای تولید فریم (Frame Generation) انویدیا است.",
+     "این ابزار به صورت بتا روی گیت‌هاب (GitHub) از طریق پلتفرم OptiScaler در دسترس قرار گرفته است.",
+     "برخلاف محدودیت انویدیا (که فریم‌ژنریشن را فقط به سری RTX 40 و 50 محدود کرده)، ANR روی کارت‌های سری GTX 16، RTX 20، کارت‌های AMD از سری RX 5000، پردازنده‌های اینتل Arc و اپل سیلیکون کار می‌کند.",
+     "بررسی رسانه Digital Foundry نشان داده که عملکرد این ابزار در بازی‌هایی مثل Spider-Man 2 حتی فریم بیشتری نسبت به DLSS تولید کرده است.",
+     "این فناوری هنوز بتا است و ممکن است در برخی صحنه‌ها یا متن‌های دوبعدی باگ‌های گرافیکی (Ghosting) داشته باشد."
+    ],
+    "why_it_matters_fa": "گیمرها بدون نیاز به خرید کارت‌های گرافیک فوق‌العاده گران‌قیمت نسل جدید، می‌توانند فریم‌ریت بازی‌های سنگین را روی سخت‌افزارهای قدیمی‌تر یا لپ‌تاپ‌های معمولی با هوش مصنوعی چند برابر کنند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "انویدیا رو دور بزن! دو برابر کردن اف‌پی‌اس بدون کارت گرافیک جدید",
+      "hook_fa": "انویدیا مجبورت می‌کنه کارت ۴۰ میلیونی بخری تا فریم اضافه بگیری؟ این نرم‌افزار رایگان کارت قدیمیت رو زنده می‌کنه!",
+      "angle_fa": "آموزشی و معرفی راه‌حل عملی برای نجات پی‌سی گیمرها با ابزار اوپن‌سورس جدید",
+      "outline_fa": [
+       "نمایش افت فریم بازی‌های جدید و انحصارطلبی فناوری DLSS 3 و 5",
+       "معرفی شاهکار اوپن‌سورس Apex Neural Rendering و لینک گیت‌هاب",
+       "پشتیبانی باورنکردنی از کارت‌های AMD، مک‌های اپل و سری GTX انویدیا",
+       "نمایش تفاوت فریم‌ریت در تست بازی مرد عنکبوتی ۲ به نقل از دیجیتال فاندری"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوهای یوتیوب Digital Foundry که مقایسه ساید‌بای‌ساید فریم‌ریت بازی Spider-Man 2 و Cyberpunk را نشان می‌دهد."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "راهنمای ابزار Apex Neural Rendering؛ قاتل انحصار انویدیا",
+      "hook_fa": "دیگه نیازی به خرید کارت گرافیک سری ۴۰ نداری!",
+      "angle_fa": "راهنمای فنی سبک و قابل فهم برای آشنایی با OptiScaler و کارت‌های پشتیبانی شده",
+      "outline_fa": [
+       "اسلاید ۱: معرفی ابزار ANR و دلیل جنجالی شدنش در دنیای گیم",
+       "اسلاید ۲: مقایسه با DLSS، FSR و XeSS (چرا این ابزار انقلابی است؟)",
+       "اسلاید ۳: لیست کارت‌هایی که پشتیبانی می‌شوند (از GTX 16 تا چیپ M1)",
+       "اسلاید ۴: معایب نسخه بتا (باگ‌های تصویری و گوستینگ)",
+       "اسلاید ۵: نحوه دسترسی و لینک دانلود از گیت‌هاب"
+      ],
+      "visual_tip_fa": "تصاویر مقایسه‌ای عملکرد کارت‌های گرافیک، بنچمارک اف‌پی‌اس و اسکرین‌شات از ریپازیتوری گیت‌هاب."
+     }
+    ],
+    "hashtags": [
+     "#گیمینگ",
+     "#انویدیا",
+     "#کارت_گرافیک",
+     "#DLSS",
+     "#اوپن_سورس",
+     "#گیمر_ایرانی",
+     "#هوش_مصنوعی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1825ed6bf3"
+  }
+ ],
+ "others": [
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T20:29:22+00:00",
+   "origin": "TechCrunch",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "attorney-general-defends-nvidia",
+   "topic_key": "nvidia-investigation-saga",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "حمایت دادستان کل آمریکا از انویدیا: جرمی رخ نداده است",
+   "one_liner_fa": "دادستان کل آمریکا تاد بلانچ با حضور در برنامه‌های تلویزیونی از انویدیا دفاع کرد و اعلام کرد این شرکت در پرونده‌های اخیر مرتکب هیچ جرمی نشده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2a38e38936"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T21:42:49+00:00",
+   "origin": "TechCrunch",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/01/7a9bd5727569147c3025b40e3775fc64.png?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "business_funding",
+   "story_key": "anything-ai-shuts-down",
+   "topic_key": "vibe-coding-market",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "سقوط استارتاپ ۱۰۰ میلیون دلاری Anything؛ تب و تاب «وایب‌کدینگ» رو به افول است؟",
+   "one_liner_fa": "استارتاپ کدنویسی حسی Anything با وجود ارزش‌گذاری ۱۰۰ میلیون دلاری، ابزار ساخت اپلیکیشن مبتنی بر هوش مصنوعی خود را خاموش کرد و کاربرانش را به رقیبش ریپلیت ارجاع داد.",
+   "deep": {
+    "id": "7e6dd98f87",
+    "title_fa": "سقوط استارتاپ ۱۰۰ میلیون دلاری Anything؛ تب و تاب «وایب‌کدینگ» رو به افول است؟",
+    "summary_fa": "استارتاپ Anything که در حوزه ساخت اپلیکیشن با هوش مصنوعی از طریق پرامپت متنی (معروف به وایب‌کدینگ / Vibe-coding) فعالیت می‌کرد، تنها یک سال پس از رسیدن به ارزش ۱۰۰ میلیون دلار سرویس خود را خاموش می‌کند. این پلتفرم ادیتور خود را در ۱۱ دسامبر از دسترس خارج کرده و تا ۴ ژانویه تمامی هاستینگ‌ها را متوقف می‌کند. این اتفاق پس از چالش‌های حقوقی این شرکت با اپل (Apple) و تعطیلی اخیر یک استارتاپ هندی دیگر در این حوزه رخ می‌دهد.",
+    "key_points_fa": [
+     "پلتفرم اپ‌ساز Anything با ارزش‌گذاری ۱۰۰ میلیون دلاری و جذب ۱۱ میلیون دلار سرمایه تعطیل شد.",
+     "ادیتور اپلیکیشن در ۱۱ دسامبر غیرفعال شده و میزبانی اپ‌ها از ۴ ژانویه ۲۰۲۷ قطع خواهد شد.",
+     "کاربران تا ۴ مارس مهلت دارند پروژه‌ها، پایگاه‌های داده و کدها را دانلود یا به رقیب آن Replit منتقل کنند.",
+     "این استارتاپ ۱.۵ میلیون کاربر داشت و در آغاز اعلام کرده بود به درآمد ۲ میلیون دلاری رسیده است.",
+     "این دومین شکست بزرگ استارتاپ‌های وایب‌کدینگ پس از تعطیلی استارتاپ Rocket در هند طی روزهای اخیر است."
+    ],
+    "why_it_matters_fa": "نشان می‌دهد که تب ساخت برنامه بدون کدنویسی (Vibe Coding) در بازار واقعی چقدر ناپایدار است و توسعه‌دهندگان باید مراقب انتخاب ابزارهای ابری برای کسب‌وکار خود باشند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "ترکیدن حباب وایب‌کدینگ؛ چرا پلتفرم ۱۰۰ میلیون دلاری خاموش شد؟",
+      "hook_fa": "اگه کل پروژه‌ت رو با هوش مصنوعی و این ابزار ساختی، بدو که فقط تا ماه بعد وقت داری نجاتش بدی!",
+      "angle_fa": "هشدار و تحلیل بیزینسی از پشت پرده ابزارهای کپی‌کارِ هوش مصنوعی که دوام نمی‌آورند",
+      "outline_fa": [
+       "معرفی وایب‌کدینگ و ماجرای پلتفرم پر سر و صدای Anything",
+       "اعلام ناگهانی تعطیلی با وجود جذب سرمایه ۱۰۰ میلیون دلاری و خرید دامنه ۲ میلیون دلاری",
+       "مشکلات پایداری بیزینس مدل در برابر رقبایی مثل Replit یا Lovable",
+       "درس مهم برای برنامه‌نویس‌ها: هیچ‌وقت کامل وابسته به ابزارهای ابری تازه تاسیس نشوید"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از ایمیل اخطار تعطیلی Anything و لوگوی پلتفرم، همراه با اسکرین‌ریکورد محیط برنامه‌سازی آن."
+     },
+     {
+      "format": "پست",
+      "title_fa": "مرگ زودهنگام یک غول هوش مصنوعی؛ پایان کار Anything",
+      "hook_fa": "۱۰۰ میلیون دلار ارزش‌گذاری، ۱.۵ میلیون کاربر و حالا هیچ!",
+      "angle_fa": "بررسی دلایل فنی و اقتصادی شکست ابزارهای ساخت سریع اپ با پرامپت",
+      "outline_fa": [
+       "بیان خبر تعطیلی و بازه زمانی خروج داده‌ها",
+       "بررسی درگیری‌های این شرکت با اپ‌استور اپل",
+       "رقابت فشرده با Cursor و Replit و کمبود مدل درآمدی پایدار",
+       "توصیه به مخاطبان برای بکاپ‌گیری از دارایی‌های دیجیتال"
+      ],
+      "visual_tip_fa": "طراحی اسلاید جذاب با تصویر سایت Anything.com که روی آن برچسب Shut Down خورده است."
+     }
+    ],
+    "hashtags": [
+     "#کدنویسی",
+     "#وایب_کدینگ",
+     "#هوش_مصنوعی",
+     "#استارتاپ",
+     "#برنامه_نویسی",
+     "#Replit",
+     "#VibeCoding"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "7e6dd98f87"
+  },
+  {
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T21:03:40+00:00",
+   "origin": "TechCrunch",
+   "summary": "This was probably inevitable.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "big_tech",
+   "story_key": "snl-parodies-jensen-huang-hearing",
+   "topic_key": "nvidia-investigation-saga",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "57f715b733"
+  },
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T20:29:22+00:00",
+   "origin": "TechCrunch",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "attorney-general-defends-nvidia",
+   "topic_key": "nvidia-investigation-saga",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "حمایت دادستان کل آمریکا از انویدیا: جرمی رخ نداده است",
+   "one_liner_fa": "دادستان کل آمریکا تاد بلانچ با حضور در برنامه‌های تلویزیونی از انویدیا دفاع کرد و اعلام کرد این شرکت در پرونده‌های اخیر مرتکب هیچ جرمی نشده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2a38e38936"
+  },
+  {
+   "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+   "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+   "source": "Engadget",
+   "published": "2026-12-07T00:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/l-intro-1795766522.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=xhzNx3seocQ",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=fIm5v-WK054",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=SWVHtzic_h0",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/intro-1795766522.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/how-apex-neural-rendering-compares-to-dlss-1795766524.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/this-open-source-alternative-could-give-nvidias-dlss-a-run-for-its-money/anr-is-far-from-the-finished-article-1795766525.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/xhzNx3seocQ/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/fIm5v-WK054/maxresdefault.jpg",
+     "origin": "youtube"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/SWVHtzic_h0/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "open-source-dlss-alternative",
+   "topic_key": "open-source-ai-graphics",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "رقیب متن‌باز و همه‌فن‌حریف DLSS انویدیا وارد میدان شد: افزایش فریم‌ریت روی همه کارت‌ها!",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "1825ed6bf3",
+    "title_fa": "رقیب متن‌باز و همه‌فن‌حریف DLSS انویدیا وارد میدان شد: افزایش فریم‌ریت روی همه کارت‌ها!",
+    "summary_fa": "شرکت Apex Compute نسخه بتای فناوری جدیدی به نام Apex Neural Rendering را به صورت متن‌باز (Open-Source) روی گیت‌هاب منتشر کرده که رقیب مستقیم فناوری فریم‌ژنریشن DLSS انویدیا (NVIDIA) به شمار می‌رود. ویژگی انقلابی این ابزار، عدم وابستگی به سخت‌افزار خاص است؛ به طوری که علاوه بر کارت‌های قدیمی‌تر انویدیا مثل GTX 16 و سری RTX 20، روی کارت‌های AMD، گرافیک مجتمع استیم‌دک (Steam Deck)، پردازنده‌های گرافیکی اینتل و حتی تراشه‌های M1 به بعد اپل نیز قابل اجراست.",
+    "key_points_fa": [
+     "پروژه Apex Neural Rendering (ANR) یک جایگزین متن‌باز و رایگان برای تولید فریم (Frame Generation) انویدیا است.",
+     "این ابزار به صورت بتا روی گیت‌هاب (GitHub) از طریق پلتفرم OptiScaler در دسترس قرار گرفته است.",
+     "برخلاف محدودیت انویدیا (که فریم‌ژنریشن را فقط به سری RTX 40 و 50 محدود کرده)، ANR روی کارت‌های سری GTX 16، RTX 20، کارت‌های AMD از سری RX 5000، پردازنده‌های اینتل Arc و اپل سیلیکون کار می‌کند.",
+     "بررسی رسانه Digital Foundry نشان داده که عملکرد این ابزار در بازی‌هایی مثل Spider-Man 2 حتی فریم بیشتری نسبت به DLSS تولید کرده است.",
+     "این فناوری هنوز بتا است و ممکن است در برخی صحنه‌ها یا متن‌های دوبعدی باگ‌های گرافیکی (Ghosting) داشته باشد."
+    ],
+    "why_it_matters_fa": "گیمرها بدون نیاز به خرید کارت‌های گرافیک فوق‌العاده گران‌قیمت نسل جدید، می‌توانند فریم‌ریت بازی‌های سنگین را روی سخت‌افزارهای قدیمی‌تر یا لپ‌تاپ‌های معمولی با هوش مصنوعی چند برابر کنند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "انویدیا رو دور بزن! دو برابر کردن اف‌پی‌اس بدون کارت گرافیک جدید",
+      "hook_fa": "انویدیا مجبورت می‌کنه کارت ۴۰ میلیونی بخری تا فریم اضافه بگیری؟ این نرم‌افزار رایگان کارت قدیمیت رو زنده می‌کنه!",
+      "angle_fa": "آموزشی و معرفی راه‌حل عملی برای نجات پی‌سی گیمرها با ابزار اوپن‌سورس جدید",
+      "outline_fa": [
+       "نمایش افت فریم بازی‌های جدید و انحصارطلبی فناوری DLSS 3 و 5",
+       "معرفی شاهکار اوپن‌سورس Apex Neural Rendering و لینک گیت‌هاب",
+       "پشتیبانی باورنکردنی از کارت‌های AMD، مک‌های اپل و سری GTX انویدیا",
+       "نمایش تفاوت فریم‌ریت در تست بازی مرد عنکبوتی ۲ به نقل از دیجیتال فاندری"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوهای یوتیوب Digital Foundry که مقایسه ساید‌بای‌ساید فریم‌ریت بازی Spider-Man 2 و Cyberpunk را نشان می‌دهد."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "راهنمای ابزار Apex Neural Rendering؛ قاتل انحصار انویدیا",
+      "hook_fa": "دیگه نیازی به خرید کارت گرافیک سری ۴۰ نداری!",
+      "angle_fa": "راهنمای فنی سبک و قابل فهم برای آشنایی با OptiScaler و کارت‌های پشتیبانی شده",
+      "outline_fa": [
+       "اسلاید ۱: معرفی ابزار ANR و دلیل جنجالی شدنش در دنیای گیم",
+       "اسلاید ۲: مقایسه با DLSS، FSR و XeSS (چرا این ابزار انقلابی است؟)",
+       "اسلاید ۳: لیست کارت‌هایی که پشتیبانی می‌شوند (از GTX 16 تا چیپ M1)",
+       "اسلاید ۴: معایب نسخه بتا (باگ‌های تصویری و گوستینگ)",
+       "اسلاید ۵: نحوه دسترسی و لینک دانلود از گیت‌هاب"
+      ],
+      "visual_tip_fa": "تصاویر مقایسه‌ای عملکرد کارت‌های گرافیک، بنچمارک اف‌پی‌اس و اسکرین‌شات از ریپازیتوری گیت‌هاب."
+     }
+    ],
+    "hashtags": [
+     "#گیمینگ",
+     "#انویدیا",
+     "#کارت_گرافیک",
+     "#DLSS",
+     "#اوپن_سورس",
+     "#گیمر_ایرانی",
+     "#هوش_مصنوعی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1825ed6bf3"
+  },
+  {
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "source": "newrepublic.com",
+   "published": "2026-12-06T20:21:36+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 449 امتیاز، 266 کامنت",
+   "signal_value": 449,
+   "discussion_url": "https://news.ycombinator.com/item?id=50787332",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/clashreport/status/2128520120754729271?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/Acyn/status/2128521225047790006?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    },
+    {
+     "kind": "embed",
+     "url": "https://x.com/atrupar/status/2128516877869597100?ref_src=twsrc%5Etfw",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/a693001f6a2e03917b066fa60c1f099ffa2decb3.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/d63fa872e1c3c7fdcb4e0b6785abf75803738f59.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/ce79a522a748c0db153e9a01d74ec659e5feb06e.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.newrepublic.com/37fffeb264f371a2edea8f7c3dad23a6e90399f4.jpeg?auto=format&fit=crop&crop=faces&ar=3%3A2&ixlib=react-9.11.0&q=65&w=768&dpr=5",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "lutnick-nvidia-probe-fbi",
+   "topic_key": "nvidia-investigation-saga",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "رسوایی سیاسی-امنیتی انویدیا؛ مداخله وزیر بازرگانی آمریکا در پرونده قاچاق تراشه‌ها به چین",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهد مداخلات هاوارد لوتنیک در تحقیقات مربوط به پرونده انویدیا آن‌قدر بالا گرفته که معاونانش مستقیماً به اف‌بی‌آی پناه برده‌اند.",
+   "deep": {
+    "id": "9365393c5c",
+    "title_fa": "رسوایی سیاسی-امنیتی انویدیا؛ مداخله وزیر بازرگانی آمریکا در پرونده قاچاق تراشه‌ها به چین",
+    "summary_fa": "بر اساس گزارش CBS News، هاوارد لاتنیک، وزیر بازرگانی آمریکا، بارها در روند بررسی پرونده‌های قاچاق تراشه‌های پیشرفته انویدیا (Nvidia) به چین دخالت و مانع‌تراشی کرده است؛ اقدامی که باعث شد بازرسان پرونده در اقدامی کم‌سابقه شواهد خود را مستقیماً به اف‌بی‌آی (FBI) ارسال کنند. گزارش‌ها حاکی از آن است که حدود ۵۰ تا ۶۰ تحقیق پیرامون انویدیا به‌ویژه پرونده شرکت Megaspeed که میلیاردها دلار سرور خریداری کرده، متوقف شده است. جن‌سن هوانگ، مدیرعامل انویدیا، در جلسه استماع سنا شهادت داده که دونالد ترامپ و جی‌دی ونس پس از افشای رسوایی‌ها با او تماس گرفته و خواستار بازگشتش به این شرکت شده بودند.",
+    "key_points_fa": [
+     "اف‌بی‌آی (FBI) پس از نادیده گرفته شدن پرونده‌ها در وزارت بازرگانی، بررسی قاچاق میلیاردی تراشه‌های انویدیا را آغاز کرده است.",
+     "هاوارد لاتنیک و جفری کسلر متهم هستند بین ۵۰ تا ۶۰ تحقیق مربوط به صادرات غیرقانونی تراشه‌های انویدیا به چین را متوقف کرده‌اند.",
+     "شرکت Megaspeed که مدیرعاملش رابطه پنهانی با جن‌سن هوانگ داشته، حدود ۱۳ میلیارد دلار سرورهای انویدیا را خریداری کرده است.",
+     "جن‌سن هوانگ در جلسه استماع سنا اعتراف کرد که ترامپ و معاونش جی‌دی ونس با او تماس تلفنی داشته و قول حمایت همه‌جانبه داده بودند.",
+     "سخنگوی لاتنیک تمامی این اتهامات را کاملاً رد کرده و دروغین خوانده است."
+    ],
+    "why_it_matters_fa": "این اتفاق اوج پیوند خطرناک غول‌های هوش مصنوعی با بازی‌های سیاسی و امنیت ملی را نشان می‌دهد و می‌تواند بازار تراشه‌ها و انحصار انویدیا را وارد بحران حقوقی کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پشت‌پرده تماس ترامپ با مدیرعامل انویدیا و رسوایی قاچاق به چین",
+      "hook_fa": "پشت صحنه صنعت هوش مصنوعی کثیف‌تر از چیزیه که فکرش رو می‌کنید؛ پای FBI به انویدیا باز شد!",
+      "angle_fa": "بررسی تداخل غول سخت‌افزاری جهان با پرونده‌های امنیتی و نفوذ سیاسی برای فرار از قانون",
+      "outline_fa": [
+       "طرح موضوع قاچاق تراشه‌های هوش مصنوعی انویدیا به چین و ماجرای اف‌بی‌آی",
+       "افشای معامله ۱۳ میلیارد دلاری شرکت Megaspeed و ارتباط‌های پنهانی",
+       "پخش بریده ویدیو از جلسه استماع جن‌سن هوانگ در سنا درباره تماس‌های ترامپ",
+       "نتیجه‌گیری درباره آینده انحصار انویدیا در آمریکا"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوهای توییتر الصاق شده در خبر از جلسه استماع جن‌سن هوانگ در سنا همراه با عکس‌های خبری هاوارد لاتنیک و هوانگ."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "ماجرای سقوط اخلاقی در راس انویدیا؛ تراشه‌ها چگونه به چین رفتند؟",
+      "hook_fa": "پرونده ۱۳ میلیارد دلاری قاچاق تراشه که نزدیک بود مدیرعامل انویدیا را کله‌پا کند!",
+      "angle_fa": "بررسی اسناد و فکت‌های پرونده به شکل تایم‌لاین روایی و گام‌به‌گام",
+      "outline_fa": [
+       "اسلاید ۱: خلاصه شوکه‌کننده مداخله وزیر بازرگانی در کار بازرسان",
+       "اسلاید ۲: ماجرای شرکت مگاسپید و رابطه ادعایی جن‌سن هوانگ",
+       "اسلاید ۳: دور زدن تحریم‌های چین با محموله‌های میلیارد دلاری",
+       "اسلاید ۴: تماس ترامپ و معاونش برای بیمه کردن موقعیت هوانگ",
+       "اسلاید ۵: تاثیر این رسوایی بر آینده تحریم‌های تکنولوژی و انحصار چیپ‌ها"
+      ],
+      "visual_tip_fa": "استفاده از ترکیب گرافیکی ترامپ، هوانگ و نماد شرکت انویدیا روی تم تیره با برجسته‌سازی ارقام ۱۳ میلیارد دلار و ۵۰ پرونده مختومه."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#هوش_مصنوعی",
+     "#تکنولوژی",
+     "#Nvidia",
+     "#JensenHuang",
+     "#اخبار_تکنولوژی",
+     "#سخت_افزار"
+    ],
+    "caution_fa": "موضوع شامل اتهامات و گزارش‌های رسانه‌ای در جریان است و سخنگوی وزیر بازرگانی این ادعاها را تکذیب کرده است؛ بنابراین باید با برچسب ادعا و گزارش خبری بیان شود."
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "9365393c5c"
+  },
+  {
+   "title": "Cracking the cryptogram in a Zürich law firm's window",
+   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "source": "dogatekin.com",
+   "published": "2026-12-06T16:20:37+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 430 امتیاز، 69 کامنت",
+   "signal_value": 430,
+   "discussion_url": "https://news.ycombinator.com/item?id=50785014",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "zurich-law-firm-cryptogram-cracked",
+   "topic_key": "cryptography-puzzles",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "32ac7149ee"
+  },
+  {
+   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "source": "blog.everstrike.io",
+   "published": "2026-12-06T14:28:54+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 261 امتیاز، 179 کامنت",
+   "signal_value": 261,
+   "discussion_url": "https://news.ycombinator.com/item?id=50784058",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "mt-gox-creditor-payouts-12-years",
+   "topic_key": "crypto-history",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "186ec0b565"
+  },
+  {
+   "title": "How fast can you break an elliptic curve?",
+   "url": "https://ecdlp.live/",
+   "source": "ecdlp.live",
+   "published": "2026-12-06T17:44:04+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 224 امتیاز، 66 کامنت",
+   "signal_value": 224,
+   "discussion_url": "https://news.ycombinator.com/item?id=50785772",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "elliptic-curve-breaking-speed",
+   "topic_key": "quantum-cryptography-transition",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0d84139e19"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
