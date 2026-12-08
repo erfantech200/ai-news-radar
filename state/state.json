@@ -1,102 +1,5 @@
 {
  "seen": {
-  "https://openai.com/business/learn/connected-intelligence-for-in-house-legal": "2026-11-24",
-  "https://openai.com/business/customer-stories/richpanel-ai-customer-support": "2026-11-24",
-  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": "2026-11-24",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders": "2026-11-24",
-  "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks": "2026-11-24",
-  "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps": "2026-11-24",
-  "https://blog.google/products-and-platforms/products/photos/google-photo-tools-holiday-season-2026": "2026-11-24",
-  "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls": "2026-11-24",
-  "https://huggingface.co/blog/allenai/robotrack": "2026-11-24",
-  "https://huggingface.co/blog/agentic-evals": "2026-11-24",
-  "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo": "2026-11-24",
-  "https://technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument": "2026-11-24",
-  "https://engadget.com/2320290/discontinued-airtags-still-serve-purpose": "2026-11-24",
-  "https://engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau": "2026-11-24",
-  "https://engadget.com/2325800/gta-6-player-gets-social-ban-on-psn-after-sending-a-photo-of-in-game-nudity": "2026-11-24",
-  "https://engadget.com/2325713/grand-theft-auto": "2026-11-24",
-  "https://engadget.com/2325684/anthropic-softens-its-data-retention-policy-for-mythos-and-fable-model-use": "2026-11-24",
-  "https://engadget.com/2325655/nvidia-jensen-huang-will-testify-publlicly-before-senators-on-december-3": "2026-11-24",
-  "https://engadget.com/2325643/the-infamous-gta-6-hacker-has-been-released-after-pleading-guilty": "2026-11-24",
-  "https://engadget.com/2320288/how-to-connect-bluetooth-headphones-xbox-series-x": "2026-11-24",
-  "https://engadget.com/2325598/kodak-slidetag-combines-a-digital-photo-frame-and-an-airtag": "2026-11-24",
-  "https://engadget.com/2320286/underrated-smart-rings-more-affordable-oura-ring-5": "2026-11-24",
-  "https://engadget.com/2325472/uber-now-lets-riders-request-drivers-who-are-recording-their-trips": "2026-11-24",
-  "https://engadget.com/2320174/how-to-clear-cache-fire-tv": "2026-11-24",
-  "https://engadget.com/2325384/samsung-odyssey-g6-g60h-is-the-worlds-first-1100hz-gaming-monitor": "2026-11-24",
-  "https://engadget.com/2320284/how-block-ai-slop-spam-social-media-platforms": "2026-11-24",
-  "https://engadget.com/2320283/important-home-security-camera-features": "2026-11-24",
-  "https://engadget.com/2325245/google-is-finally-retiring-the-nest-app-early-next-year": "2026-11-24",
-  "https://engadget.com/2320282/pros-cons-wearing-fitbit-ankle": "2026-11-24",
-  "https://engadget.com/2321531/what-green-flasing-light-roku-remote-telling-you": "2026-11-24",
-  "https://engadget.com/2325111/two-states-sue-spacex-over-sexually-explicit-grok-deepfakes": "2026-11-24",
-  "https://engadget.com/2320280/what-is-apple-homepod-sound-glow": "2026-11-24",
-  "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director": "2026-11-24",
-  "https://cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html": "2026-11-24",
-  "https://ladybird.org/posts/alpha": "2026-11-24",
-  "https://z.ai/blog/glm-5.4": "2026-11-24",
-  "https://twitter.com/ylecun/status/2124550037912920090": "2026-11-24",
-  "https://arm.jonpalmisc.com/": "2026-11-24",
-  "https://github.com/glushchenko/fsnotes/discussions/2056": "2026-11-24",
-  "https://micjm.com/blog/yes-17m-lines-of-lean-is-a-lot": "2026-11-24",
-  "https://blog.kagi.com/kagi-mail-public-beta": "2026-11-24",
-  "https://github.com/os6/nospeaker": "2026-11-24",
-  "https://blogs.gentoo.org/mgorny/2026/10/27/the-next-circle-of-security-hell": "2026-11-24",
-  "https://reddit.com/r/GamingLeaksAndRumours/comments/1y3jzqe/cyberleek_posted_the_gta_6_xbox_build_executable": "2026-11-24",
-  "https://facebook.com/shugvermonte/posts/the-deflock-america-group-with-over-840k-members-has-been-suspended-by-meta-what/10165140280736049": "2026-11-24",
-  "https://github.com/mikuta0407/win4wine": "2026-11-24",
-  "https://pengowray.github.io/riemann-zeta-proof-visualizer": "2026-11-24",
-  "https://pequalnp.com/": "2026-11-24",
-  "https://ias.edu/sites/default/files/library/UsefulnessHarpers.pdf": "2026-11-24",
-  "https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom": "2026-11-24",
-  "https://nyx.net/": "2026-11-24",
-  "https://openai.com/index/introducing-shirudo": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal": "2026-11-24",
-  "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist": "2026-11-24",
-  "https://engadget.com/2320620/dism-commands-for-windows-system-image-repair": "2026-11-24",
-  "https://engadget.com/2320296/apple-magic-mouse-biggest-downsides": "2026-11-24",
-  "https://engadget.com/2320294/reasons-android-phone-icons-wont-move-fix": "2026-11-24",
-  "https://engadget.com/2320292/what-do-with-old-discontinued-mac-pro": "2026-11-24",
-  "https://engadget.com/2315527/can-you-fix-a-scratched-cd": "2026-11-24",
-  "https://simonwillison.net/2026/Nov/23/glm-54": "2026-11-24",
-  "https://simonwillison.net/2026/Nov/23/ladybird": "2026-11-24",
-  "https://stalw.art/blog/microsoft-exchange-replacement": "2026-11-24",
-  "https://github.com/anthropics/formal-math/tree/main/vp-vnp": "2026-11-24",
-  "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal": "2026-11-24",
-  "https://github.com/zed-industries/gpui": "2026-11-24",
-  "https://bored.com/": "2026-11-24",
-  "https://jola.dev/posts/you-cant-afford-ssh-keys-disk": "2026-11-24",
-  "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/expanding-london-home-kings-cross": "2026-11-24",
-  "https://engadget.com/2326351/grand-theft-auto-6-is-the-biggest-playstation-launch-of-all-time": "2026-11-24",
-  "https://engadget.com/2326288/openai-employee-recorded-meetings-allegedly-affiliated-saudi-government": "2026-11-24",
-  "https://engadget.com/2325316/honor-teams-up-with-cinema-camera-maker-arri-on-the-magic-9-pro-max": "2026-11-24",
-  "https://engadget.com/2326238/apple-confirms-ted-lasso-will-return-for-season-5": "2026-11-24",
-  "https://simonwillison.net/2026/Nov/24/datasette-charts": "2026-11-24",
-  "https://simonwillison.net/2026/Nov/24/datasette-agent": "2026-11-24",
-  "https://governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription": "2026-11-24",
-  "https://fzakaria.com/2026/11/23/2035-came-early": "2026-11-24",
-  "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html": "2026-11-24",
-  "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia": "2026-11-24",
-  "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF": "2026-11-24",
-  "https://huggingface.co/papers/2611.29897": "2026-11-24",
-  "https://huggingface.co/papers/2611.31201": "2026-11-24",
-  "https://huggingface.co/papers/2611.30662": "2026-11-24",
-  "https://huggingface.co/papers/2611.30013": "2026-11-24",
-  "https://huggingface.co/papers/2611.30989": "2026-11-24",
-  "https://huggingface.co/papers/2611.29338": "2026-11-24",
-  "https://huggingface.co/papers/2611.30898": "2026-11-24",
   "https://openai.com/index/searching-for-distant-planets-with-astra": "2026-11-25",
   "https://openai.com/business/customer-stories/intentful-dots": "2026-11-25",
   "https://openai.com/business/customer-stories/ifood": "2026-11-25",
@@ -1139,123 +1042,23 @@
   "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally": "2026-12-08",
   "https://twitter.com/__alpoge__/status/2130080183470411888": "2026-12-08",
   "https://arxiv.org/abs/2612.07426": "2026-12-08",
-  "https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": "2026-12-08"
+  "https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": "2026-12-08",
+  "https://huggingface.co/blog/ssh-post-quantum": "2026-12-09",
+  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": "2026-12-09",
+  "https://engadget.com/2335545/how-to-get-better-chatgpt-results": "2026-12-09",
+  "https://engadget.com/2336019/commodore-callback-8020-review": "2026-12-09",
+  "https://engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams": "2026-12-09",
+  "https://engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages": "2026-12-09",
+  "https://news.ycombinator.com/item?id=50805617": "2026-12-09",
+  "https://mrbruh.com/zoom": "2026-12-09",
+  "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false": "2026-12-09",
+  "https://huggingface.co/papers/2612.11222": "2026-12-09",
+  "https://huggingface.co/papers/2612.11007": "2026-12-09",
+  "https://huggingface.co/papers/2612.02290": "2026-12-09",
+  "https://huggingface.co/papers/2612.11533": "2026-12-09",
+  "https://huggingface.co/papers/2612.10531": "2026-12-09"
  },
  "reported": [
-  {
-   "date": "2026-12-04",
-   "title": "Meta won't rule out a phone-like device for Muse AI",
-   "title_fa": "متا ساخت دستگاهی شبیه به گوشی را برای هوش مصنوعی Muse رد نمی‌کند",
-   "url": "https://engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Introducing MiniMax M4",
-   "title_fa": "انتشار ریپازیتوری مدل جدید MiniMax M4 در گیت‌هاب",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
-   "title_fa": "گوگل از مدل پزشکی پیشرفته MedGemma 2 با قابلیت اجرای کاملاً آفلاین رونمایی کرد",
-   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "title_fa": "رونمایی از Molmo 3؛ هوش مصنوعی که دنیا را سه‌بعدی می‌بیند و درک می‌کند",
-   "url": "https://huggingface.co/blog/allenai/molmo3"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "title_fa": "مرورگر جدید Dew؛ وارث هوشمند مرورگر در حال مرگ Arc با ایجنت‌های اختصاصی",
-   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Cloudflare will be fully post-quantum in 2027",
-   "title_fa": "گام بزرگ کلودفلر: زیرساخت اینترنت تا سال ۲۰۲۷ در برابر کامپیوترهای کوانتومی نفوذناپذیر می‌شود",
-   "url": "https://blog.cloudflare.com/project-quantum-leap"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "title_fa": "افشاگری هوانگ در کنگره: چرا انویدیا ارسال تراشه به دیتاسنتر مالزی را قطع کرد؟",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Prelude 9B open European model",
-   "title_fa": "عرضه Prelude 9B؛ مدل زبانی متن‌باز و مستقل اروپا برای رقابت با غول‌های فناوری",
-   "url": "https://openeurollm.eu/blog/prelude-announcement"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "How Far Behind Are Open-Weight Models?",
-   "title_fa": "تحلیل تخصصی سباستین راشکا: مدل‌های متن‌باز واقعاً چقدر از هوش مصنوعی‌های اختصاصی عقب‌ترند؟",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "title_fa": "قابلیت جدید ای‌پی‌آی جمینای: تغییر دستورات و ابزارها وسط مکالمه!",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "title_fa": "آرامش قبل از طوفان؟ بازار اجاره گرافیک‌های هوش مصنوعی هنوز سقوط نکرده است",
-   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "title_fa": "استارتاپ Aikido با ارزش ۴ میلیارد دلار باارزش‌ترین یونیکورن امنیت سایبری اروپا شد",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Plaud One review: AI earbuds (almost) done right",
-   "title_fa": "بررسی ایرباد هوش مصنوعی Plaud One؛ بالاخره یک پوشیدنی هوش مصنوعی واقعاً کاربردی!",
-   "url": "https://engadget.com/2331559/plaud-one-review"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "title_fa": "شاهکار جدید در اجرای محلی: مدل ۷۴۸ میلیاردی دیپ‌سیک روی یک کارت گرافیک RTX 4090!",
-   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "title_fa": "انتشار رسمی مدل Qwen 4؛ پرچم‌دار چندحالته علی‌بابا برای اجرا روی سیستم‌های محلی",
-   "url": "https://huggingface.co/blog/qwen4"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "title_fa": "جلسه جنجالی سنا علیه مدیرعامل انویدیا: هوانگ زیر تیغ اتهام قاچاق تراشه به چین!",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Redmond WA Police secretly implemented AI mass surveillance",
-   "title_fa": "جنجال ادعای نظارت جمعی مخفیانه پلیس واشنگتن با هوش مصنوعی",
-   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "title_fa": "چرخش استارتاپ‌های کدنویسی هوش مصنوعی به سمت تبلیغات خودکار و خطر انفجار اسپم در وب!",
-   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Post-quantum key exchange in Tailscale v1.106",
-   "title_fa": "رمزنگاری پسا-کوانتومی به شبکه امن Tailscale اضافه شد",
-   "url": "https://tailscale.com/blog/pqc-key-exchange"
-  },
   {
    "date": "2026-12-05",
    "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
@@ -1621,6 +1424,24 @@
    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
    "title_fa": "ادعای اثبات حدس‌های بزرگ نظریه اعداد: شوک جدید به جامعه ریاضیات جهان",
    "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "WhatsApp adds 'Scam Alert' feature that can flag fraudulent messages",
+   "title_fa": "قابلیت جدید واتساپ: شناسایی پیام‌های کلاهبرداری با هوش مصنوعی بدون نقض حریم خصوصی",
+   "url": "https://engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "title_fa": "کشف آسیب‌پذیری خطرناک روز-صفر در زوم با کمک هوش مصنوعی",
+   "url": "https://mrbruh.com/zoom"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Meta will alert parents if their teens interact with an Instagram account tied to sextortion scams",
+   "title_fa": "هشدار جدید اینستاگرام به والدین در مورد کلاهبرداری‌های باج‌گیری جنسی از نوجوانان",
+   "url": "https://engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams"
   }
  ],
  "telegram_chat_id": "925911315"

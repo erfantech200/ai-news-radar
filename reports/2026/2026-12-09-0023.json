@@ -1,0 +1,834 @@
+{
+ "content": [
+  {
+   "title": "WhatsApp adds 'Scam Alert' feature that can flag fraudulent messages",
+   "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+   "source": "Engadget",
+   "published": "2026-12-08T05:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "The feature relies on an on-device model to detect potential scams.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/l-intro-1796679321.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/intro-1796679321.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "whatsapp-scam-alert-on-device-ai",
+   "topic_key": "whatsapp-features",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "قابلیت جدید واتساپ: شناسایی پیام‌های کلاهبرداری با هوش مصنوعی بدون نقض حریم خصوصی",
+   "one_liner_fa": "واتس‌اپ قابلیت امنیتی جدیدی به نام «هشدار کلاهبرداری» (Scam Alert) اضافه کرده که با بهره‌گیری از هوش مصنوعی روی دستگاه، پیام‌های فریبنده و مشکوک را شناسایی می‌کند.",
+   "deep": {
+    "id": "596a62d6c2",
+    "title_fa": "قابلیت جدید واتساپ: شناسایی پیام‌های کلاهبرداری با هوش مصنوعی بدون نقض حریم خصوصی",
+    "summary_fa": "متا از قابلیت امنیتی جدیدی به نام «Scam Alert» در پیام‌رسان واتساپ (WhatsApp) رونمایی کرد که می‌تواند پیام‌های مشکوک به کلاهبرداری را از طرف افراد ناشناس شناسایی و به کاربر هشدار دهد. از آنجا که پیام‌ها سرتاسر رمزگذاری‌شده (End-to-End Encrypted) هستند، این سیستم به‌صورت محلی و با مدل هوش مصنوعی آن-دیوایس روی خود گوشی اجرا می‌شود تا محتوای چت برای هیچ‌کس، حتی خود واتساپ، خوانده نشود. در صورت مشکوک بودن پیام، هشدار همراه با اطلاعاتی مثل موقعیت مکانی فرستنده و گروه‌های مشترک نمایش داده می‌شود و کاربر می‌تواند بلافاصله اکانت را مسدود کند. این قابلیت در ابتدا برای کشورهای انگلیسی‌زبان فعال شده و زبان‌های دیگر در سال ۲۰۲۷ به آن اضافه خواهند شد.",
+    "key_points_fa": [
+     "ویژگی Scam Alert با ارسال هشدار، چت‌های حاوی الگوهای رایج کلاهبرداری را مشخص می‌کند.",
+     "سیستم مبتنی بر مدل هوش مصنوعی آن-دیوایس (روی دستگاه) است و رمزگذاری سرتاسری پیام‌ها را نقض نمی‌کند.",
+     "اطلاعات زمینه‌ای مثل موقعیت فرستنده و وجود گروه‌های مشترک به کاربر نمایش داده می‌شود.",
+     "این قابلیت فقط چت‌های افراد ناشناس و جدید را بررسی می‌کند، نه مخاطبین ذخیره‌شده.",
+     "مسیر فعال‌سازی: بخش تنظیمات (Settings)، تب Account و سپس گزینه Scam Alert.",
+     "در حال حاضر در کشورهای انگلیسی‌زبان عرضه شده و گسترش به سایر زبان‌ها در سال ۲۰۲۷ انجام می‌شود."
+    ],
+    "why_it_matters_fa": "کلاهبرداری‌های اینترنتی در پیام‌رسان‌ها به اوج رسیده و این قابلیت نشان می‌دهد چطور می‌توان بدون سرک کشیدن به پیام‌های خصوصی مردم، با هوش مصنوعی محلی امنیت آن‌ها را بالا برد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چگونه بفهمیم پیام ناشناس واتساپ کلاهبرداریه؟",
+      "hook_fa": "واتساپ بالاخره یاد گرفت جلوی کلاهبردارها رو بگیره، اونم بدون اینکه پیام‌هات رو بخونه!",
+      "angle_fa": "معرفی ویژگی جدید با تاکید بر اینکه چطور امنیت هوش مصنوعی بدون قربانی کردن حریم خصوصی کار می‌کنه.",
+      "outline_fa": [
+       "نمایش مشکل: پیام‌های فیک و اسکم افراد ناشناس در واتساپ.",
+       "معرفی ویژگی جدید Scam Alert و نحوه عملکرد مدل روی گوشی (On-device AI).",
+       "آموزش فعال‌سازی از بخش تنظیمات (Settings > Account > Scam Alert).",
+       "یک نکته مهم: این سیستم روی پیام دوستان و لینک‌های مشکوک اون‌ها کار نمی‌کنه و باید حواس‌جمع باشید."
+      ],
+      "visual_tip_fa": "تصاویر اسکرین‌شات مقاله از پیام هشدار واتساپ روی گوشی با دکمه‌های بلاک و ادامه چت، همراه با اسکرین‌رکورد سریع از بخش تنظیمات."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "هوش مصنوعی چطور بدون خوندن پیام‌هات در واتساپ ازت محافظت می‌کنه؟",
+      "hook_fa": "واتساپ رمزگذاری شده است، پس چطور پیام‌های کلاهبرداری رو تشخیص میده؟",
+      "angle_fa": "بررسی فنی اما ساده و جذاب از فناوری On-Device Machine Learning در برابر دغدغه‌های حریم خصوصی.",
+      "outline_fa": [
+       "اسلاید ۱: معضل کلاهبرداری‌های میلیونی در واتساپ و اتهامات علیه متا.",
+       "اسلاید ۲: چالش رمزگذاری سرتاسری (E2EE) و اینکه چرا متا نمی‌تونه متن پیام رو ببینه.",
+       "اسلاید ۳: راه‌حل: مدل هوش مصنوعی لوکال روی گوشی که الگوهای کلاهبرداری رو می‌شناسه.",
+       "اسلاید ۴: امکانات هشدار (لوکیشن، گروه‌های مشترک و مسدودسازی سریع).",
+       "اسلاید ۵: راهنمای روشن کردن و وضعیت زبان‌ها (زبان‌های بیشتر در ۲۰۲۷)."
+      ],
+      "visual_tip_fa": "اینفوگرافیک مقایسه‌ای بین پردازش ابری و پردازش آن-دیوایس، همراه با تصویر نوتیفیکیشن هشدار واتساپ."
+     }
+    ],
+    "hashtags": [
+     "#واتساپ",
+     "#امنیت_سایبری",
+     "#هوش_مصنوعی",
+     "#ترفند_موبایل",
+     "#WhatsApp",
+     "#CyberSecurity",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "596a62d6c2"
+  },
+  {
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "source": "mrbruh.com",
+   "published": "2026-12-08T01:32:55+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 258 امتیاز، 43 کامنت",
+   "signal_value": 258,
+   "discussion_url": "https://news.ycombinator.com/item?id=50803168",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_ida_function_count.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_zlt_exports.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_codec_strings.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_yuv_explainer.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_decode_vtable.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_decode_slot3.avif",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "zoom-zero-day-rce-codec",
+   "topic_key": "zoom-vulnerabilities",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "کشف آسیب‌پذیری خطرناک روز-صفر در زوم با کمک هوش مصنوعی",
+   "one_liner_fa": "یک پژوهشگر امنیتی موفق به کشف آسیب‌پذیری روز-صفر با قابلیت اجرای کد از راه دور (RCE) در کدک ویدیویی اختصاصی زوم (Zoom) شده است.",
+   "deep": {
+    "id": "8727ab5949",
+    "title_fa": "کشف آسیب‌پذیری خطرناک روز-صفر در زوم با کمک هوش مصنوعی",
+    "summary_fa": "یک پژوهشگر امنیتی موفق شد یک آسیب‌پذیری ناشناخته و وصله‌نشده (Zero-day RCE) را در کدک ویدیویی اختصاصی اپلیکیشن زوم (Zoom) شناسایی کند. این محقق پس از ۶۰ تا ۷۰ ساعت مهندسی معکوس روی کتابخانه ویدیویی زوم (zlt.dll)، دو روش سرریز بافر (Buffer Overflow) در پردازش فریم‌های SPS و SEI پیدا کرد. از آنجا که ساخت کد بهره‌برداری (Exploit) چالش‌برانگیز بود، او از مدل‌های زبانی چینی (مانند GLM) برای طراحی یک اثبات مفهوم (PoC) معتبر برای اجرای کد از راه دور استفاده کرد؛ هرچند اجرای سراسری آن در یک جلسه واقعی به دلیل الزام فعال بودن قابلیتی به نام Scalable Video Coding با موانعی مواجه شد.",
+    "key_points_fa": [
+     "باگ کشف‌شده از نوع اجرای کد از راه دور (RCE) و تا این لحظه پچ‌نشده (Unpatched) است.",
+     "آسیب‌پذیری در کدک اختصاصی H.264 در فایل zlt.dll نرم‌افزار زوم قرار دارد.",
+     "محقق پس از حدود ۶۰ تا ۷۰ ساعت تحلیل مهندسی معکوس و خواندن کدهای باینری، باگ سرریز بافر را پیدا کرد.",
+     "از یک مدل زبانی هوش مصنوعی چینی (GLM) برای ساخت شل‌کد و تکمیل اکسپلویت (PoC) استفاده شد.",
+     "برای اجرای موفق این آسیب‌پذیری در نشست زنده، نیاز به فعال بودن قابلیت سروری Scalable Video Coding (SVC) است."
+    ],
+    "why_it_matters_fa": "این خبر نشان می‌دهد چگونه ترکیب تخصص انسانی با مدل‌های زبانی هوش مصنوعی (LLMs) می‌تواند فرآیند کشف و اکسپلویت باگ‌های فوق‌العاده حساس و پیچیده نرم‌افزاری را متحول کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هک زوم با کمک یک هوش مصنوعی!",
+      "hook_fa": "یه هکر تونست با یه هوش مصنوعی، خطرناک‌ترین باگ ممکن رو توی زوم پیدا کنه!",
+      "angle_fa": "روایت داستانی و هیجان‌انگیز از تقابل انسان و هوش مصنوعی در شکار باگ‌های امنیتی نرم‌افزارهای میلیارد دلاری.",
+      "outline_fa": [
+       "طرح موضوع: مسابقه پیدا کردن باگ در نرم‌افزار زوم.",
+       "مراحل کار: ۶۰ ساعت آنالیز فایل سنگین زوم و رسیدن به کدک ویدیویی اختصاصی.",
+       "گره داستان: جایی که دانش فنی محقق ته کشید و دست به دامن مدل‌های هوش مصنوعی مثل GLM شد.",
+       "نتیجه: اجرای موفقیت‌آمیز کد از راه دور (RCE) و اثبات قدرت هوش مصنوعی در امنیت تهاجمی."
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات کدهای دیکامپایل شده در IDA Pro و ساختار فریم‌های ویدیو، به همراه کدهای دیباگ و لوگوی زوم."
+     },
+     {
+      "format": "پست",
+      "title_fa": "وقتی هوش مصنوعی کدهای هک می‌نویسد: ماجرای زیرودی جدید زوم",
+      "hook_fa": "آیا هوش مصنوعی در حال تبدیل شدن به سلاحی برای هکرهاست؟",
+      "angle_fa": "تحلیل کاربرد LLMها در تولید اکسپلویت‌های دودویی (Binary Exploitation) بر اساس این کیس واقعی.",
+      "outline_fa": [
+       "توضیح آسیب‌پذیری RCE و اینکه چرا این باگ در کدک‌های ویدیویی رخ میده.",
+       "نقش LLM در بازنویسی vtable و ساخت پی‌لود حمله.",
+       "چالش‌های اجرای زنده باگ (Scalable Video Coding).",
+       "درس مهم برای تیم‌های توسعه نرم‌افزار: چرا نوشتن کدک اختصاصی با ++C خطرناکه و زبان‌هایی مثل Rust مهمن."
+      ],
+      "visual_tip_fa": "اسلایدهای فنی شامل دیاگرام ساختار فریم‌های ویدیویی (SPS/SEI) و نمایی از کدهای اسمبلی و C++ برگرفته از مقاله."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_اطلاعات",
+     "#هک",
+     "#زوم",
+     "#هوش_مصنوعی",
+     "#مهندسی_معکوس",
+     "#Zoom",
+     "#ZeroDay",
+     "#CyberSecurity"
+    ],
+    "caution_fa": "این آسیب‌پذیری هنوز به صورت رسمی توسط زوم پچ نشده و اکسپلویت زنده آن وابسته به فعال بودن شرایط خاص سروری (SVC) است؛ از بزرگنمایی خطر حمله فوری و فراگیر به تمام کاربران خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "8727ab5949"
+  },
+  {
+   "title": "Meta will alert parents if their teens interact with an Instagram account tied to sextortion scams",
+   "url": "https://www.engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/",
+   "source": "Engadget",
+   "published": "2026-12-08T12:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Sextortion has been cited in lawsuits against the company.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/l-intro-1796685892.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/intro-1796685892.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "meta-sextortion-parental-alerts",
+   "topic_key": "instagram-teen-safety",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "هشدار جدید اینستاگرام به والدین در مورد کلاهبرداری‌های باج‌گیری جنسی از نوجوانان",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "cc9da38813",
+    "title_fa": "هشدار جدید اینستاگرام به والدین در مورد کلاهبرداری‌های باج‌گیری جنسی از نوجوانان",
+    "summary_fa": "متا ابزار نظارتی جدیدی به اینستاگرام (Instagram) اضافه کرده است تا به والدینی که حساب فرزند نوجوان خود را کنترل می‌کنند، در صورت تعامل با اکانت‌های مشکوک به باج‌گیری جنسی (Sextortion) هشدار دهد. در این سیستم، اگر نوجوانی چنین حسابی را فالو کرده یا با آن چت کرده باشد، پیامی دریافت می‌شود که به والدین پیشنهاد می‌کند بدون قضاوت وضعیت را با فرزندشان بررسی کنند. متا اعلام کرده طی سه ماه گذشته بیش از ۱.۸ میلیون حساب کاربری مرتبط با این نوع کلاهبرداری‌ها را حذف کرده که بخش عمده آنها توسط شبکه‌های سازمان‌یافته با جعل هویت نوجوانان دیگر مدیریت می‌شدند.",
+    "key_points_fa": [
+     "هشدار اینستاگرام زمانی برای والدین ارسال می‌شود که نوجوان با حساب مرتبط با Sextortion فالو یا چت داشته باشد.",
+     "متن هشدار به والدین تاکید می‌کند که این به معنای قطعی ارسال تصاویر توسط نوجوان نیست، اما بررسی وضعیت توصیه می‌شود.",
+     "متا اخیراً بیش از ۱.۸ میلیون حساب مشکوک به این کلاهبرداری‌ها را طی سه ماه حذف کرده است.",
+     "کلاهبرداران معمولاً خود را جای نوجوانان دیگر جا می‌زنند تا اکانت‌های محافظت‌شده Teen Accounts را دور بزنند.",
+     "بخش عمده این حملات سازمان‌یافته توسط گروه‌هایی در غرب آفریقا اجرا شده که پسران نوجوان را هدف قرار می‌دهند."
+    ],
+    "why_it_matters_fa": "این مسئله به دلیل فشارهای حقوقی و پرونده‌های خودکشی نوجوانان بسیار حساس است و نظارت والدین را به یک سپر دفاعی حیاتی در شبکه‌های اجتماعی تبدیل می‌کند.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "هشدار حیاتی اینستاگرام برای والدین",
+      "hook_fa": "اگر تو خونه نوجوان دارید، این تنظیم جدید اینستاگرام رو حتماً چک کنید!",
+      "angle_fa": "افزایش آگاهی عمومی درباره کلاهبرداری‌های جعل هویت و محافظت از نوجوانان در فضای مجازی.",
+      "outline_fa": [
+       "استوری ۱: اعلام آمار تکان‌دهنده مسدود شدن ۱.۸ میلیون حساب خطرناک در اینستاگرام.",
+       "استوری ۲: کلاهبرداری باج‌گیری چطور انجام میشه؟ (اکانت‌های فیک با چهره نوجوانان).",
+       "استوری ۳: نمایش هشدار جدید اینستاگرام به والدین و نحوه برخورد مناسب با فرزند.",
+       "استوری ۴: لینک به تنظیمات نظارت والدین (Parental Supervision) در اینستاگرام."
+      ],
+      "visual_tip_fa": "تصویر رسمی اسکرین‌شات پیام هشدار والدین در اینستاگرام که توسط متا منتشر شده است."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "کلاهبرداری خطرناک از نوجوانان در اینستاگرام؛ قابلیت جدید متا برای والدین",
+      "hook_fa": "چرا اینستاگرام ۱.۸ میلیون اکانت رو در ۳ ماه حذف کرد؟",
+      "angle_fa": "بررسی عمق خطرات شبکه‌های اجتماعی و نحوه عملکرد باندهای کلاهبرداری مدرن.",
+      "outline_fa": [
+       "اسلاید ۱: مقدمه و پرونده‌های سنگین حقوقی علیه متا درباره باج‌گیری‌های آنلاین.",
+       "اسلاید ۲: روش کلاهبرداران: چگونه محدودیت اکانت‌های نوجوان را دور می‌زنند؟",
+       "اسلاید ۳: ابزار جدید اینستاگرام: نوتیفیکیشن هشدار تعامل به والدین.",
+       "اسلاید ۴: آمار و ابعاد ماجرا (حذف ۱.۸ میلیون اکانت سازمان‌یافته).",
+       "اسلاید ۵: اقدامات عملی که والدین و کاربران باید همین حالا انجام دهند."
+      ],
+      "visual_tip_fa": "اسلایدهای طراحی‌شده با تم تیره و محتاطانه، همراه با متن پیام انگلیسی و ترجمه پیام هشدار متا به والدین."
+     }
+    ],
+    "hashtags": [
+     "#اینستاگرام",
+     "#امنیت_کودکان",
+     "#والدین",
+     "#متا",
+     "#سایبری",
+     "#Instagram",
+     "#Meta"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "cc9da38813"
+  }
+ ],
+ "others": [],
+ "scored": [
+  {
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-08T00:00:00+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "open_source",
+   "story_key": "hf-post-quantum-ssh",
+   "topic_key": "post-quantum-cryptography",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "58b934a41f"
+  },
+  {
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T11:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "business_funding",
+   "story_key": "inco-ai-funding-inference",
+   "topic_key": "ai-inference-optimization",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0d0d957bf3"
+  },
+  {
+   "title": "Meta will alert parents if their teens interact with an Instagram account tied to sextortion scams",
+   "url": "https://www.engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/",
+   "source": "Engadget",
+   "published": "2026-12-08T12:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Sextortion has been cited in lawsuits against the company.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/l-intro-1796685892.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/intro-1796685892.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "meta-sextortion-parental-alerts",
+   "topic_key": "instagram-teen-safety",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "هشدار جدید اینستاگرام به والدین در مورد کلاهبرداری‌های باج‌گیری جنسی از نوجوانان",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "cc9da38813",
+    "title_fa": "هشدار جدید اینستاگرام به والدین در مورد کلاهبرداری‌های باج‌گیری جنسی از نوجوانان",
+    "summary_fa": "متا ابزار نظارتی جدیدی به اینستاگرام (Instagram) اضافه کرده است تا به والدینی که حساب فرزند نوجوان خود را کنترل می‌کنند، در صورت تعامل با اکانت‌های مشکوک به باج‌گیری جنسی (Sextortion) هشدار دهد. در این سیستم، اگر نوجوانی چنین حسابی را فالو کرده یا با آن چت کرده باشد، پیامی دریافت می‌شود که به والدین پیشنهاد می‌کند بدون قضاوت وضعیت را با فرزندشان بررسی کنند. متا اعلام کرده طی سه ماه گذشته بیش از ۱.۸ میلیون حساب کاربری مرتبط با این نوع کلاهبرداری‌ها را حذف کرده که بخش عمده آنها توسط شبکه‌های سازمان‌یافته با جعل هویت نوجوانان دیگر مدیریت می‌شدند.",
+    "key_points_fa": [
+     "هشدار اینستاگرام زمانی برای والدین ارسال می‌شود که نوجوان با حساب مرتبط با Sextortion فالو یا چت داشته باشد.",
+     "متن هشدار به والدین تاکید می‌کند که این به معنای قطعی ارسال تصاویر توسط نوجوان نیست، اما بررسی وضعیت توصیه می‌شود.",
+     "متا اخیراً بیش از ۱.۸ میلیون حساب مشکوک به این کلاهبرداری‌ها را طی سه ماه حذف کرده است.",
+     "کلاهبرداران معمولاً خود را جای نوجوانان دیگر جا می‌زنند تا اکانت‌های محافظت‌شده Teen Accounts را دور بزنند.",
+     "بخش عمده این حملات سازمان‌یافته توسط گروه‌هایی در غرب آفریقا اجرا شده که پسران نوجوان را هدف قرار می‌دهند."
+    ],
+    "why_it_matters_fa": "این مسئله به دلیل فشارهای حقوقی و پرونده‌های خودکشی نوجوانان بسیار حساس است و نظارت والدین را به یک سپر دفاعی حیاتی در شبکه‌های اجتماعی تبدیل می‌کند.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "هشدار حیاتی اینستاگرام برای والدین",
+      "hook_fa": "اگر تو خونه نوجوان دارید، این تنظیم جدید اینستاگرام رو حتماً چک کنید!",
+      "angle_fa": "افزایش آگاهی عمومی درباره کلاهبرداری‌های جعل هویت و محافظت از نوجوانان در فضای مجازی.",
+      "outline_fa": [
+       "استوری ۱: اعلام آمار تکان‌دهنده مسدود شدن ۱.۸ میلیون حساب خطرناک در اینستاگرام.",
+       "استوری ۲: کلاهبرداری باج‌گیری چطور انجام میشه؟ (اکانت‌های فیک با چهره نوجوانان).",
+       "استوری ۳: نمایش هشدار جدید اینستاگرام به والدین و نحوه برخورد مناسب با فرزند.",
+       "استوری ۴: لینک به تنظیمات نظارت والدین (Parental Supervision) در اینستاگرام."
+      ],
+      "visual_tip_fa": "تصویر رسمی اسکرین‌شات پیام هشدار والدین در اینستاگرام که توسط متا منتشر شده است."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "کلاهبرداری خطرناک از نوجوانان در اینستاگرام؛ قابلیت جدید متا برای والدین",
+      "hook_fa": "چرا اینستاگرام ۱.۸ میلیون اکانت رو در ۳ ماه حذف کرد؟",
+      "angle_fa": "بررسی عمق خطرات شبکه‌های اجتماعی و نحوه عملکرد باندهای کلاهبرداری مدرن.",
+      "outline_fa": [
+       "اسلاید ۱: مقدمه و پرونده‌های سنگین حقوقی علیه متا درباره باج‌گیری‌های آنلاین.",
+       "اسلاید ۲: روش کلاهبرداران: چگونه محدودیت اکانت‌های نوجوان را دور می‌زنند؟",
+       "اسلاید ۳: ابزار جدید اینستاگرام: نوتیفیکیشن هشدار تعامل به والدین.",
+       "اسلاید ۴: آمار و ابعاد ماجرا (حذف ۱.۸ میلیون اکانت سازمان‌یافته).",
+       "اسلاید ۵: اقدامات عملی که والدین و کاربران باید همین حالا انجام دهند."
+      ],
+      "visual_tip_fa": "اسلایدهای طراحی‌شده با تم تیره و محتاطانه، همراه با متن پیام انگلیسی و ترجمه پیام هشدار متا به والدین."
+     }
+    ],
+    "hashtags": [
+     "#اینستاگرام",
+     "#امنیت_کودکان",
+     "#والدین",
+     "#متا",
+     "#سایبری",
+     "#Instagram",
+     "#Meta"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "cc9da38813"
+  },
+  {
+   "title": "WhatsApp adds 'Scam Alert' feature that can flag fraudulent messages",
+   "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+   "source": "Engadget",
+   "published": "2026-12-08T05:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "The feature relies on an on-device model to detect potential scams.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/l-intro-1796679321.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/intro-1796679321.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "whatsapp-scam-alert-on-device-ai",
+   "topic_key": "whatsapp-features",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "قابلیت جدید واتساپ: شناسایی پیام‌های کلاهبرداری با هوش مصنوعی بدون نقض حریم خصوصی",
+   "one_liner_fa": "واتس‌اپ قابلیت امنیتی جدیدی به نام «هشدار کلاهبرداری» (Scam Alert) اضافه کرده که با بهره‌گیری از هوش مصنوعی روی دستگاه، پیام‌های فریبنده و مشکوک را شناسایی می‌کند.",
+   "deep": {
+    "id": "596a62d6c2",
+    "title_fa": "قابلیت جدید واتساپ: شناسایی پیام‌های کلاهبرداری با هوش مصنوعی بدون نقض حریم خصوصی",
+    "summary_fa": "متا از قابلیت امنیتی جدیدی به نام «Scam Alert» در پیام‌رسان واتساپ (WhatsApp) رونمایی کرد که می‌تواند پیام‌های مشکوک به کلاهبرداری را از طرف افراد ناشناس شناسایی و به کاربر هشدار دهد. از آنجا که پیام‌ها سرتاسر رمزگذاری‌شده (End-to-End Encrypted) هستند، این سیستم به‌صورت محلی و با مدل هوش مصنوعی آن-دیوایس روی خود گوشی اجرا می‌شود تا محتوای چت برای هیچ‌کس، حتی خود واتساپ، خوانده نشود. در صورت مشکوک بودن پیام، هشدار همراه با اطلاعاتی مثل موقعیت مکانی فرستنده و گروه‌های مشترک نمایش داده می‌شود و کاربر می‌تواند بلافاصله اکانت را مسدود کند. این قابلیت در ابتدا برای کشورهای انگلیسی‌زبان فعال شده و زبان‌های دیگر در سال ۲۰۲۷ به آن اضافه خواهند شد.",
+    "key_points_fa": [
+     "ویژگی Scam Alert با ارسال هشدار، چت‌های حاوی الگوهای رایج کلاهبرداری را مشخص می‌کند.",
+     "سیستم مبتنی بر مدل هوش مصنوعی آن-دیوایس (روی دستگاه) است و رمزگذاری سرتاسری پیام‌ها را نقض نمی‌کند.",
+     "اطلاعات زمینه‌ای مثل موقعیت فرستنده و وجود گروه‌های مشترک به کاربر نمایش داده می‌شود.",
+     "این قابلیت فقط چت‌های افراد ناشناس و جدید را بررسی می‌کند، نه مخاطبین ذخیره‌شده.",
+     "مسیر فعال‌سازی: بخش تنظیمات (Settings)، تب Account و سپس گزینه Scam Alert.",
+     "در حال حاضر در کشورهای انگلیسی‌زبان عرضه شده و گسترش به سایر زبان‌ها در سال ۲۰۲۷ انجام می‌شود."
+    ],
+    "why_it_matters_fa": "کلاهبرداری‌های اینترنتی در پیام‌رسان‌ها به اوج رسیده و این قابلیت نشان می‌دهد چطور می‌توان بدون سرک کشیدن به پیام‌های خصوصی مردم، با هوش مصنوعی محلی امنیت آن‌ها را بالا برد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چگونه بفهمیم پیام ناشناس واتساپ کلاهبرداریه؟",
+      "hook_fa": "واتساپ بالاخره یاد گرفت جلوی کلاهبردارها رو بگیره، اونم بدون اینکه پیام‌هات رو بخونه!",
+      "angle_fa": "معرفی ویژگی جدید با تاکید بر اینکه چطور امنیت هوش مصنوعی بدون قربانی کردن حریم خصوصی کار می‌کنه.",
+      "outline_fa": [
+       "نمایش مشکل: پیام‌های فیک و اسکم افراد ناشناس در واتساپ.",
+       "معرفی ویژگی جدید Scam Alert و نحوه عملکرد مدل روی گوشی (On-device AI).",
+       "آموزش فعال‌سازی از بخش تنظیمات (Settings > Account > Scam Alert).",
+       "یک نکته مهم: این سیستم روی پیام دوستان و لینک‌های مشکوک اون‌ها کار نمی‌کنه و باید حواس‌جمع باشید."
+      ],
+      "visual_tip_fa": "تصاویر اسکرین‌شات مقاله از پیام هشدار واتساپ روی گوشی با دکمه‌های بلاک و ادامه چت، همراه با اسکرین‌رکورد سریع از بخش تنظیمات."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "هوش مصنوعی چطور بدون خوندن پیام‌هات در واتساپ ازت محافظت می‌کنه؟",
+      "hook_fa": "واتساپ رمزگذاری شده است، پس چطور پیام‌های کلاهبرداری رو تشخیص میده؟",
+      "angle_fa": "بررسی فنی اما ساده و جذاب از فناوری On-Device Machine Learning در برابر دغدغه‌های حریم خصوصی.",
+      "outline_fa": [
+       "اسلاید ۱: معضل کلاهبرداری‌های میلیونی در واتساپ و اتهامات علیه متا.",
+       "اسلاید ۲: چالش رمزگذاری سرتاسری (E2EE) و اینکه چرا متا نمی‌تونه متن پیام رو ببینه.",
+       "اسلاید ۳: راه‌حل: مدل هوش مصنوعی لوکال روی گوشی که الگوهای کلاهبرداری رو می‌شناسه.",
+       "اسلاید ۴: امکانات هشدار (لوکیشن، گروه‌های مشترک و مسدودسازی سریع).",
+       "اسلاید ۵: راهنمای روشن کردن و وضعیت زبان‌ها (زبان‌های بیشتر در ۲۰۲۷)."
+      ],
+      "visual_tip_fa": "اینفوگرافیک مقایسه‌ای بین پردازش ابری و پردازش آن-دیوایس، همراه با تصویر نوتیفیکیشن هشدار واتساپ."
+     }
+    ],
+    "hashtags": [
+     "#واتساپ",
+     "#امنیت_سایبری",
+     "#هوش_مصنوعی",
+     "#ترفند_موبایل",
+     "#WhatsApp",
+     "#CyberSecurity",
+     "#تکنولوژی"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "596a62d6c2"
+  },
+  {
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "source": "mrbruh.com",
+   "published": "2026-12-08T01:32:55+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 258 امتیاز، 43 کامنت",
+   "signal_value": 258,
+   "discussion_url": "https://news.ycombinator.com/item?id=50803168",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_ida_function_count.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_zlt_exports.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_codec_strings.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_yuv_explainer.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_decode_vtable.avif",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://mrbruh.com/zoom/zoom_decode_slot3.avif",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "zoom-zero-day-rce-codec",
+   "topic_key": "zoom-vulnerabilities",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "کشف آسیب‌پذیری خطرناک روز-صفر در زوم با کمک هوش مصنوعی",
+   "one_liner_fa": "یک پژوهشگر امنیتی موفق به کشف آسیب‌پذیری روز-صفر با قابلیت اجرای کد از راه دور (RCE) در کدک ویدیویی اختصاصی زوم (Zoom) شده است.",
+   "deep": {
+    "id": "8727ab5949",
+    "title_fa": "کشف آسیب‌پذیری خطرناک روز-صفر در زوم با کمک هوش مصنوعی",
+    "summary_fa": "یک پژوهشگر امنیتی موفق شد یک آسیب‌پذیری ناشناخته و وصله‌نشده (Zero-day RCE) را در کدک ویدیویی اختصاصی اپلیکیشن زوم (Zoom) شناسایی کند. این محقق پس از ۶۰ تا ۷۰ ساعت مهندسی معکوس روی کتابخانه ویدیویی زوم (zlt.dll)، دو روش سرریز بافر (Buffer Overflow) در پردازش فریم‌های SPS و SEI پیدا کرد. از آنجا که ساخت کد بهره‌برداری (Exploit) چالش‌برانگیز بود، او از مدل‌های زبانی چینی (مانند GLM) برای طراحی یک اثبات مفهوم (PoC) معتبر برای اجرای کد از راه دور استفاده کرد؛ هرچند اجرای سراسری آن در یک جلسه واقعی به دلیل الزام فعال بودن قابلیتی به نام Scalable Video Coding با موانعی مواجه شد.",
+    "key_points_fa": [
+     "باگ کشف‌شده از نوع اجرای کد از راه دور (RCE) و تا این لحظه پچ‌نشده (Unpatched) است.",
+     "آسیب‌پذیری در کدک اختصاصی H.264 در فایل zlt.dll نرم‌افزار زوم قرار دارد.",
+     "محقق پس از حدود ۶۰ تا ۷۰ ساعت تحلیل مهندسی معکوس و خواندن کدهای باینری، باگ سرریز بافر را پیدا کرد.",
+     "از یک مدل زبانی هوش مصنوعی چینی (GLM) برای ساخت شل‌کد و تکمیل اکسپلویت (PoC) استفاده شد.",
+     "برای اجرای موفق این آسیب‌پذیری در نشست زنده، نیاز به فعال بودن قابلیت سروری Scalable Video Coding (SVC) است."
+    ],
+    "why_it_matters_fa": "این خبر نشان می‌دهد چگونه ترکیب تخصص انسانی با مدل‌های زبانی هوش مصنوعی (LLMs) می‌تواند فرآیند کشف و اکسپلویت باگ‌های فوق‌العاده حساس و پیچیده نرم‌افزاری را متحول کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هک زوم با کمک یک هوش مصنوعی!",
+      "hook_fa": "یه هکر تونست با یه هوش مصنوعی، خطرناک‌ترین باگ ممکن رو توی زوم پیدا کنه!",
+      "angle_fa": "روایت داستانی و هیجان‌انگیز از تقابل انسان و هوش مصنوعی در شکار باگ‌های امنیتی نرم‌افزارهای میلیارد دلاری.",
+      "outline_fa": [
+       "طرح موضوع: مسابقه پیدا کردن باگ در نرم‌افزار زوم.",
+       "مراحل کار: ۶۰ ساعت آنالیز فایل سنگین زوم و رسیدن به کدک ویدیویی اختصاصی.",
+       "گره داستان: جایی که دانش فنی محقق ته کشید و دست به دامن مدل‌های هوش مصنوعی مثل GLM شد.",
+       "نتیجه: اجرای موفقیت‌آمیز کد از راه دور (RCE) و اثبات قدرت هوش مصنوعی در امنیت تهاجمی."
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات کدهای دیکامپایل شده در IDA Pro و ساختار فریم‌های ویدیو، به همراه کدهای دیباگ و لوگوی زوم."
+     },
+     {
+      "format": "پست",
+      "title_fa": "وقتی هوش مصنوعی کدهای هک می‌نویسد: ماجرای زیرودی جدید زوم",
+      "hook_fa": "آیا هوش مصنوعی در حال تبدیل شدن به سلاحی برای هکرهاست؟",
+      "angle_fa": "تحلیل کاربرد LLMها در تولید اکسپلویت‌های دودویی (Binary Exploitation) بر اساس این کیس واقعی.",
+      "outline_fa": [
+       "توضیح آسیب‌پذیری RCE و اینکه چرا این باگ در کدک‌های ویدیویی رخ میده.",
+       "نقش LLM در بازنویسی vtable و ساخت پی‌لود حمله.",
+       "چالش‌های اجرای زنده باگ (Scalable Video Coding).",
+       "درس مهم برای تیم‌های توسعه نرم‌افزار: چرا نوشتن کدک اختصاصی با ++C خطرناکه و زبان‌هایی مثل Rust مهمن."
+      ],
+      "visual_tip_fa": "اسلایدهای فنی شامل دیاگرام ساختار فریم‌های ویدیویی (SPS/SEI) و نمایی از کدهای اسمبلی و C++ برگرفته از مقاله."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_اطلاعات",
+     "#هک",
+     "#زوم",
+     "#هوش_مصنوعی",
+     "#مهندسی_معکوس",
+     "#Zoom",
+     "#ZeroDay",
+     "#CyberSecurity"
+    ],
+    "caution_fa": "این آسیب‌پذیری هنوز به صورت رسمی توسط زوم پچ نشده و اکسپلویت زنده آن وابسته به فعال بودن شرایط خاص سروری (SVC) است؛ از بزرگنمایی خطر حمله فوری و فراگیر به تمام کاربران خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "8727ab5949"
+  },
+  {
+   "title": "The smooth 4D Poincaré conjecture is false",
+   "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+   "source": "kim-em.github.io",
+   "published": "2026-12-07T11:53:21+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 153 امتیاز، 120 کامنت",
+   "signal_value": 153,
+   "discussion_url": "https://news.ycombinator.com/item?id=50794140",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "smooth-4d-poincare-conjecture-disproved",
+   "topic_key": "poincare-conjecture-disproof",
+   "already_reported": true,
+   "viral": 4,
+   "title_fa": "مباحثات فنی درباره رد حدس ۴ بعدی هموار پوانکاره",
+   "one_liner_fa": "انتشار تحلیل‌ها و مباحثات ریاضی جدید درباره رد حدس مشهور ۴ بعدی پوانکاره همچنان توجه جامعه ریاضیات و علوم کامپیوتر را به خود جلب کرده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c0260de056"
+  },
+  {
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "url": "https://huggingface.co/papers/2612.11222",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-06T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view i",
+   "lang": "en",
+   "signal": "Hugging Face: 94 رأی",
+   "signal_value": 94,
+   "discussion_url": "https://github.com/naver-ai/seoul-drive-model",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11222.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "seoul-drive-world-model",
+   "topic_key": "autonomous-driving-world-models",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9ccc705138"
+  },
+  {
+   "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+   "url": "https://huggingface.co/papers/2612.11007",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-06T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data transfer that converts source demonstrations into real-ready training data without collecting task-specific target demonstrations. To preserve task relations and interaction order across embodiments, ReEmbody binds predefined task-family relation contracts to reconstructed source objects and extracts contact and timing evidence through source replay. These cues guide an LLM agent to develop controllers with target-specific grasps and motions and refine them through measured task and physical fe",
+   "lang": "en",
+   "signal": "Hugging Face: 30 رأی",
+   "signal_value": 30,
+   "discussion_url": "https://github.com/DAGroup-PKU/ReEmbody",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11007.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "reembody-robot-learning",
+   "topic_key": "embodied-ai-robotics",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "65bdf34714"
+  },
+  {
+   "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+   "url": "https://huggingface.co/papers/2612.02290",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-06T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yields paired rollouts that reveal improvements and regressions and guide evolutionary selection. Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solu",
+   "lang": "en",
+   "signal": "Hugging Face: 28 رأی",
+   "signal_value": 28,
+   "discussion_url": "https://gigaevo-robotics.com/",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02290.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "gigaevo-robotics-framework",
+   "topic_key": "embodied-ai-robotics",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9e32ff95a6"
+  },
+  {
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "url": "https://huggingface.co/papers/2612.11533",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-06T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the accepted prefix and limit speedups. In this paper, we introduce LoopMax, a new speculative decoding framework designed specifically for looped Transformers. Our core idea is to reuse the target model's pretrained weights and final-loop prefix KV cache to draft multiple tokens in parallel at shallow depth. We also introduce speculative verification across recurrent depths in looped transformers, whi",
+   "lang": "en",
+   "signal": "Hugging Face: 28 رأی",
+   "signal_value": 28,
+   "discussion_url": "https://github.com/haiquanlu/LoopMax",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11533.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "loopmax-speculative-decoding",
+   "topic_key": "transformer-efficiency",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "dcfcaabde7"
+  },
+  {
+   "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+   "url": "https://huggingface.co/papers/2612.10531",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-06T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60,s to fall half of the real drop, against 0.23,s in the real videos. Five open-source models show three further failures: Inertia, ignoring opposite prompts; Confabulation, inventing hands or objects; and Entanglement, coupling camera and object motion. We attribute all four to one missing decision: no component explicitly decides which object moves and where it goes. MoPlan makes this decision before generating pixels. Stage 1 predicts a motion plan: the displacement of every first-frame object over four seconds in first-frame coordinates without camera motion. It learns from measured real motion, simulated motion and counterfactual pairs in which ",
+   "lang": "en",
+   "signal": "Hugging Face: 21 رأی",
+   "signal_value": 21,
+   "discussion_url": "https://github.com/yangruoliu/MoPlan",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10531.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "decide-motion-before-pixels-i2v",
+   "topic_key": "ai-video-generation",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "193b0984a9"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
