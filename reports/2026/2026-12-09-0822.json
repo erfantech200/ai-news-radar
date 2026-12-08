@@ -1,0 +1,2087 @@
+{
+ "content": [
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "published": "2026-12-08T14:20:38+00:00",
+   "origin": "Google DeepMind",
+   "summary": "an illustration of a person standing on a landscape with colorful carpets",
+   "lang": "en",
+   "signal": "Hacker News: 638 امتیاز، 322 کامنت",
+   "signal_value": 638,
+   "discussion_url": "https://news.ycombinator.com/item?id=50810966",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bran.width-2200.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-2000.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-text-rendering-09-w.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Translation.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-visual-quality-03-w.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_comics_2784x1566.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Snippet_Thumbnail_2784_x_1566px.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/googles-nano-banana-3-can-generate-transparent-images/l-intro-1796748849.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Google Blog",
+    "TechCrunch",
+    "Engadget"
+   ],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "model_release",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "گوگل دیپ‌مایند مدل Nano Banana 3 را معرفی کرد؛ ویرایش لایه‌ای و دقیق تصاویر هوش مصنوعی",
+   "one_liner_fa": "گوگل دیپ‌مایند با معرفی مدل Nano Banana 3، قابلیت‌های پیشرفته‌ای مثل جداسازی لایه‌های تصویر، ساخت تصاویر شفاف و ویرایش گام‌به‌گام را رونمایی کرد.",
+   "deep": {
+    "id": "dae8af6d85",
+    "title_fa": "گوگل دیپ‌مایند مدل Nano Banana 3 را معرفی کرد؛ ویرایش لایه‌ای و دقیق تصاویر هوش مصنوعی",
+    "summary_fa": "گوگل دیپ‌مایند (Google DeepMind) از پیشرفته‌ترین مدل تولید و ویرایش تصویر خود به نام Nano Banana 3 رونمایی کرد که کنترل بسیار دقیقی را روی المان‌های بصری در اختیار کاربر می‌گذارد. این مدل توانایی جداسازی اجزای عکس، تفکیک تصویر به لایه‌های مستقل، ایجاد پس‌زمینه‌های شفاف و تغییر بخش‌های خاص را بدون به‌هم‌ریختن کل صحنه دارد. علاوه بر حفظ پیوستگی کاراکترها در ادیت‌های مرحله‌به‌مرحله، کیفیت تصاویر تولیدی تا رزولوشن 8K قابل ارتقا است. این ابزار از امروز در اپلیکیشن جمینای (Gemini)، استودیوی هوش مصنوعی گوگل و پلتفرم‌هایی مثل ادوبی و فیگما عرضه شده است.",
+    "key_points_fa": [
+     "امکان تفکیک عکس فلت به لایه‌های مجزا (پس‌زمینه، سوژه‌ها و متن) و ادیت جداگانه هر لایه",
+     "قابلیت انتخاب یا خط‌خطی کردن هر المان برای تغییر رنگ دقیق با کد هگز (Hex) یا حذف آن",
+     "خروجی فایل برداری SVG با امکان ویرایش مستقیم متن و فونت‌ها درون فایل",
+     "پشتیبانی از پس‌زمینه شفاف (Transparent) برای طراحی استیکرها، آیکون‌ها و لوگوها",
+     "حفظ ثبات چهره و کاراکتر در مکالمات چندمرحله‌ای (Multi-turn) و آپ‌اسکیل تصاویر تا کیفیت 8K",
+     "دسترسی از هم‌اکنون در Gemini، استودیوی هوش مصنوعی گوگل، ادوبی (Adobe)، فیگما (Figma) و موتور آنریل (Unreal Engine)"
+    ],
+    "why_it_matters_fa": "بزرگ‌ترین ضعف تصاویر هوش مصنوعی یعنی ناتوانی در تغییر یک سوژه کوچک بدون به‌هم‌ریختن کل عکس برطرف شده و این ابزار مستقیماً وارد محیط‌های طراحی حرفه‌ای می‌شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پایان مشکل همیشگی هوش مصنوعی تصویرساز!",
+      "hook_fa": "دیگه لازم نیست برای عوض کردن یک کلمه یا رنگ لباس، کل عکس رو از اول بسازی!",
+      "angle_fa": "بررسی درد اصلی طراحان با هوش مصنوعی و چگونگی حل آن توسط لایه‌بندی Nano Banana 3",
+      "outline_fa": [
+       "نمایش مشکل بازتولید تصویر در مدل‌های قبلی هوش مصنوعی",
+       "معرفی ویژگی تفکیک لایه‌ها و ادیت متن زنده در مدل جدید دیپ‌مایند",
+       "نمایش تنظیم دقیق رنگ با کد هگز و خروجی ترنسپرنت",
+       "نحوه دسترسی رایگان از طریق اپلیکیشن جمینای"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر مقاله که مراحل جداسازی پس‌زمینه از کاراکتر و تغییر لایه متن پوستر را مرحله به مرحله نشان می‌دهند."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "معرفی مدل Nano Banana 3؛ فتوشاپ نسل جدید با هوش مصنوعی",
+      "hook_fa": "گوگل ابزاری ساخته که گرافیست‌ها سال‌ها منتظرش بودن!",
+      "angle_fa": "ورق‌زدنی آموزشی برای مرور ۵ ویژگی کلیدی مدل جدید گوگل و محل استفاده از آن",
+      "outline_fa": [
+       "اسلاید ۱: معرفی کوتاه Nano Banana 3 و جهش آن در ادیت تصاویر",
+       "اسلاید ۲: قابلیت تفکیک لایه‌ای و دستکاری اشیا بدون تغییر صحنه",
+       "اسلاید ۳: متن‌های ادیت‌پذیر و پس‌زمینه شفاف SVG",
+       "اسلاید ۴: ثبات کاراکتر در ادیت‌های متوالی و ارتقای کیفیت تا 8K",
+       "اسلاید ۵: لیست ابزارهایی که همین الان به این مدل مجهز شدن (Gemini, Figma, Adobe)"
+      ],
+      "visual_tip_fa": "تصاویر اسلایدی از پوستر تغییریافته با فونت متفاوت و عکس‌هایی که نورپردازی تطبیقی آبجکت‌ها را نشان می‌دهند."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#گوگل",
+     "#دیپ_مایند",
+     "#طراحی_گرافیک",
+     "#جمینای",
+     "#NanoBanana",
+     "#Gemini"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "dae8af6d85"
+  },
+  {
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "source": "Simon Willison",
+   "published": "2026-12-08T19:17:25+00:00",
+   "origin": "Simon Willison",
+   "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [
+    "TechCrunch"
+   ],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "anthropic-claude-crypto-ban",
+   "topic_key": "ai-cryptography-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "انتروپیک شکستن رمزنگاری را برای هوش مصنوعی کلود قدغن کرد",
+   "one_liner_fa": "آنتروپیک با به‌روزرسانی سیاست‌های امنیتی خود اعلام کرد هرگونه تلاش برای شکستن رمزنگاری‌های رایج یا حل مبانی ریاضیاتی آن‌ها با کلود متوقف می‌شود.",
+   "deep": {
+    "id": "6c5bc784dd",
+    "title_fa": "انتروپیک شکستن رمزنگاری را برای هوش مصنوعی کلود قدغن کرد",
+    "summary_fa": "شرکت انتروپیک (Anthropic) سیاست‌های استفاده از مدل هوش مصنوعی خود را به‌روزرسانی کرده و محافظت‌های سایبری جدیدی اعمال نموده است. بر اساس این سیاست جدید، استفاده از کلود (Claude) برای توسعه روش‌های شکستن رمزنگاری‌های رایج اینترنت رسماً ممنوع است. همچنین کاربران اجازه ندارند از این مدل برای حل مسائل پیچیده ریاضی که امنیت داده‌ها و الگوریتم‌های رمزنگاری به آن‌ها تکیه دارد، استفاده کنند. این تصمیم نشان‌دهنده تدابیر پیشگیرانه برای جلوگیری از خطرات بالقوه هوش مصنوعی علیه امنیت سایبری است.",
+    "key_points_fa": [
+     "به‌روزرسانی رسمی سیاست استفاده (Usage Policy) انتروپیک از تاریخ ۸ دسامبر ۲۰۲۶",
+     "ممنوعیت استفاده از Claude برای شکستن پروتکل‌های رمزنگاری رایج",
+     "قدغن شدن حل مسائل ریاضی بنیادی که ستون امنیت زیرساخت‌های سایبری محسوب می‌شوند",
+     "اجرای محدودیت‌های مستقیم در بخش محافظت‌های سایبری (Cyber safeguards) مرتبط با تحلیل رمزشناسی"
+    ],
+    "why_it_matters_fa": "این تصمیم هشدار مهمی است که نشان می‌دهد مدل‌های استدلالی هوش مصنوعی تا چه حد در ریاضیات پیشرفته شده‌اند که شرکت‌ها نگران فروپاشی زیرساخت‌های امنیتی جهان توسط آن‌ها هستند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "هوش مصنوعی کلود انقدر قوی شده که جلوش رو گرفتن!",
+      "hook_fa": "انتروپیک رسماً اعلام کرد دیگه حق ندارید با کلود قفل‌های امنیتی دنیا رو بشکنید!",
+      "angle_fa": "نگاهی تحلیلی به جهش محاسباتی هوش مصنوعی و ترس توسعه‌دهندگان از نفوذ سایبری",
+      "outline_fa": [
+       "توضیح بیانیه غافلگیرکننده جدید انتروپیک",
+       "چه چیزهایی ممنوع شده؟ (مسائل ریاضی و روش‌های شکستن کریپتوگرافی)",
+       "چرا این موضوع زنگ خطری برای امنیت بانکداری و ارتباطات جهانیه؟",
+       "نتیجه‌گیری درباره مرزهای امنیتی نسل جدید مدل‌های هوش مصنوعی"
+      ],
+      "visual_tip_fa": "ترکیب لوگوی شرکت Anthropic با تم تاریک، المان‌های قفل دیجیتال شکسته و معادلات ریاضی پیچیده."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "خط قرمز جدی انتروپیک برای هوش مصنوعی",
+      "hook_fa": "هوش مصنوعی کلود به خط قرمز امنیت اینترنت رسید؟",
+      "angle_fa": "مجموعه استوری کوتاه و سرعتی با طرح پرسش مخاطب‌پسند پیرامون امنیت رمزارزها و پروتکل‌های وب",
+      "outline_fa": [
+       "استوری ۱: اعلام خبر تغییر ناگهانی قوانین انتروپیک",
+       "استوری ۲: متن قانون جدید درباره منع شکستن رمزنگاری",
+       "استوری ۳: سوال تعاملی (Poll): به نظرتون هوش مصنوعی می‌تونه بیت‌کوین یا رمزهای بانکی رو بشکنه؟"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از بند جدید Usage Policy انتروپیک همراه با هایلایت قرمز روی کلمات کلیدی cryptography."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#انتروپیک",
+     "#امنیت_سایبری",
+     "#کلود",
+     "#هک",
+     "#ClaudeAI",
+     "#Anthropic"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "6c5bc784dd"
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "MIT Technology Review",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+     "origin": "og"
+    },
+    {
+     "kind": "video",
+     "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Vega-city-scale-reconstruction-San-Francisco.mp4",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/1266",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "model_release",
+   "story_key": "niantic-spatial-vega-3d-model",
+   "topic_key": "spatial-ai-world-models",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "خالق پوکیمون گو مدل هوش مصنوعی Vega را معرفی کرد؛ ساخت نقشه سه‌بعدی زنده از جهان واقعی",
+   "one_liner_fa": "شرکت نینتیک با مدل Vega موفق شده تصاویر دوبعدی و سنسورهای معمولی را با سرعتی بی‌سابقه به نقشه‌های دقیق و سه‌بعدی از جهان واقعی تبدیل کند.",
+   "deep": {
+    "id": "1fc4baac72",
+    "title_fa": "خالق پوکیمون گو مدل هوش مصنوعی Vega را معرفی کرد؛ ساخت نقشه سه‌بعدی زنده از جهان واقعی",
+    "summary_fa": "شرکت نیانتیک اسپیشیال (Niantic Spatial)، زیرمجموعه خالق بازی مشهور پوکیمون گو (Pokémon Go)، از مدل هوش مصنوعی جدیدی به نام وگا (Vega) پرده برداشت. این مدل می‌تواند تصاویر ساده و داده‌های حسگرها را بسیار سریع‌تر از روش‌های سنتی به نقشه‌های سه‌بعدی و عصبی از دنیای واقعی تبدیل کند. وگا به ربات‌ها و ماشین‌ها کمک می‌کند با دقت خطای میانگین ۱۷ سانتی‌متر و بدون نیاز به GPS در محیط حرکت کنند. نکته جالب این است که پایه‌های داده‌ای این سیستم با کمک اسکن‌های محیطی سال‌های گذشته بازیکنان پوکیمون گو توسعه پیدا کرده است.",
+    "key_points_fa": [
+     "تبدیل یک دقیقه ویدیوی ۳۶۰ درجه به نقشه سه‌بعدی تا ۲۵ برابر سریع‌تر از سیستم قبلی",
+     "امکان اسکن و مدل‌سازی کامل شهری مثل سان‌فرانسیسکو تنها در طول یک آخر هفته",
+     "تخمین موقعیت مکانی عکس‌ها در نقشه با دقت میانگین زیر ۱۷ سانتی‌متر",
+     "قابلیت جست‌وجوی متنی سوژه‌ها در محیط (مانند سرچ کپسول آتش‌نشانی) بدون نیاز به برچسب‌گذاری دستی",
+     "حل مشکل فاصله شبیه‌سازی تا واقعیت (Sim-to-Real) با نرخ موفقیت ۹۸ درصدی در پایلوت‌های رباتیک",
+     "عرضه محدود از طریق API و انتشار گسترده‌تر در ژانویه، با کاربرانی چون دولت سنگاپور"
+    ],
+    "why_it_matters_fa": "این فناوری داده‌های توهم‌آمیز ویدیوهای هوش مصنوعی را کنار می‌زند و یک نسخه دیجیتال واقعی و قابل فهم از محیط فیزیکی به ربات‌های آینده تحویل می‌دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چگونه پوکیمون گو مخفیانه برای ربات‌ها نقشه ساخت؟",
+      "hook_fa": "یادتونه سال‌ها پیش همه تو خیابون دنبال پوکیمون می‌گشتن؟ هدف اصلی این بازی تازه لو رفت!",
+      "angle_fa": "روایت هیجان‌انگیز از نحوه تبدیل داده‌های بازی‌های موبایلی به قدرتمندترین هوش مصنوعی نقشه‌برداری فیزیکی",
+      "outline_fa": [
+       "شروع با بازی پوکیمون گو و جمع‌آوری میلیاردها اسکن محیطی توسط کاربران",
+       "معرفی مدل جدید Vega و سرعت خارق‌العاده‌ش در ساخت دنیای سه‌بعدی",
+       "توضیح قابلیت جست‌وجوی متنی اشیا درون مدل و دقت ۱۷ سانتی‌متری برای ربات‌ها",
+       "آینده ربات‌های هوشمند و کاربرد آن در پروژه‌هایی مثل سنگاپور"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوی یک‌دقیقه‌ای ۳۶۰ درجه داخل مقاله که به نقشه سه‌بعدی تبدیل می‌شود به همراه فوتیج‌های بازی پوکیمون گو."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "مدل هوش مصنوعی Vega؛ چشمان جدید ربات‌های جهان واقعی",
+      "hook_fa": "بزرگ‌ترین مشکل ربات‌ها تو دنیای واقعی چیه و چرا وگا اون رو حل کرد؟",
+      "angle_fa": "بررسی فنی تفاوت مدل‌های شبیه‌ساز تصویری با نقشه‌های عصبی عاری از توهم",
+      "outline_fa": [
+       "اسلاید ۱: مشکل توهم در مدل‌های جهان هوش مصنوعی قبلی",
+       "اسلاید ۲: وگا چگونه با ویدیوی ۳۶۰ درجه در چند دقیقه نقشه می‌سازد؟",
+       "اسلاید ۳: جست‌وجوی آبجکت‌ها با متن ساده (مثل پیدا کردن شیرهای فشار در کارخانه)",
+       "اسلاید ۴: کاربرد در دلیوری خودکار و تست موفق روی ربات‌های Coco",
+       "اسلاید ۵: زمان دسترسی و تاثیر پایگاه داده پوکیمون گو"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از تصاویر مدل‌سازی سه‌بعدی خیابان‌های سان‌فرانسیسکو و تصویر سنسورهای نقشه‌برداری هوایی موجود در مقاله."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#رباتیک",
+     "#پوکیمون_گو",
+     "#تکنولوژی",
+     "#نوآوری",
+     "#Niantic",
+     "#VegaAI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1fc4baac72"
+  },
+  {
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T17:00:38+00:00",
+   "origin": "TechCrunch",
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=150",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/doj-charges-exec-who-worked-with-megaspeed-over-allegedly-redirecting-nvidia-chips-to-china/l-intro-1796757654.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "doj-indicts-nvidia-chip-smuggling-ring",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "رسوایی ۲.۵ میلیارد دلاری انویدیا؛ اتهام قاچاق تراشه‌های B200 به چین",
+   "one_liner_fa": "وزارت دادگستری آمریکا سه نفر را به اتهام نقض قوانین صادراتی و تبانی برای قاچاق تراشه‌های پیشرفته انویدیا به شرکت چینی مگاسپید تحت تعقیب کیفری قرار داد.",
+   "deep": {
+    "id": "749c5dc272",
+    "title_fa": "رسوایی ۲.۵ میلیارد دلاری انویدیا؛ اتهام قاچاق تراشه‌های B200 به چین",
+    "summary_fa": "دادستان‌های فدرال در نیویورک علیه سه نفر به اتهام نقض قوانین کنترل صادرات و قاچاق تجهیزات سرور به ارزش حدود ۲.۵ میلیارد دلار کیفرخواست صادر کردند. این افراد متهم هستند که پیشرفته‌ترین پردازنده‌های گرافیکی هوش مصنوعی انویدیا (Nvidia) از جمله مدل‌های B200 و H200 را برای فروش به شرکت مگاسپید (Megaspeed) در چین هدایت کرده‌اند. این افشاگری در بحبوحه جلسات استماع کنگره و فشارهای شدید بر جن‌سون هوانگ (Jensen Huang)، مدیرعامل انویدیا، رخ داده است. اگرچه انویدیا اعلام کرده با نهادهای قانونی همکاری می‌کند، اما این پرونده نظارت‌های امنیتی بر این غول تراشه‌سازی را دوچندان کرده است.",
+    "key_points_fa": [
+     "متهم شدن سه فرد واسطه (سام شائو، والی لیاو و استیون چانگ) به دور زدن قوانین کنترل صادرات آمریکا",
+     "خرید و انتقال تجهیزات سرور به ارزش تخمینی ۲.۵ میلیارد دلار شامل تراشه‌های B200 و H200 انویدیا",
+     "آغاز این شبکه قاچاق از فوریه ۲۰۲۵ و پس از قرار گرفتن مگاسپید در فهرست تعلیق انویدیا",
+     "ارجاع دادستان‌ها به افشاگری اولیه نیویورک تایمز در اکتبر ۲۰۲۵ و پیام‌های متنی دلالان با ایموجی گریه",
+     "حضور اخیر جن‌سون هوانگ در دو جلسه پرتنش کنگره و برنامه‌ریزی برای جلسه توجیهی محرمانه با کمیته اطلاعات",
+     "عدم صدور کیفرخواست مستقیم علیه کارمندان انویدیا یا خود شرکت مگاسپید تا این لحظه"
+    ],
+    "why_it_matters_fa": "این ماجرا حساس‌ترین نبرد در جنگ فناوری آمریکا و چین است و نشان می‌دهد که تقاضای چین برای تراشه‌های پیشرفته هوش مصنوعی تا چه حد عظیم و غیرقابل مهار است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "بزرگ‌ترین قاچاق تراشه هوش مصنوعی در تاریخ لو رفت!",
+      "hook_fa": "قاچاق ۲.۵ میلیارد دلار تراشه ممنوعه انویدیا به چین؛ پای مدیرعامل انویدیا وسط ماجراست؟",
+      "angle_fa": "روایت ژورنالیستی و پرکشش از پرونده امنیتی جدید آمریکا و پیام‌های فاش‌شده دلالان چیپست‌های B200",
+      "outline_fa": [
+       "ماجرای دستگیری سه متهم به خاطر ۲.۵ میلیارد دلار تراشه انویدیا",
+       "ارزش چیپ‌های هوش مصنوعی B200 و H200 و علت اعمال تحریم سفت‌وسخت",
+       "پیامک لو رفته با ایموجی گریه بعد از گزارش نیویورک تایمز",
+       "چالش‌های جن‌سون هوانگ و احضار به جلسات محرمانه کنگره آمریکا"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر پرتره جن‌سون هوانگ در کنگره، تصاویر گرافیکی سرورهای B200 انویدیا و تصویر سند کیفرخواست دادگاه."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت‌پرده پرونده قاچاق ۲.۵ میلیارد دلاری چیپ‌های انویدیا",
+      "hook_fa": "چطور تراشه‌های فوق‌پیشرفته هوش مصنوعی با وجود تحریم‌ها از آمریکا خارج شدند؟",
+      "angle_fa": "بررسی پرونده به شکل تایم‌لاین از فوریه ۲۰۲۵ تا صدور کیفرخواست و نقش شرکت مگاسپید",
+      "outline_fa": [
+       "اسلاید ۱: اصل کیفرخواست دادگاه فدرال نیویورک چیست؟",
+       "اسلاید ۲: تراشه‌های B200 چیستند و چرا چین تشنه این سخت‌افزار است؟",
+       "اسلاید ۳: نحوه کار شبکه واسطه‌ها برای دور زدن ممنوعیت‌های صادراتی",
+       "اسلاید ۴: موضع رسمی انویدیا و ماجرای بازجویی از جن‌سون هوانگ",
+       "اسلاید ۵: نتیجه‌گیری و آینده جنگ سخت‌افزاری هوش مصنوعی"
+      ],
+      "visual_tip_fa": "عکس‌های ادیت‌شده از تراشه‌های سری Blackwell انویدیا، پرچم آمریکا و چین و عکس چهره متهمان یا سرتیتر خبرها."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#هوش_مصنوعی",
+     "#سخت_افزار",
+     "#تحریم",
+     "#تکنولوژی",
+     "#Nvidia",
+     "#B200",
+     "#هوانگ"
+    ],
+    "caution_fa": "تاکید شود که در کیفرخواست صادرشده، سه دلال واسطه هدف اتهام قرار گرفته‌اند و هنوز شخص جن‌سون هوانگ یا شرکت انویدیا به همکاری مجرمانه متهم نشده‌اند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "749c5dc272"
+  },
+  {
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T16:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/NothingX_Ear-note-White_16x9.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nothings-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/l-intro-1796744543.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "nothing-ear-note-transcription-earbuds",
+   "topic_key": "ai-hardware-gadgets",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "ناتینگ از هندزفری هوش مصنوعی Ear (note) با قیمت ۱۹۹ دلار رونمایی کرد",
+   "one_liner_fa": "شرکت ناتینگ (Nothing) ایرباد جدیدی با نام Ear (note) معرفی کرده که مکالمات روزمره را ضبط و به یادداشت‌های سازمان‌یافته هوش مصنوعی تبدیل می‌کند.",
+   "deep": {
+    "id": "68ab7cd517",
+    "title_fa": "ناتینگ از هندزفری هوش مصنوعی Ear (note) با قیمت ۱۹۹ دلار رونمایی کرد",
+    "summary_fa": "شرکت ناتینگ (Nothing) اولین محصول هوش مصنوعی اختصاصی خود را با نام Ear (note) به قیمت ۱۹۹ دلار روانه بازار کرد. این محصول یک هدفون بی‌سیم نوت‌بردار است که به کیس آلومینیومی با طراحی مشابه ضبط‌صوت‌های قدیمی و دکمه‌های فیزیکی مجهز شده است. این گجت با استفاده از میکروفون‌های فوق‌العاده قوی کیس، صدای جلسات حضوری و مکالمات را تا فاصله ۵ متری ثبت و پیاده‌سازی می‌کند. اپلیکیشن Essential ضمن استخراج وظایف کاری و خلاصه جلسات، از پروتکل بستر مدل (MCP) برای ارسال مستقیم متن‌ها به دستیارهای هوش مصنوعی پشتیبانی می‌کند.",
+    "key_points_fa": [
+     "قیمت ۱۹۹ دلار در بازار آمریکا و ۱۷۹ پوند در بریتانیا با ۳۰۰ دقیقه رونویسی رایگان در ماه",
+     "کیس آلومینیومی با طراحی رترو، دکمه‌های فیزیکی Record و Talk و قابلیت کارکرد به عنوان میکروفون مجزا",
+     "برد میکروفون کیس تا فاصله ۵ متری برای ضبط شفاف مکالمات جلسات حضوری",
+     "حافظه داخلی ۵۱۲ مگابایت روی کیس با ظرفیت ذخیره ۵۳ ساعت صوت و شارژدهی ۲۸ ساعته در یک بار شارژ",
+     "اپلیکیشن جامع Essential برای iOS، اندروید و مک با پشتیبانی از پروتکل کانتکست مدل (MCP)",
+     "ارائه بسته ۱ ساله رونویسی نامحدود رایگان در عرضه اولیه محصول (قیمت سالانه عادی ۱۴۹.۹۹ دلار)"
+    ],
+    "why_it_matters_fa": "برخلاف گجت‌های پوشیدنی جدید مثل پین‌ها که شکست خوردند، ناتینگ هوش مصنوعی کارآمد را به همان فرم‌فکتور هدفون که مردم روزمره با آن راحت هستند اضافه کرده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "این هندزفری تو جلسات به جای شما نوت برمی‌داره!",
+      "hook_fa": "احتمالاً این تنها گجت هوش مصنوعیه که واقعاً به درد زندگی روزمره می‌خوره؛ معرفی Nothing Ear (note)!",
+      "angle_fa": "آنباکس حسی و معرفی کارکرد کاربردی گجت با تمرکز بر طراحی رتروی کیس و ضبط خودکار تسک‌ها",
+      "outline_fa": [
+       "نمایش بدنه جذاب و آلومینیومی کیس با دکمه‌های قدیمی ضبط و حرف زدن",
+       "توضیح قابلیت ضبط صدا تا ۵ متری و عملکرد کیس به عنوان میکروفون مستقل",
+       "نمایش نحوه پیاده‌سازی متن، خلاصه جلسه و وظایف روی گوشی",
+       "قیمت محصول و آفر ویژه رونویسی نامحدود رایگان برای خریداران اول"
+      ],
+      "visual_tip_fa": "استفاده از عکس‌های محصول باکیفیت موجود در مقاله که طراحی دکمه‌ها، درایورهای هدفون و بدنه آلومینیومی را نشان می‌دهند."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "بررسی ایرباد هوش مصنوعی Nothing Ear (note)؛ جایگزین نوت‌برداری دستی",
+      "hook_fa": "آیا این هدفون ۱۹۹ دلاری بهره‌وری کاری شما رو متحول می‌کنه؟",
+      "angle_fa": "بررسی مشخصات فنی صدا (درایور ۱۱ میلی‌متری، LDAC) در کنار ویژگی‌های هوش مصنوعی و اپلیکیشن Essential",
+      "outline_fa": [
+       "اسلاید ۱: ظاهر و فرم‌فکتور رترو و دلیل انتخاب ایرباد توسط کارل پی",
+       "اسلاید ۲: امکانات هوش مصنوعی (خلاصه‌سازی با ۶ قالب و پروتکل MCP)",
+       "اسلاید ۳: مشخصات سخت‌افزاری (درایور ۱۱ میلی‌متری، نویزکنسلینگ، ۵۳ ساعت حافظه کیس)",
+       "اسلاید ۴: حریم خصوصی و اعلان صوتی هنگام ضبط جلسات",
+       "اسلاید ۵: قیمت‌گذاری، طرح اشتراک ماهانه و مقایسه ارزش خرید"
+      ],
+      "visual_tip_fa": "اسلایدهای چشم‌نواز با ترکیب تصاویر ایرباد داخل گوش، نمای نزدیک دکمه‌های کیس و اسکرین‌شات محیط نرم‌افزار ناتینگ."
+     }
+    ],
+    "hashtags": [
+     "#ناتینگ",
+     "#هوش_مصنوعی",
+     "#هدفون",
+     "#تکنولوژی",
+     "#گجت",
+     "#NothingEar",
+     "#ایرباد"
+    ],
+    "caution_fa": "توجه به مسائل حریم خصوصی ضبط صدا در جلسات و این نکته که استفاده نامحدود از قابلیت متن‌برداری پس از سال اول نیازمند اشتراک سالانه پولی است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "68ab7cd517"
+  }
+ ],
+ "others": [
+  {
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "source": "thomasfazi.com",
+   "published": "2026-12-08T16:59:41+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 427 امتیاز، 191 کامنت",
+   "signal_value": 427,
+   "discussion_url": "https://news.ycombinator.com/item?id=50810882",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "eu-chat-control-legislation",
+   "topic_key": "privacy-and-encryption",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "تلاش پشت‌پرده اتحادیه اروپا برای تصویب قانون جنجالی کنترل پیام‌های خصوصی (Chat Control)",
+   "one_liner_fa": "مدافعان آزادی اینترنت هشدار می‌دهند اتحادیه اروپا در پی تصویب طرحی است که اسکن و پایش پیام‌های رمزگذاری‌شده کاربران در پیام‌رسان‌ها را اجباری می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b0757e78c8"
+  },
+  {
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T15:01:22+00:00",
+   "origin": "TechCrunch",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/l-intro-1796752297.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "nyt-sues-spacex-grok-copyright",
+   "topic_key": "ai-copyright-lawsuits",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "شکایت نیویورک تایمز از ایلان ماسک: هوش مصنوعی گراک با محتوای ما آموزش دیده است!",
+   "one_liner_fa": "روزنامه نیویورک تایمز شکایت جدیدی علیه اسپیس‌ایکس و چت‌بات گراک (Grok) بابت نقض کپی‌رایت و استفاده غیرمجاز از مقالات این رسانه تنظیم کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c2bbf368ec"
+  },
+  {
+   "title": "UK to implement under-16 social media ban in May 2027",
+   "url": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
+   "source": "Engadget",
+   "published": "2026-12-08T19:12:39+00:00",
+   "origin": "Engadget",
+   "summary": "Companies could face fines of £18 million for violations.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/uk-to-implement-under-16-social-media-ban-in-may-2027/l-intro-1796757085.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "uk-under-16-social-media-ban",
+   "topic_key": "teen-social-media-bans",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "بریتانیا تاریخ ممنوعیت استفاده از شبکه‌های اجتماعی برای افراد زیر ۱۶ سال را اعلام کرد",
+   "one_liner_fa": "دولت بریتانیا با وضع جریمه‌های سنگین ۱۸ میلیون پوندی، استفاده از شبکه‌های اجتماعی برای نوجوانان زیر ۱۶ سال را از مه ۲۰۲۷ ممنوع خواهد کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3e3bd624b5"
+  },
+  {
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "source": "ibtimes.co.uk",
+   "published": "2026-12-08T18:09:27+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 514 امتیاز، 254 کامنت",
+   "signal_value": 514,
+   "discussion_url": "https://news.ycombinator.com/item?id=50812001",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "senators-huang-hearing-anthropic-donations",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "جنجال پشت پرده دادگاه انویدیا: دریافت ۱.۲ میلیون دلار کمک مالی سناتورها از حامیان آنتروپیک!",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهد سناتورهایی که جنسن هوانگ را در جلسه استماع سنا استیضاح کردند، ۱.۲ میلیون دلار کمک انتخاباتی از افراد مرتبط با آنتروپیک دریافت کرده بودند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2b3c72b7ce"
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "source": "lesswrong.com",
+   "published": "2026-12-08T14:48:53+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 502 امتیاز، 375 کامنت",
+   "signal_value": 502,
+   "discussion_url": "https://news.ycombinator.com/item?id=50809071",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "donald-knuth-claude-taocp-lecture",
+   "topic_key": "ai-coding-future",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "سخنرانی تاریخی دانلد کنوت درباره کلود: وقتی پدر برنامه‌نویسی جهان هوش مصنوعی را ارزیابی می‌کند",
+   "one_liner_fa": "دانلد کنوت، دانشمند نامدار علوم کامپیوتر، در سخنرانی جدیدی توانایی‌های مدل هوش مصنوعی کلود را در مواجهه با چالش‌های بنیادی برنامه‌نویسی بررسی کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9381283c90"
+  },
+  {
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T15:47:40+00:00",
+   "origin": "TechCrunch",
+   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "big_tech",
+   "story_key": "nvidia-journalists-chip-diversion",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "آبروریزی جدید انویدیا: مدیران ارشد قاچاق چیپ‌ها را اول از اخبار روزنامه‌ها فهمیده‌اند!",
+   "one_liner_fa": "اسناد جدید نشان می‌دهد مدیران ارشد انویدیا (NVIDIA) ماجرای لو رفتن و انتقال غیرقانونی تراشه‌های خود به چین را برای اولین بار از گزارش نیویورک تایمز مطلع شده بودند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a1a3b4d4bd"
+  },
+  {
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T15:41:08+00:00",
+   "origin": "TechCrunch",
+   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "roblox-build-ai-us-launch",
+   "topic_key": "ai-game-creation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ابزار ساخت بازی با هوش مصنوعی روبلاکس (Build) رسماً در آمریکا عرضه شد",
+   "one_liner_fa": "پلتفرم روبلاکس پس از ساخت موفق ۳۰۰ هزار بازی توسط کاربران آزمایشی، دستیار هوش مصنوعی Build را برای خلق سریع بازی‌ها در دسترس عموم قرار داد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c315317a87"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "OpenAI",
+   "published": "2026-12-08T18:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "safety_ethics",
+   "story_key": "openai-codex-vulnerability-response",
+   "topic_key": "ai-cybersecurity",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "32a73805d6"
+  },
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "published": "2026-12-08T14:20:38+00:00",
+   "origin": "Google DeepMind",
+   "summary": "an illustration of a person standing on a landscape with colorful carpets",
+   "lang": "en",
+   "signal": "Hacker News: 638 امتیاز، 322 کامنت",
+   "signal_value": 638,
+   "discussion_url": "https://news.ycombinator.com/item?id=50810966",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bran.width-2200.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-2000.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-text-rendering-09-w.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Translation.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-visual-quality-03-w.height-1210.format-webp.webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_comics_2784x1566.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Snippet_Thumbnail_2784_x_1566px.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/googles-nano-banana-3-can-generate-transparent-images/l-intro-1796748849.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Google Blog",
+    "TechCrunch",
+    "Engadget"
+   ],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "model_release",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "گوگل دیپ‌مایند مدل Nano Banana 3 را معرفی کرد؛ ویرایش لایه‌ای و دقیق تصاویر هوش مصنوعی",
+   "one_liner_fa": "گوگل دیپ‌مایند با معرفی مدل Nano Banana 3، قابلیت‌های پیشرفته‌ای مثل جداسازی لایه‌های تصویر، ساخت تصاویر شفاف و ویرایش گام‌به‌گام را رونمایی کرد.",
+   "deep": {
+    "id": "dae8af6d85",
+    "title_fa": "گوگل دیپ‌مایند مدل Nano Banana 3 را معرفی کرد؛ ویرایش لایه‌ای و دقیق تصاویر هوش مصنوعی",
+    "summary_fa": "گوگل دیپ‌مایند (Google DeepMind) از پیشرفته‌ترین مدل تولید و ویرایش تصویر خود به نام Nano Banana 3 رونمایی کرد که کنترل بسیار دقیقی را روی المان‌های بصری در اختیار کاربر می‌گذارد. این مدل توانایی جداسازی اجزای عکس، تفکیک تصویر به لایه‌های مستقل، ایجاد پس‌زمینه‌های شفاف و تغییر بخش‌های خاص را بدون به‌هم‌ریختن کل صحنه دارد. علاوه بر حفظ پیوستگی کاراکترها در ادیت‌های مرحله‌به‌مرحله، کیفیت تصاویر تولیدی تا رزولوشن 8K قابل ارتقا است. این ابزار از امروز در اپلیکیشن جمینای (Gemini)، استودیوی هوش مصنوعی گوگل و پلتفرم‌هایی مثل ادوبی و فیگما عرضه شده است.",
+    "key_points_fa": [
+     "امکان تفکیک عکس فلت به لایه‌های مجزا (پس‌زمینه، سوژه‌ها و متن) و ادیت جداگانه هر لایه",
+     "قابلیت انتخاب یا خط‌خطی کردن هر المان برای تغییر رنگ دقیق با کد هگز (Hex) یا حذف آن",
+     "خروجی فایل برداری SVG با امکان ویرایش مستقیم متن و فونت‌ها درون فایل",
+     "پشتیبانی از پس‌زمینه شفاف (Transparent) برای طراحی استیکرها، آیکون‌ها و لوگوها",
+     "حفظ ثبات چهره و کاراکتر در مکالمات چندمرحله‌ای (Multi-turn) و آپ‌اسکیل تصاویر تا کیفیت 8K",
+     "دسترسی از هم‌اکنون در Gemini، استودیوی هوش مصنوعی گوگل، ادوبی (Adobe)، فیگما (Figma) و موتور آنریل (Unreal Engine)"
+    ],
+    "why_it_matters_fa": "بزرگ‌ترین ضعف تصاویر هوش مصنوعی یعنی ناتوانی در تغییر یک سوژه کوچک بدون به‌هم‌ریختن کل عکس برطرف شده و این ابزار مستقیماً وارد محیط‌های طراحی حرفه‌ای می‌شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پایان مشکل همیشگی هوش مصنوعی تصویرساز!",
+      "hook_fa": "دیگه لازم نیست برای عوض کردن یک کلمه یا رنگ لباس، کل عکس رو از اول بسازی!",
+      "angle_fa": "بررسی درد اصلی طراحان با هوش مصنوعی و چگونگی حل آن توسط لایه‌بندی Nano Banana 3",
+      "outline_fa": [
+       "نمایش مشکل بازتولید تصویر در مدل‌های قبلی هوش مصنوعی",
+       "معرفی ویژگی تفکیک لایه‌ها و ادیت متن زنده در مدل جدید دیپ‌مایند",
+       "نمایش تنظیم دقیق رنگ با کد هگز و خروجی ترنسپرنت",
+       "نحوه دسترسی رایگان از طریق اپلیکیشن جمینای"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر مقاله که مراحل جداسازی پس‌زمینه از کاراکتر و تغییر لایه متن پوستر را مرحله به مرحله نشان می‌دهند."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "معرفی مدل Nano Banana 3؛ فتوشاپ نسل جدید با هوش مصنوعی",
+      "hook_fa": "گوگل ابزاری ساخته که گرافیست‌ها سال‌ها منتظرش بودن!",
+      "angle_fa": "ورق‌زدنی آموزشی برای مرور ۵ ویژگی کلیدی مدل جدید گوگل و محل استفاده از آن",
+      "outline_fa": [
+       "اسلاید ۱: معرفی کوتاه Nano Banana 3 و جهش آن در ادیت تصاویر",
+       "اسلاید ۲: قابلیت تفکیک لایه‌ای و دستکاری اشیا بدون تغییر صحنه",
+       "اسلاید ۳: متن‌های ادیت‌پذیر و پس‌زمینه شفاف SVG",
+       "اسلاید ۴: ثبات کاراکتر در ادیت‌های متوالی و ارتقای کیفیت تا 8K",
+       "اسلاید ۵: لیست ابزارهایی که همین الان به این مدل مجهز شدن (Gemini, Figma, Adobe)"
+      ],
+      "visual_tip_fa": "تصاویر اسلایدی از پوستر تغییریافته با فونت متفاوت و عکس‌هایی که نورپردازی تطبیقی آبجکت‌ها را نشان می‌دهند."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#گوگل",
+     "#دیپ_مایند",
+     "#طراحی_گرافیک",
+     "#جمینای",
+     "#NanoBanana",
+     "#Gemini"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "dae8af6d85"
+  },
+  {
+   "title": "Bringing Nano Banana 3 to Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+   "source": "Google Blog",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Video promoting Nano Banana 3 in Google Flow",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "قابلیت‌های هوش مصنوعی جدید گوگل به پلتفرم خلاقانه Google Flow اضافه شد",
+   "one_liner_fa": "گوگل ابزار Flow را به مدل تصویرساز Nano Banana 3 مجهز کرد تا کاربران بتوانند تصاویر را با جزئیات دقیق و لایه‌ای تولید و ویرایش کنند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6a6aa006eb"
+  },
+  {
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "Google Blog",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "ساخت و ویرایش تصاویر مستقیماً در نتایج جستجوی گوگل با مدل Nano Banana 3!",
+   "one_liner_fa": "کاربران از این پس می‌توانند مستقیماً در موتور جستجوی گوگل با هوش مصنوعی تصاویری با پس‌زمینه شفاف بسازند و مرحله‌به‌مرحله آن‌ها را ویرایش کنند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5356b7cf09"
+  },
+  {
+   "title": "Create comics with Gemini Notebook.",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+   "source": "Google Blog",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model. Customize styles and see how to create your own.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_comics_2784x1566.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "tools_for_creators",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "تبدیل یادداشت‌ها به کتاب مصور (کمیک) با جمینای نوتبوک و هوش مصنوعی جدید گوگل",
+   "one_liner_fa": "گوگل ویژگی جذابی معرفی کرده که نوشته‌ها و یادداشت‌های کاربران را با استفاده از مدل تصویرساز جدید به کمیک‌های چندپنلی تصویری تبدیل می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "ec45af5173"
+  },
+  {
+   "title": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+   "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+   "source": "Google Blog",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Google Pics now features Nano Banana 3, unlocking layer-based editing, sharper visuals, and one-click tools. See what's new.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Snippet_Thumbnail_2784_x_1566px.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "اضافه شدن ادیت لایه‌ای به Google Pics با هوش مصنوعی Nano Banana 3",
+   "one_liner_fa": "اپلیکیشن تصاویر گوگل با بهره‌گیری از مدل جدید به کاربران اجازه می‌دهد لایه‌های مجزای تصویر را جدا کرده و تغییرات حرفه‌ای روی آن‌ها اعمال کنند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b321a5a68d"
+  },
+  {
+   "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "source": "Google Blog",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "a YouTube video showing Nano Banana 3 in Gemini",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "تجربه جدید تولید عکس در چت‌بات جمینای با مدل Nano Banana 3",
+   "one_liner_fa": "گوگل چت‌بات جمینای (Gemini) را به قوی‌ترین مدل تصویرساز خود مجهز کرد تا خروجی‌هایی بسیار طبیعی‌تر و با قابلیت ویرایش گام‌به‌گام ارائه دهد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cf0f43770c"
+  },
+  {
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "source": "NVIDIA Blog",
+   "published": "2026-12-08T16:12:03+00:00",
+   "origin": "NVIDIA Blog",
+   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "big_tech",
+   "story_key": "perplexity-computer-nvidia",
+   "topic_key": "ai-agent-systems",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c04126a697"
+  },
+  {
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T19:45:07+00:00",
+   "origin": "TechCrunch",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "anthropic-claude-crypto-ban",
+   "topic_key": "ai-cryptography-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "اقدام اضطراری آنتروپیک: ممنوعیت استفاده از کلود برای شکستن قفل‌های رمزنگاری اینترنت!",
+   "one_liner_fa": "در پی نگرانی‌های فزاینده امنیتی، آنتروپیک (Anthropic) رسماً استفاده از مدل کلود را برای تحقیق درباره شکستن الگوریتم‌های رمزنگاری پرکاربرد اینترنت ممنوع کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a05fdcb076"
+  },
+  {
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T18:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "canva-launches-cora-ai-assistant",
+   "topic_key": "ai-creative-suites",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "58019c7e2b"
+  },
+  {
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T17:00:38+00:00",
+   "origin": "TechCrunch",
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/05/russell-e1755718978143.jpg?w=150",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/doj-charges-exec-who-worked-with-megaspeed-over-allegedly-redirecting-nvidia-chips-to-china/l-intro-1796757654.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "doj-indicts-nvidia-chip-smuggling-ring",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "رسوایی ۲.۵ میلیارد دلاری انویدیا؛ اتهام قاچاق تراشه‌های B200 به چین",
+   "one_liner_fa": "وزارت دادگستری آمریکا سه نفر را به اتهام نقض قوانین صادراتی و تبانی برای قاچاق تراشه‌های پیشرفته انویدیا به شرکت چینی مگاسپید تحت تعقیب کیفری قرار داد.",
+   "deep": {
+    "id": "749c5dc272",
+    "title_fa": "رسوایی ۲.۵ میلیارد دلاری انویدیا؛ اتهام قاچاق تراشه‌های B200 به چین",
+    "summary_fa": "دادستان‌های فدرال در نیویورک علیه سه نفر به اتهام نقض قوانین کنترل صادرات و قاچاق تجهیزات سرور به ارزش حدود ۲.۵ میلیارد دلار کیفرخواست صادر کردند. این افراد متهم هستند که پیشرفته‌ترین پردازنده‌های گرافیکی هوش مصنوعی انویدیا (Nvidia) از جمله مدل‌های B200 و H200 را برای فروش به شرکت مگاسپید (Megaspeed) در چین هدایت کرده‌اند. این افشاگری در بحبوحه جلسات استماع کنگره و فشارهای شدید بر جن‌سون هوانگ (Jensen Huang)، مدیرعامل انویدیا، رخ داده است. اگرچه انویدیا اعلام کرده با نهادهای قانونی همکاری می‌کند، اما این پرونده نظارت‌های امنیتی بر این غول تراشه‌سازی را دوچندان کرده است.",
+    "key_points_fa": [
+     "متهم شدن سه فرد واسطه (سام شائو، والی لیاو و استیون چانگ) به دور زدن قوانین کنترل صادرات آمریکا",
+     "خرید و انتقال تجهیزات سرور به ارزش تخمینی ۲.۵ میلیارد دلار شامل تراشه‌های B200 و H200 انویدیا",
+     "آغاز این شبکه قاچاق از فوریه ۲۰۲۵ و پس از قرار گرفتن مگاسپید در فهرست تعلیق انویدیا",
+     "ارجاع دادستان‌ها به افشاگری اولیه نیویورک تایمز در اکتبر ۲۰۲۵ و پیام‌های متنی دلالان با ایموجی گریه",
+     "حضور اخیر جن‌سون هوانگ در دو جلسه پرتنش کنگره و برنامه‌ریزی برای جلسه توجیهی محرمانه با کمیته اطلاعات",
+     "عدم صدور کیفرخواست مستقیم علیه کارمندان انویدیا یا خود شرکت مگاسپید تا این لحظه"
+    ],
+    "why_it_matters_fa": "این ماجرا حساس‌ترین نبرد در جنگ فناوری آمریکا و چین است و نشان می‌دهد که تقاضای چین برای تراشه‌های پیشرفته هوش مصنوعی تا چه حد عظیم و غیرقابل مهار است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "بزرگ‌ترین قاچاق تراشه هوش مصنوعی در تاریخ لو رفت!",
+      "hook_fa": "قاچاق ۲.۵ میلیارد دلار تراشه ممنوعه انویدیا به چین؛ پای مدیرعامل انویدیا وسط ماجراست؟",
+      "angle_fa": "روایت ژورنالیستی و پرکشش از پرونده امنیتی جدید آمریکا و پیام‌های فاش‌شده دلالان چیپست‌های B200",
+      "outline_fa": [
+       "ماجرای دستگیری سه متهم به خاطر ۲.۵ میلیارد دلار تراشه انویدیا",
+       "ارزش چیپ‌های هوش مصنوعی B200 و H200 و علت اعمال تحریم سفت‌وسخت",
+       "پیامک لو رفته با ایموجی گریه بعد از گزارش نیویورک تایمز",
+       "چالش‌های جن‌سون هوانگ و احضار به جلسات محرمانه کنگره آمریکا"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر پرتره جن‌سون هوانگ در کنگره، تصاویر گرافیکی سرورهای B200 انویدیا و تصویر سند کیفرخواست دادگاه."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "پشت‌پرده پرونده قاچاق ۲.۵ میلیارد دلاری چیپ‌های انویدیا",
+      "hook_fa": "چطور تراشه‌های فوق‌پیشرفته هوش مصنوعی با وجود تحریم‌ها از آمریکا خارج شدند؟",
+      "angle_fa": "بررسی پرونده به شکل تایم‌لاین از فوریه ۲۰۲۵ تا صدور کیفرخواست و نقش شرکت مگاسپید",
+      "outline_fa": [
+       "اسلاید ۱: اصل کیفرخواست دادگاه فدرال نیویورک چیست؟",
+       "اسلاید ۲: تراشه‌های B200 چیستند و چرا چین تشنه این سخت‌افزار است؟",
+       "اسلاید ۳: نحوه کار شبکه واسطه‌ها برای دور زدن ممنوعیت‌های صادراتی",
+       "اسلاید ۴: موضع رسمی انویدیا و ماجرای بازجویی از جن‌سون هوانگ",
+       "اسلاید ۵: نتیجه‌گیری و آینده جنگ سخت‌افزاری هوش مصنوعی"
+      ],
+      "visual_tip_fa": "عکس‌های ادیت‌شده از تراشه‌های سری Blackwell انویدیا، پرچم آمریکا و چین و عکس چهره متهمان یا سرتیتر خبرها."
+     }
+    ],
+    "hashtags": [
+     "#انویدیا",
+     "#هوش_مصنوعی",
+     "#سخت_افزار",
+     "#تحریم",
+     "#تکنولوژی",
+     "#Nvidia",
+     "#B200",
+     "#هوانگ"
+    ],
+    "caution_fa": "تاکید شود که در کیفرخواست صادرشده، سه دلال واسطه هدف اتهام قرار گرفته‌اند و هنوز شخص جن‌سون هوانگ یا شرکت انویدیا به همکاری مجرمانه متهم نشده‌اند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "749c5dc272"
+  },
+  {
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "model_release",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "هوش مصنوعی Nano Banana 3 گوگل با تفکیک لایه‌ای تصاویر به رقابت فتوشاپ آمد",
+   "one_liner_fa": "مدل جدید تصویرساز گوگل قادر است اشیای مختلف تصویر را تفکیک و لایه‌بندی کند تا کاربران بتوانند تصاویر را مانند طراحان حرفه‌ای ویرایش کنند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "681e416e3d"
+  },
+  {
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T16:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_White_Buttons_2_16x9.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/NothingX_Ear-note-White_16x9.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2024/09/723b22a81ff6a760c4520b963b43451e.png?w=150",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nothings-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/l-intro-1796744543.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "nothing-ear-note-transcription-earbuds",
+   "topic_key": "ai-hardware-gadgets",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "ناتینگ از هندزفری هوش مصنوعی Ear (note) با قیمت ۱۹۹ دلار رونمایی کرد",
+   "one_liner_fa": "شرکت ناتینگ (Nothing) ایرباد جدیدی با نام Ear (note) معرفی کرده که مکالمات روزمره را ضبط و به یادداشت‌های سازمان‌یافته هوش مصنوعی تبدیل می‌کند.",
+   "deep": {
+    "id": "68ab7cd517",
+    "title_fa": "ناتینگ از هندزفری هوش مصنوعی Ear (note) با قیمت ۱۹۹ دلار رونمایی کرد",
+    "summary_fa": "شرکت ناتینگ (Nothing) اولین محصول هوش مصنوعی اختصاصی خود را با نام Ear (note) به قیمت ۱۹۹ دلار روانه بازار کرد. این محصول یک هدفون بی‌سیم نوت‌بردار است که به کیس آلومینیومی با طراحی مشابه ضبط‌صوت‌های قدیمی و دکمه‌های فیزیکی مجهز شده است. این گجت با استفاده از میکروفون‌های فوق‌العاده قوی کیس، صدای جلسات حضوری و مکالمات را تا فاصله ۵ متری ثبت و پیاده‌سازی می‌کند. اپلیکیشن Essential ضمن استخراج وظایف کاری و خلاصه جلسات، از پروتکل بستر مدل (MCP) برای ارسال مستقیم متن‌ها به دستیارهای هوش مصنوعی پشتیبانی می‌کند.",
+    "key_points_fa": [
+     "قیمت ۱۹۹ دلار در بازار آمریکا و ۱۷۹ پوند در بریتانیا با ۳۰۰ دقیقه رونویسی رایگان در ماه",
+     "کیس آلومینیومی با طراحی رترو، دکمه‌های فیزیکی Record و Talk و قابلیت کارکرد به عنوان میکروفون مجزا",
+     "برد میکروفون کیس تا فاصله ۵ متری برای ضبط شفاف مکالمات جلسات حضوری",
+     "حافظه داخلی ۵۱۲ مگابایت روی کیس با ظرفیت ذخیره ۵۳ ساعت صوت و شارژدهی ۲۸ ساعته در یک بار شارژ",
+     "اپلیکیشن جامع Essential برای iOS، اندروید و مک با پشتیبانی از پروتکل کانتکست مدل (MCP)",
+     "ارائه بسته ۱ ساله رونویسی نامحدود رایگان در عرضه اولیه محصول (قیمت سالانه عادی ۱۴۹.۹۹ دلار)"
+    ],
+    "why_it_matters_fa": "برخلاف گجت‌های پوشیدنی جدید مثل پین‌ها که شکست خوردند، ناتینگ هوش مصنوعی کارآمد را به همان فرم‌فکتور هدفون که مردم روزمره با آن راحت هستند اضافه کرده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "این هندزفری تو جلسات به جای شما نوت برمی‌داره!",
+      "hook_fa": "احتمالاً این تنها گجت هوش مصنوعیه که واقعاً به درد زندگی روزمره می‌خوره؛ معرفی Nothing Ear (note)!",
+      "angle_fa": "آنباکس حسی و معرفی کارکرد کاربردی گجت با تمرکز بر طراحی رتروی کیس و ضبط خودکار تسک‌ها",
+      "outline_fa": [
+       "نمایش بدنه جذاب و آلومینیومی کیس با دکمه‌های قدیمی ضبط و حرف زدن",
+       "توضیح قابلیت ضبط صدا تا ۵ متری و عملکرد کیس به عنوان میکروفون مستقل",
+       "نمایش نحوه پیاده‌سازی متن، خلاصه جلسه و وظایف روی گوشی",
+       "قیمت محصول و آفر ویژه رونویسی نامحدود رایگان برای خریداران اول"
+      ],
+      "visual_tip_fa": "استفاده از عکس‌های محصول باکیفیت موجود در مقاله که طراحی دکمه‌ها، درایورهای هدفون و بدنه آلومینیومی را نشان می‌دهند."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "بررسی ایرباد هوش مصنوعی Nothing Ear (note)؛ جایگزین نوت‌برداری دستی",
+      "hook_fa": "آیا این هدفون ۱۹۹ دلاری بهره‌وری کاری شما رو متحول می‌کنه؟",
+      "angle_fa": "بررسی مشخصات فنی صدا (درایور ۱۱ میلی‌متری، LDAC) در کنار ویژگی‌های هوش مصنوعی و اپلیکیشن Essential",
+      "outline_fa": [
+       "اسلاید ۱: ظاهر و فرم‌فکتور رترو و دلیل انتخاب ایرباد توسط کارل پی",
+       "اسلاید ۲: امکانات هوش مصنوعی (خلاصه‌سازی با ۶ قالب و پروتکل MCP)",
+       "اسلاید ۳: مشخصات سخت‌افزاری (درایور ۱۱ میلی‌متری، نویزکنسلینگ، ۵۳ ساعت حافظه کیس)",
+       "اسلاید ۴: حریم خصوصی و اعلان صوتی هنگام ضبط جلسات",
+       "اسلاید ۵: قیمت‌گذاری، طرح اشتراک ماهانه و مقایسه ارزش خرید"
+      ],
+      "visual_tip_fa": "اسلایدهای چشم‌نواز با ترکیب تصاویر ایرباد داخل گوش، نمای نزدیک دکمه‌های کیس و اسکرین‌شات محیط نرم‌افزار ناتینگ."
+     }
+    ],
+    "hashtags": [
+     "#ناتینگ",
+     "#هوش_مصنوعی",
+     "#هدفون",
+     "#تکنولوژی",
+     "#گجت",
+     "#NothingEar",
+     "#ایرباد"
+    ],
+    "caution_fa": "توجه به مسائل حریم خصوصی ضبط صدا در جلسات و این نکته که استفاده نامحدود از قابلیت متن‌برداری پس از سال اول نیازمند اشتراک سالانه پولی است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "68ab7cd517"
+  },
+  {
+   "title": "Nvidia keeps finding out about chip diversion from journalists",
+   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T15:47:40+00:00",
+   "origin": "TechCrunch",
+   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "big_tech",
+   "story_key": "nvidia-journalists-chip-diversion",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "آبروریزی جدید انویدیا: مدیران ارشد قاچاق چیپ‌ها را اول از اخبار روزنامه‌ها فهمیده‌اند!",
+   "one_liner_fa": "اسناد جدید نشان می‌دهد مدیران ارشد انویدیا (NVIDIA) ماجرای لو رفتن و انتقال غیرقانونی تراشه‌های خود به چین را برای اولین بار از گزارش نیویورک تایمز مطلع شده بودند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a1a3b4d4bd"
+  },
+  {
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T15:41:08+00:00",
+   "origin": "TechCrunch",
+   "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "roblox-build-ai-us-launch",
+   "topic_key": "ai-game-creation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ابزار ساخت بازی با هوش مصنوعی روبلاکس (Build) رسماً در آمریکا عرضه شد",
+   "one_liner_fa": "پلتفرم روبلاکس پس از ساخت موفق ۳۰۰ هزار بازی توسط کاربران آزمایشی، دستیار هوش مصنوعی Build را برای خلق سریع بازی‌ها در دسترس عموم قرار داد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c315317a87"
+  },
+  {
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "source": "TechCrunch",
+   "published": "2026-12-08T15:01:22+00:00",
+   "origin": "TechCrunch",
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/l-intro-1796752297.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "nyt-sues-spacex-grok-copyright",
+   "topic_key": "ai-copyright-lawsuits",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "شکایت نیویورک تایمز از ایلان ماسک: هوش مصنوعی گراک با محتوای ما آموزش دیده است!",
+   "one_liner_fa": "روزنامه نیویورک تایمز شکایت جدیدی علیه اسپیس‌ایکس و چت‌بات گراک (Grok) بابت نقض کپی‌رایت و استفاده غیرمجاز از مقالات این رسانه تنظیم کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c2bbf368ec"
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "MIT Technology Review",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+     "origin": "og"
+    },
+    {
+     "kind": "video",
+     "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Vega-city-scale-reconstruction-San-Francisco.mp4",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/1266",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "model_release",
+   "story_key": "niantic-spatial-vega-3d-model",
+   "topic_key": "spatial-ai-world-models",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "خالق پوکیمون گو مدل هوش مصنوعی Vega را معرفی کرد؛ ساخت نقشه سه‌بعدی زنده از جهان واقعی",
+   "one_liner_fa": "شرکت نینتیک با مدل Vega موفق شده تصاویر دوبعدی و سنسورهای معمولی را با سرعتی بی‌سابقه به نقشه‌های دقیق و سه‌بعدی از جهان واقعی تبدیل کند.",
+   "deep": {
+    "id": "1fc4baac72",
+    "title_fa": "خالق پوکیمون گو مدل هوش مصنوعی Vega را معرفی کرد؛ ساخت نقشه سه‌بعدی زنده از جهان واقعی",
+    "summary_fa": "شرکت نیانتیک اسپیشیال (Niantic Spatial)، زیرمجموعه خالق بازی مشهور پوکیمون گو (Pokémon Go)، از مدل هوش مصنوعی جدیدی به نام وگا (Vega) پرده برداشت. این مدل می‌تواند تصاویر ساده و داده‌های حسگرها را بسیار سریع‌تر از روش‌های سنتی به نقشه‌های سه‌بعدی و عصبی از دنیای واقعی تبدیل کند. وگا به ربات‌ها و ماشین‌ها کمک می‌کند با دقت خطای میانگین ۱۷ سانتی‌متر و بدون نیاز به GPS در محیط حرکت کنند. نکته جالب این است که پایه‌های داده‌ای این سیستم با کمک اسکن‌های محیطی سال‌های گذشته بازیکنان پوکیمون گو توسعه پیدا کرده است.",
+    "key_points_fa": [
+     "تبدیل یک دقیقه ویدیوی ۳۶۰ درجه به نقشه سه‌بعدی تا ۲۵ برابر سریع‌تر از سیستم قبلی",
+     "امکان اسکن و مدل‌سازی کامل شهری مثل سان‌فرانسیسکو تنها در طول یک آخر هفته",
+     "تخمین موقعیت مکانی عکس‌ها در نقشه با دقت میانگین زیر ۱۷ سانتی‌متر",
+     "قابلیت جست‌وجوی متنی سوژه‌ها در محیط (مانند سرچ کپسول آتش‌نشانی) بدون نیاز به برچسب‌گذاری دستی",
+     "حل مشکل فاصله شبیه‌سازی تا واقعیت (Sim-to-Real) با نرخ موفقیت ۹۸ درصدی در پایلوت‌های رباتیک",
+     "عرضه محدود از طریق API و انتشار گسترده‌تر در ژانویه، با کاربرانی چون دولت سنگاپور"
+    ],
+    "why_it_matters_fa": "این فناوری داده‌های توهم‌آمیز ویدیوهای هوش مصنوعی را کنار می‌زند و یک نسخه دیجیتال واقعی و قابل فهم از محیط فیزیکی به ربات‌های آینده تحویل می‌دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چگونه پوکیمون گو مخفیانه برای ربات‌ها نقشه ساخت؟",
+      "hook_fa": "یادتونه سال‌ها پیش همه تو خیابون دنبال پوکیمون می‌گشتن؟ هدف اصلی این بازی تازه لو رفت!",
+      "angle_fa": "روایت هیجان‌انگیز از نحوه تبدیل داده‌های بازی‌های موبایلی به قدرتمندترین هوش مصنوعی نقشه‌برداری فیزیکی",
+      "outline_fa": [
+       "شروع با بازی پوکیمون گو و جمع‌آوری میلیاردها اسکن محیطی توسط کاربران",
+       "معرفی مدل جدید Vega و سرعت خارق‌العاده‌ش در ساخت دنیای سه‌بعدی",
+       "توضیح قابلیت جست‌وجوی متنی اشیا درون مدل و دقت ۱۷ سانتی‌متری برای ربات‌ها",
+       "آینده ربات‌های هوشمند و کاربرد آن در پروژه‌هایی مثل سنگاپور"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوی یک‌دقیقه‌ای ۳۶۰ درجه داخل مقاله که به نقشه سه‌بعدی تبدیل می‌شود به همراه فوتیج‌های بازی پوکیمون گو."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "مدل هوش مصنوعی Vega؛ چشمان جدید ربات‌های جهان واقعی",
+      "hook_fa": "بزرگ‌ترین مشکل ربات‌ها تو دنیای واقعی چیه و چرا وگا اون رو حل کرد؟",
+      "angle_fa": "بررسی فنی تفاوت مدل‌های شبیه‌ساز تصویری با نقشه‌های عصبی عاری از توهم",
+      "outline_fa": [
+       "اسلاید ۱: مشکل توهم در مدل‌های جهان هوش مصنوعی قبلی",
+       "اسلاید ۲: وگا چگونه با ویدیوی ۳۶۰ درجه در چند دقیقه نقشه می‌سازد؟",
+       "اسلاید ۳: جست‌وجوی آبجکت‌ها با متن ساده (مثل پیدا کردن شیرهای فشار در کارخانه)",
+       "اسلاید ۴: کاربرد در دلیوری خودکار و تست موفق روی ربات‌های Coco",
+       "اسلاید ۵: زمان دسترسی و تاثیر پایگاه داده پوکیمون گو"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از تصاویر مدل‌سازی سه‌بعدی خیابان‌های سان‌فرانسیسکو و تصویر سنسورهای نقشه‌برداری هوایی موجود در مقاله."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#رباتیک",
+     "#پوکیمون_گو",
+     "#تکنولوژی",
+     "#نوآوری",
+     "#Niantic",
+     "#VegaAI"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1fc4baac72"
+  },
+  {
+   "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
+   "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
+   "source": "Engadget",
+   "published": "2026-12-08T19:22:20+00:00",
+   "origin": "Engadget",
+   "summary": "Meanwhile, Alice Huang reportedly wasn't the only Megaspeed executive in contact with China's spy agency.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/doj-charges-exec-who-worked-with-megaspeed-over-allegedly-redirecting-nvidia-chips-to-china/l-intro-1796757654.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "doj-indicts-nvidia-chip-smuggling-ring",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "اتهام رسمی وزارت دادگستری آمریکا به مدیر مرتبط با مگاسپید و سازمان جاسوسی چین",
+   "one_liner_fa": "دادستانی آمریکا یکی از مدیران همکار با مگاسپید را متهم کرد که چیپ‌های انویدیا را به مقصد چین قاچاق کرده و با نهادهای امنیتی این کشور در تماس بوده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "ca26c1acac"
+  },
+  {
+   "title": "UK to implement under-16 social media ban in May 2027",
+   "url": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
+   "source": "Engadget",
+   "published": "2026-12-08T19:12:39+00:00",
+   "origin": "Engadget",
+   "summary": "Companies could face fines of £18 million for violations.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/uk-to-implement-under-16-social-media-ban-in-may-2027/l-intro-1796757085.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "uk-under-16-social-media-ban",
+   "topic_key": "teen-social-media-bans",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "بریتانیا تاریخ ممنوعیت استفاده از شبکه‌های اجتماعی برای افراد زیر ۱۶ سال را اعلام کرد",
+   "one_liner_fa": "دولت بریتانیا با وضع جریمه‌های سنگین ۱۸ میلیون پوندی، استفاده از شبکه‌های اجتماعی برای نوجوانان زیر ۱۶ سال را از مه ۲۰۲۷ ممنوع خواهد کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3e3bd624b5"
+  },
+  {
+   "title": "NYT sues SpaceX over copyright infringement",
+   "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
+   "source": "Engadget",
+   "published": "2026-12-08T17:53:00+00:00",
+   "origin": "Engadget",
+   "summary": "The suit claims that Grok \"recites Times content verbatim.\"",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/l-intro-1796752297.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "nyt-sues-spacex-grok-copyright",
+   "topic_key": "ai-copyright-lawsuits",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "نیویورک تایمز در دادگاه مدعی شد: مدل هوش مصنوعی گراک اخبار ما را کلمه‌به‌کلمه می‌خواند!",
+   "one_liner_fa": "در ادامه پرونده‌های کپی‌رایت هوش مصنوعی، نیویورک تایمز به اتهام بازگویی بدون اجازه محتوا، از شرکت ایلان ماسک شکایت کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "4f0fee9de6"
+  },
+  {
+   "title": "Google's Nano Banana 3 can generate transparent images",
+   "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
+   "source": "Engadget",
+   "published": "2026-12-08T17:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Google's AI-powered image generator now supports layers as well as transparent images.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/googles-nano-banana-3-can-generate-transparent-images/l-intro-1796748849.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "google-nano-banana-3-launch",
+   "topic_key": "google-gemini-image-gen",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "تولید تصاویر بدون پس‌زمینه (ترنسپرنت) با هوش مصنوعی جدید گوگل ممکن شد",
+   "one_liner_fa": "مدل Nano Banana 3 گوگل اکنون توانایی ساخت تصاویر با فرمت شفاف و تفکیک لایه‌ای را دارد که کار طراحان گرافیک را به‌شدت ساده‌تر می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "26fcc2fe2c"
+  },
+  {
+   "title": "Nothing's Ear (note) earbuds cost $199 and come with 300 monthly minutes of free transcription",
+   "url": "https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/",
+   "source": "Engadget",
+   "published": "2026-12-08T16:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Nothing will also offer subscription bundles with additional minutes.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nothings-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/l-intro-1796744543.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "nothing-ear-note-transcription-earbuds",
+   "topic_key": "ai-hardware-gadgets",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "ایرباد جدید ناتینگ با نام Ear (note): ۳۰۰ دقیقه رونویسی ماهانه رایگان با هوش مصنوعی",
+   "one_liner_fa": "برند ناتینگ ایرباد مجهز به هوش مصنوعی جدید خود را معرفی کرد که صدای جلسات و تماس‌ها را به متن تبدیل کرده و ماهانه ۳۰۰ دقیقه استفاده رایگان دارد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f87ccc96d0"
+  },
+  {
+   "title": "Claude Duet vs. ChatGPT Dots: How these personal AI agents compare",
+   "url": "https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/",
+   "source": "Engadget",
+   "published": "2026-12-08T15:45:00+00:00",
+   "origin": "Engadget",
+   "summary": "While one personal AI agent is cuter, they're both capable in their own ways.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/claude-duet-vs-chatgpt-dots-how-these-personal-ai-agents-compare/l-intro-1796146124.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "tools_for_creators",
+   "story_key": "claude-duet-vs-chatgpt-dots",
+   "topic_key": "personal-ai-agents",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0230d62cf5"
+  },
+  {
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "source": "Simon Willison",
+   "published": "2026-12-08T19:17:25+00:00",
+   "origin": "Simon Willison",
+   "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [
+    "TechCrunch"
+   ],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "safety_ethics",
+   "story_key": "anthropic-claude-crypto-ban",
+   "topic_key": "ai-cryptography-crisis",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "انتروپیک شکستن رمزنگاری را برای هوش مصنوعی کلود قدغن کرد",
+   "one_liner_fa": "آنتروپیک با به‌روزرسانی سیاست‌های امنیتی خود اعلام کرد هرگونه تلاش برای شکستن رمزنگاری‌های رایج یا حل مبانی ریاضیاتی آن‌ها با کلود متوقف می‌شود.",
+   "deep": {
+    "id": "6c5bc784dd",
+    "title_fa": "انتروپیک شکستن رمزنگاری را برای هوش مصنوعی کلود قدغن کرد",
+    "summary_fa": "شرکت انتروپیک (Anthropic) سیاست‌های استفاده از مدل هوش مصنوعی خود را به‌روزرسانی کرده و محافظت‌های سایبری جدیدی اعمال نموده است. بر اساس این سیاست جدید، استفاده از کلود (Claude) برای توسعه روش‌های شکستن رمزنگاری‌های رایج اینترنت رسماً ممنوع است. همچنین کاربران اجازه ندارند از این مدل برای حل مسائل پیچیده ریاضی که امنیت داده‌ها و الگوریتم‌های رمزنگاری به آن‌ها تکیه دارد، استفاده کنند. این تصمیم نشان‌دهنده تدابیر پیشگیرانه برای جلوگیری از خطرات بالقوه هوش مصنوعی علیه امنیت سایبری است.",
+    "key_points_fa": [
+     "به‌روزرسانی رسمی سیاست استفاده (Usage Policy) انتروپیک از تاریخ ۸ دسامبر ۲۰۲۶",
+     "ممنوعیت استفاده از Claude برای شکستن پروتکل‌های رمزنگاری رایج",
+     "قدغن شدن حل مسائل ریاضی بنیادی که ستون امنیت زیرساخت‌های سایبری محسوب می‌شوند",
+     "اجرای محدودیت‌های مستقیم در بخش محافظت‌های سایبری (Cyber safeguards) مرتبط با تحلیل رمزشناسی"
+    ],
+    "why_it_matters_fa": "این تصمیم هشدار مهمی است که نشان می‌دهد مدل‌های استدلالی هوش مصنوعی تا چه حد در ریاضیات پیشرفته شده‌اند که شرکت‌ها نگران فروپاشی زیرساخت‌های امنیتی جهان توسط آن‌ها هستند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "هوش مصنوعی کلود انقدر قوی شده که جلوش رو گرفتن!",
+      "hook_fa": "انتروپیک رسماً اعلام کرد دیگه حق ندارید با کلود قفل‌های امنیتی دنیا رو بشکنید!",
+      "angle_fa": "نگاهی تحلیلی به جهش محاسباتی هوش مصنوعی و ترس توسعه‌دهندگان از نفوذ سایبری",
+      "outline_fa": [
+       "توضیح بیانیه غافلگیرکننده جدید انتروپیک",
+       "چه چیزهایی ممنوع شده؟ (مسائل ریاضی و روش‌های شکستن کریپتوگرافی)",
+       "چرا این موضوع زنگ خطری برای امنیت بانکداری و ارتباطات جهانیه؟",
+       "نتیجه‌گیری درباره مرزهای امنیتی نسل جدید مدل‌های هوش مصنوعی"
+      ],
+      "visual_tip_fa": "ترکیب لوگوی شرکت Anthropic با تم تاریک، المان‌های قفل دیجیتال شکسته و معادلات ریاضی پیچیده."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "خط قرمز جدی انتروپیک برای هوش مصنوعی",
+      "hook_fa": "هوش مصنوعی کلود به خط قرمز امنیت اینترنت رسید؟",
+      "angle_fa": "مجموعه استوری کوتاه و سرعتی با طرح پرسش مخاطب‌پسند پیرامون امنیت رمزارزها و پروتکل‌های وب",
+      "outline_fa": [
+       "استوری ۱: اعلام خبر تغییر ناگهانی قوانین انتروپیک",
+       "استوری ۲: متن قانون جدید درباره منع شکستن رمزنگاری",
+       "استوری ۳: سوال تعاملی (Poll): به نظرتون هوش مصنوعی می‌تونه بیت‌کوین یا رمزهای بانکی رو بشکنه؟"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از بند جدید Usage Policy انتروپیک همراه با هایلایت قرمز روی کلمات کلیدی cryptography."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#انتروپیک",
+     "#امنیت_سایبری",
+     "#کلود",
+     "#هک",
+     "#ClaudeAI",
+     "#Anthropic"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "6c5bc784dd"
+  },
+  {
+   "title": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "source": "discuss.hashicorp.com",
+   "published": "2026-12-08T12:57:15+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 722 امتیاز، 312 کامنت",
+   "signal_value": 722,
+   "discussion_url": "https://news.ycombinator.com/item?id=50807594",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "hashicorp-ci-security-update",
+   "topic_key": "supply-chain-security",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "984b97d61b"
+  },
+  {
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "source": "ibtimes.co.uk",
+   "published": "2026-12-08T18:09:27+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 514 امتیاز، 254 کامنت",
+   "signal_value": 514,
+   "discussion_url": "https://news.ycombinator.com/item?id=50812001",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "senators-huang-hearing-anthropic-donations",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "جنجال پشت پرده دادگاه انویدیا: دریافت ۱.۲ میلیون دلار کمک مالی سناتورها از حامیان آنتروپیک!",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهد سناتورهایی که جنسن هوانگ را در جلسه استماع سنا استیضاح کردند، ۱.۲ میلیون دلار کمک انتخاباتی از افراد مرتبط با آنتروپیک دریافت کرده بودند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2b3c72b7ce"
+  },
+  {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "source": "lesswrong.com",
+   "published": "2026-12-08T14:48:53+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 502 امتیاز، 375 کامنت",
+   "signal_value": 502,
+   "discussion_url": "https://news.ycombinator.com/item?id=50809071",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "donald-knuth-claude-taocp-lecture",
+   "topic_key": "ai-coding-future",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "سخنرانی تاریخی دانلد کنوت درباره کلود: وقتی پدر برنامه‌نویسی جهان هوش مصنوعی را ارزیابی می‌کند",
+   "one_liner_fa": "دانلد کنوت، دانشمند نامدار علوم کامپیوتر، در سخنرانی جدیدی توانایی‌های مدل هوش مصنوعی کلود را در مواجهه با چالش‌های بنیادی برنامه‌نویسی بررسی کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9381283c90"
+  },
+  {
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "source": "thomasfazi.com",
+   "published": "2026-12-08T16:59:41+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 427 امتیاز، 191 کامنت",
+   "signal_value": 427,
+   "discussion_url": "https://news.ycombinator.com/item?id=50810882",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "eu-chat-control-legislation",
+   "topic_key": "privacy-and-encryption",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "تلاش پشت‌پرده اتحادیه اروپا برای تصویب قانون جنجالی کنترل پیام‌های خصوصی (Chat Control)",
+   "one_liner_fa": "مدافعان آزادی اینترنت هشدار می‌دهند اتحادیه اروپا در پی تصویب طرحی است که اسکن و پایش پیام‌های رمزگذاری‌شده کاربران در پیام‌رسان‌ها را اجباری می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b0757e78c8"
+  },
+  {
+   "title": "Record number of downloads and donations for LibreOffice",
+   "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+   "source": "blog.documentfoundation.org",
+   "published": "2026-12-08T16:11:31+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 300 امتیاز، 75 کامنت",
+   "signal_value": 300,
+   "discussion_url": "https://news.ycombinator.com/item?id=50810194",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "libreoffice-download-record",
+   "topic_key": "open-source-software",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cf9efddeaa"
+  },
+  {
+   "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+   "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+   "source": "warthunder.com",
+   "published": "2026-12-08T12:29:24+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 296 امتیاز، 5 کامنت",
+   "signal_value": 296,
+   "discussion_url": "https://news.ycombinator.com/item?id=50807349",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "other_tech",
+   "story_key": "war-thunder-forum-closure",
+   "topic_key": "war-thunder-military-leaks",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7a555a4b81"
+  },
+  {
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "source": "openrouter.ai",
+   "published": "2026-12-08T17:00:16+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 192 امتیاز، 71 کامنت",
+   "signal_value": 192,
+   "discussion_url": "https://news.ycombinator.com/item?id=50810899",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "openrouter-state-of-ai-2026",
+   "topic_key": "state-of-ai-reports",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "bb3d53942d"
+  },
+  {
+   "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+   "url": "https://huggingface.co/papers/2612.10884",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-06T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: continual learning across streams of related tasks that process 6--35M new tokens per run (far exceeding a 1M-token context window), with mid-stream policy changes and irrelevant interruptions; and self-improvement through repeated attempts at the same task. We compare in-context learning against external memory systems across nine frontier and open-weight models. Our findings are sobering. The memory mechanisms that we evaluated are unreliable for long-running task streams: success rates vary widely across seeds, as differences in retained lessons lead to persistent performance gaps across runs. Ex",
+   "lang": "en",
+   "signal": "Hugging Face: 20 رأی",
+   "signal_value": 20,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10884.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "dejavubench-agentic-memory-study",
+   "topic_key": "ai-benchmarks",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0c68acc743"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
