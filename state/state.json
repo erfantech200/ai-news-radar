@@ -1120,7 +1120,26 @@
   "https://raemond.com/enigma": "2026-12-08",
   "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives": "2026-12-08",
   "https://takeitapart.app/": "2026-12-08",
-  "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms": "2026-12-08"
+  "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms": "2026-12-08",
+  "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": "2026-12-08",
+  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries": "2026-12-08",
+  "https://engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone": "2026-12-08",
+  "https://engadget.com/2335539/wifi-router-temperature-limits-explained": "2026-12-08",
+  "https://engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible": "2026-12-08",
+  "https://engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences": "2026-12-08",
+  "https://engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies": "2026-12-08",
+  "https://engadget.com/2335438/handy-gadgets-to-carry-with-laptop": "2026-12-08",
+  "https://engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on": "2026-12-08",
+  "https://engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot": "2026-12-08",
+  "https://simonwillison.net/2026/Dec/7/llm": "2026-12-08",
+  "https://simonwillison.net/2026/Dec/7/datasette-llm-2": "2026-12-08",
+  "https://defyallchallenges.com/": "2026-12-08",
+  "https://news.ycombinator.com/item?id=50796504": "2026-12-08",
+  "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets": "2026-12-08",
+  "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally": "2026-12-08",
+  "https://twitter.com/__alpoge__/status/2130080183470411888": "2026-12-08",
+  "https://arxiv.org/abs/2612.07426": "2026-12-08",
+  "https://newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": "2026-12-08"
  },
  "reported": [
   {
@@ -1560,6 +1579,48 @@
    "title": "The New York Times Company is buying Letterboxd for $330 million",
    "title_fa": "خرید ۳۳۰ میلیون دلاری شبکه اجتماعی لترباکسد توسط نیویورک تایمز!",
    "url": "https://engadget.com/2337865/the-new-york-times-company-is-buying-letterboxd-for-dollar330-million"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
+   "title_fa": "انتشار نخستین تصاویر تلسکوپ فضایی «نانسی گریس رومان» ناسا، زودتر از موعد پیش‌بینی‌شده",
+   "url": "https://engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "California bill would place third-party safety auditors in major AI companies",
+   "title_fa": "طرح جنجالی کالیفرنیا برای استقرار بازرسان دولتی در دفاتر اوپن‌ای‌آی و آنتروپیک",
+   "url": "https://engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "title_fa": "بحث داغ هکر نیوز: آیا چیزی به نام «مهارت در کار با هوش مصنوعی» وجود دارد؟",
+   "url": "https://news.ycombinator.com/item?id=50796504"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "title_fa": "اعتراف عجیب مدیرعامل غول بیمه Allstate: قطعی یک‌هفته‌ای سیستم‌ها عمدی بود!",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "title_fa": "",
+   "url": "https://defyallchallenges.com/"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "title_fa": "کشف آسیب‌پذیری ۲۱ ساله در هسته لینوکس: دور زدن فایروال با بسته‌های IPv6 دستکاری‌شده",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "title_fa": "ادعای اثبات حدس‌های بزرگ نظریه اعداد: شوک جدید به جامعه ریاضیات جهان",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
   }
  ],
  "telegram_chat_id": "925911315"

@@ -1,0 +1,1019 @@
+{
+ "content": [
+  {
+   "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
+   "url": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+   "source": "Engadget",
+   "published": "2026-12-08T00:01:40+00:00",
+   "origin": "Engadget",
+   "summary": "NASA originally said that there likely wouldn't be images to share until 2027, so today's release is a welcome surprise.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/l-intro-1796687848.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/intro-1796687848.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "other_tech",
+   "story_key": "roman-space-telescope-first-images",
+   "topic_key": "space-exploration",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "انتشار نخستین تصاویر تلسکوپ فضایی «نانسی گریس رومان» ناسا، زودتر از موعد پیش‌بینی‌شده",
+   "one_liner_fa": "ناسا در اقدامی غافلگیرکننده، تصاویر اولیه تلسکوپ فضایی نانسی گریس رومن را چند سال زودتر از موعد تعیین‌شده در سال ۲۰۲۷ منتشر کرد.",
+   "deep": {
+    "id": "6de532902b",
+    "title_fa": "انتشار نخستین تصاویر تلسکوپ فضایی «نانسی گریس رومان» ناسا، زودتر از موعد پیش‌بینی‌شده",
+    "summary_fa": "ناسا نخستین تصاویر ثبت‌شده توسط تلسکوپ فضایی نانسی گریس رومان (Nancy Grace Roman Space Telescope) را منتشر کرد که شامل هفت تصویر شگفت‌انگیز از مراحل اولیه حضور آن در فضا است. پیش از این اعلام شده بود تصاویر این تلسکوپ تا سال ۲۰۲۷ منتشر نخواهد شد، اما داده‌ها بسیار جلوتر از برنامه در دسترس عموم قرار گرفته‌اند. یکی از تصاویر، نمای فوق‌العاده سحابی کارینا (Carina Nebula Complex) با یک میلیارد پیکسل است و تصویری دیگر هسته کهکشان کوتوله ابر ماژلانی بزرگ را با ۱۰ تا ۱۵ میلیون ستاره نشان می‌دهد که فرایند ثبت آن ۲۸ ساعت طول کشیده است.",
+    "key_points_fa": [
+     "انتشار زودهنگام ۷ تصویر اولیه؛ ناسا قبلاً اعلام کرده بود تصاویر مقصد تا سال ۲۰۲۷ منتشر نمی‌شوند.",
+     "پرتاب تلسکوپ در ماه اوت با هدف مطالعه انرژی تاریک، ماده تاریک و سیارات فراخورشیدی انجام شد.",
+     "تصویر سحابی کارینا بیش از یک میلیارد پیکسل وسعت دارد.",
+     "تصویر هسته ابر ماژلانی بزرگ شامل ۱۰ تا ۱۵ میلیون ستاره است و ثبت آن ۲۸ ساعت زمان برده است.",
+     "نام‌گذاری تلسکوپ به افتخار نانسی گریس رومان، نخستین مدیر ارشد زن ناسا و چهره کلیدی در ساخت تلسکوپ هابل (درگذشته در ۲۰۱۸)."
+    ],
+    "why_it_matters_fa": "این تلسکوپ نسل جدید با میدان دید بسیار وسیع‌تر از هابل، گامی بزرگ در درک انرژی تاریک و کشف سیارات فراخورشیدی است و تصاویر آن کیفیت رصد کیهان را وارد مرحله جدیدی می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "تصاویر ۱ میلیارد پیکسلی جدید ناسا رو دیدید؟",
+      "hook_fa": "قرار بود تا ۲۰۲۷ منتظرش بمونیم، ولی ناسا همین امروز شوکه‌مون کرد!",
+      "angle_fa": "مقایسه جهش کیفیت و فناوری این تلسکوپ جدید نسبت به هابل و جیمز وب به همراه زوم روی شات یک میلیارد پیکسلی.",
+      "outline_fa": [
+       "شروع با زوم عمیق روی تصویر یک میلیارد پیکسلی سحابی کارینا",
+       "معرفی تلسکوپ نانسی رومان و دلیل اهمیت اون (ماده تاریک و سیارات فراخورشیدی)",
+       "ماجرای انتشار زودهنگام داده‌ها توسط ناسا",
+       "کال تو اکشن برای دیدن نسخه باکیفیت در وبسایت ناسا"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر فول‌رزولوشن سحابی کارینا و کهکشان ابر ماژلانی با افکت زوم آهسته به بخش‌های پر از ستاره."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "۷ شات شگفت‌انگیز از چشم جدید ناسا در فضا",
+      "hook_fa": "تلسکوپی که قراره راز ماده تاریک رو حل کنه، اولین عکس‌هاش رو فرستاد!",
+      "angle_fa": "آشنایی با توانایی‌های تلسکوپ رومان از زاویه بصری و علمی در اسلایدهای مختلف.",
+      "outline_fa": [
+       "اسلاید ۱: کاور جذاب از عکس سحابی با فونت بزرگ",
+       "اسلاید ۲: تصویر باکیفیت سحابی کارینا و اشاره به یک میلیارد پیکسل بودنش",
+       "اسلاید ۳: تصویر ۲۸ ساعته از ۱۵ میلیون ستاره در ابر ماژلانی",
+       "اسلاید ۴: معرفی زنی که هابل و این تلسکوپ مدیون او هستند (نانسی گریس رومان)",
+       "اسلاید ۵: خلاصه ماموریت (کشف سیارات و ماده تاریک تا سال‌های آینده)"
+      ],
+      "visual_tip_fa": "برش‌های باکیفیت و پانوراما از دو عکس منتشر شده اصلی با پس‌زمینه دارک مد."
+     }
+    ],
+    "hashtags": [
+     "#ناسا",
+     "#نجوم",
+     "#تلسکوپ_فضایی",
+     "#اخبار_علمی",
+     "#NASA",
+     "#SpaceTelescope",
+     "#NancyGraceRoman"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "6de532902b"
+  },
+  {
+   "title": "California bill would place third-party safety auditors in major AI companies",
+   "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+   "source": "Engadget",
+   "published": "2026-12-07T23:53:28+00:00",
+   "origin": "Engadget",
+   "summary": "The Assure Act would also expand the state's AI regulations to cover more companies and model development.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/l-intro-1796687050.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=F-8J0vZzvS8",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/intro-1796687050.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/F-8J0vZzvS8/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "california-assure-act-safety-auditors",
+   "topic_key": "ai-safety-regulation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "طرح جنجالی کالیفرنیا برای استقرار بازرسان دولتی در دفاتر اوپن‌ای‌آی و آنتروپیک",
+   "one_liner_fa": "طرح قانونی جدید کالیفرنیا موسوم به Assure Act، شرکت‌های بزرگ توسعه‌دهنده هوش مصنوعی را ملزم می‌کند ناظران مستقل ایمنی را در ساختار خود مستقر کنند.",
+   "deep": {
+    "id": "d9dac5a547",
+    "title_fa": "طرح جنجالی کالیفرنیا برای استقرار بازرسان دولتی در دفاتر اوپن‌ای‌آی و آنتروپیک",
+    "summary_fa": "قانون‌گذاران ایالت کالیفرنیا طرح جدیدی با نام Assure Act ارائه داده‌اند که در صورت تصویب، بازرسان شخص ثالث را در شرکت‌های بزرگ هوش مصنوعی مانند اوپن‌ای‌آی (OpenAI) و آنتروپیک (Anthropic) مستقر می‌کند تا فرایندهای ایمنی توسعه مدل‌ها را ارزیابی کنند. این لایحه همچنین به دولت ایالتی اختیار می‌دهد که در صورت لزوم، روند آموزش یا استفاده از مدل‌ها را متوقف کند. علاوه بر این، طرح دیگری به نام Keeping Human Control of AI Act معرفی شده که به سازمان مدیریت بحران اجازه می‌دهد سقف منابع پردازشی این شرکت‌ها را تعیین کرده و استقرار خودکار مدل‌ها را به تعویق بیندازد.",
+    "key_points_fa": [
+     "لایحه Assure Act قصد دارد بازرسان امنیتی شخص ثالث را در شرکت‌هایی نظیر OpenAI و Anthropic مستقر کند.",
+     "دولت ایالتی امکان توقف اجباری توسعه یا استقرار مدل‌های خطرناک را پیدا خواهد کرد.",
+     "گسترش قوانین نظارتی به شرکت‌ها و مدل‌های کوچک‌تر در کنار غول‌های فناوری.",
+     "طرح موازی Keeping Human Control of AI Act امکان مداخله اداره خدمات اضطراری فرمانداری در توسعه مدل‌های پیشرو (Frontier) را فراهم می‌کند.",
+     "الزام شرکت‌ها به اختصاص حداقل مشخصی از منابع پردازشی (Compute) به کاهش ریسک و ایمنی."
+    ],
+    "why_it_matters_fa": "کالیفرنیا قلب تپنده هوش مصنوعی دنیاست و این قوانین می‌تواند سرعت پیشرفت مدل‌های پیشرو را به شدت کاهش داده یا روند نظارت دولتی بر الگوریتم‌ها را جهانی کند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "پای دولت به اتاق سرورهای اوپن‌ای‌آی باز شد!",
+      "hook_fa": "تصور کنید پلیس کالیفرنیا بتونه دکمه خاموش کردن ChatGPT بعدی رو بزنه!",
+      "angle_fa": "بررسی دو دستگی میان طرفداران ایمنی هوش مصنوعی و کسانی که معتقدند این قوانین سرعت نوآوری را نابود می‌کند.",
+      "outline_fa": [
+       "توضیح لایحه جدید Assure Act و حضور فیزیکی/نظارتی بازرسان در OpenAI",
+       "بررسی اختیارات عجیب طرح از جمله سهمیه‌بندی پردازنده‌ها و توقف توسعه",
+       "ریسک مهاجرت شرکت‌های هوش مصنوعی از کالیفرنیا به ایالت‌های دیگر",
+       "سوال از مخاطب: آیا هوش مصنوعی اونقدر خطرناکه که دولت بیاد بالاسرش؟"
+      ],
+      "visual_tip_fa": "ترکیبی گرافیکی از لوگوی OpenAI و Anthropic در کنار علائم هشدار زرد رنگ و مهر «تایید بازرسی دولتی»."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "پلیس هوش مصنوعی وارد می‌شود!",
+      "hook_fa": "قانون جدید کالیفرنیا می‌خواد برای هوش مصنوعی ناظر و بازرس اجباری بذاره!",
+      "angle_fa": "روایت سریع و جذاب از بندهای سخت‌گیرانه این لایحه و تاثیرش بر آینده مدل‌های هوش مصنوعی.",
+      "outline_fa": [
+       "طرح موضوع با نمایش تیتر استقرار بازرسان شخص ثالث در دفاتر هوش مصنوعی",
+       "توضیح قانون کنترل انسان و دخالت سازمان بحران در سرورهای هوش مصنوعی",
+       "عواقب احتمالی این طرح‌ها روی آپدیت مدل‌های محبوب مثل Claude و GPT",
+       "دعوت به بحث در کامنت‌ها پیرامون مزایا و معایب محدودسازی دولتی"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوی یوتیوب ضمیمه یا فوتیج‌های دفاتر سیلیکون‌ولی همراه با موشن‌گرافیک‌های قانون و قفل."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#اوپن_ای_ای",
+     "#اخبار_هوش_مصنوعی",
+     "#فناوری",
+     "#OpenAI",
+     "#Anthropic",
+     "#AIRegulation"
+    ],
+    "caution_fa": "این موارد در حال حاضر در حد لایحه و طرح پیشنهادی به مجلس کالیفرنیا هستند و هنوز قانون قطعی و اجرایی نشده‌اند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "d9dac5a547"
+  },
+  {
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "source": "Hacker News",
+   "published": "2026-12-07T15:39:06+00:00",
+   "origin": "Hacker News",
+   "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't ",
+   "lang": "en",
+   "signal": "Hacker News: 277 امتیاز، 260 کامنت",
+   "signal_value": 277,
+   "discussion_url": "https://news.ycombinator.com/item?id=50796504",
+   "media": [
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=X_VWAhVhmhc",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/X_VWAhVhmhc/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "ask-hn-ai-skill-irrelevant",
+   "topic_key": "ai-impact-on-work",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "بحث داغ هکر نیوز: آیا چیزی به نام «مهارت در کار با هوش مصنوعی» وجود دارد؟",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "d4327896f5",
+    "title_fa": "بحث داغ هکر نیوز: آیا چیزی به نام «مهارت در کار با هوش مصنوعی» وجود دارد؟",
+    "summary_fa": "یک بحث پرمخاطب در جامعه هکر نیوز (Hacker News) این فرضیه را مطرح کرده که کیفیت خروجی کار با ابزارهای هوش مصنوعی صرفاً حاصل ضرب «دانش تخصصی کاربر» در «توانایی خود مدل» است. نویسنده استدلال می‌کند مسلط بودن به ابزارها، فریم‌ورک‌ها و ورک‌فلوهای پیچیده تأثیر چشمگیری روی نتیجه نهایی ندارد، مگر اینکه کاربر واقعاً در حوزه کاری خودش متخصص باشد. در این تحلیل تأکید شده که فراتر از اصول پایه‌ای پرامپت‌نویسی و پرهیز از اشتباهات ناشیانه، این سطح تخصص در رشته مورد نظر است که ارزش خروجی را مشخص می‌کند.",
+    "key_points_fa": [
+     "مطرح شدن بحث با بازخورد بالا در هکر نیوز (بیش از ۲۷۰ امتیاز و ۲۶۰ کامنت).",
+     "کیفیت نهایی نتیجه صرفاً تابع دانش کاربر در حوزه تخصصی (Domain Knowledge) و قدرت مدل است.",
+     "ابزارها، پایگاه داده‌های گرافی و پایپ‌لاین‌های پیچیده برتری چشمگیری در کیفیت محصول نهایی ایجاد نمی‌کنند.",
+     "ورک‌فلوها جنبه شخصی دارند و بهره‌وری فردی را بالا می‌برند، اما سقف کیفیت مدل را جابه‌جا نمی‌کنند.",
+     "تنها شرط حداقلی، داشتن سواد پایه جهت ارائه زمینه (Context) مناسب به مدل است."
+    ],
+    "why_it_matters_fa": "این دیدگاه به کاربران نشان می‌دهد که به‌جای وقت تلف کردن روی دوره‌های عجیب «مهندسی پرامپت»، باید روی عمیق‌تر کردن دانش تخصصی خود در رشته کاری‌شان تمرکز کنند.",
+    "content_ideas": [
+     {
+      "format": "کاروسل",
+      "title_fa": "مهندسی پرامپت یک توهم است؟ بحث داغ برنامه‌نویس‌ها",
+      "hook_fa": "چرا بهترین پرامپت‌نویس‌ها در واقع متخصص‌های واقعی اون کار هستند؟",
+      "angle_fa": "ارائه زاویه دید واقع‌گرایانه به ابزارهای هوش مصنوعی: ابزارها جای سواد شما را نمی‌گیرند.",
+      "outline_fa": [
+       "اسلاید ۱: پرامپت‌نویسی مهارت جداگانه‌ای نیست! چرا این بحث در سیلیکون ولی ترند شد؟",
+       "اسلاید ۲: فرمول ساده: کیفیت خروجی = دانش شما از مسئله × قدرت مدل هوش مصنوعی",
+       "اسلاید ۳: چرا ساخت فریم‌ورک‌های عجیب و ورک‌فلوهای پیچیده خروجی بهتری نمی‌دهد؟",
+       "اسلاید ۴: هوش مصنوعی چت‌جی‌پی‌تی مثل یک کارآموز فوق‌سریع است؛ اگر ندانید چه می‌خواهید، نتیجه بی‌ارزش است",
+       "اسلاید ۵: نتیجه‌گیری و سوال: آیا هوش مصنوعی به شما کمک کرده یا فقط سردرگمتون کرده؟"
+      ],
+      "visual_tip_fa": "طراحی گراف اسلایدرها با تم فرمول ریاضی و شات‌هایی از کامنت‌های بحث هکر نیوز."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "حقیقت تلخ درباره دوره‌های هوش مصنوعی!",
+      "hook_fa": "دیگه پول پای دوره‌های الکیِ مهندسی پرامپت ندید!",
+      "angle_fa": "نقد ترندهای پوشالی آموزش ابزارها با لحنی صریح و ارائه راهکار عملی برای استفاده تخصصی.",
+      "outline_fa": [
+       "اشاره به ادعای ترند شده در هکر نیوز پیرامون بی‌فایده بودن مهارت‌های سطحی هوش مصنوعی",
+       "توضیح اینکه چرا فقط دانش عمیق کاری می‌تواند مدل‌های مثل Claude یا ChatGPT را هدایت کند",
+       "ذکر مثال: یک برنامه‌نویس حرفه‌ای با یک پرامپت ساده خروجی بهتری می‌گیرد تا فرد نابلد با پرامپت ۱۰ خطی",
+       "دعوت به تمرکز روی سواد اصلی در کنار هوش مصنوعی"
+      ],
+      "visual_tip_fa": "صحبت رو به دوربین با انرژی بالا، کات‌های سریع به کامپیوتر و نمایش مقایسه پرامپت تخصصی و سطحی."
+     }
+    ],
+    "hashtags": [
+     "#پرامپت_نویسی",
+     "#هوش_مصنوعی",
+     "#برنامه_نویسی",
+     "#تکنولوژی",
+     "#هکر_نیوز",
+     "#PromptEngineering",
+     "#TechDebate"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "d4327896f5"
+  },
+  {
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "source": "techcrunch.com",
+   "published": "2026-12-08T01:43:08+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 190 امتیاز، 93 کامنت",
+   "signal_value": 190,
+   "discussion_url": "https://news.ycombinator.com/item?id=50803268",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "allstate-ceo-tech-outage-intentional",
+   "topic_key": "enterprise-tech-outages",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "اعتراف عجیب مدیرعامل غول بیمه Allstate: قطعی یک‌هفته‌ای سیستم‌ها عمدی بود!",
+   "one_liner_fa": "مدیرعامل غول بیمه Allstate اعلام کرد اختلال و قطعی گسترده اخیر در زیرساخت‌های فناوری این شرکت عمدی و برای پیشبرد برنامه‌های سازمانی ضروری بوده است.",
+   "deep": {
+    "id": "81b7bc2ff0",
+    "title_fa": "اعتراف عجیب مدیرعامل غول بیمه Allstate: قطعی یک‌هفته‌ای سیستم‌ها عمدی بود!",
+    "summary_fa": "مدیرعامل شرکت بیمه بزرگ آل‌استیت (Allstate)، تام ویلسون، در یک جلسه ویدیویی داخلی فاش کرد که قطعی گسترده و یک‌هفته‌ای اخیر سیستم‌های این شرکت اتفاقی نبوده، بلکه تصمیمی عمدی و فوری در راستای تاب‌آوری عملیاتی بوده است. این قطعی که از ۲۳ نوامبر و پیش از عید شکرگزاری آغاز شد، خدمات پشتیبانی، صدور بیمه و سامانه‌های داخلی نمایندگی‌ها را فلج کرد و خسارات سنگینی به بار آورد. اگرچه ویلسون به خطرات نوظهور هوش مصنوعی و تهدیدهای امنیتی اشاره کرد، اما به دلیل مسائل امنیتی توضیح نداد چه عاملی دقیقاً باعث این تعطیلی اضطراری شده است.",
+    "key_points_fa": [
+     "قطعی بیش از یک هفته به طول انجامید و از ۲۳ نوامبر (قبل از روز شکرگزاری) شروع شد.",
+     "مدیرعامل در پادکست داخلی شرکت تایید کرد قطعی عمدی، سریع و طبق نقشه تاب‌آوری بوده و اشتباه کاربری نبوده است.",
+     "سیستم‌های صدور و سامانه‌های نمایندگی مثل eAgent هنوز دچار اختلال هستند.",
+     "شرکت غرامتی با میانگین حدود ۲,۰۰۰ دلار به نمایندگی‌ها بابت جبران هزینه‌ها پرداخت کرده است.",
+     "علت دقیق اعلام نشد، اما مدیران به خطرات ناشی از هوش مصنوعی و دسترسی‌های غیرمجاز اشاره کردند.",
+     "آل‌استیت تاکنون گزارش رسمی حمله سایبری (فرم 8-K) را نزد کمیسیون بورس و اوراق بهادار (SEC) ثبت نکرده است."
+    ],
+    "why_it_matters_fa": "این ماجرا نشان می‌دهد زیرساخت‌های حیاتی تا چه اندازه در برابر تهدیدات مدرن شکننده هستند که یک غول مالی ناچار می‌شود کل سامانه‌های خود را برای روزها خاموش کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چرا این شرکت بیمه عمداً تمام سیستم‌هاش رو خاموش کرد؟",
+      "hook_fa": "وقتی یک شرکت مالی میلیارد دلاری، خودش کابل سیستم‌هاش رو می‌کشه!",
+      "angle_fa": "روایت معمایی این بحران امنیتی با تمرکز بر اشاره‌های مرموز مدیرعامل به تهدیدات امنیتی ناشی از هوش مصنوعی.",
+      "outline_fa": [
+       "شروع با قطعی یک‌هفته‌ای شرکت عظیم Allstate و نارضایتی شدید مشتریان",
+       "افشای ویدیوی داخلی مدیرعامل و اعتراف به اینکه قطعی عمدی بوده",
+       "اشاره به دلایل احتمالی: تهدید هوش مصنوعی، نفوذ سایبری یا باگ وحشتناک",
+       "نتیجه‌گیری در خصوص آسیب‌پذیری دنیای به شدت دیجیتالی امروز"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات تیتر تک‌کرانچ، عکس مدیرعامل و جلوه‌های بصری مربوط به قطعی سرور و امنیت شبکه."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "اعتراف شوکه‌کننده پشت پرده یک قطعی بزرگ",
+      "hook_fa": "یادتونه سیستم‌های Allstate قطع شده بود؟ حالا مشخص شده قضیه چی بوده!",
+      "angle_fa": "پوشش خبری مرحله به مرحله در ۴-۵ اسلاید استوری برای ارائه خلاصه ماجرا.",
+      "outline_fa": [
+       "اسلاید ۱: عکس تیتر خبر درباره عمدی بودن قطعی",
+       "اسلاید ۲: صحبت‌های جالب مدیرعامل (اشتباه فردی نبوده، سریع و عمدی خاموش کردیم)",
+       "اسلاید ۳: اشاره به تهدیدهای امنیتی ناشی از AI بدون شفاف‌سازی کامل",
+       "اسلاید ۴: باکس تعاملی نظرخواهی: آیا یک حمله هکری بزرگ پنهان شده؟"
+      ],
+      "visual_tip_fa": "تصاویر اسناد داخلی، عکس لوگوی شرکت Allstate و استیکر نظرسنجی اینستاگرام."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#هک",
+     "#اخبار_فناوری",
+     "#هوش_مصنوعی",
+     "#Allstate",
+     "#CyberSecurity",
+     "#TechNews"
+    ],
+    "caution_fa": "مدیرعامل تایید نکرده که حمله هکری یا باج‌افزاری رخ داده، بنابراین نباید با قطعیت به عنوان حمله سایبری معرفی شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "81b7bc2ff0"
+  },
+  {
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
+   "source": "defyallchallenges.com",
+   "published": "2026-12-07T19:11:24+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 281 امتیاز، 65 کامنت",
+   "signal_value": 281,
+   "discussion_url": "https://news.ycombinator.com/item?id=50799160",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 7,
+   "category": "other_tech",
+   "story_key": "dead-microsoft-url-shirt",
+   "topic_key": "hacker-curiosities",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "fc0bbad9bc"
+  }
+ ],
+ "others": [
+  {
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "source": "orca.security",
+   "published": "2026-12-07T21:20:41+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 231 امتیاز، 67 کامنت",
+   "signal_value": 231,
+   "discussion_url": "https://news.ycombinator.com/item?id=50800830",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 5,
+   "category": "other_tech",
+   "story_key": "linux-kernel-ipv6-firewall-bypass-flaw",
+   "topic_key": "cybersecurity-vulnerabilities",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "کشف آسیب‌پذیری ۲۱ ساله در هسته لینوکس: دور زدن فایروال با بسته‌های IPv6 دستکاری‌شده",
+   "one_liner_fa": "پژوهشگران امنیتی یک باگ تاریخی ۲۱ ساله را در هسته لینوکس شناسایی کردند که امکان دور زدن فایروال با استفاده از پکت‌های IPv6 را فراهم می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "70f523d22d"
+  },
+  {
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "source": "twitter.com",
+   "published": "2026-12-07T23:34:06+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 174 امتیاز، 79 کامنت",
+   "signal_value": 174,
+   "discussion_url": "https://news.ycombinator.com/item?id=50802204",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "alpoge-claims-proofs-abc-vojta-conjectures",
+   "topic_key": "mathematics-breakthroughs",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "ادعای اثبات حدس‌های بزرگ نظریه اعداد: شوک جدید به جامعه ریاضیات جهان",
+   "one_liner_fa": "لوند آلپوگه ریاضیدان برجسته مدعی اثبات چند حدس بنیادین و معروف نظریه اعداد از جمله حدس ABC و حدس وویتا شده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c301634240"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source": "TechCrunch",
+   "published": "2026-12-07T23:21:34+00:00",
+   "origin": "TechCrunch",
+   "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "instinct-doordash-agentic-delivery",
+   "topic_key": "ai-agents-real-world",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2343c14ddc"
+  },
+  {
+   "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
+   "url": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+   "source": "Engadget",
+   "published": "2026-12-08T00:01:40+00:00",
+   "origin": "Engadget",
+   "summary": "NASA originally said that there likely wouldn't be images to share until 2027, so today's release is a welcome surprise.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/l-intro-1796687848.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/intro-1796687848.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "other_tech",
+   "story_key": "roman-space-telescope-first-images",
+   "topic_key": "space-exploration",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "انتشار نخستین تصاویر تلسکوپ فضایی «نانسی گریس رومان» ناسا، زودتر از موعد پیش‌بینی‌شده",
+   "one_liner_fa": "ناسا در اقدامی غافلگیرکننده، تصاویر اولیه تلسکوپ فضایی نانسی گریس رومن را چند سال زودتر از موعد تعیین‌شده در سال ۲۰۲۷ منتشر کرد.",
+   "deep": {
+    "id": "6de532902b",
+    "title_fa": "انتشار نخستین تصاویر تلسکوپ فضایی «نانسی گریس رومان» ناسا، زودتر از موعد پیش‌بینی‌شده",
+    "summary_fa": "ناسا نخستین تصاویر ثبت‌شده توسط تلسکوپ فضایی نانسی گریس رومان (Nancy Grace Roman Space Telescope) را منتشر کرد که شامل هفت تصویر شگفت‌انگیز از مراحل اولیه حضور آن در فضا است. پیش از این اعلام شده بود تصاویر این تلسکوپ تا سال ۲۰۲۷ منتشر نخواهد شد، اما داده‌ها بسیار جلوتر از برنامه در دسترس عموم قرار گرفته‌اند. یکی از تصاویر، نمای فوق‌العاده سحابی کارینا (Carina Nebula Complex) با یک میلیارد پیکسل است و تصویری دیگر هسته کهکشان کوتوله ابر ماژلانی بزرگ را با ۱۰ تا ۱۵ میلیون ستاره نشان می‌دهد که فرایند ثبت آن ۲۸ ساعت طول کشیده است.",
+    "key_points_fa": [
+     "انتشار زودهنگام ۷ تصویر اولیه؛ ناسا قبلاً اعلام کرده بود تصاویر مقصد تا سال ۲۰۲۷ منتشر نمی‌شوند.",
+     "پرتاب تلسکوپ در ماه اوت با هدف مطالعه انرژی تاریک، ماده تاریک و سیارات فراخورشیدی انجام شد.",
+     "تصویر سحابی کارینا بیش از یک میلیارد پیکسل وسعت دارد.",
+     "تصویر هسته ابر ماژلانی بزرگ شامل ۱۰ تا ۱۵ میلیون ستاره است و ثبت آن ۲۸ ساعت زمان برده است.",
+     "نام‌گذاری تلسکوپ به افتخار نانسی گریس رومان، نخستین مدیر ارشد زن ناسا و چهره کلیدی در ساخت تلسکوپ هابل (درگذشته در ۲۰۱۸)."
+    ],
+    "why_it_matters_fa": "این تلسکوپ نسل جدید با میدان دید بسیار وسیع‌تر از هابل، گامی بزرگ در درک انرژی تاریک و کشف سیارات فراخورشیدی است و تصاویر آن کیفیت رصد کیهان را وارد مرحله جدیدی می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "تصاویر ۱ میلیارد پیکسلی جدید ناسا رو دیدید؟",
+      "hook_fa": "قرار بود تا ۲۰۲۷ منتظرش بمونیم، ولی ناسا همین امروز شوکه‌مون کرد!",
+      "angle_fa": "مقایسه جهش کیفیت و فناوری این تلسکوپ جدید نسبت به هابل و جیمز وب به همراه زوم روی شات یک میلیارد پیکسلی.",
+      "outline_fa": [
+       "شروع با زوم عمیق روی تصویر یک میلیارد پیکسلی سحابی کارینا",
+       "معرفی تلسکوپ نانسی رومان و دلیل اهمیت اون (ماده تاریک و سیارات فراخورشیدی)",
+       "ماجرای انتشار زودهنگام داده‌ها توسط ناسا",
+       "کال تو اکشن برای دیدن نسخه باکیفیت در وبسایت ناسا"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر فول‌رزولوشن سحابی کارینا و کهکشان ابر ماژلانی با افکت زوم آهسته به بخش‌های پر از ستاره."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "۷ شات شگفت‌انگیز از چشم جدید ناسا در فضا",
+      "hook_fa": "تلسکوپی که قراره راز ماده تاریک رو حل کنه، اولین عکس‌هاش رو فرستاد!",
+      "angle_fa": "آشنایی با توانایی‌های تلسکوپ رومان از زاویه بصری و علمی در اسلایدهای مختلف.",
+      "outline_fa": [
+       "اسلاید ۱: کاور جذاب از عکس سحابی با فونت بزرگ",
+       "اسلاید ۲: تصویر باکیفیت سحابی کارینا و اشاره به یک میلیارد پیکسل بودنش",
+       "اسلاید ۳: تصویر ۲۸ ساعته از ۱۵ میلیون ستاره در ابر ماژلانی",
+       "اسلاید ۴: معرفی زنی که هابل و این تلسکوپ مدیون او هستند (نانسی گریس رومان)",
+       "اسلاید ۵: خلاصه ماموریت (کشف سیارات و ماده تاریک تا سال‌های آینده)"
+      ],
+      "visual_tip_fa": "برش‌های باکیفیت و پانوراما از دو عکس منتشر شده اصلی با پس‌زمینه دارک مد."
+     }
+    ],
+    "hashtags": [
+     "#ناسا",
+     "#نجوم",
+     "#تلسکوپ_فضایی",
+     "#اخبار_علمی",
+     "#NASA",
+     "#SpaceTelescope",
+     "#NancyGraceRoman"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "6de532902b"
+  },
+  {
+   "title": "California bill would place third-party safety auditors in major AI companies",
+   "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+   "source": "Engadget",
+   "published": "2026-12-07T23:53:28+00:00",
+   "origin": "Engadget",
+   "summary": "The Assure Act would also expand the state's AI regulations to cover more companies and model development.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/l-intro-1796687050.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=F-8J0vZzvS8",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/intro-1796687050.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/F-8J0vZzvS8/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "california-assure-act-safety-auditors",
+   "topic_key": "ai-safety-regulation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "طرح جنجالی کالیفرنیا برای استقرار بازرسان دولتی در دفاتر اوپن‌ای‌آی و آنتروپیک",
+   "one_liner_fa": "طرح قانونی جدید کالیفرنیا موسوم به Assure Act، شرکت‌های بزرگ توسعه‌دهنده هوش مصنوعی را ملزم می‌کند ناظران مستقل ایمنی را در ساختار خود مستقر کنند.",
+   "deep": {
+    "id": "d9dac5a547",
+    "title_fa": "طرح جنجالی کالیفرنیا برای استقرار بازرسان دولتی در دفاتر اوپن‌ای‌آی و آنتروپیک",
+    "summary_fa": "قانون‌گذاران ایالت کالیفرنیا طرح جدیدی با نام Assure Act ارائه داده‌اند که در صورت تصویب، بازرسان شخص ثالث را در شرکت‌های بزرگ هوش مصنوعی مانند اوپن‌ای‌آی (OpenAI) و آنتروپیک (Anthropic) مستقر می‌کند تا فرایندهای ایمنی توسعه مدل‌ها را ارزیابی کنند. این لایحه همچنین به دولت ایالتی اختیار می‌دهد که در صورت لزوم، روند آموزش یا استفاده از مدل‌ها را متوقف کند. علاوه بر این، طرح دیگری به نام Keeping Human Control of AI Act معرفی شده که به سازمان مدیریت بحران اجازه می‌دهد سقف منابع پردازشی این شرکت‌ها را تعیین کرده و استقرار خودکار مدل‌ها را به تعویق بیندازد.",
+    "key_points_fa": [
+     "لایحه Assure Act قصد دارد بازرسان امنیتی شخص ثالث را در شرکت‌هایی نظیر OpenAI و Anthropic مستقر کند.",
+     "دولت ایالتی امکان توقف اجباری توسعه یا استقرار مدل‌های خطرناک را پیدا خواهد کرد.",
+     "گسترش قوانین نظارتی به شرکت‌ها و مدل‌های کوچک‌تر در کنار غول‌های فناوری.",
+     "طرح موازی Keeping Human Control of AI Act امکان مداخله اداره خدمات اضطراری فرمانداری در توسعه مدل‌های پیشرو (Frontier) را فراهم می‌کند.",
+     "الزام شرکت‌ها به اختصاص حداقل مشخصی از منابع پردازشی (Compute) به کاهش ریسک و ایمنی."
+    ],
+    "why_it_matters_fa": "کالیفرنیا قلب تپنده هوش مصنوعی دنیاست و این قوانین می‌تواند سرعت پیشرفت مدل‌های پیشرو را به شدت کاهش داده یا روند نظارت دولتی بر الگوریتم‌ها را جهانی کند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "پای دولت به اتاق سرورهای اوپن‌ای‌آی باز شد!",
+      "hook_fa": "تصور کنید پلیس کالیفرنیا بتونه دکمه خاموش کردن ChatGPT بعدی رو بزنه!",
+      "angle_fa": "بررسی دو دستگی میان طرفداران ایمنی هوش مصنوعی و کسانی که معتقدند این قوانین سرعت نوآوری را نابود می‌کند.",
+      "outline_fa": [
+       "توضیح لایحه جدید Assure Act و حضور فیزیکی/نظارتی بازرسان در OpenAI",
+       "بررسی اختیارات عجیب طرح از جمله سهمیه‌بندی پردازنده‌ها و توقف توسعه",
+       "ریسک مهاجرت شرکت‌های هوش مصنوعی از کالیفرنیا به ایالت‌های دیگر",
+       "سوال از مخاطب: آیا هوش مصنوعی اونقدر خطرناکه که دولت بیاد بالاسرش؟"
+      ],
+      "visual_tip_fa": "ترکیبی گرافیکی از لوگوی OpenAI و Anthropic در کنار علائم هشدار زرد رنگ و مهر «تایید بازرسی دولتی»."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "پلیس هوش مصنوعی وارد می‌شود!",
+      "hook_fa": "قانون جدید کالیفرنیا می‌خواد برای هوش مصنوعی ناظر و بازرس اجباری بذاره!",
+      "angle_fa": "روایت سریع و جذاب از بندهای سخت‌گیرانه این لایحه و تاثیرش بر آینده مدل‌های هوش مصنوعی.",
+      "outline_fa": [
+       "طرح موضوع با نمایش تیتر استقرار بازرسان شخص ثالث در دفاتر هوش مصنوعی",
+       "توضیح قانون کنترل انسان و دخالت سازمان بحران در سرورهای هوش مصنوعی",
+       "عواقب احتمالی این طرح‌ها روی آپدیت مدل‌های محبوب مثل Claude و GPT",
+       "دعوت به بحث در کامنت‌ها پیرامون مزایا و معایب محدودسازی دولتی"
+      ],
+      "visual_tip_fa": "استفاده از ویدیوی یوتیوب ضمیمه یا فوتیج‌های دفاتر سیلیکون‌ولی همراه با موشن‌گرافیک‌های قانون و قفل."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#اوپن_ای_ای",
+     "#اخبار_هوش_مصنوعی",
+     "#فناوری",
+     "#OpenAI",
+     "#Anthropic",
+     "#AIRegulation"
+    ],
+    "caution_fa": "این موارد در حال حاضر در حد لایحه و طرح پیشنهادی به مجلس کالیفرنیا هستند و هنوز قانون قطعی و اجرایی نشده‌اند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "d9dac5a547"
+  },
+  {
+   "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+   "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+   "source": "Engadget",
+   "published": "2026-12-07T23:08:48+00:00",
+   "origin": "Engadget",
+   "summary": "Huang repeatedly told Congress the US should have \"first and most\" access to NVIDIA's AI chips.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/l-intro-1796684534.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "nvidia-china-regulator-deal-deeper",
+   "topic_key": "nvidia-leadership-crisis",
+   "already_reported": true,
+   "viral": 7,
+   "title_fa": "افشای ابعاد تازه از توافق محرمانه انویدیا با چین: تناقض با اظهارات هوانگ در کنگره",
+   "one_liner_fa": "گزارش‌های جدید نشان می‌دهد روابط و توافقات انویدیا با نهادهای نظارتی چین بسیار عمیق‌تر از اظهارات جنسن هوانگ در جلسه استماع کنگره آمریکا بوده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f8be8b2438"
+  },
+  {
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source": "Simon Willison",
+   "published": "2026-12-07T23:57:32+00:00",
+   "origin": "Simon Willison",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to ru",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "datasette-llm-cli-update",
+   "topic_key": "developer-ai-tools",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1087f03a13"
+  },
+  {
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
+   "source": "defyallchallenges.com",
+   "published": "2026-12-07T19:11:24+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 281 امتیاز، 65 کامنت",
+   "signal_value": 281,
+   "discussion_url": "https://news.ycombinator.com/item?id=50799160",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 7,
+   "category": "other_tech",
+   "story_key": "dead-microsoft-url-shirt",
+   "topic_key": "hacker-curiosities",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "fc0bbad9bc"
+  },
+  {
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "source": "Hacker News",
+   "published": "2026-12-07T15:39:06+00:00",
+   "origin": "Hacker News",
+   "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, skills etc. don't really tip the scales in terms of final output. This is not to say workflows don't ",
+   "lang": "en",
+   "signal": "Hacker News: 277 امتیاز، 260 کامنت",
+   "signal_value": 277,
+   "discussion_url": "https://news.ycombinator.com/item?id=50796504",
+   "media": [
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=X_VWAhVhmhc",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/X_VWAhVhmhc/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "ask-hn-ai-skill-irrelevant",
+   "topic_key": "ai-impact-on-work",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "بحث داغ هکر نیوز: آیا چیزی به نام «مهارت در کار با هوش مصنوعی» وجود دارد؟",
+   "one_liner_fa": "",
+   "deep": {
+    "id": "d4327896f5",
+    "title_fa": "بحث داغ هکر نیوز: آیا چیزی به نام «مهارت در کار با هوش مصنوعی» وجود دارد؟",
+    "summary_fa": "یک بحث پرمخاطب در جامعه هکر نیوز (Hacker News) این فرضیه را مطرح کرده که کیفیت خروجی کار با ابزارهای هوش مصنوعی صرفاً حاصل ضرب «دانش تخصصی کاربر» در «توانایی خود مدل» است. نویسنده استدلال می‌کند مسلط بودن به ابزارها، فریم‌ورک‌ها و ورک‌فلوهای پیچیده تأثیر چشمگیری روی نتیجه نهایی ندارد، مگر اینکه کاربر واقعاً در حوزه کاری خودش متخصص باشد. در این تحلیل تأکید شده که فراتر از اصول پایه‌ای پرامپت‌نویسی و پرهیز از اشتباهات ناشیانه، این سطح تخصص در رشته مورد نظر است که ارزش خروجی را مشخص می‌کند.",
+    "key_points_fa": [
+     "مطرح شدن بحث با بازخورد بالا در هکر نیوز (بیش از ۲۷۰ امتیاز و ۲۶۰ کامنت).",
+     "کیفیت نهایی نتیجه صرفاً تابع دانش کاربر در حوزه تخصصی (Domain Knowledge) و قدرت مدل است.",
+     "ابزارها، پایگاه داده‌های گرافی و پایپ‌لاین‌های پیچیده برتری چشمگیری در کیفیت محصول نهایی ایجاد نمی‌کنند.",
+     "ورک‌فلوها جنبه شخصی دارند و بهره‌وری فردی را بالا می‌برند، اما سقف کیفیت مدل را جابه‌جا نمی‌کنند.",
+     "تنها شرط حداقلی، داشتن سواد پایه جهت ارائه زمینه (Context) مناسب به مدل است."
+    ],
+    "why_it_matters_fa": "این دیدگاه به کاربران نشان می‌دهد که به‌جای وقت تلف کردن روی دوره‌های عجیب «مهندسی پرامپت»، باید روی عمیق‌تر کردن دانش تخصصی خود در رشته کاری‌شان تمرکز کنند.",
+    "content_ideas": [
+     {
+      "format": "کاروسل",
+      "title_fa": "مهندسی پرامپت یک توهم است؟ بحث داغ برنامه‌نویس‌ها",
+      "hook_fa": "چرا بهترین پرامپت‌نویس‌ها در واقع متخصص‌های واقعی اون کار هستند؟",
+      "angle_fa": "ارائه زاویه دید واقع‌گرایانه به ابزارهای هوش مصنوعی: ابزارها جای سواد شما را نمی‌گیرند.",
+      "outline_fa": [
+       "اسلاید ۱: پرامپت‌نویسی مهارت جداگانه‌ای نیست! چرا این بحث در سیلیکون ولی ترند شد؟",
+       "اسلاید ۲: فرمول ساده: کیفیت خروجی = دانش شما از مسئله × قدرت مدل هوش مصنوعی",
+       "اسلاید ۳: چرا ساخت فریم‌ورک‌های عجیب و ورک‌فلوهای پیچیده خروجی بهتری نمی‌دهد؟",
+       "اسلاید ۴: هوش مصنوعی چت‌جی‌پی‌تی مثل یک کارآموز فوق‌سریع است؛ اگر ندانید چه می‌خواهید، نتیجه بی‌ارزش است",
+       "اسلاید ۵: نتیجه‌گیری و سوال: آیا هوش مصنوعی به شما کمک کرده یا فقط سردرگمتون کرده؟"
+      ],
+      "visual_tip_fa": "طراحی گراف اسلایدرها با تم فرمول ریاضی و شات‌هایی از کامنت‌های بحث هکر نیوز."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "حقیقت تلخ درباره دوره‌های هوش مصنوعی!",
+      "hook_fa": "دیگه پول پای دوره‌های الکیِ مهندسی پرامپت ندید!",
+      "angle_fa": "نقد ترندهای پوشالی آموزش ابزارها با لحنی صریح و ارائه راهکار عملی برای استفاده تخصصی.",
+      "outline_fa": [
+       "اشاره به ادعای ترند شده در هکر نیوز پیرامون بی‌فایده بودن مهارت‌های سطحی هوش مصنوعی",
+       "توضیح اینکه چرا فقط دانش عمیق کاری می‌تواند مدل‌های مثل Claude یا ChatGPT را هدایت کند",
+       "ذکر مثال: یک برنامه‌نویس حرفه‌ای با یک پرامپت ساده خروجی بهتری می‌گیرد تا فرد نابلد با پرامپت ۱۰ خطی",
+       "دعوت به تمرکز روی سواد اصلی در کنار هوش مصنوعی"
+      ],
+      "visual_tip_fa": "صحبت رو به دوربین با انرژی بالا، کات‌های سریع به کامپیوتر و نمایش مقایسه پرامپت تخصصی و سطحی."
+     }
+    ],
+    "hashtags": [
+     "#پرامپت_نویسی",
+     "#هوش_مصنوعی",
+     "#برنامه_نویسی",
+     "#تکنولوژی",
+     "#هکر_نیوز",
+     "#PromptEngineering",
+     "#TechDebate"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "d4327896f5"
+  },
+  {
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "source": "orca.security",
+   "published": "2026-12-07T21:20:41+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 231 امتیاز، 67 کامنت",
+   "signal_value": 231,
+   "discussion_url": "https://news.ycombinator.com/item?id=50800830",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 5,
+   "category": "other_tech",
+   "story_key": "linux-kernel-ipv6-firewall-bypass-flaw",
+   "topic_key": "cybersecurity-vulnerabilities",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "کشف آسیب‌پذیری ۲۱ ساله در هسته لینوکس: دور زدن فایروال با بسته‌های IPv6 دستکاری‌شده",
+   "one_liner_fa": "پژوهشگران امنیتی یک باگ تاریخی ۲۱ ساله را در هسته لینوکس شناسایی کردند که امکان دور زدن فایروال با استفاده از پکت‌های IPv6 را فراهم می‌کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "70f523d22d"
+  },
+  {
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "source": "techcrunch.com",
+   "published": "2026-12-08T01:43:08+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 190 امتیاز، 93 کامنت",
+   "signal_value": 190,
+   "discussion_url": "https://news.ycombinator.com/item?id=50803268",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2021/01/lwzxxnshgj71bonwbik3.jpg.jpg?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "allstate-ceo-tech-outage-intentional",
+   "topic_key": "enterprise-tech-outages",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "اعتراف عجیب مدیرعامل غول بیمه Allstate: قطعی یک‌هفته‌ای سیستم‌ها عمدی بود!",
+   "one_liner_fa": "مدیرعامل غول بیمه Allstate اعلام کرد اختلال و قطعی گسترده اخیر در زیرساخت‌های فناوری این شرکت عمدی و برای پیشبرد برنامه‌های سازمانی ضروری بوده است.",
+   "deep": {
+    "id": "81b7bc2ff0",
+    "title_fa": "اعتراف عجیب مدیرعامل غول بیمه Allstate: قطعی یک‌هفته‌ای سیستم‌ها عمدی بود!",
+    "summary_fa": "مدیرعامل شرکت بیمه بزرگ آل‌استیت (Allstate)، تام ویلسون، در یک جلسه ویدیویی داخلی فاش کرد که قطعی گسترده و یک‌هفته‌ای اخیر سیستم‌های این شرکت اتفاقی نبوده، بلکه تصمیمی عمدی و فوری در راستای تاب‌آوری عملیاتی بوده است. این قطعی که از ۲۳ نوامبر و پیش از عید شکرگزاری آغاز شد، خدمات پشتیبانی، صدور بیمه و سامانه‌های داخلی نمایندگی‌ها را فلج کرد و خسارات سنگینی به بار آورد. اگرچه ویلسون به خطرات نوظهور هوش مصنوعی و تهدیدهای امنیتی اشاره کرد، اما به دلیل مسائل امنیتی توضیح نداد چه عاملی دقیقاً باعث این تعطیلی اضطراری شده است.",
+    "key_points_fa": [
+     "قطعی بیش از یک هفته به طول انجامید و از ۲۳ نوامبر (قبل از روز شکرگزاری) شروع شد.",
+     "مدیرعامل در پادکست داخلی شرکت تایید کرد قطعی عمدی، سریع و طبق نقشه تاب‌آوری بوده و اشتباه کاربری نبوده است.",
+     "سیستم‌های صدور و سامانه‌های نمایندگی مثل eAgent هنوز دچار اختلال هستند.",
+     "شرکت غرامتی با میانگین حدود ۲,۰۰۰ دلار به نمایندگی‌ها بابت جبران هزینه‌ها پرداخت کرده است.",
+     "علت دقیق اعلام نشد، اما مدیران به خطرات ناشی از هوش مصنوعی و دسترسی‌های غیرمجاز اشاره کردند.",
+     "آل‌استیت تاکنون گزارش رسمی حمله سایبری (فرم 8-K) را نزد کمیسیون بورس و اوراق بهادار (SEC) ثبت نکرده است."
+    ],
+    "why_it_matters_fa": "این ماجرا نشان می‌دهد زیرساخت‌های حیاتی تا چه اندازه در برابر تهدیدات مدرن شکننده هستند که یک غول مالی ناچار می‌شود کل سامانه‌های خود را برای روزها خاموش کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "چرا این شرکت بیمه عمداً تمام سیستم‌هاش رو خاموش کرد؟",
+      "hook_fa": "وقتی یک شرکت مالی میلیارد دلاری، خودش کابل سیستم‌هاش رو می‌کشه!",
+      "angle_fa": "روایت معمایی این بحران امنیتی با تمرکز بر اشاره‌های مرموز مدیرعامل به تهدیدات امنیتی ناشی از هوش مصنوعی.",
+      "outline_fa": [
+       "شروع با قطعی یک‌هفته‌ای شرکت عظیم Allstate و نارضایتی شدید مشتریان",
+       "افشای ویدیوی داخلی مدیرعامل و اعتراف به اینکه قطعی عمدی بوده",
+       "اشاره به دلایل احتمالی: تهدید هوش مصنوعی، نفوذ سایبری یا باگ وحشتناک",
+       "نتیجه‌گیری در خصوص آسیب‌پذیری دنیای به شدت دیجیتالی امروز"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات تیتر تک‌کرانچ، عکس مدیرعامل و جلوه‌های بصری مربوط به قطعی سرور و امنیت شبکه."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "اعتراف شوکه‌کننده پشت پرده یک قطعی بزرگ",
+      "hook_fa": "یادتونه سیستم‌های Allstate قطع شده بود؟ حالا مشخص شده قضیه چی بوده!",
+      "angle_fa": "پوشش خبری مرحله به مرحله در ۴-۵ اسلاید استوری برای ارائه خلاصه ماجرا.",
+      "outline_fa": [
+       "اسلاید ۱: عکس تیتر خبر درباره عمدی بودن قطعی",
+       "اسلاید ۲: صحبت‌های جالب مدیرعامل (اشتباه فردی نبوده، سریع و عمدی خاموش کردیم)",
+       "اسلاید ۳: اشاره به تهدیدهای امنیتی ناشی از AI بدون شفاف‌سازی کامل",
+       "اسلاید ۴: باکس تعاملی نظرخواهی: آیا یک حمله هکری بزرگ پنهان شده؟"
+      ],
+      "visual_tip_fa": "تصاویر اسناد داخلی، عکس لوگوی شرکت Allstate و استیکر نظرسنجی اینستاگرام."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#هک",
+     "#اخبار_فناوری",
+     "#هوش_مصنوعی",
+     "#Allstate",
+     "#CyberSecurity",
+     "#TechNews"
+    ],
+    "caution_fa": "مدیرعامل تایید نکرده که حمله هکری یا باج‌افزاری رخ داده، بنابراین نباید با قطعیت به عنوان حمله سایبری معرفی شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "81b7bc2ff0"
+  },
+  {
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "source": "twitter.com",
+   "published": "2026-12-07T23:34:06+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 174 امتیاز، 79 کامنت",
+   "signal_value": 174,
+   "discussion_url": "https://news.ycombinator.com/item?id=50802204",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "alpoge-claims-proofs-abc-vojta-conjectures",
+   "topic_key": "mathematics-breakthroughs",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "ادعای اثبات حدس‌های بزرگ نظریه اعداد: شوک جدید به جامعه ریاضیات جهان",
+   "one_liner_fa": "لوند آلپوگه ریاضیدان برجسته مدعی اثبات چند حدس بنیادین و معروف نظریه اعداد از جمله حدس ABC و حدس وویتا شده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c301634240"
+  },
+  {
+   "title": "The Flattening of Culture Enters the A.I. Era",
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "source": "newyorker.com",
+   "published": "2026-12-07T13:37:15+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 159 امتیاز، 128 کامنت",
+   "signal_value": 159,
+   "discussion_url": "https://news.ycombinator.com/item?id=50795092",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "culture-flattening-ai-era",
+   "topic_key": "ai-societal-impact",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d3176a8887"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
