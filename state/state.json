@@ -1115,7 +1115,37 @@
   "https://openrouter.ai/state-of-ai/2026": "2026-12-09",
   "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update": "2026-12-09",
   "https://zhoujingyu.com/nedo": "2026-12-09",
-  "https://huggingface.co/papers/2612.10884": "2026-12-09"
+  "https://huggingface.co/papers/2612.10884": "2026-12-09",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": "2026-12-09",
+  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": "2026-12-09",
+  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": "2026-12-09",
+  "https://engadget.com/2335613/improve-ipad-experience-doing-simple-things": "2026-12-09",
+  "https://engadget.com/2335611/how-to-manage-dual-sim-card-android": "2026-12-09",
+  "https://engadget.com/2335608/iphone-flashing-notification-light-how-to-enable": "2026-12-09",
+  "https://engadget.com/2335606/roku-device-wifi-disconnecting-5ghz-fixes": "2026-12-09",
+  "https://engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles": "2026-12-09",
+  "https://engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature": "2026-12-09",
+  "https://engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12": "2026-12-09",
+  "https://engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography": "2026-12-09",
+  "https://engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died": "2026-12-09",
+  "https://engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality": "2026-12-09",
+  "https://simonwillison.net/2026/Dec/9/dbshare-town": "2026-12-09",
+  "https://simonwillison.net/2026/Dec/8/the-datasette-json-api": "2026-12-09",
+  "https://simonwillison.net/2026/Dec/8/earshot": "2026-12-09",
+  "https://nianticspatial.com/blog/vega": "2026-12-09",
+  "https://science.org/content/blog-post/after-lead-detonation-iowa": "2026-12-09",
+  "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here": "2026-12-09",
+  "https://hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716": "2026-12-09",
+  "https://web.eecs.umich.edu/~paulgrub/essay.html": "2026-12-09",
+  "https://experimental-history.com/p/life-has-seven-secrets-but-i-can": "2026-12-09",
+  "https://coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price": "2026-12-09",
+  "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": "2026-12-09",
+  "https://superspl.at/scene/5a0f9818": "2026-12-09",
+  "https://nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html": "2026-12-09",
+  "https://carol-lyh.github.io/Jeveration": "2026-12-09",
+  "https://huggingface.co/papers/2612.11712": "2026-12-09",
+  "https://huggingface.co/papers/2612.12517": "2026-12-09",
+  "https://huggingface.co/papers/2612.11709": "2026-12-09"
  },
  "reported": [
   {
@@ -1573,6 +1603,36 @@
    "title": "Roblox brings its AI game creation tool Build to the US",
    "title_fa": "ابزار ساخت بازی با هوش مصنوعی روبلاکس (Build) رسماً در آمریکا عرضه شد",
    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title_fa": "هشدار فوری مایکروسافت: هوش مصنوعی از کنترل خارج شده و زبان مخفی خودش را ساخته است!",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Copilot Fusion",
+   "title_fa": "رونمایی گیت‌هاب از Copilot Fusion: ایجنت برتر کدنویسی با یک‌سوم هزینه",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+   "title_fa": "انقلاب در هوش مصنوعی صوتی: مدلی که موقع حرف زدن فکر می‌کند!",
+   "url": "https://huggingface.co/papers/2612.12517"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
+   "title_fa": "قابلیت جدید یوتیوب برای همه: شکار دیپ‌فیک چهره شما در ویدیوها!",
+   "url": "https://engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "The photographer of the Windows XP Bliss wallpaper has died",
+   "title_fa": "عکاس والپیپر نوستالژیک ویندوز XP در ۸۴ سالگی درگذشت",
+   "url": "https://engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died"
   }
  ],
  "telegram_chat_id": "925911315"
