@@ -1,0 +1,1010 @@
+{
+ "content": [
+  {
+   "title": "Bee Eclipse review: A $100 AI note-taker with lots of room for improvement",
+   "url": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
+   "source": "Engadget",
+   "published": "2026-12-09T14:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Setting aside privacy and social contract concerns, for the generated summaries and suggested actions to be useful, the transcriptions must first be good.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/l-intro-1796823878.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/intro-1796823878.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/bee-eclipse-hardware-and-design-1796823879.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/uploads/embed/it-WaTsi1-1796824001.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/the-bee-eclipse-vs-the-bee-frontier-1796823880.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/bees-voice-recognition-needs-to-improve-1796823881.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/bee-with-alexa-integration-1796823882.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [
+    "TechCrunch"
+   ],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "other_tech",
+   "story_key": "amazon-bee-eclipse-privacy",
+   "topic_key": "ai-wearables-privacy",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "بررسی گجت ۱۰۰ دلاری Bee Eclipse؛ دستیار یادداشت‌بردار متصل به گوشی",
+   "one_liner_fa": "بررسی‌های گجت ضبط صدای هوش مصنوعی Bee Eclipse آمازون نشان می‌دهد این دستگاه کوچک و همیشه روشن، تهدیدی جدی برای حریم خصوصی است.",
+   "deep": {
+    "id": "85eed3b85c",
+    "title_fa": "بررسی گجت ۱۰۰ دلاری Bee Eclipse؛ دستیار یادداشت‌بردار متصل به گوشی",
+    "summary_fa": "شرکت آمازون (Amazon) پس از تصاحب استارتاپ بی (Bee)، گجت جدیدی به نام Bee Eclipse با قیمت ۱۰۰ دلار معرفی کرده که از طریق مگ‌سیف (MagSafe) به پشت گوشی می‌چسبد. این وسیله بدون ضبط مستقیم فایل صوتی، مکالمات محیطی را به‌صورت زنده به متن تبدیل کرده و خلاصه‌ها و وظایف پیشنهادی تولید می‌کند. بررسی‌ها نشان می‌دهد با وجود شارژدهی فوق‌العاده حدوداً سه‌هفته‌ای و بدنه محکم، کیفیت پیاده‌سازی متن همچنان نوسان دارد و چراغ نشانگر سفید آن برای اعلام وضعیت ضبط، به اندازه کافی واضح نیست.",
+    "key_points_fa": [
+     "قیمت ۱۰۰ دلار با اتصال مغناطیسی مگ‌سیف (MagSafe) به پشت گوشی.",
+     "تبدیل گفتار به متن در لحظه و بدون ذخیره فایل صوتی خام، همراه با ایجاد لیست وظایف خودکار.",
+     "طول عمر باتری فوق‌العاده با ادعای دوام سه‌هفته‌ای (۸۲ درصد باتری بعد از حدود ۴ روز استفاده).",
+     "مقاومت فیزیکی بالا (زنده ماندن پس از افتادن تصادفی در ظرف سوپ داغ در بررسی).",
+     "نقاط ضعف مهم: دقت نوسانی در متن‌ها و چراغ نشانگر سفید کوچک که به راحتی پنهان می‌شود و چالش حریم خصوصی ایجاد می‌کند."
+    ],
+    "why_it_matters_fa": "گجت‌های اختصاصی هوش مصنوعی در حال فراگیر شدن هستند، اما مسئله حریم خصوصی افراد در جلسات و دقت پیاده‌سازی متن همچنان چالش بزرگی در برابر ادغام این قابلیت‌ها در ساعت‌ها و گوشی‌های هوشمند است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "این گجت پشت گوشیت می‌چسبه و همه چیو یادداشت می‌کنه!",
+      "hook_fa": "دیگه نیازی نیست سر کلاس یا تو جلسات جزوه بنویسی؛ این قرص مگ‌سیف همه‌چیز رو خلاصه می‌کنه!",
+      "angle_fa": "بررسی کاربرد گجت‌های تک‌کاره هوش مصنوعی و اینکه آیا ۱۰۰ دلار می‌ارزند یا هنوز برای خرید زود است.",
+      "outline_fa": [
+       "معرفی Bee Eclipse و نحوه اتصال مگ‌سیف آن به گوشی",
+       "توضیح عملکرد: بدون ضبط صدا، متن پیاده می‌کنه و تسک میده",
+       "اشاره به باتری ۳ هفته‌ای و حتی تست عجیب افتادن در سوپ داغ!",
+       "بیان عیب اصلی: چراغ مخفی و متن‌های نه چندان بی‌نقص"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر بررسی محصول که اتصال آن به پشت آیفون، چراغ کوچک گوشه و مقایسه ابعادش با کارت‌های دیگر را نشان می‌دهد."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "گجت‌های اختصاصی AI؛ آینده تکنولوژی یا وسایل دورریختنی؟",
+      "hook_fa": "آیا حاضرید ۱۰۰ دلار بدید تا هوش مصنوعی به حرفاتون گوش بده؟",
+      "angle_fa": "مقایسه فرم فکتورهای جدید یادداشت‌برداری صوتی (Bee و Plaud) با قابلیت‌های داخلی اپل واچ و ساعت‌های هوشمند.",
+      "outline_fa": [
+       "اسلاید ۱: موج جدید گجت‌های همراه هوش مصنوعی (مثل Bee Eclipse)",
+       "اسلاید ۲: مزیت‌ها (سبک، باتری چند هفته‌ای، خلاصه‌سازی سریع)",
+       "اسلاید ۳: چالش بزرگ حریم خصوصی (چراغ‌های مخفی و عدم اطلاع اطرافیان)",
+       "اسلاید ۴: مقایسه با قابلیت Audio Intelligence ساعت اپل",
+       "اسلاید ۵: نتیجه‌گیری و سوال از مخاطب برای کامنت‌ها"
+      ],
+      "visual_tip_fa": "عکس‌های مقایسه‌ای Bee Eclipse با دیگر کارت‌های یادداشت‌بردار و تصویر چراغ سفید نشانگر آن."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#گجت_جدید",
+     "#آمازون",
+     "#تکنولوژی",
+     "#مگ_سیف",
+     "#AIgadgets",
+     "#TechReview"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "85eed3b85c"
+  },
+  {
+   "title": "Anthropic makes first payment in record £1.1B settlement",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "source": "independent.co.uk",
+   "published": "2026-12-08T15:34:23+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 155 امتیاز، 104 کامنت",
+   "signal_value": 155,
+   "discussion_url": "https://news.ycombinator.com/item?id=50809692",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://static.independent.co.uk/2026/08/01/08/c12a0bd3a4642d591e4e679d49dc6e35Y29udGVudHNlYXJjaGFwaSwxNzg1NjU1NTk0-2.28196266.jpg?quality=75&width=166&auto=webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "anthropic-billion-pound-settlement",
+   "topic_key": "ai-copyright-lawsuits",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "پرداخت غرامت چند میلیون پوندی آنتروپیک به ناشر هری پاتر",
+   "one_liner_fa": "آنتروپیک (Anthropic) نخستین بخش از توافق تاریخی و بی‌سابقه ۱.۱ میلیارد پوندی خود را برای حل‌وفصل دعاوی حقوقی پرداخت کرد.",
+   "deep": {
+    "id": "d61bc95725",
+    "title_fa": "پرداخت غرامت چند میلیون پوندی آنتروپیک به ناشر هری پاتر",
+    "summary_fa": "شرکت هوش مصنوعی آنتروپیک (Anthropic)، توسعه‌دهنده مدل کلاد (Claude)، نخستین پرداخت خود را در قالب یک توافق تاریخی ۱.۱ میلیارد پوندی بابت پرونده‌های نقض کپی‌رایت انجام داد. بر اساس این توافق، ناشر سری کتاب‌های هری پاتر یعنی انتشارات بلومزبری (Bloomsbury) مبلغ ۷.۲ میلیون پوند دریافت کرده است. این رویداد گام مهمی در زمینه پاسخگویی شرکت‌های هوش مصنوعی به مالکان محتوا به شمار می‌رود.",
+    "key_points_fa": [
+     "مجموع ارزش پرونده سازش و تسویه‌حساب به رقم بی‌سابقه ۱.۱ میلیارد پوند می‌رسد.",
+     "پرداخت ۷.۲ میلیون پوند غرامت مستقیم به انتشارات بلومزبری (Bloomsbury)، ناشر کتاب‌های هری پاتر.",
+     "محور شکایت پیرامون استفاده بدون مجوز از کتاب‌ها و داده‌های دارای حق نشر برای آموزش مدل‌های زبانی بوده است."
+    ],
+    "why_it_matters_fa": "این تسویه‌حساب سنگین ثابت می‌کند ناشران و صاحبان محتوا قدرت حقوقی لازم برای وادار کردن غول‌های هوش مصنوعی به پرداخت هزینه‌های محتوای آموزشی را پیدا کرده‌اند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "جریمه نجومی سازنده کلاد؛ ناشر هری پاتر میلیونر شد!",
+      "hook_fa": "هوش مصنوعی فکر می‌کرد هر چی تو اینترنته مجانیه، تا اینکه پای هری پاتر اومد وسط!",
+      "angle_fa": "بررسی هزینه‌های میلیاردی آموزش مدل‌ها و پیروزی ناشران کتاب در برابر هوش مصنوعی.",
+      "outline_fa": [
+       "شرح خبر پرداخت ۷.۲ میلیون پوند به ناشر هری پاتر توسط Anthropic",
+       "توضیح توافق کلان ۱.۱ میلیارد پوندی آنتروپیک برای پرونده‌های کپی‌رایت",
+       "تاثیر این دادگاه‌ها بر آینده مدل‌های هوش مصنوعی و رایگان نبودن داده‌ها"
+      ],
+      "visual_tip_fa": "تصویرسازی تلفیقی از لوگوی Anthropic / Claude در کنار جلد کتاب‌های هری پاتر و المان‌های دادگاه."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "تاوان سنگین آموزش هوش مصنوعی با هری پاتر",
+      "hook_fa": "ناشر هری پاتر همین الان ۷.۲ میلیون پوند از آنتروپیک پول گرفت!",
+      "angle_fa": "پوشش فوری و پرسش نظر مخاطبان در مورد حق کپی‌رایت برای دیتاست‌ها.",
+      "outline_fa": [
+       "استوری ۱: اعلام تیتر با یک استیکر تعجب و عدد ۷.۲ میلیون پوند",
+       "استوری ۲: توضیح کوتاه توافق ۱.۱ میلیاردی آنتروپیک",
+       "استوری ۳: نظرسنجی؛ آیا دیتای آموزشی هوش مصنوعی باید رایگان بمونه یا شرکت‌ها باید پول بدن؟"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات تیتر خبر و فونت‌های درشت با تاکید روی ارقام مالی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#آنتروپیک",
+     "#هری_پاتر",
+     "#کپی_رایت",
+     "#اخبار_فناوری",
+     "#Anthropic",
+     "#ClaudeAI"
+    ],
+    "caution_fa": "متن منبع بسیار کوتاه و بر اساس گزارش خبری یک‌خطی مستقل است؛ جزئیات دقیق سایر بخش‌های این توافق ۱.۱ میلیارد پوندی در متن ذکر نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "d61bc95725"
+  },
+  {
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T14:30:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/12/495cdfd5deaad915a1ad58ab35edcbaa84b90c4ce9b7ded356c5ad1b61884800.png?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "google-gemini-minis-launch",
+   "topic_key": "gemini-agents",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "دستیارهای فانتزی Gemini Minis گوگل؛ همکارهای جدید با ایمیل و درایو اختصاصی!",
+   "one_liner_fa": "گوگل دستیارهای هوش مصنوعی جدید و فانتزی به نام‌های Dots و Muse معرفی کرده که برای انجام کارهای روزمره اداری طراحی شده‌اند.",
+   "deep": {
+    "id": "8f15e39151",
+    "title_fa": "دستیارهای فانتزی Gemini Minis گوگل؛ همکارهای جدید با ایمیل و درایو اختصاصی!",
+    "summary_fa": "شرکت گوگل (Google) از دستیارهای جدیدی به نام «جمینای مینیز» (Gemini Minis) برای فضای کاری ورک‌اسپیس (Workspace) رونمایی کرد. این ایجنت‌های هوش مصنوعی که با ظاهری ژله‌ای، رنگارنگ و فانتزی طراحی شده‌اند، می‌توانند کارهای روزمره کاری را به دست بگیرند. این مینی‌ها دارای نسخه شخصی و تیمی هستند و حتی آدرس ایمیل و حساب گوگل درایو (Google Drive) اختصاصی دریافت می‌کنند تا رفتاری کاملاً شبیه به یک همکار واقعی انسانی در سازمان داشته باشند.",
+    "key_points_fa": [
+     "معرفی ایجنت‌های کوچک رنگارنگ و ژله‌ای شبیه به Dots در OpenAI و Muse در Meta.",
+     "قابلیت اختصاص آدرس ایمیل مجزا و حساب Google Drive به هر مینی برای شبیه‌سازی همکار تیمی.",
+     "ارائه در دو حالت شخصی (Personal) و تیمی (Team) با دسترسی امن و کنترل‌شده به ابزارهای کاری.",
+     "امکان ادغام کامل درون Google Workspace و ابزارهای متفرقه اداری مثل اسلک (Slack).",
+     "ویژگی ارکستراسیون چندمدلی (Multi-model orchestration): انتخاب دستی یا خودکار بهترین مدل AI برای انجام هر مرحله از پروژه."
+    ],
+    "why_it_matters_fa": "این اقدام نشان می‌دهد دستیارهای هوش مصنوعی دیگر فقط یک چت‌بات ساده نیستند، بلکه هویت اداری، ایمیل و دسترسی مجزا می‌گیرند تا رسماً به عنوان عضوی از تیم کار کنند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "همکار جدید شما در شرکت: یک ژله بامزه هوش مصنوعی!",
+      "hook_fa": "باور می‌کنی گوگل به هوش مصنوعی ایمیل و حساب درایو اختصاصی داده تا همکارت بشه؟!",
+      "angle_fa": "روند جدید «فانتزی‌سازی» (Cute-ification) هوش مصنوعی و کاربردی شدن ایجنت‌های اداری در تسک‌های تیمی.",
+      "outline_fa": [
+       "معرفی Gemini Minis و نمایش کاراکترهای ژله‌ای و بانمک گوگل",
+       "توضیح قابلیت عجیب: گرفتن ایمیل شرکتی و گوگل درایو مستقل",
+       "نحوه هماهنگی مینی‌ها در اسلک و ابزارهای تیمی",
+       "قابلیت انتخاب خودکار مدل هوش مصنوعی برای هر وظیفه و جمع‌بندی"
+      ],
+      "visual_tip_fa": "استفاده از آرت‌ورک‌ها و تصاویر رسمی مینی‌های ژله‌ای گوگل و محیط ورک‌اسپیس."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "کارمند جدید گوگل ورک‌اسپیس: همه‌چیز درباره Gemini Minis",
+      "hook_fa": "گوگل چطور داره هوش مصنوعی رو انسانی‌تر و دوست‌داشتنی‌تر می‌کنه؟",
+      "angle_fa": "راهنمای اسلایدی از امکانات جدید هوش مصنوعی شرکتی گوگل و ایجنت‌های کمکی.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی Gemini Minis و ترند آواتارهای بامزه کاری",
+       "اسلاید ۲: نسخه شخصی در برابر نسخه تیمی و نحوه تقسیم وظایف",
+       "اسلاید ۳: هویت مستقل با جیمیل و درایو مجزا برای اشتراک پروژه",
+       "اسلاید ۴: مدیریت همزمان چند مدل هوش مصنوعی در یک کار",
+       "اسلاید ۵: آینده کار و هم‌زیستی با ایجنت‌ها"
+      ],
+      "visual_tip_fa": "اسلایدهای باکیفیت گرافیکی شامل چهره کاراکترهای Minis و اسکرین‌شات از داشبورد Workspace."
+     }
+    ],
+    "hashtags": [
+     "#گوگل",
+     "#جمینای",
+     "#هوش_مصنوعی",
+     "#گوگل_ورک_اسپیس",
+     "#اتوماسیون",
+     "#GeminiMinis",
+     "#GoogleWorkspace"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "8f15e39151"
+  }
+ ],
+ "others": [],
+ "scored": [
+  {
+   "title": "Bringing a Google quantum computer to MIT’s campus",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+   "source": "Google Blog",
+   "published": "2026-12-09T11:30:00+00:00",
+   "origin": "Google Blog",
+   "summary": "four square images including a quantum computer, wires, a portion of a chip and water",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "big_tech",
+   "story_key": "google-quantum-computer-mit",
+   "topic_key": "google-quantum",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "e3ab9784eb"
+  },
+  {
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-09T00:00:00+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "huggingface-recall-eval",
+   "topic_key": "agent-evals",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "26005cd2c6"
+  },
+  {
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T14:30:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Google has launched its own breed of cute little AI helpers.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/12/495cdfd5deaad915a1ad58ab35edcbaa84b90c4ce9b7ded356c5ad1b61884800.png?w=150",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "product_launch",
+   "story_key": "google-gemini-minis-launch",
+   "topic_key": "gemini-agents",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "دستیارهای فانتزی Gemini Minis گوگل؛ همکارهای جدید با ایمیل و درایو اختصاصی!",
+   "one_liner_fa": "گوگل دستیارهای هوش مصنوعی جدید و فانتزی به نام‌های Dots و Muse معرفی کرده که برای انجام کارهای روزمره اداری طراحی شده‌اند.",
+   "deep": {
+    "id": "8f15e39151",
+    "title_fa": "دستیارهای فانتزی Gemini Minis گوگل؛ همکارهای جدید با ایمیل و درایو اختصاصی!",
+    "summary_fa": "شرکت گوگل (Google) از دستیارهای جدیدی به نام «جمینای مینیز» (Gemini Minis) برای فضای کاری ورک‌اسپیس (Workspace) رونمایی کرد. این ایجنت‌های هوش مصنوعی که با ظاهری ژله‌ای، رنگارنگ و فانتزی طراحی شده‌اند، می‌توانند کارهای روزمره کاری را به دست بگیرند. این مینی‌ها دارای نسخه شخصی و تیمی هستند و حتی آدرس ایمیل و حساب گوگل درایو (Google Drive) اختصاصی دریافت می‌کنند تا رفتاری کاملاً شبیه به یک همکار واقعی انسانی در سازمان داشته باشند.",
+    "key_points_fa": [
+     "معرفی ایجنت‌های کوچک رنگارنگ و ژله‌ای شبیه به Dots در OpenAI و Muse در Meta.",
+     "قابلیت اختصاص آدرس ایمیل مجزا و حساب Google Drive به هر مینی برای شبیه‌سازی همکار تیمی.",
+     "ارائه در دو حالت شخصی (Personal) و تیمی (Team) با دسترسی امن و کنترل‌شده به ابزارهای کاری.",
+     "امکان ادغام کامل درون Google Workspace و ابزارهای متفرقه اداری مثل اسلک (Slack).",
+     "ویژگی ارکستراسیون چندمدلی (Multi-model orchestration): انتخاب دستی یا خودکار بهترین مدل AI برای انجام هر مرحله از پروژه."
+    ],
+    "why_it_matters_fa": "این اقدام نشان می‌دهد دستیارهای هوش مصنوعی دیگر فقط یک چت‌بات ساده نیستند، بلکه هویت اداری، ایمیل و دسترسی مجزا می‌گیرند تا رسماً به عنوان عضوی از تیم کار کنند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "همکار جدید شما در شرکت: یک ژله بامزه هوش مصنوعی!",
+      "hook_fa": "باور می‌کنی گوگل به هوش مصنوعی ایمیل و حساب درایو اختصاصی داده تا همکارت بشه؟!",
+      "angle_fa": "روند جدید «فانتزی‌سازی» (Cute-ification) هوش مصنوعی و کاربردی شدن ایجنت‌های اداری در تسک‌های تیمی.",
+      "outline_fa": [
+       "معرفی Gemini Minis و نمایش کاراکترهای ژله‌ای و بانمک گوگل",
+       "توضیح قابلیت عجیب: گرفتن ایمیل شرکتی و گوگل درایو مستقل",
+       "نحوه هماهنگی مینی‌ها در اسلک و ابزارهای تیمی",
+       "قابلیت انتخاب خودکار مدل هوش مصنوعی برای هر وظیفه و جمع‌بندی"
+      ],
+      "visual_tip_fa": "استفاده از آرت‌ورک‌ها و تصاویر رسمی مینی‌های ژله‌ای گوگل و محیط ورک‌اسپیس."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "کارمند جدید گوگل ورک‌اسپیس: همه‌چیز درباره Gemini Minis",
+      "hook_fa": "گوگل چطور داره هوش مصنوعی رو انسانی‌تر و دوست‌داشتنی‌تر می‌کنه؟",
+      "angle_fa": "راهنمای اسلایدی از امکانات جدید هوش مصنوعی شرکتی گوگل و ایجنت‌های کمکی.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی Gemini Minis و ترند آواتارهای بامزه کاری",
+       "اسلاید ۲: نسخه شخصی در برابر نسخه تیمی و نحوه تقسیم وظایف",
+       "اسلاید ۳: هویت مستقل با جیمیل و درایو مجزا برای اشتراک پروژه",
+       "اسلاید ۴: مدیریت همزمان چند مدل هوش مصنوعی در یک کار",
+       "اسلاید ۵: آینده کار و هم‌زیستی با ایجنت‌ها"
+      ],
+      "visual_tip_fa": "اسلایدهای باکیفیت گرافیکی شامل چهره کاراکترهای Minis و اسکرین‌شات از داشبورد Workspace."
+     }
+    ],
+    "hashtags": [
+     "#گوگل",
+     "#جمینای",
+     "#هوش_مصنوعی",
+     "#گوگل_ورک_اسپیس",
+     "#اتوماسیون",
+     "#GeminiMinis",
+     "#GoogleWorkspace"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "8f15e39151"
+  },
+  {
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T14:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "other_tech",
+   "story_key": "amazon-bee-eclipse-privacy",
+   "topic_key": "ai-wearables-privacy",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "گجت صورتی و کوچک آمازون که مخفیانه تمام مکالمات اطرافیان را ضبط می‌کند!",
+   "one_liner_fa": "بررسی‌های گجت ضبط صدای هوش مصنوعی Bee Eclipse آمازون نشان می‌دهد این دستگاه کوچک و همیشه روشن، تهدیدی جدی برای حریم خصوصی است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "a238565ab5"
+  },
+  {
+   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T12:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "business_funding",
+   "story_key": "reflection-robotics-seed",
+   "topic_key": "physical-ai-robotics",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "97ab3d137e"
+  },
+  {
+   "title": "Bee Eclipse review: A $100 AI note-taker with lots of room for improvement",
+   "url": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
+   "source": "Engadget",
+   "published": "2026-12-09T14:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Setting aside privacy and social contract concerns, for the generated summaries and suggested actions to be useful, the transcriptions must first be good.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/l-intro-1796823878.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/intro-1796823878.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/bee-eclipse-hardware-and-design-1796823879.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/uploads/embed/it-WaTsi1-1796824001.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/the-bee-eclipse-vs-the-bee-frontier-1796823880.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/bees-voice-recognition-needs-to-improve-1796823881.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/bee-with-alexa-integration-1796823882.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [
+    "TechCrunch"
+   ],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "other_tech",
+   "story_key": "amazon-bee-eclipse-privacy",
+   "topic_key": "ai-wearables-privacy",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "بررسی گجت ۱۰۰ دلاری Bee Eclipse؛ دستیار یادداشت‌بردار متصل به گوشی",
+   "one_liner_fa": "بررسی‌های گجت ضبط صدای هوش مصنوعی Bee Eclipse آمازون نشان می‌دهد این دستگاه کوچک و همیشه روشن، تهدیدی جدی برای حریم خصوصی است.",
+   "deep": {
+    "id": "85eed3b85c",
+    "title_fa": "بررسی گجت ۱۰۰ دلاری Bee Eclipse؛ دستیار یادداشت‌بردار متصل به گوشی",
+    "summary_fa": "شرکت آمازون (Amazon) پس از تصاحب استارتاپ بی (Bee)، گجت جدیدی به نام Bee Eclipse با قیمت ۱۰۰ دلار معرفی کرده که از طریق مگ‌سیف (MagSafe) به پشت گوشی می‌چسبد. این وسیله بدون ضبط مستقیم فایل صوتی، مکالمات محیطی را به‌صورت زنده به متن تبدیل کرده و خلاصه‌ها و وظایف پیشنهادی تولید می‌کند. بررسی‌ها نشان می‌دهد با وجود شارژدهی فوق‌العاده حدوداً سه‌هفته‌ای و بدنه محکم، کیفیت پیاده‌سازی متن همچنان نوسان دارد و چراغ نشانگر سفید آن برای اعلام وضعیت ضبط، به اندازه کافی واضح نیست.",
+    "key_points_fa": [
+     "قیمت ۱۰۰ دلار با اتصال مغناطیسی مگ‌سیف (MagSafe) به پشت گوشی.",
+     "تبدیل گفتار به متن در لحظه و بدون ذخیره فایل صوتی خام، همراه با ایجاد لیست وظایف خودکار.",
+     "طول عمر باتری فوق‌العاده با ادعای دوام سه‌هفته‌ای (۸۲ درصد باتری بعد از حدود ۴ روز استفاده).",
+     "مقاومت فیزیکی بالا (زنده ماندن پس از افتادن تصادفی در ظرف سوپ داغ در بررسی).",
+     "نقاط ضعف مهم: دقت نوسانی در متن‌ها و چراغ نشانگر سفید کوچک که به راحتی پنهان می‌شود و چالش حریم خصوصی ایجاد می‌کند."
+    ],
+    "why_it_matters_fa": "گجت‌های اختصاصی هوش مصنوعی در حال فراگیر شدن هستند، اما مسئله حریم خصوصی افراد در جلسات و دقت پیاده‌سازی متن همچنان چالش بزرگی در برابر ادغام این قابلیت‌ها در ساعت‌ها و گوشی‌های هوشمند است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "این گجت پشت گوشیت می‌چسبه و همه چیو یادداشت می‌کنه!",
+      "hook_fa": "دیگه نیازی نیست سر کلاس یا تو جلسات جزوه بنویسی؛ این قرص مگ‌سیف همه‌چیز رو خلاصه می‌کنه!",
+      "angle_fa": "بررسی کاربرد گجت‌های تک‌کاره هوش مصنوعی و اینکه آیا ۱۰۰ دلار می‌ارزند یا هنوز برای خرید زود است.",
+      "outline_fa": [
+       "معرفی Bee Eclipse و نحوه اتصال مگ‌سیف آن به گوشی",
+       "توضیح عملکرد: بدون ضبط صدا، متن پیاده می‌کنه و تسک میده",
+       "اشاره به باتری ۳ هفته‌ای و حتی تست عجیب افتادن در سوپ داغ!",
+       "بیان عیب اصلی: چراغ مخفی و متن‌های نه چندان بی‌نقص"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر بررسی محصول که اتصال آن به پشت آیفون، چراغ کوچک گوشه و مقایسه ابعادش با کارت‌های دیگر را نشان می‌دهد."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "گجت‌های اختصاصی AI؛ آینده تکنولوژی یا وسایل دورریختنی؟",
+      "hook_fa": "آیا حاضرید ۱۰۰ دلار بدید تا هوش مصنوعی به حرفاتون گوش بده؟",
+      "angle_fa": "مقایسه فرم فکتورهای جدید یادداشت‌برداری صوتی (Bee و Plaud) با قابلیت‌های داخلی اپل واچ و ساعت‌های هوشمند.",
+      "outline_fa": [
+       "اسلاید ۱: موج جدید گجت‌های همراه هوش مصنوعی (مثل Bee Eclipse)",
+       "اسلاید ۲: مزیت‌ها (سبک، باتری چند هفته‌ای، خلاصه‌سازی سریع)",
+       "اسلاید ۳: چالش بزرگ حریم خصوصی (چراغ‌های مخفی و عدم اطلاع اطرافیان)",
+       "اسلاید ۴: مقایسه با قابلیت Audio Intelligence ساعت اپل",
+       "اسلاید ۵: نتیجه‌گیری و سوال از مخاطب برای کامنت‌ها"
+      ],
+      "visual_tip_fa": "عکس‌های مقایسه‌ای Bee Eclipse با دیگر کارت‌های یادداشت‌بردار و تصویر چراغ سفید نشانگر آن."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#گجت_جدید",
+     "#آمازون",
+     "#تکنولوژی",
+     "#مگ_سیف",
+     "#AIgadgets",
+     "#TechReview"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "85eed3b85c"
+  },
+  {
+   "title": "Rivian AI and Autonomy Day 2026: Live updates from the EV maker's second annual showcase",
+   "url": "https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news/",
+   "source": "Engadget",
+   "published": "2026-12-09T14:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "Expect updates on the company's Point to Point system.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/rivian-ai-and-autonomy-day-2026-live-updates-from-the-ev-makers-software-showcase/l-intro-1796765425.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "product_launch",
+   "story_key": "rivian-ai-autonomy-day-2026",
+   "topic_key": "autonomous-vehicles",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5c5fcb83f8"
+  },
+  {
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "source": "github.com",
+   "published": "2026-12-09T03:30:24+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 551 امتیاز، 159 کامنت",
+   "signal_value": 551,
+   "discussion_url": "https://news.ycombinator.com/item?id=50818064",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 3,
+   "category": "open_source",
+   "story_key": "anneal-rust-lean-verification",
+   "topic_key": "formal-verification",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c6fc9559d3"
+  },
+  {
+   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "source": "kodak.com",
+   "published": "2026-12-09T05:08:06+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 303 امتیاز، 138 کامنت",
+   "signal_value": 303,
+   "discussion_url": "https://news.ycombinator.com/item?id=50818663",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "other_tech",
+   "story_key": "kodak-microfilm-revival",
+   "topic_key": "data-preservation",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cb6dee6632"
+  },
+  {
+   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "source": "claude.com",
+   "published": "2026-12-08T17:19:39+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 213 امتیاز، 205 کامنت",
+   "signal_value": 213,
+   "discussion_url": "https://news.ycombinator.com/item?id=50811208",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "anthropic-cryptanalysis-ban",
+   "topic_key": "anthropic-safety-policies",
+   "already_reported": true,
+   "viral": 5,
+   "title_fa": "انتروپیک شکستن رمزنگاری با کلود را در قوانین جدید خود ممنوع کرد",
+   "one_liner_fa": "انتروپیک با به‌روزرسانی سیاست‌های استفاده خود، هرگونه تلاش برای تحلیل و شکستن سیستم‌های رمزنگاری را ممنوع اعلام کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9e5d683e02"
+  },
+  {
+   "title": "Plasma physics progress towards fusion energy",
+   "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+   "source": "fusionenergybase.com",
+   "published": "2026-12-08T16:04:57+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 178 امتیاز، 140 کامنت",
+   "signal_value": 178,
+   "discussion_url": "https://news.ycombinator.com/item?id=50810109",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "fusion-energy-plasma-physics",
+   "topic_key": "fusion-energy",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5be77a78ab"
+  },
+  {
+   "title": "Anthropic makes first payment in record £1.1B settlement",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "source": "independent.co.uk",
+   "published": "2026-12-08T15:34:23+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 155 امتیاز، 104 کامنت",
+   "signal_value": 155,
+   "discussion_url": "https://news.ycombinator.com/item?id=50809692",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://static.independent.co.uk/2026/08/01/08/c12a0bd3a4642d591e4e679d49dc6e35Y29udGVudHNlYXJjaGFwaSwxNzg1NjU1NTk0-2.28196266.jpg?quality=75&width=166&auto=webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "anthropic-billion-pound-settlement",
+   "topic_key": "ai-copyright-lawsuits",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "پرداخت غرامت چند میلیون پوندی آنتروپیک به ناشر هری پاتر",
+   "one_liner_fa": "آنتروپیک (Anthropic) نخستین بخش از توافق تاریخی و بی‌سابقه ۱.۱ میلیارد پوندی خود را برای حل‌وفصل دعاوی حقوقی پرداخت کرد.",
+   "deep": {
+    "id": "d61bc95725",
+    "title_fa": "پرداخت غرامت چند میلیون پوندی آنتروپیک به ناشر هری پاتر",
+    "summary_fa": "شرکت هوش مصنوعی آنتروپیک (Anthropic)، توسعه‌دهنده مدل کلاد (Claude)، نخستین پرداخت خود را در قالب یک توافق تاریخی ۱.۱ میلیارد پوندی بابت پرونده‌های نقض کپی‌رایت انجام داد. بر اساس این توافق، ناشر سری کتاب‌های هری پاتر یعنی انتشارات بلومزبری (Bloomsbury) مبلغ ۷.۲ میلیون پوند دریافت کرده است. این رویداد گام مهمی در زمینه پاسخگویی شرکت‌های هوش مصنوعی به مالکان محتوا به شمار می‌رود.",
+    "key_points_fa": [
+     "مجموع ارزش پرونده سازش و تسویه‌حساب به رقم بی‌سابقه ۱.۱ میلیارد پوند می‌رسد.",
+     "پرداخت ۷.۲ میلیون پوند غرامت مستقیم به انتشارات بلومزبری (Bloomsbury)، ناشر کتاب‌های هری پاتر.",
+     "محور شکایت پیرامون استفاده بدون مجوز از کتاب‌ها و داده‌های دارای حق نشر برای آموزش مدل‌های زبانی بوده است."
+    ],
+    "why_it_matters_fa": "این تسویه‌حساب سنگین ثابت می‌کند ناشران و صاحبان محتوا قدرت حقوقی لازم برای وادار کردن غول‌های هوش مصنوعی به پرداخت هزینه‌های محتوای آموزشی را پیدا کرده‌اند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "جریمه نجومی سازنده کلاد؛ ناشر هری پاتر میلیونر شد!",
+      "hook_fa": "هوش مصنوعی فکر می‌کرد هر چی تو اینترنته مجانیه، تا اینکه پای هری پاتر اومد وسط!",
+      "angle_fa": "بررسی هزینه‌های میلیاردی آموزش مدل‌ها و پیروزی ناشران کتاب در برابر هوش مصنوعی.",
+      "outline_fa": [
+       "شرح خبر پرداخت ۷.۲ میلیون پوند به ناشر هری پاتر توسط Anthropic",
+       "توضیح توافق کلان ۱.۱ میلیارد پوندی آنتروپیک برای پرونده‌های کپی‌رایت",
+       "تاثیر این دادگاه‌ها بر آینده مدل‌های هوش مصنوعی و رایگان نبودن داده‌ها"
+      ],
+      "visual_tip_fa": "تصویرسازی تلفیقی از لوگوی Anthropic / Claude در کنار جلد کتاب‌های هری پاتر و المان‌های دادگاه."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "تاوان سنگین آموزش هوش مصنوعی با هری پاتر",
+      "hook_fa": "ناشر هری پاتر همین الان ۷.۲ میلیون پوند از آنتروپیک پول گرفت!",
+      "angle_fa": "پوشش فوری و پرسش نظر مخاطبان در مورد حق کپی‌رایت برای دیتاست‌ها.",
+      "outline_fa": [
+       "استوری ۱: اعلام تیتر با یک استیکر تعجب و عدد ۷.۲ میلیون پوند",
+       "استوری ۲: توضیح کوتاه توافق ۱.۱ میلیاردی آنتروپیک",
+       "استوری ۳: نظرسنجی؛ آیا دیتای آموزشی هوش مصنوعی باید رایگان بمونه یا شرکت‌ها باید پول بدن؟"
+      ],
+      "visual_tip_fa": "استفاده از اسکرین‌شات تیتر خبر و فونت‌های درشت با تاکید روی ارقام مالی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#آنتروپیک",
+     "#هری_پاتر",
+     "#کپی_رایت",
+     "#اخبار_فناوری",
+     "#Anthropic",
+     "#ClaudeAI"
+    ],
+    "caution_fa": "متن منبع بسیار کوتاه و بر اساس گزارش خبری یک‌خطی مستقل است؛ جزئیات دقیق سایر بخش‌های این توافق ۱.۱ میلیارد پوندی در متن ذکر نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "d61bc95725"
+  },
+  {
+   "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+   "url": "https://huggingface.co/papers/2612.11567",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-06T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously improved its own eight-GPU stack across 11 promoted versions while preserving a 1M-token context. Throughput rose 10.17x under adaptive trial lengths (75.40 to 766.51 correct answers per minute at concurren",
+   "lang": "en",
+   "signal": "Hugging Face: 67 رأی",
+   "signal_value": 67,
+   "discussion_url": "https://github.com/INTOSYN/aritheia",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11567.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "armil-verifiable-rsi",
+   "topic_key": "recursive-self-improvement",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cbbf4da31c"
+  },
+  {
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "url": "https://huggingface.co/papers/2612.12838",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-07T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generali",
+   "lang": "en",
+   "signal": "Hugging Face: 51 رأی",
+   "signal_value": 51,
+   "discussion_url": "https://github.com/aiming-lab/RSI-Exam",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12838.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "rsi-exam-benchmark",
+   "topic_key": "recursive-self-improvement",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "0a9233d939"
+  },
+  {
+   "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+   "url": "https://huggingface.co/papers/2612.13005",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-07T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then a textured mesh within occupied voxels, and assembles the chunks into a complete mesh. Its main component, Masked Voxel Completion, trains the generative model to recover masked voxel tokens from the unmasked ones, so it learns to complete unobserved regions behind tall buildings. A geometry-anchored shortcut feeds the noisy latent and the observed geometry of every token to the",
+   "lang": "en",
+   "signal": "Hugging Face: 40 رأی",
+   "signal_value": 40,
+   "discussion_url": "https://github.com/naver-ai/metro-mesh",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13005.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "metromesh-city-generation",
+   "topic_key": "3d-generative-ai",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f59d2a2a2a"
+  },
+  {
+   "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+   "url": "https://huggingface.co/papers/2612.11880",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-06T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced by a coding agent or a game engine, to directly recorded videos, with a target first frame and a text prompt as input to guide the appearance. This design conveys the world state to the model through the reference video and thereby decouples its interaction-induced evolution from visual rendering: the upstream code or engine maintains the game logic and world state explicitly and precisely, whereas EdenLive renders reference video into detailed visual output. This separation enables the world state to be inspected, modified, and tested directly, and interaction can extend to any quantity expo",
+   "lang": "en",
+   "signal": "Hugging Face: 30 رأی",
+   "signal_value": 30,
+   "discussion_url": "https://github.com/VAST-AI-Research/EdenLive",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11880.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "edenlive-generative-rendering",
+   "topic_key": "generative-rendering",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "dd32cc42d1"
+  },
+  {
+   "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+   "url": "https://huggingface.co/papers/2612.13700",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-07T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajec",
+   "lang": "en",
+   "signal": "Hugging Face: 23 رأی",
+   "signal_value": 23,
+   "discussion_url": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13700.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "wearact-virtual-tryon",
+   "topic_key": "virtual-tryon",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "92ab4a2432"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
