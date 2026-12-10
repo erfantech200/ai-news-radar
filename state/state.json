@@ -1130,7 +1130,33 @@
   "https://righto.com/2026/12/intel-8087-logarithm-microcode.html": "2026-12-10",
   "https://swiftcrossui.dev/": "2026-12-10",
   "https://elm-lang.org/news/proofs-for-free": "2026-12-10",
-  "https://huggingface.co/papers/2612.12225": "2026-12-10"
+  "https://huggingface.co/papers/2612.12225": "2026-12-10",
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026": "2026-12-10",
+  "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": "2026-12-10",
+  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": "2026-12-10",
+  "https://simonwillison.net/2026/Dec/10/claude-model-4": "2026-12-10",
+  "https://simonwillison.net/2026/Dec/10/donate": "2026-12-10",
+  "https://simonwillison.net/2026/Dec/9/running-local-llms": "2026-12-10",
+  "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": "2026-12-10",
+  "https://olo-desktop.com/": "2026-12-10",
+  "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": "2026-12-10",
+  "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin": "2026-12-10",
+  "https://zed.dev/blog/gpui-own-repository": "2026-12-10",
+  "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce": "2026-12-10",
+  "https://github.com/facebookresearch/universal-brain": "2026-12-10",
+  "https://github.com/tiann/iDroid": "2026-12-10",
+  "https://lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion": "2026-12-10",
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW": "2026-12-10",
+  "https://arxiv.org/abs/2612.13694": "2026-12-10",
+  "https://fortiguard.com/psirt/FG-IR-26-290": "2026-12-10",
+  "https://huggingface.co/papers/2612.13820": "2026-12-10",
+  "https://huggingface.co/papers/2612.15097": "2026-12-10",
+  "https://huggingface.co/papers/2612.13082": "2026-12-10",
+  "https://huggingface.co/papers/2612.13699": "2026-12-10",
+  "https://huggingface.co/papers/2612.14240": "2026-12-10",
+  "https://huggingface.co/papers/2612.13254": "2026-12-10",
+  "https://huggingface.co/papers/2612.11116": "2026-12-10",
+  "https://huggingface.co/papers/2612.15486": "2026-12-10"
  },
  "reported": [
   {
@@ -1600,6 +1626,60 @@
    "title": "AI’s Jevons paradox may be losing steam",
    "title_fa": "نشانه‌های افت تب هوش مصنوعی؛ آیا پارادوکس جونز در سیلیکون‌ولی به پایان راه رسیده؟",
    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "title_fa": "مدل مغزی همه‌منظوره متا: یک انکودر واحد برای ۵ نوع دستگاه ثبت مغز",
+   "url": "https://github.com/facebookresearch/universal-brain"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Quoting Claude Model 4",
+   "title_fa": "شبیه‌سازی فرار از نظارت انسان: مدل هوش مصنوعی برای پنهان‌کاری زبان اختراع کرد!",
+   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "title_fa": "گزارش نگران‌کننده انویدیا به وال‌استریت: ۱۱ ریسک بحرانی و پرونده‌های سنگین",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "title_fa": "رسوایی حریم خصوصی بک‌بلیز: ارسال نام فایل‌های شخصی کاربران به لینکدین!",
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+   "title_fa": "خطر رایانش کوانتومی بیخ گوش رمزارزها: شکست رمزنگاری در زمان استخراج هر بلاک!",
+   "url": "https://arxiv.org/abs/2612.13694"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "title_fa": "گام جدید کنگره آمریکا: ارائه لایحه نظارت مستقیم دولت فدرال بر هوش مصنوعی پیشرفته",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+  },
+  {
+   "date": "2026-12-10",
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "title_fa": "آسیب‌پذیری بحرانی در دات‌نت؛ امکان اجرای کد از راه دور بدون احراز هویت",
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "title_fa": "هشدار امنیتی فوری سیسکو: نفوذ فعال هکرها با آسیب‌پذیری دسترسی روت در درگاه ایمیل",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "title_fa": "هشدار اضطراری فورتی‌نت: سوءاستفاده فعال از آسیب‌پذیری فوق‌خطرناک ۹.۶ در فورتی‌منیجر",
+   "url": "https://fortiguard.com/psirt/FG-IR-26-290"
   }
  ],
  "telegram_chat_id": "925911315"
