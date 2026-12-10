@@ -1,0 +1,1342 @@
+{
+ "content": [
+  {
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "source": "claude.com",
+   "published": "2026-12-09T21:50:25+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 154 امتیاز، 109 کامنت",
+   "signal_value": 154,
+   "discussion_url": "https://news.ycombinator.com/item?id=50829443",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/0dd1572dac37f5e1c2fe60460c25532074485c7a.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/956f982a4f47ddefb1f3bafac5d7b3b545625ed4.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/4d298af9ccf11d13c973d099450e95032e458ea5.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/fUFePz0A2bs/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "anthropic-claude-artifacts-explore-store",
+   "topic_key": "claude-artifacts",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "آنتروپیک از قابلیت Explore رونمایی کرد: اپ‌استوری از ابزارهای ساخته‌شده با کلود",
+   "one_liner_fa": "آنتروپیک با رونمایی از بخش Explore، دسترسی به یک هاب عمومی برای کشف، اشتراک‌گذاری و اجرای مستقیم مینی‌اپ‌ها و آرتفکت‌های تعاملی کلود (Claude) را ممکن ساخت.",
+   "deep": {
+    "id": "7f620094f3",
+    "title_fa": "آنتروپیک از قابلیت Explore رونمایی کرد: اپ‌استوری از ابزارهای ساخته‌شده با کلود",
+    "summary_fa": "شرکت آنتروپیک (Anthropic) از قابلیت جدیدی به نام اکسپلور (Explore) برای مدل کلود (Claude) رونمایی کرد که مثل یک اپ‌استور یا ویترین برای به‌اشتراک‌گذاری «آرتیفکت‌ها» (Artifacts) عمل می‌کند. با این قابلیت، همکاران در تیم‌ها و شرکت‌ها می‌توانند ابزارها و داشبوردهایی را که با کلود ساخته‌اند به اشتراک بگذارند و دیگران با یک کلیک نسخه اختصاصی خود را بسازند و شخصی‌سازی کنند. علاوه بر نسخه شرکتی، یک صفحه عمومی هم برای مرور ایده‌ها و پروژه‌های برتر در دسترس قرار گرفته است.",
+    "key_points_fa": [
+     "قابلیت Explore هم‌اکنون به صورت بتا روی وب و نسخه دسکتاپ فعال شده است.",
+     "کاربران می‌توانند با انتخاب گزینه «Make your own»، بدون نیاز به کدنویسی یک کپی از ابزار دیگران برداشته و با دستور متنی آن را تغییر دهند.",
+     "صفحه عمومی بدون نیاز به لاگین قابل مشاهده است، اما برای اتحادیه اروپا (EU) و بریتانیا (UK) در دسترس نیست.",
+     "امکان تعیین نام کاربری و عمومی کردن پروفایل برای کاربران پلن Ultra فراهم شده است.",
+     "تیم‌های شرکت Klaviyo تا کنون بیش از ۷۰۰۰ آرتیفکت از جمله داشبوردهای رصد فروش برای بلک فرایدی ساخته‌اند.",
+     "قابلیت در پلن‌های Team به صورت پیش‌فرض فعال است و در Enterprise توسط مدیران فعال می‌شود."
+    ],
+    "why_it_matters_fa": "این ویژگی تولید مینی‌اپلیکیشن‌ها و ابزارهای کاربردی با هوش مصنوعی را دموکراتیزه می‌کند؛ یعنی بدون بلد بودن حتی یک خط کدنویسی می‌توانید ابزار آماده دیگران را بردارید، به کلود بگویید چه تغییری می‌خواهید و برنامه اختصاصی خودتان را تحویل بگیرید.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "اپ استور مخفی کلود باز شد!",
+      "hook_fa": "دیگه لازم نیست برای ساخت ابزار با هوش مصنوعی از صفر شروع کنی؛ کلود کارو راحت کرد!",
+      "angle_fa": "آموزش کاربردی نحوه استفاده از اکسپلور کلود و کلون کردن ابزارهای آماده",
+      "outline_fa": [
+       "نمایش سریع محیط claude.ai/explore و ابزارهای جذاب ساخته‌شده توسط دیگران",
+       "کلیک روی دکمه Make your own روی یک ابزار آماده (مثل برنامه مدیریت تسک یا ماشین حساب)",
+       "دستور دادن به کلود برای تغییر زبان یا اضافه کردن فیلد دلخواه در چند ثانیه",
+       "نتیجه‌گیری درباره اهمیت ساخت ابزارهای اداری و شخصی بدون کدنویسی"
+      ],
+      "visual_tip_fa": "اسکرین‌رکورد از صفحه Explore در claude.ai و لحظه زدن دکمه Make your own، به همراه نمایش نمونه آرتیفکت‌های آماده"
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "راهنمای کار با کلود اکسپلور: ابزارهای اداری در چند ثانیه",
+      "hook_fa": "با این آپدیت جدید کلود، پروژه‌های هفتگی و کارهای اداری‌تون زیر و رو میشه!",
+      "angle_fa": "بررسی ابعاد شرکتی و تیمی آپدیت جدید آنتروپیک و سناریوهای استفاده در کسب‌وکار",
+      "outline_fa": [
+       "اسلاید ۱: معرفی Explore و مفهوم آرتیفکت به زبان ساده",
+       "اسلاید ۲: چطور همکاران می‌توانند ابزارهای ساخته‌شده را به اشتراک بگذارند؟",
+       "اسلاید ۳: ماجرای جالب شرکت Klaviyo و ساخت ۷۰۰۰ ابزار کاربردی بدون تیم فنی",
+       "اسلاید ۴: آموزش فعال‌سازی برای اکانت‌های Team و پلن Ultra",
+       "اسلاید ۵: کال تو اکشن برای تست کردن لینک claude.ai/explore"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهای شیک با اسکرین‌شات از داشبورد کلود و اینفوگرافیک ساده از نحوه کپی کردن آرتیفکت"
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#کلود",
+     "#برنامه_نویسی",
+     "#تکنولوژی",
+     "#ClaudeAI",
+     "#Anthropic",
+     "#AI"
+    ],
+    "caution_fa": "صفحه عمومی این بخش برای کاربران بریتانیا و اتحادیه اروپا به دلیل قوانین رگولاتوری محدود است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "7f620094f3"
+  },
+  {
+   "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "source": "Google Blog",
+   "published": "2026-12-10T14:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Overview of Intelligent Eyewear",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_BKlV3It.width-1300.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thumbnail_b7uqj4E.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/google-intelligent-eyewear-review-the-best-vessel-for-gemini-yet/l-intro-1796857546.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "google-intelligent-eyewear",
+   "topic_key": "google-smart-glasses",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "عینک هوشمند گوگل و سامسونگ به بازار آمد: دنیا را با هوش مصنوعی جمینای ببینید!",
+   "one_liner_fa": "گوگل با همکاری برندهای مطرحی چون سامسونگ، عینک‌های هوشمند اختصاصی خود را مجهز به هوش مصنوعی جمینای (Gemini) رونمایی کرد.",
+   "deep": {
+    "id": "1a17d30713",
+    "title_fa": "عینک هوشمند گوگل و سامسونگ به بازار آمد: دنیا را با هوش مصنوعی جمینای ببینید!",
+    "summary_fa": "گوگل از آغاز فروش رسمی عینک‌های هوشمند جدید خود با همکاری برندهای جنتل مانستر (Gentle Monster)، واربی پارکر (Warby Parker) و سامسونگ خبر داد. این عینک‌ها به مدل هوش مصنوعی جمینای (Gemini) مجهز هستند و امکاناتی مثل ترجمه زنده بیش از ۷۰ زبان به‌صورت صوتی در گوش، ناوبری قدم‌به‌قدم، عکاسی و فیلم‌برداری با دوربین ۱۲ مگاپیکسلی و تعامل کامل با اپلیکیشن‌های گوگل را به ارمغان می‌آورند. فروش این محصول به صورت آنلاین و در فروشگاه‌های فیزیکی این برندها آغاز شده است.",
+    "key_points_fa": [
+     "تولید و عرضه شده با همکاری برندهای عینک Gentle Monster و Warby Parker و غول فناوری Samsung.",
+     "ترجمه زنده صوتی برای بیش از ۷۰ زبان دنیا به صورت همزمان از طریق اسپیکرهای Open-ear.",
+     "مجهز به دوربین ۱۲ مگاپیکسلی با قابلیت ضبط ویدیو در رزولوشن‌های 3K و 2K HDR و لرزشگیر خودکار.",
+     "کنترل از طریق لمس فریم، فرمان‌های صوتی جمینای یا ساعت‌های مجهز به سیستم‌عامل Wear OS.",
+     "امکان اسکن منوی غذا یا تابلوها با دوربین و ترجمه فوری یا پیشنهاد غذا بر اساس سابقه سلامتی کاربر.",
+     "دریافت مسیرهای پیاده‌روی، دوچرخه‌سواری و رانندگی گوگل مپ به صورت راهنمای صوتی مستقیم در گوش."
+    ],
+    "why_it_matters_fa": "عینک‌های هوشمند بعد از سال‌ها سرانجام در حال تبدیل شدن به یک گجت روزمره و کاربردی هستند؛ قابلیت دیدن اشیا با دوربین و مکالمه هوشمند با جمینای می‌تواند وابستگی ما به صفحه گوشی را به شدت کم کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "عینک جدید گوگل با هوش مصنوعی جمینای اومد!",
+      "hook_fa": "دیگه نیازی نیست سرت تو گوشی باشه؛ عینک جدید گوگل همه کارها رو برات انجام میده!",
+      "angle_fa": "معرفی ۱۰ کاربرد جذاب عینک جدید و سناریوهای روزمره زندگی با گجت‌های هوشمند",
+      "outline_fa": [
+       "تصویر عینک روی صورت و گفتن جمله «هی جمینای» برای شروع کار",
+       "نمایش قابلیت ترجمه زنده بیش از ۷۰ زبان در سفر بدون نگاه به نمایشگر",
+       "توضیح دوربین ۱۲ مگاپیکسلی و فیلم‌برداری 3K برای ثبت لحظه‌ها با لمس ساده",
+       "مسیریابی صوتی گوگل مپ توی گوش حین پیاده‌روی بدون دست گرفتن گوشی",
+       "جمع‌بندی و پرسیدن نظر مخاطب درباره رقابت گوگل و ری‌بن متا"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر رسمی پست وبلاگ گوگل و فریم‌های عینک واربی پارکر و جنتل مانستر، همراه با المان‌های گرافیکی متنی پرانرژی"
+     },
+     {
+      "format": "پست",
+      "title_fa": "عینک گوگل و سامسونگ در برابر ری‌بن متا؛ برنده کیست؟",
+      "hook_fa": "جنگ عینک‌های هوشمند بالا گرفت: گوگل با تمام قوا وارد میدان شد!",
+      "angle_fa": "مقایسه مشخصات و اکوسیستم عینک گوگل با محصول محبوب متا و ری‌بن",
+      "outline_fa": [
+       "معرفی ورود رسمی گوگل به بازار عینک‌های هوشمند به کمک سامسونگ",
+       "بررسی برگ‌های برنده: اتصال به اکوسیستم جیمیل، نقشه و تقویم گوگل با هوش جمینای",
+       "بررسی سخت‌افزار: دوربین ۱۲ مگاپیکسل با ویدیوی 3K و اسپیکرهای محیطی",
+       "پشتیبانی قدرتمند از ترجمه زنده بیش از ۷۰ زبان زنده دنیا",
+       "طرح سوال: شما کدام هوش مصنوعی را برای چشمانتان ترجیح می‌دهید؛ متا یا گوگل؟"
+      ],
+      "visual_tip_fa": "کاور جذاب با تقسیم صفحه به دو نیمه: عینک گوگل و تصویر هوش مصنوعی جمینای، اسلایدهای شیک با رنگ‌بندی مینیمال گوگل"
+     }
+    ],
+    "hashtags": [
+     "#عینک_هوشمند",
+     "#گوگل",
+     "#سامسونگ",
+     "#جمینای",
+     "#هوش_مصنوعی",
+     "#تکنولوژی",
+     "#GoogleGemini",
+     "#SmartGlasses"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1a17d30713"
+  },
+  {
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "source": "geekspin.co",
+   "published": "2026-12-10T10:00:28+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 194 امتیاز، 156 کامنت",
+   "signal_value": 194,
+   "discussion_url": "https://news.ycombinator.com/item?id=50835942",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-1024x819.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-scaled.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-2048x1638.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "apple-tests-locking-apps-missed-payments",
+   "topic_key": "apple-device-control",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "طرح جنجالی اپل: قفل شدن برنامه‌های آیفون در صورت پرداخت نکردن اقساط!",
+   "one_liner_fa": "اپل در حال آزمایش قابلیتی است که به شرکت‌های مخابراتی و مالی اجازه می‌دهد در صورت پرداخت نشدن اقساط خرید گوشی، دسترسی به برنامه‌های آیفون را قفل کنند.",
+   "deep": {
+    "id": "f3485565ee",
+    "title_fa": "طرح جنجالی اپل: قفل شدن برنامه‌های آیفون در صورت پرداخت نکردن اقساط!",
+    "summary_fa": "شرکت اپل در حال آزمایش یک روش جدید خرید قسطی به نام Managed Financing است که به شرکت‌های ارائه‌دهنده وام اجازه می‌دهد در صورت عقب افتادن اقساط مشتری، دسترسی او به بخش زیادی از برنامه‌ها و امکانات آیفون را محدود کنند. در صورت ورود دستگاه به حالت محدود (Restricted Mode)، آیکون اپلیکیشن‌هایی مثل دوربین، مرورگر سافاری، فوتوز و ایمیل کدر شده و با پیام «برنامه مجاز نیست» باز نمی‌شوند. البته اپلیکیشن‌های حیاتی نظیر تماس، پیامک و تنظیمات همچنان فعال باقی می‌مانند.",
+    "key_points_fa": [
+     "طرح جدید Managed Financing طبق سند پشتیبانی اپل منتشر شده است.",
+     "برای آیفون‌های ۱۵ و جدیدتر با سیستم‌عامل iOS 27.2 به بالا اعمال می‌شود.",
+     "در صورت عقب افتادن پرداخت، اپ‌هایی مثل Camera، Photos، Safari، Mail، Maps و Calendar قفل می‌شوند.",
+     "برنامه‌های ضروری شامل Phone، Messages، Wallet، Settings، Passwords، Health، Clock و App Store دست‌نخورده باقی می‌مانند.",
+     "اپلیکیشن‌های نظارت بر اقساط به صورت پیش‌فرض نصب می‌شوند و تا تسویه کامل قابل حذف نیستند.",
+     "این طرح در حال حاضر به صورت آزمایشی فقط در کشور آفریقای جنوبی کلید خورده است."
+    ],
+    "why_it_matters_fa": "این تصمیم کنترل سخت‌افزاری خریدار بر دستگاهی که فیزیکاً در دست دارد را به چالش می‌کشد و می‌تواند به رویه‌ای عمومی در خریدهای قسطی ابزارهای دیجیتال در سراسر دنیا تبدیل شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "قسط آیفون رو ندی، دوربینش از کار میفته!",
+      "hook_fa": "اپل قابلیت جدید آورده: اگه قسط گوشیت دیر بشه، برنامه‌هات یکی‌یکی قفل میشن!",
+      "angle_fa": "روایت شوکه‌کننده و جذاب از محدودیت‌های جدید سیستم‌عامل اپل برای بدهکاران",
+      "outline_fa": [
+       "نشان دادن تصویر باز کردن دوربین و نمایش پیام خطای App Not Allowed",
+       "توضیح سیستم Managed Financing و نحوه اعمال محدودیت توسط شرکت‌های وام‌دهنده",
+       "اشاره به اپ‌هایی که قفل میشن (دوربین، گالری، سافاری) در مقابل اپ‌هایی که باز می‌مونن (تماس، پیامک)",
+       "توضیح اینکه فعلاً در آفریقای جنوبی شروع شده ولی ممکنه جهانی بشه",
+       "دعوت به کامنت: نظرتون چیه؟ حرکت هوشمندانه‌ست یا دخالت تو حریم شخصی؟"
+      ],
+      "visual_tip_fa": "تصاویر اسکرین‌شات از اپلیکیشن‌های خاکستری‌شده و کدر، همراه با تیترهای جذاب و موشن‌های هشداردهنده گرافیکی"
+     },
+     {
+      "format": "استوری",
+      "title_fa": "قفل شدن آیفون قسطی توسط اپل",
+      "hook_fa": "باور می‌کنی اپل برای بدهکارها دارک مود واقعی درست کرده؟! ورق بزن ببین چی شده...",
+      "angle_fa": "پوشش فوری و تعاملی خبر با نظرسنجی و کوئیز در استوری",
+      "outline_fa": [
+       "استوری ۱: خبر فوری از قابلیت جدید اپل برای محدودسازی اپ‌ها در صورت تاخیر قسط",
+       "استوری ۲: لیست اپ‌هایی که مسدود میشن و اپ‌هایی که به خاطر موارد اضطراری فعال می‌مونن",
+       "استوری ۳: استیکر نظرسنجی: آیا با این روش موافقید یا حق مالکیت کاربر زیر پا گذاشته میشه؟"
+      ],
+      "visual_tip_fa": "عکس‌های استوک باکیفیت از آیفون با گرافیک قفل زنجیر روی اپلیکیشن‌ها و متن‌های بولد"
+     }
+    ],
+    "hashtags": [
+     "#اپل",
+     "#آیفون",
+     "#اخبار_تکنولوژی",
+     "#فناوری",
+     "#موبایل",
+     "#Apple",
+     "#iPhone"
+    ],
+    "caution_fa": "این طرح فعلاً فقط در کشور آفریقای جنوبی در حال تست است و جزئیات مالی دقیق مبالغ و اقساط هنوز اعلام نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "f3485565ee"
+  },
+  {
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "source": "hyperknot.com",
+   "published": "2026-12-10T12:11:35+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 2012 امتیاز، 439 کامنت",
+   "signal_value": 2012,
+   "discussion_url": "https://news.ycombinator.com/item?id=50837118",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "other_tech",
+   "story_key": "github-sponsors-full-fee-error",
+   "topic_key": "github-platform-issues",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "رسوایی عجیب در گیت‌هاب: کسر ۱۰۰۰ دلار کارمزد از دونیت ۱۰۰۰ دلاری یک برنامه‌نویس!",
+   "one_liner_fa": "خطای فاحش در گیت‌هاب اسپانسرز (GitHub Sponsors) که تمام مبلغ یک حمایت مالی هزار دلاری را به عنوان کارمزد صفر کرد، خشم جامعه توسعه‌دهندگان را برانگیخت.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9f60b26a61"
+  },
+  {
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "source": "github.com",
+   "published": "2026-12-10T12:50:21+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 342 امتیاز، 54 کامنت",
+   "signal_value": 342,
+   "discussion_url": "https://news.ycombinator.com/item?id=50837516",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://opengraph.githubassets.com/e28a2760535e123bafbee99de97e61e3b3b8fa02778d403cbf51b3ce078e37fa/QwenLM/Qwen-SVG",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/3b7620fba62a89b7faa7cffd5b04ddc8501555bc221f84c296f38ab7ee216864/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6d61737465722f326232316563322d3230323631323039543138333431355a2f6769746875622d70726576696577732f5177656e2d5356472d42616e6e65722d4c6f6f705f454e2e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333737323535265369676e61747572653d4f5525324673717a444e504a59685336326c727450356133253242544a6f73253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/bbdddcf78fd15a2690d8d75c27b20e01494d961e78654665579d0a8f50f95002/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6769746875622f70726576696577732f666132323265642d3230323631323039543130333033395a2f7465612d7363656e652e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333437323132265369676e61747572653d25324649662532424b4a61676d4c536865396d4835495845446d773462494d253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/e87a5aed507b49d06e9d781e7d79a905cddf97524c5b23b1ad24b7185c37d476/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6769746875622f70726576696577732f666132323265642d3230323631323039543130333033395a2f506978656c496d6167652d436f6465496d6167652e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333437323132265369676e61747572653d51464d534338535256534636656e446d5550505a394a7272763751253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/e3717cfef36326b30bf7ce18a8678169f352bf7cf935c80c261586754a64e28d/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6d61737465722f326232316563322d3230323631323039543138333431355a2f6769746875622d70726576696577732f5177656e2d5356472d7031342d6b65796672616d652d636f727269646f722d454e2e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333737323535265369676e61747572653d484c414b744c6d643858376f30626777365356624633767571794d253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/549dd9d8f3f9ff1903f54ae2d3596c57a33e55782b0db960638548cf85c15b37/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6769746875622f70726576696577732f666132323265642d3230323631323039543130333033395a2f686f70652d616e642d737072696e672d6461776e2e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333437323132265369676e61747572653d4a723166447744253246414a6a6345375a77494850696469776d715145253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/aec595978e4e0e46ea05b3e16867cb136cd91c3eaaed17d9dae17ad4d83d2120/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6769746875622f70726576696577732f666132323265642d3230323631323039543130333033395a2f636f6465617564696f2d7265636f6e737472756374696f6e2e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333437323132265369676e61747572653d6578704636504f3242466f694e70637273665834417969253246526d51253344",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "qwen-svg-release",
+   "topic_key": "qwen-ai-models",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "تولید تصاویر وکتور با هوش مصنوعی: رونمایی علی‌بابا از مدل Qwen-SVG",
+   "one_liner_fa": "تیم توسعه‌دهنده کوئن (Qwen) مدل متن‌باز جدیدی عرضه کرد که مستقیماً قادر است متن‌ها را به طرح‌های برداری و وکتورهای باکیفیت SVG تبدیل کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c75683e9a0"
+  }
+ ],
+ "others": [
+  {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "published": "2026-12-10T13:59:25+00:00",
+   "origin": "Google DeepMind",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "alphafold-kinome-mapping",
+   "topic_key": "deepmind-alphafold",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "شاهکار جدید دیپ‌مایند: رونمایی از AlphaFold Kinome برای نقشه‌برداری از سیم‌کشی سلول‌ها",
+   "one_liner_fa": "گوگل دیپ‌مایند (Google DeepMind) با نسخه تخصصی آلفافولد از ساختار سه‌بعدی پروتئین‌ها برای درک سیستم پیام‌رسانی سلولی در ۶ گونه زیستی رونمایی کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "309d0c9ecf"
+  },
+  {
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T14:58:02+00:00",
+   "origin": "TechCrunch",
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "hardware_chips",
+   "story_key": "nscale-anthropic-datacenter-halted",
+   "topic_key": "ai-compute-shortage",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "بحران زنجیره تأمین انویدیا: ساخت دیتاسنتر اختصاصی آنتروپیک متوقف شد!",
+   "one_liner_fa": "شرکت Nscale تحت فشار محدودیت‌های تأمین و سیاست‌های جدید انویدیا (Nvidia)، روند ساخت دیتاسنتر بزرگ خود برای آنتروپیک (Anthropic) را متوقف کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "77e51cc4a0"
+  },
+  {
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "source": "blog.cloudflare.com",
+   "published": "2026-12-10T10:10:33+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 745 امتیاز، 461 کامنت",
+   "signal_value": 745,
+   "discussion_url": "https://news.ycombinator.com/item?id=50836021",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "cloudflare-withdraws-1111-belgium",
+   "topic_key": "dns-censorship-battles",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "عقب‌نشینی اجباری کلودفلر: حذف دی‌ان‌اس محبوب 1.1.1.1 در بلژیک با حکم دادگاه",
+   "one_liner_fa": "کلودفلر (Cloudflare) در پی فشارهای حقوقی و احکام قضایی بلژیک پیرامون دور زدن فیلترینگ کپی‌رایت، سرویس DNS رایگان 1.1.1.1 را در این کشور قطع کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b853306c11"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "OpenAI",
+   "published": "2026-12-10T15:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "business_funding",
+   "story_key": "openai-sf-housing-investment",
+   "topic_key": "openai-initiatives",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6038bf24f1"
+  },
+  {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "published": "2026-12-10T13:59:25+00:00",
+   "origin": "Google DeepMind",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "alphafold-kinome-mapping",
+   "topic_key": "deepmind-alphafold",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "شاهکار جدید دیپ‌مایند: رونمایی از AlphaFold Kinome برای نقشه‌برداری از سیم‌کشی سلول‌ها",
+   "one_liner_fa": "گوگل دیپ‌مایند (Google DeepMind) با نسخه تخصصی آلفافولد از ساختار سه‌بعدی پروتئین‌ها برای درک سیستم پیام‌رسانی سلولی در ۶ گونه زیستی رونمایی کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "309d0c9ecf"
+  },
+  {
+   "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "source": "Google Blog",
+   "published": "2026-12-10T14:00:00+00:00",
+   "origin": "Google Blog",
+   "summary": "Overview of Intelligent Eyewear",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_BKlV3It.width-1300.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thumbnail_b7uqj4E.max-600x600.format-webp.webp",
+     "origin": "rss"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/google-intelligent-eyewear-review-the-best-vessel-for-gemini-yet/l-intro-1796857546.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [
+    "Engadget"
+   ],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "google-intelligent-eyewear",
+   "topic_key": "google-smart-glasses",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "عینک هوشمند گوگل و سامسونگ به بازار آمد: دنیا را با هوش مصنوعی جمینای ببینید!",
+   "one_liner_fa": "گوگل با همکاری برندهای مطرحی چون سامسونگ، عینک‌های هوشمند اختصاصی خود را مجهز به هوش مصنوعی جمینای (Gemini) رونمایی کرد.",
+   "deep": {
+    "id": "1a17d30713",
+    "title_fa": "عینک هوشمند گوگل و سامسونگ به بازار آمد: دنیا را با هوش مصنوعی جمینای ببینید!",
+    "summary_fa": "گوگل از آغاز فروش رسمی عینک‌های هوشمند جدید خود با همکاری برندهای جنتل مانستر (Gentle Monster)، واربی پارکر (Warby Parker) و سامسونگ خبر داد. این عینک‌ها به مدل هوش مصنوعی جمینای (Gemini) مجهز هستند و امکاناتی مثل ترجمه زنده بیش از ۷۰ زبان به‌صورت صوتی در گوش، ناوبری قدم‌به‌قدم، عکاسی و فیلم‌برداری با دوربین ۱۲ مگاپیکسلی و تعامل کامل با اپلیکیشن‌های گوگل را به ارمغان می‌آورند. فروش این محصول به صورت آنلاین و در فروشگاه‌های فیزیکی این برندها آغاز شده است.",
+    "key_points_fa": [
+     "تولید و عرضه شده با همکاری برندهای عینک Gentle Monster و Warby Parker و غول فناوری Samsung.",
+     "ترجمه زنده صوتی برای بیش از ۷۰ زبان دنیا به صورت همزمان از طریق اسپیکرهای Open-ear.",
+     "مجهز به دوربین ۱۲ مگاپیکسلی با قابلیت ضبط ویدیو در رزولوشن‌های 3K و 2K HDR و لرزشگیر خودکار.",
+     "کنترل از طریق لمس فریم، فرمان‌های صوتی جمینای یا ساعت‌های مجهز به سیستم‌عامل Wear OS.",
+     "امکان اسکن منوی غذا یا تابلوها با دوربین و ترجمه فوری یا پیشنهاد غذا بر اساس سابقه سلامتی کاربر.",
+     "دریافت مسیرهای پیاده‌روی، دوچرخه‌سواری و رانندگی گوگل مپ به صورت راهنمای صوتی مستقیم در گوش."
+    ],
+    "why_it_matters_fa": "عینک‌های هوشمند بعد از سال‌ها سرانجام در حال تبدیل شدن به یک گجت روزمره و کاربردی هستند؛ قابلیت دیدن اشیا با دوربین و مکالمه هوشمند با جمینای می‌تواند وابستگی ما به صفحه گوشی را به شدت کم کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "عینک جدید گوگل با هوش مصنوعی جمینای اومد!",
+      "hook_fa": "دیگه نیازی نیست سرت تو گوشی باشه؛ عینک جدید گوگل همه کارها رو برات انجام میده!",
+      "angle_fa": "معرفی ۱۰ کاربرد جذاب عینک جدید و سناریوهای روزمره زندگی با گجت‌های هوشمند",
+      "outline_fa": [
+       "تصویر عینک روی صورت و گفتن جمله «هی جمینای» برای شروع کار",
+       "نمایش قابلیت ترجمه زنده بیش از ۷۰ زبان در سفر بدون نگاه به نمایشگر",
+       "توضیح دوربین ۱۲ مگاپیکسلی و فیلم‌برداری 3K برای ثبت لحظه‌ها با لمس ساده",
+       "مسیریابی صوتی گوگل مپ توی گوش حین پیاده‌روی بدون دست گرفتن گوشی",
+       "جمع‌بندی و پرسیدن نظر مخاطب درباره رقابت گوگل و ری‌بن متا"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر رسمی پست وبلاگ گوگل و فریم‌های عینک واربی پارکر و جنتل مانستر، همراه با المان‌های گرافیکی متنی پرانرژی"
+     },
+     {
+      "format": "پست",
+      "title_fa": "عینک گوگل و سامسونگ در برابر ری‌بن متا؛ برنده کیست؟",
+      "hook_fa": "جنگ عینک‌های هوشمند بالا گرفت: گوگل با تمام قوا وارد میدان شد!",
+      "angle_fa": "مقایسه مشخصات و اکوسیستم عینک گوگل با محصول محبوب متا و ری‌بن",
+      "outline_fa": [
+       "معرفی ورود رسمی گوگل به بازار عینک‌های هوشمند به کمک سامسونگ",
+       "بررسی برگ‌های برنده: اتصال به اکوسیستم جیمیل، نقشه و تقویم گوگل با هوش جمینای",
+       "بررسی سخت‌افزار: دوربین ۱۲ مگاپیکسل با ویدیوی 3K و اسپیکرهای محیطی",
+       "پشتیبانی قدرتمند از ترجمه زنده بیش از ۷۰ زبان زنده دنیا",
+       "طرح سوال: شما کدام هوش مصنوعی را برای چشمانتان ترجیح می‌دهید؛ متا یا گوگل؟"
+      ],
+      "visual_tip_fa": "کاور جذاب با تقسیم صفحه به دو نیمه: عینک گوگل و تصویر هوش مصنوعی جمینای، اسلایدهای شیک با رنگ‌بندی مینیمال گوگل"
+     }
+    ],
+    "hashtags": [
+     "#عینک_هوشمند",
+     "#گوگل",
+     "#سامسونگ",
+     "#جمینای",
+     "#هوش_مصنوعی",
+     "#تکنولوژی",
+     "#GoogleGemini",
+     "#SmartGlasses"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1a17d30713"
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-10T15:05:52+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "open_source",
+   "story_key": "olmo-google-cloud-tpus",
+   "topic_key": "olmo-open-models",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cf110853a2"
+  },
+  {
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-10T00:00:00+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "phonon-tts-15-languages",
+   "topic_key": "phonon-tts",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "349bca1a08"
+  },
+  {
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-10T00:00:00+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "policy_regulation",
+   "story_key": "eu-ai-office-evaluations",
+   "topic_key": "eu-ai-act",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3b535143f8"
+  },
+  {
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T16:39:55+00:00",
+   "origin": "TechCrunch",
+   "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "product_launch",
+   "story_key": "instinct-agent-google-messages-rcs",
+   "topic_key": "ai-agents-in-messaging",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6ea6e0d3bf"
+  },
+  {
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T16:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "product_launch",
+   "story_key": "muse-integrations-expansion",
+   "topic_key": "muse-ai",
+   "already_reported": false,
+   "viral": 2,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3ce54a81c8"
+  },
+  {
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T15:20:13+00:00",
+   "origin": "TechCrunch",
+   "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "product_launch",
+   "story_key": "sunflower-ai-email-inbox",
+   "topic_key": "ai-email-productivity",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "8474899cf0"
+  },
+  {
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T14:58:02+00:00",
+   "origin": "TechCrunch",
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "hardware_chips",
+   "story_key": "nscale-anthropic-datacenter-halted",
+   "topic_key": "ai-compute-shortage",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "بحران زنجیره تأمین انویدیا: ساخت دیتاسنتر اختصاصی آنتروپیک متوقف شد!",
+   "one_liner_fa": "شرکت Nscale تحت فشار محدودیت‌های تأمین و سیاست‌های جدید انویدیا (Nvidia)، روند ساخت دیتاسنتر بزرگ خود برای آنتروپیک (Anthropic) را متوقف کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "77e51cc4a0"
+  },
+  {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T13:00:00+00:00",
+   "origin": "TechCrunch",
+   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "business_funding",
+   "story_key": "conduct-ai-modernization-valuation",
+   "topic_key": "ai-coding-tools",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5581819638"
+  },
+  {
+   "title": "House votes to ban Chinese cars that basically aren't sold in the US anyway",
+   "url": "https://www.engadget.com/2342216/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/",
+   "source": "Engadget",
+   "published": "2026-12-10T16:39:19+00:00",
+   "origin": "Engadget",
+   "summary": "The Connected Vehicle Security Act of 2026 could take effect as soon as January if it passes the Senate and is signed into law.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/l-intro-1796920711.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "policy_regulation",
+   "story_key": "us-house-bans-chinese-connected-cars",
+   "topic_key": "us-china-tech-tensions",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d97336b5c5"
+  },
+  {
+   "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
+   "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+   "source": "Engadget",
+   "published": "2026-12-10T14:00:00+00:00",
+   "origin": "Engadget",
+   "summary": "With help from partners like Samsung, Warby Parker and Gentle Monster, Google is taking ambient computing to a whole new level.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/google-intelligent-eyewear-review-the-best-vessel-for-gemini-yet/l-intro-1796857546.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "product_launch",
+   "story_key": "google-intelligent-eyewear",
+   "topic_key": "google-smart-glasses",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "ورود طوفانی گوگل به دنیای عینک‌های هوشمند: رقیب سرسخت ری‌بن متا با جمینای",
+   "one_liner_fa": "بررسی‌های اولیه نشان می‌دهد عینک‌های هوشمند جدید گوگل با قدرت‌گیری از جمینای، گامی بزرگ به سوی رایانش محیطی و رقابت مستقیم با متا است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "67f13cab72"
+  },
+  {
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "source": "hyperknot.com",
+   "published": "2026-12-10T12:11:35+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 2012 امتیاز، 439 کامنت",
+   "signal_value": 2012,
+   "discussion_url": "https://news.ycombinator.com/item?id=50837118",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "other_tech",
+   "story_key": "github-sponsors-full-fee-error",
+   "topic_key": "github-platform-issues",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "رسوایی عجیب در گیت‌هاب: کسر ۱۰۰۰ دلار کارمزد از دونیت ۱۰۰۰ دلاری یک برنامه‌نویس!",
+   "one_liner_fa": "خطای فاحش در گیت‌هاب اسپانسرز (GitHub Sponsors) که تمام مبلغ یک حمایت مالی هزار دلاری را به عنوان کارمزد صفر کرد، خشم جامعه توسعه‌دهندگان را برانگیخت.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9f60b26a61"
+  },
+  {
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "source": "blog.cloudflare.com",
+   "published": "2026-12-10T10:10:33+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 745 امتیاز، 461 کامنت",
+   "signal_value": 745,
+   "discussion_url": "https://news.ycombinator.com/item?id=50836021",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "cloudflare-withdraws-1111-belgium",
+   "topic_key": "dns-censorship-battles",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "عقب‌نشینی اجباری کلودفلر: حذف دی‌ان‌اس محبوب 1.1.1.1 در بلژیک با حکم دادگاه",
+   "one_liner_fa": "کلودفلر (Cloudflare) در پی فشارهای حقوقی و احکام قضایی بلژیک پیرامون دور زدن فیلترینگ کپی‌رایت، سرویس DNS رایگان 1.1.1.1 را در این کشور قطع کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "b853306c11"
+  },
+  {
+   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+   "url": "https://maccus.fr/en/theta-danish-social-network/",
+   "source": "maccus.fr",
+   "published": "2026-12-10T11:14:54+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 574 امتیاز، 270 کامنت",
+   "signal_value": 574,
+   "discussion_url": "https://news.ycombinator.com/item?id=50836606",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "other_tech",
+   "story_key": "danish-nonprofit-facebook-alternative",
+   "topic_key": "meta-alternatives",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "2d27ae4764"
+  },
+  {
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "source": "github.com",
+   "published": "2026-12-10T12:50:21+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 342 امتیاز، 54 کامنت",
+   "signal_value": 342,
+   "discussion_url": "https://news.ycombinator.com/item?id=50837516",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://opengraph.githubassets.com/e28a2760535e123bafbee99de97e61e3b3b8fa02778d403cbf51b3ce078e37fa/QwenLM/Qwen-SVG",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/3b7620fba62a89b7faa7cffd5b04ddc8501555bc221f84c296f38ab7ee216864/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6d61737465722f326232316563322d3230323631323039543138333431355a2f6769746875622d70726576696577732f5177656e2d5356472d42616e6e65722d4c6f6f705f454e2e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333737323535265369676e61747572653d4f5525324673717a444e504a59685336326c727450356133253242544a6f73253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/bbdddcf78fd15a2690d8d75c27b20e01494d961e78654665579d0a8f50f95002/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6769746875622f70726576696577732f666132323265642d3230323631323039543130333033395a2f7465612d7363656e652e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333437323132265369676e61747572653d25324649662532424b4a61676d4c536865396d4835495845446d773462494d253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/e87a5aed507b49d06e9d781e7d79a905cddf97524c5b23b1ad24b7185c37d476/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6769746875622f70726576696577732f666132323265642d3230323631323039543130333033395a2f506978656c496d6167652d436f6465496d6167652e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333437323132265369676e61747572653d51464d534338535256534636656e446d5550505a394a7272763751253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/e3717cfef36326b30bf7ce18a8678169f352bf7cf935c80c261586754a64e28d/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6d61737465722f326232316563322d3230323631323039543138333431355a2f6769746875622d70726576696577732f5177656e2d5356472d7031342d6b65796672616d652d636f727269646f722d454e2e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333737323535265369676e61747572653d484c414b744c6d643858376f30626777365356624633767571794d253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/549dd9d8f3f9ff1903f54ae2d3596c57a33e55782b0db960638548cf85c15b37/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6769746875622f70726576696577732f666132323265642d3230323631323039543130333033395a2f686f70652d616e642d737072696e672d6461776e2e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333437323132265369676e61747572653d4a723166447744253246414a6a6345375a77494850696469776d715145253344",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/aec595978e4e0e46ea05b3e16867cb136cd91c3eaaed17d9dae17ad4d83d2120/68747470733a2f2f6f66617379732d7667656e2d7368616e676861692e6f73732d636e2d7368616e676861692e616c6979756e63732e636f6d2f7177656e2d7376672f6769746875622f70726576696577732f666132323265642d3230323631323039543130333033395a2f636f6465617564696f2d7265636f6e737472756374696f6e2e776562703f4f53534163636573734b657949643d4c54414935743854696b694a586d6233336e63536e484a7a26457870697265733d31383238333437323132265369676e61747572653d6578704636504f3242466f694e70637273665834417969253246526d51253344",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "open_source",
+   "story_key": "qwen-svg-release",
+   "topic_key": "qwen-ai-models",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "تولید تصاویر وکتور با هوش مصنوعی: رونمایی علی‌بابا از مدل Qwen-SVG",
+   "one_liner_fa": "تیم توسعه‌دهنده کوئن (Qwen) مدل متن‌باز جدیدی عرضه کرد که مستقیماً قادر است متن‌ها را به طرح‌های برداری و وکتورهای باکیفیت SVG تبدیل کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c75683e9a0"
+  },
+  {
+   "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+   "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+   "source": "sciencealert.com",
+   "published": "2026-12-10T01:02:39+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 198 امتیاز، 96 کامنت",
+   "signal_value": 198,
+   "discussion_url": "https://news.ycombinator.com/item?id=50831834",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "cold-sore-virus-alzheimers-link",
+   "topic_key": "alzheimers-medical-research",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f38fda17d0"
+  },
+  {
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "source": "geekspin.co",
+   "published": "2026-12-10T10:00:28+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 194 امتیاز، 156 کامنت",
+   "signal_value": 194,
+   "discussion_url": "https://news.ycombinator.com/item?id=50835942",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-1024x819.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-scaled.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-2048x1638.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 8,
+   "category": "big_tech",
+   "story_key": "apple-tests-locking-apps-missed-payments",
+   "topic_key": "apple-device-control",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "طرح جنجالی اپل: قفل شدن برنامه‌های آیفون در صورت پرداخت نکردن اقساط!",
+   "one_liner_fa": "اپل در حال آزمایش قابلیتی است که به شرکت‌های مخابراتی و مالی اجازه می‌دهد در صورت پرداخت نشدن اقساط خرید گوشی، دسترسی به برنامه‌های آیفون را قفل کنند.",
+   "deep": {
+    "id": "f3485565ee",
+    "title_fa": "طرح جنجالی اپل: قفل شدن برنامه‌های آیفون در صورت پرداخت نکردن اقساط!",
+    "summary_fa": "شرکت اپل در حال آزمایش یک روش جدید خرید قسطی به نام Managed Financing است که به شرکت‌های ارائه‌دهنده وام اجازه می‌دهد در صورت عقب افتادن اقساط مشتری، دسترسی او به بخش زیادی از برنامه‌ها و امکانات آیفون را محدود کنند. در صورت ورود دستگاه به حالت محدود (Restricted Mode)، آیکون اپلیکیشن‌هایی مثل دوربین، مرورگر سافاری، فوتوز و ایمیل کدر شده و با پیام «برنامه مجاز نیست» باز نمی‌شوند. البته اپلیکیشن‌های حیاتی نظیر تماس، پیامک و تنظیمات همچنان فعال باقی می‌مانند.",
+    "key_points_fa": [
+     "طرح جدید Managed Financing طبق سند پشتیبانی اپل منتشر شده است.",
+     "برای آیفون‌های ۱۵ و جدیدتر با سیستم‌عامل iOS 27.2 به بالا اعمال می‌شود.",
+     "در صورت عقب افتادن پرداخت، اپ‌هایی مثل Camera، Photos، Safari، Mail، Maps و Calendar قفل می‌شوند.",
+     "برنامه‌های ضروری شامل Phone، Messages، Wallet، Settings، Passwords، Health، Clock و App Store دست‌نخورده باقی می‌مانند.",
+     "اپلیکیشن‌های نظارت بر اقساط به صورت پیش‌فرض نصب می‌شوند و تا تسویه کامل قابل حذف نیستند.",
+     "این طرح در حال حاضر به صورت آزمایشی فقط در کشور آفریقای جنوبی کلید خورده است."
+    ],
+    "why_it_matters_fa": "این تصمیم کنترل سخت‌افزاری خریدار بر دستگاهی که فیزیکاً در دست دارد را به چالش می‌کشد و می‌تواند به رویه‌ای عمومی در خریدهای قسطی ابزارهای دیجیتال در سراسر دنیا تبدیل شود.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "قسط آیفون رو ندی، دوربینش از کار میفته!",
+      "hook_fa": "اپل قابلیت جدید آورده: اگه قسط گوشیت دیر بشه، برنامه‌هات یکی‌یکی قفل میشن!",
+      "angle_fa": "روایت شوکه‌کننده و جذاب از محدودیت‌های جدید سیستم‌عامل اپل برای بدهکاران",
+      "outline_fa": [
+       "نشان دادن تصویر باز کردن دوربین و نمایش پیام خطای App Not Allowed",
+       "توضیح سیستم Managed Financing و نحوه اعمال محدودیت توسط شرکت‌های وام‌دهنده",
+       "اشاره به اپ‌هایی که قفل میشن (دوربین، گالری، سافاری) در مقابل اپ‌هایی که باز می‌مونن (تماس، پیامک)",
+       "توضیح اینکه فعلاً در آفریقای جنوبی شروع شده ولی ممکنه جهانی بشه",
+       "دعوت به کامنت: نظرتون چیه؟ حرکت هوشمندانه‌ست یا دخالت تو حریم شخصی؟"
+      ],
+      "visual_tip_fa": "تصاویر اسکرین‌شات از اپلیکیشن‌های خاکستری‌شده و کدر، همراه با تیترهای جذاب و موشن‌های هشداردهنده گرافیکی"
+     },
+     {
+      "format": "استوری",
+      "title_fa": "قفل شدن آیفون قسطی توسط اپل",
+      "hook_fa": "باور می‌کنی اپل برای بدهکارها دارک مود واقعی درست کرده؟! ورق بزن ببین چی شده...",
+      "angle_fa": "پوشش فوری و تعاملی خبر با نظرسنجی و کوئیز در استوری",
+      "outline_fa": [
+       "استوری ۱: خبر فوری از قابلیت جدید اپل برای محدودسازی اپ‌ها در صورت تاخیر قسط",
+       "استوری ۲: لیست اپ‌هایی که مسدود میشن و اپ‌هایی که به خاطر موارد اضطراری فعال می‌مونن",
+       "استوری ۳: استیکر نظرسنجی: آیا با این روش موافقید یا حق مالکیت کاربر زیر پا گذاشته میشه؟"
+      ],
+      "visual_tip_fa": "عکس‌های استوک باکیفیت از آیفون با گرافیک قفل زنجیر روی اپلیکیشن‌ها و متن‌های بولد"
+     }
+    ],
+    "hashtags": [
+     "#اپل",
+     "#آیفون",
+     "#اخبار_تکنولوژی",
+     "#فناوری",
+     "#موبایل",
+     "#Apple",
+     "#iPhone"
+    ],
+    "caution_fa": "این طرح فعلاً فقط در کشور آفریقای جنوبی در حال تست است و جزئیات مالی دقیق مبالغ و اقساط هنوز اعلام نشده است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "f3485565ee"
+  },
+  {
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "source": "claude.com",
+   "published": "2026-12-09T21:50:25+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 154 امتیاز، 109 کامنت",
+   "signal_value": 154,
+   "discussion_url": "https://news.ycombinator.com/item?id=50829443",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/0dd1572dac37f5e1c2fe60460c25532074485c7a.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/956f982a4f47ddefb1f3bafac5d7b3b545625ed4.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://assets.claude.com/4d298af9ccf11d13c973d099450e95032e458ea5.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/fUFePz0A2bs/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 9,
+   "category": "product_launch",
+   "story_key": "anthropic-claude-artifacts-explore-store",
+   "topic_key": "claude-artifacts",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "آنتروپیک از قابلیت Explore رونمایی کرد: اپ‌استوری از ابزارهای ساخته‌شده با کلود",
+   "one_liner_fa": "آنتروپیک با رونمایی از بخش Explore، دسترسی به یک هاب عمومی برای کشف، اشتراک‌گذاری و اجرای مستقیم مینی‌اپ‌ها و آرتفکت‌های تعاملی کلود (Claude) را ممکن ساخت.",
+   "deep": {
+    "id": "7f620094f3",
+    "title_fa": "آنتروپیک از قابلیت Explore رونمایی کرد: اپ‌استوری از ابزارهای ساخته‌شده با کلود",
+    "summary_fa": "شرکت آنتروپیک (Anthropic) از قابلیت جدیدی به نام اکسپلور (Explore) برای مدل کلود (Claude) رونمایی کرد که مثل یک اپ‌استور یا ویترین برای به‌اشتراک‌گذاری «آرتیفکت‌ها» (Artifacts) عمل می‌کند. با این قابلیت، همکاران در تیم‌ها و شرکت‌ها می‌توانند ابزارها و داشبوردهایی را که با کلود ساخته‌اند به اشتراک بگذارند و دیگران با یک کلیک نسخه اختصاصی خود را بسازند و شخصی‌سازی کنند. علاوه بر نسخه شرکتی، یک صفحه عمومی هم برای مرور ایده‌ها و پروژه‌های برتر در دسترس قرار گرفته است.",
+    "key_points_fa": [
+     "قابلیت Explore هم‌اکنون به صورت بتا روی وب و نسخه دسکتاپ فعال شده است.",
+     "کاربران می‌توانند با انتخاب گزینه «Make your own»، بدون نیاز به کدنویسی یک کپی از ابزار دیگران برداشته و با دستور متنی آن را تغییر دهند.",
+     "صفحه عمومی بدون نیاز به لاگین قابل مشاهده است، اما برای اتحادیه اروپا (EU) و بریتانیا (UK) در دسترس نیست.",
+     "امکان تعیین نام کاربری و عمومی کردن پروفایل برای کاربران پلن Ultra فراهم شده است.",
+     "تیم‌های شرکت Klaviyo تا کنون بیش از ۷۰۰۰ آرتیفکت از جمله داشبوردهای رصد فروش برای بلک فرایدی ساخته‌اند.",
+     "قابلیت در پلن‌های Team به صورت پیش‌فرض فعال است و در Enterprise توسط مدیران فعال می‌شود."
+    ],
+    "why_it_matters_fa": "این ویژگی تولید مینی‌اپلیکیشن‌ها و ابزارهای کاربردی با هوش مصنوعی را دموکراتیزه می‌کند؛ یعنی بدون بلد بودن حتی یک خط کدنویسی می‌توانید ابزار آماده دیگران را بردارید، به کلود بگویید چه تغییری می‌خواهید و برنامه اختصاصی خودتان را تحویل بگیرید.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "اپ استور مخفی کلود باز شد!",
+      "hook_fa": "دیگه لازم نیست برای ساخت ابزار با هوش مصنوعی از صفر شروع کنی؛ کلود کارو راحت کرد!",
+      "angle_fa": "آموزش کاربردی نحوه استفاده از اکسپلور کلود و کلون کردن ابزارهای آماده",
+      "outline_fa": [
+       "نمایش سریع محیط claude.ai/explore و ابزارهای جذاب ساخته‌شده توسط دیگران",
+       "کلیک روی دکمه Make your own روی یک ابزار آماده (مثل برنامه مدیریت تسک یا ماشین حساب)",
+       "دستور دادن به کلود برای تغییر زبان یا اضافه کردن فیلد دلخواه در چند ثانیه",
+       "نتیجه‌گیری درباره اهمیت ساخت ابزارهای اداری و شخصی بدون کدنویسی"
+      ],
+      "visual_tip_fa": "اسکرین‌رکورد از صفحه Explore در claude.ai و لحظه زدن دکمه Make your own، به همراه نمایش نمونه آرتیفکت‌های آماده"
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "راهنمای کار با کلود اکسپلور: ابزارهای اداری در چند ثانیه",
+      "hook_fa": "با این آپدیت جدید کلود، پروژه‌های هفتگی و کارهای اداری‌تون زیر و رو میشه!",
+      "angle_fa": "بررسی ابعاد شرکتی و تیمی آپدیت جدید آنتروپیک و سناریوهای استفاده در کسب‌وکار",
+      "outline_fa": [
+       "اسلاید ۱: معرفی Explore و مفهوم آرتیفکت به زبان ساده",
+       "اسلاید ۲: چطور همکاران می‌توانند ابزارهای ساخته‌شده را به اشتراک بگذارند؟",
+       "اسلاید ۳: ماجرای جالب شرکت Klaviyo و ساخت ۷۰۰۰ ابزار کاربردی بدون تیم فنی",
+       "اسلاید ۴: آموزش فعال‌سازی برای اکانت‌های Team و پلن Ultra",
+       "اسلاید ۵: کال تو اکشن برای تست کردن لینک claude.ai/explore"
+      ],
+      "visual_tip_fa": "طراحی اسلایدهای شیک با اسکرین‌شات از داشبورد کلود و اینفوگرافیک ساده از نحوه کپی کردن آرتیفکت"
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#کلود",
+     "#برنامه_نویسی",
+     "#تکنولوژی",
+     "#ClaudeAI",
+     "#Anthropic",
+     "#AI"
+    ],
+    "caution_fa": "صفحه عمومی این بخش برای کاربران بریتانیا و اتحادیه اروپا به دلیل قوانین رگولاتوری محدود است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "7f620094f3"
+  },
+  {
+   "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+   "url": "https://huggingface.co/papers/2612.15485",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-08T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF3R, a feed-forward framework that approaches distractor-free reconstruction as a completion task, performed directly in the representation space of a 3D foundation model. Our key insight is that this space inherently supports both identifying the distractor-corrupted tokens and retrieving the occluded content from other views. DiFF3R learns a flow-matching model that transports the features of eac",
+   "lang": "en",
+   "signal": "Hugging Face: 21 رأی",
+   "signal_value": 21,
+   "discussion_url": "https://cvlab-kaist.github.io/DiFF3R/",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15485.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "diff3r-distractor-free-3d-reconstruction",
+   "topic_key": "3d-reconstruction-research",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7f2b62891c"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
