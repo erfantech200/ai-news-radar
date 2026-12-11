@@ -1,52 +1,5 @@
 {
  "seen": {
-  "https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future": "2026-11-27",
-  "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": "2026-11-27",
-  "https://huggingface.co/blog/training-swarms": "2026-11-27",
-  "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward": "2026-11-27",
-  "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue": "2026-11-27",
-  "https://engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia": "2026-11-27",
-  "https://engadget.com/2329177/workers-gta-6-studio-rockstar-games-vote-against-union-recognition": "2026-11-27",
-  "https://engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer": "2026-11-27",
-  "https://engadget.com/2329115/the-screens-app-will-let-you-turn-your-iphone-duo-into-an-itty-bitty-macbook": "2026-11-27",
-  "https://engadget.com/2329106/casetifys-pokmon-30th-anniversary-collection-includes-a-pok-ball-case-for-your-airpods": "2026-11-27",
-  "https://engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center": "2026-11-27",
-  "https://simonwillison.net/2026/Nov/26/jack-despain-zhou": "2026-11-27",
-  "https://simonwillison.net/2026/Nov/26/hn-50651685": "2026-11-27",
-  "https://news.ycombinator.com/item?id=50655664": "2026-11-27",
-  "https://github.com/intel/intel-one-mono": "2026-11-27",
-  "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app": "2026-11-27",
-  "https://progrium.github.io/minipg": "2026-11-27",
-  "https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix": "2026-11-27",
-  "https://diseasescuredbyai.com/": "2026-11-27",
-  "https://commandcode.ai/moat": "2026-11-27",
-  "https://theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831": "2026-11-27",
-  "https://arxiv.org/abs/2611.34924": "2026-11-27",
-  "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": "2026-11-27",
-  "https://engadget.com/2329256/backloggd-breach-november-2026-password-reset": "2026-11-27",
-  "https://engadget.com/2329013/1password-hacked-but-users-vaults-are-safe": "2026-11-27",
-  "https://engadget.com/2329231/amazon-workers-plan-protests-on-black-friday-and-cyber-monday": "2026-11-27",
-  "https://janlukas.blog/posts/ai-self-hosting": "2026-11-27",
-  "https://devnull.land/amd-specific-llama-cpp": "2026-11-27",
-  "https://micjm.com/blog/openai-is-in-cost-control-mode": "2026-11-27",
-  "https://github.com/antonpictures/youtube-punisher": "2026-11-27",
-  "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan": "2026-11-27",
-  "https://techstackups.com/articles/google-workspace-ai-agents-mcp": "2026-11-27",
-  "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud": "2026-11-27",
-  "https://github.com/gary23w/f-ck_data_brokers": "2026-11-27",
-  "https://engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly": "2026-11-27",
-  "https://lia.mg/posts/measuring-company-culture-with-slack-emoji": "2026-11-27",
-  "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up": "2026-11-27",
-  "https://construct22.com/": "2026-11-27",
-  "https://themouseless.dev/vim": "2026-11-27",
-  "https://blainehansen.me/post/mainstream-verifiable-language": "2026-11-27",
-  "https://economictimes.indiatimes.com/nri/work/ibm-gives-h-1b-green-card-holders-3-weeks-to-relocate-from-us-or-leave-company-december-31-deadline-set/articleshow/136180168.cms?from=mdr": "2026-11-27",
-  "https://huggingface.co/papers/2611.34051": "2026-11-27",
-  "https://huggingface.co/papers/2611.34232": "2026-11-27",
-  "https://huggingface.co/papers/2611.34457": "2026-11-27",
-  "https://huggingface.co/papers/2611.28732": "2026-11-27",
-  "https://huggingface.co/papers/2611.34852": "2026-11-27",
-  "https://huggingface.co/papers/2611.34290": "2026-11-27",
   "https://huggingface.co/blog/video-trainium3": "2026-11-28",
   "https://engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems": "2026-11-28",
   "https://engadget.com/2329581/costco-electronics-deep-discounts-black-friday-2026": "2026-11-28",
@@ -1195,63 +1148,40 @@
   "https://huggingface.co/papers/2612.14377": "2026-12-11",
   "https://huggingface.co/papers/2612.15230": "2026-12-11",
   "https://huggingface.co/papers/2612.17335": "2026-12-11",
-  "https://huggingface.co/papers/2612.16984": "2026-12-11"
+  "https://huggingface.co/papers/2612.16984": "2026-12-11",
+  "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-12",
+  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": "2026-12-12",
+  "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research": "2026-12-12",
+  "https://huggingface.co/blog/training-swarms-part-2": "2026-12-12",
+  "https://huggingface.co/blog/hf-s3ream": "2026-12-12",
+  "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": "2026-12-12",
+  "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai": "2026-12-12",
+  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": "2026-12-12",
+  "https://engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers": "2026-12-12",
+  "https://engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data": "2026-12-12",
+  "https://engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air": "2026-12-12",
+  "https://engadget.com/2342110/how-to-fix-brightness-problem-samsung-smart-tv": "2026-12-12",
+  "https://engadget.com/2343253/best-tech-gifts-deserve-spot-under-christmas-tree": "2026-12-12",
+  "https://engadget.com/2343173/boox-palma-3-review": "2026-12-12",
+  "https://engadget.com/2342107/block-someone-on-tiktok-how-to": "2026-12-12",
+  "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": "2026-12-12",
+  "https://openface.co/": "2026-12-12",
+  "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act": "2026-12-12",
+  "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again": "2026-12-12",
+  "https://eaton-works.com/2026/12/10/god-mode-at-the-border": "2026-12-12",
+  "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81": "2026-12-12",
+  "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai": "2026-12-12",
+  "https://twitter.com/GergelyOrosz/status/2131369752366821563": "2026-12-12",
+  "https://earendil.com/posts/radius": "2026-12-12",
+  "https://github.com/BaaRai/ARTEX": "2026-12-12",
+  "https://zyphra.com/our-work/zaya1.5-8b-diffusion": "2026-12-12",
+  "https://twitter.com/jcenters/status/2131159012800626885": "2026-12-12",
+  "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste": "2026-12-12",
+  "https://cryptography-letter.ai/": "2026-12-12",
+  "https://huggingface.co/papers/2612.16918": "2026-12-12",
+  "https://huggingface.co/papers/2612.17346": "2026-12-12"
  },
  "reported": [
-  {
-   "date": "2026-12-07",
-   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-   "title_fa": "شاهکار تنسنت: حل ۶۵ مسئله ریاضی حل‌نشده با مدل‌های هوش مصنوعی وزن‌باز",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-   "title_fa": "جنجال در وال‌استریت: ادعای درآمد ۳ میلیارد دلاری اوپن‌ای‌آی فقط بر اساس آمار «یک روز» بود؟",
-   "url": "https://twitter.com/ns123abc/status/2128911006709457268"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Local models are good enough now",
-   "title_fa": "مدل‌های محلی هوش مصنوعی بالاخره به بلوغ رسیدند: دیگر نیازی به کلود نیست؟",
-   "url": "https://potluria.com/blog/local-models-are-good-enough-now"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-   "title_fa": "خبر بد برای کاربران اینتل: تایید باگ سخت‌افزاری حل‌نشدنی در ۴ نسل پردازنده Core!",
-   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-   "title_fa": "اعتراف بزرگ مدیر پنگرام: ابزار تشخیص متن هوش مصنوعی ما بی‌نقص نیست!",
-   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "title_fa": "رسوایی سیاسی-امنیتی انویدیا؛ مداخله وزیر بازرگانی آمریکا در پرونده قاچاق تراشه‌ها به چین",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "title_fa": "سقوط استارتاپ ۱۰۰ میلیون دلاری Anything؛ تب و تاب «وایب‌کدینگ» رو به افول است؟",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-   "title_fa": "رقیب متن‌باز و همه‌فن‌حریف DLSS انویدیا وارد میدان شد: افزایش فریم‌ریت روی همه کارت‌ها!",
-   "url": "https://engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "title_fa": "حمایت دادستان کل آمریکا از انویدیا: جرمی رخ نداده است",
-   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes"
-  },
   {
    "date": "2026-12-08",
    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
@@ -1779,6 +1709,60 @@
    "title": "Unpatched critical vulnerabilities in orjson",
    "title_fa": "کشف آسیب‌پذیری بحرانی و حل‌نشده در اورجیسون (orjson)؛ کتابخانه محبوب پایتون در خطر نفوذ",
    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "title_fa": "آیا مدیرعامل آنتروپیک به دنبال نابودی مدل‌های هوش مصنوعی متن‌باز است؟",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "title_fa": "دردسر ملی‌سازی هوش مصنوعی؛ سبک زندگی عجیب محققان سیلیکون‌ولی!",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Compromising Global Passport, Visa and Immigration Systems",
+   "title_fa": "هک گذرنامه‌های جهان؛ وقتی اطلاعات سم آلتمن و بیل گیتس لو رفت!",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "title_fa": "شکار ۱۴۶ باگ فایرفاکس توسط مدل جدید GPT-6 Cyber موزیلا!",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Artex: AI autonomous penetration testing system",
+   "title_fa": "پروژه ARTEX؛ سیستم تست نفوذ کاملاً خودکار و متن‌باز با هوش مصنوعی",
+   "url": "https://github.com/BaaRai/ARTEX"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "title_fa": "رونمایی از OpenFace: آرشیو دائمی و ضدسانسور برای مدل‌های متن‌باز هوش مصنوعی",
+   "url": "https://openface.co/"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Stop the STOP CSAM Act",
+   "title_fa": "هشدار متخصصان رمزنگاری علیه لایحه STOP CSAM: تیر خلاصی به حریم خصوصی کاربران",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+   "title_fa": "انتشار مدل ZAYA1.5؛ جهش بزرگ در تولید کد با معماری دیفیوژن و سرعت دوبرابری",
+   "url": "https://zyphra.com/our-work/zaya1.5-8b-diffusion"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "title_fa": "جذب سرمایه ۳۲۰ میلیون دلاری استارتاپ Karman برای خنک‌سازی دیتاسنترهای هوش مصنوعی",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers"
   }
  ],
  "telegram_chat_id": "925911315"

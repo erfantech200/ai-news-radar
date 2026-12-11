@@ -1,0 +1,1612 @@
+{
+ "content": [
+  {
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "source": "impidev.substack.com",
+   "published": "2026-12-11T12:28:05+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 1430 امتیاز، 672 کامنت",
+   "signal_value": 1430,
+   "discussion_url": "https://news.ycombinator.com/item?id=50852005",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "policy_regulation",
+   "story_key": "trace-act-amodei-open-source-controversy",
+   "topic_key": "open-source-ai-regulation",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "آیا مدیرعامل آنتروپیک به دنبال نابودی مدل‌های هوش مصنوعی متن‌باز است؟",
+   "one_liner_fa": "جامعه هوش مصنوعی داریو آمودی، مدیرعامل آنتروپیک (Anthropic)، را متهم کرده که برای حذف رقبای متن‌باز پشت لایحه جنجالی TRACE لابی می‌کند.",
+   "deep": {
+    "id": "c1f0658109",
+    "title_fa": "آیا مدیرعامل آنتروپیک به دنبال نابودی مدل‌های هوش مصنوعی متن‌باز است؟",
+    "summary_fa": "موجی از بحث و انتقاد پیرامون داریو آمودی (Dario Amodei)، مدیرعامل شرکت آنتروپیک (Anthropic)، بر سر قانونی موسوم به لایحه TRACE به راه افتاده است. این بحث‌ها حاکی از آن است که فشارهای قانونی و لابی‌های این‌چنینی ممکن است توسعه مدل‌های زبانی بزرگ متن‌باز (Open LLMs) را محدود یا فلج کند. هرچند متن کامل این ادعا در منبع ارائه نشده، بازتاب بسیار سنگین آن در پلتفرم‌هایی چون هکرنیوز نشان‌دهنده نگرانی عمیق جامعه متن‌باز از محدودسازی هوش مصنوعی توسط غول‌های انحصاری است.",
+    "key_points_fa": [
+     "مطرح شدن نام داریو آمودی مدیرعامل آنتروپیک در ارتباط با لایحه جنجالی TRACE Act",
+     "نگرانی از احتمال نابودی یا ایجاد موانع سنگین برای مدل‌های هوش مصنوعی متن‌باز (Open LLMs)",
+     "تعامل و بازتاب فوق‌العاده بالا با بیش از ۱۴۰۰ امتیاز و حدود ۷۰۰ نظر در جامعه توسعه‌دهندگان",
+     "تداوم اختلاف میان حامیان مدل‌های بسته شرکتی و جامعه متن‌باز پیرامون مسائل ایمنی و انحصار"
+    ],
+    "why_it_matters_fa": "مدل‌های متن‌باز ستون فقرات استارتاپ‌ها و توسعه‌دهندگان مستقل هستند؛ اگر شرکت‌های بزرگ بتوانند از طریق قانون‌گذاری دسترسی به آن‌ها را مسدود کنند، آینده هوش مصنوعی کاملاً انحصاری خواهد شد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "خیانت بزرگ به هوش مصنوعی رایگان و متن‌باز؟",
+      "hook_fa": "پشت درهای بسته دارن نقشه‌ای می‌کشن که کل مدل‌های هوش مصنوعی اوپن‌سورس نابود بشن!",
+      "angle_fa": "بررسی انحصارطلبی شرکت‌های بزرگ هوش مصنوعی و ترس آن‌ها از مدل‌های رایگان تحت لوای امنیت.",
+      "outline_fa": [
+       "طرح سوال: چرا غول‌های هوش مصنوعی مثل آنتروپیک از متن‌بازها می‌ترسند؟",
+       "معرفی ماجرای TRACE Act و حواشی پشت داریو آمودی",
+       "خطری که پروژه‌های رایگان مثل لاما و میسترال را تهدید می‌کند",
+       "دعوت به کامنت: طرفدار مدل‌های بسته‌ای یا اوپن‌سورس؟"
+      ],
+      "visual_tip_fa": "تصویر چهره داریو آمودی در کنار لوگوهای متن‌باز با افکت‌های تیره و نمادهای قفل و زنجیر."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت‌پرده قانون جدید ضد اوپن‌سورس",
+      "hook_fa": "بچه‌ها ماجرای جدید دار و دسته کلاد و داریو آمودی رو شنیدید؟",
+      "angle_fa": "اطلاع‌رسانی سریع درباره مناقشات جامعه متن‌باز و درخواست نظر از دنبال‌کنندگان.",
+      "outline_fa": [
+       "اسکرین‌شات از بحث داغ هکرنیوز",
+       "توضیح کوتاه درباره خطر ایجاد مانع برای مدل‌های متن‌باز",
+       "طرح نظرسنجی تعاملی (Poll) درباره آینده هوش مصنوعی رایگان"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از ترند هکرنیوز همراه با استیکر نظرسنجی و هایلایت متن‌های کلیدی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#آنتروپیک",
+     "#متن_باز",
+     "#اوپن_سورس",
+     "#Anthropic",
+     "#OpenSourceAI",
+     "#Claude"
+    ],
+    "caution_fa": "هشدار: متن اصلی این گزارش خالی بوده و موضوع بر اساس تیتر و بازتاب گسترده در ردیت و هکرنیوز است؛ جزئیات دقیق لایحه نیازمند راستی‌آزمایی با متن رسمی قانون است."
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "c1f0658109"
+  },
+  {
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "source": "TechCrunch",
+   "published": "2026-12-11T16:05:06+00:00",
+   "origin": "TechCrunch",
+   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=654",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "us-ai-nationalization-clearance-hurdles",
+   "topic_key": "us-ai-policy",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "دردسر ملی‌سازی هوش مصنوعی؛ سبک زندگی عجیب محققان سیلیکون‌ولی!",
+   "one_liner_fa": "برنامه دولت آمریکا برای کنترل امنیتی هوش مصنوعی، به‌دلیل شهروندی غیرآمریکایی و سبک زندگی خاص محققان نخبه هوش مصنوعی دچار چالش شده است.",
+   "deep": {
+    "id": "fd1350157a",
+    "title_fa": "دردسر ملی‌سازی هوش مصنوعی؛ سبک زندگی عجیب محققان سیلیکون‌ولی!",
+    "summary_fa": "مقامات آمریکایی و شرکت‌های پیشروی هوش مصنوعی در حال مذاکره درباره ملی‌سازی هوش مصنوعی یا طبقه‌بندی آن به عنوان اسرار امنیت ملی هستند، اما با یک سد بزرگ مواجه شده‌اند: پژوهشگران برتر واجد شرایط دریافت مجوز امنیتی نیستند! بسیاری از نخبگان این حوزه که دستمزدهای صدها میلیون دلاری می‌گیرند، شهروند غیرآمریکایی (عمدتاً متولد چین) هستند و نمی‌توانند تاییدیه امنیتی بگیرند. علاوه بر این، سبک زندگی آزاد، روابط چندگانه و مصرف مواد مخدر در میان فعالان سیلیکون‌ولی، احتمال باج‌گیری اطلاعاتی از آن‌ها را به شدت بالا برده و کنترل آن‌ها را برای سازمان‌های امنیتی دشوار کرده است.",
+    "key_points_fa": [
+     "بررسی ایده «ملی‌سازی نرم هوش مصنوعی» توسط دولت آمریکا شامل استقرار ماموران امنیتی داخل شرکت‌ها",
+     "احتمال الزام شرکت‌ها به اخذ تاییدیه دولتی پیش از انتشار پیشرفته‌ترین مدل‌ها",
+     "ناتوانی محققان رده‌بالا در دریافت مجوز امنیتی به دلیل ملیت غیرآمریکایی و تولد در چین",
+     "دستمزدهای نجومی صدها میلیون دلاری محققان برتر هوش مصنوعی",
+     "ریسک‌های امنیتی ناشی از مصرف مواد و سبک زندگی آزاد در سیلیکون‌ولی و احتمال باج‌گیری جاسوسی",
+     "تاثیر حواشی امنیتی اخیر جن‌سون هوانگ (Jensen Huang) مدیرعامل انویدیا (Nvidia) بر تسریع این نظارت‌ها"
+    ],
+    "why_it_matters_fa": "دولت‌ها متوجه شده‌اند مدل‌های پیشرفته بعدی فراتر از یک ابزار تجاری، یک سلاح استراتژیک هستند؛ این تصمیمات می‌تواند سرعت عرضه عمومی ابزارهای هوش مصنوعی را به شدت کند کند.",
+    "content_ideas": [
+     {
+      "format": "کاروسل",
+      "title_fa": "چرا دولت آمریکا می‌خواهد هوش مصنوعی را مصادره کند؟",
+      "hook_fa": "پشت پرده تصاحب هوش مصنوعی توسط ارتش آمریکا؛ ماجرای محققان میلیاردی با سبک زندگی جنجالی!",
+      "angle_fa": "بررسی تضاد میان فرهنگ باز و ساختارشکن دره سیلیکون با استانداردهای خشک ارتش و امنیت ملی آمریکا.",
+      "outline_fa": [
+       "اسلاید ۱: ایده محرمانه کردن پژوهش‌های هوش مصنوعی مثل بمب اتم",
+       "اسلاید ۲: حقوق‌های چندصد میلیون دلاری و نخبگان چینی که مغز متفکر هوش مصنوعی هستند",
+       "اسلاید ۳: ماجرای لایف‌استایل خاص سیلیکون‌ولی و ترس سازمان‌های اطلاعاتی از باج‌گیری",
+       "اسلاید ۴: حواشی مدیرعامل انویدیا و استقرار ماموران دولتی در شرکت‌ها",
+       "اسلاید ۵: نتیجه برای کاربران عادی: پایان هوش مصنوعی آزاد؟"
+      ],
+      "visual_tip_fa": "ترکیب عکس‌های مدرن آزمایشگاه‌های هوش مصنوعی با نمادهای طبقه‌بندی محرمانه دولتی و عکس جن‌سون هوانگ."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "وقتی هوش مصنوعی تبدیل به راز محرمانه ارتش می‌شود!",
+      "hook_fa": "باورتون میشه دولت آمریکا می‌خواد دسترسی به قوی‌ترین هوش مصنوعی‌ها رو ممنوع و محرمانه کنه؟",
+      "angle_fa": "روایت دراماتیک از برخورد فرهنگ مهندسان سیلیکون‌ولی و افسران اطلاعاتی پنتاگون.",
+      "outline_fa": [
+       "بیان شوک اولیه از طرح ملی‌سازی نرم هوش مصنوعی",
+       "چرا نابغه‌های هوش مصنوعی رد صلاحیت امنیتی می‌شوند؟ (تابعیت و سبک زندگی)",
+       "ماجرای نظارت فدرال قبل از انتشار هر مدل هوشمند جدید",
+       "نتیجه‌گیری درباره رقابت جنگ سرد هوش مصنوعی بین آمریکا و چین"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر پرچم چین و آمریکا، گرافیک‌های سایبری و تصاویری از دیتاسنترها و جلسات کنگره."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#امنیت_ملی",
+     "#سیلیکون_ولی",
+     "#انویدیا",
+     "#Nvidia",
+     "#TechNews",
+     "#JensenHuang"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "fd1350157a"
+  },
+  {
+   "title": "Compromising Global Passport, Visa and Immigration Systems",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "source": "eaton-works.com",
+   "published": "2026-12-11T08:17:03+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 363 امتیاز، 133 کامنت",
+   "signal_value": 363,
+   "discussion_url": "https://news.ycombinator.com/item?id=50850084",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/promo_gfx/god-mode-at-the-border.png",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=uqXQn6SpbKA",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/0e3684cf-8875-470e-b739-c5356af2bf00/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/854b2327-5781-48b6-bafe-85f209965d00/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/5c345f8c-7881-455f-3bd8-4bb4875f5000/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/a0eca8f0-7672-4e8d-67a7-0561f5b01e00/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/ddcdb0b1-b0da-4e61-2c7a-dc1369f9a300/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/0cc71e14-d07f-4a87-47ae-df93e3676700/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/uqXQn6SpbKA/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "global-passport-visa-systems-exploit",
+   "topic_key": "cybersecurity-vulnerabilities",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "هک گذرنامه‌های جهان؛ وقتی اطلاعات سم آلتمن و بیل گیتس لو رفت!",
+   "one_liner_fa": "محققان امنیتی موفق به کشف رخنه خطرناکی در زیرساخت‌های نرم‌افزاری صدور ویزا و پاسپورت چندین کشور جهان شدند.",
+   "deep": {
+    "id": "e264b91ffb",
+    "title_fa": "هک گذرنامه‌های جهان؛ وقتی اطلاعات سم آلتمن و بیل گیتس لو رفت!",
+    "summary_fa": "یک متخصص امنیت سایبری در کنفرانس بلک‌هت اروپا ۲۰۲۶ فاش کرد که به دلیل باگ‌های ساده در APIهای دولتی، به سامانه‌های مرزی و گذرنامه‌ای چندین کشور در سراسر دنیا نفوذ کرده و کنترل کامل آن‌ها را به دست آورده بود. این دسترسی شامل بیش از ۳ میلیون پرونده پاسپورت و ویزا در نیجریه، ۱.۳ میلیون ویزای الکترونیکی اتیوپی و سامانه‌های کشورهایی چون فیجی، زامبیا و غنا بود. در این رخنه اطلاعات پاسپورت چهره‌های معروفی مثل سم آلتمن (مدیرعامل OpenAI)، بیل گیتس و شاهزاده هری کاملاً در دسترس قرار گرفت. تمامی این آسیب‌پذیری‌ها پس از گزارش پژوهشگر رفع شده و خطری فعال نیست.",
+    "key_points_fa": [
+     "ارائه در کنفرانس بلک‌هت اروپا ۲۰۲۶ (Black Hat Europe) توسط پژوهشگر امنیت",
+     "دسترسی کامل به سامانه گذرنامه نیجریه شامل ۸۳۰ هزار پاسپورت بین‌المللی و ۲.۴۷ میلیون پرونده داخلی با امکان تایید و رد درخواست‌ها",
+     "هک پرتال ویزای الکترونیکی اتیوپی با ۱.۳ میلیون درخواست و امکان تغییر نرخ ویزا",
+     "افشای مدارک هویتی افراد سرشناس از جمله سم آلتمن، بیل گیتس، شاهزاده هری و مقامات امنیتی بریتانیا",
+     "کشف آسیب‌پذیری‌های مشابه در کشورهای فیجی، سریلانکا، زامبیا و غنا",
+     "شروع ماجرا صرفاً با یک جستجوی ساده عبارت «backoffice admin login» در موتور جستجوی بینگ (Bing)",
+     "برطرف شدن کامل تمامی باگ‌ها پیش از انتشار عمومی پژوهش"
+    ],
+    "why_it_matters_fa": "این اتفاق به وضوح نشان داد چطور خطاهای فاحش برنامه‌نویسی در زیرساخت‌های دولتی می‌تواند حریم خصوصی و امنیت تردد شهروندان عادی و حتی مشهورترین افراد جهان را بر باد دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هک پاسپورت سم آلتمن و بیل گیتس با یه سرچ ساده!",
+      "hook_fa": "فکر می‌کردید اطلاعات پاسپورت بیل گیتس و سم آلتمن در امن‌ترین گاوصندوق دنیاست؟ کاملاً در اشتباهید!",
+      "angle_fa": "تعریف داستان باورنکردنی یک هکر که با یک سرچ ساده بینگ به مرزهای چند کشور نفوذ کرد.",
+      "outline_fa": [
+       "شروع با نام بردن از افراد معروفی که پاسپورتشان لو رفت",
+       "نحوه پیدا شدن باگ با یک سرچ ساده ادمین در بینگ!",
+       "ابعاد دسترسی: کنترل تایید ویزای میلیون‌ها نفر در نیجریه و اتیوپی",
+       "پیام اخلاقی و فنی: امنیت در دنیای واقعی چقدر آسیب‌پذیره!"
+      ],
+      "visual_tip_fa": "نمایش اسکرین‌شات‌های مات‌شده پاسپورت‌ها، ویدیوی تدوین‌شده از کنفرانس بلک‌هت و گرافیک‌های جذاب مرزی."
+     },
+     {
+      "format": "پست",
+      "title_fa": "چگونه کل سیستم مهاجرتی جهان هک شد؟",
+      "hook_fa": "یک اشتباه برنامه‌نویسی ساده به نام BOLA، مرزهای بین‌المللی را به یک پنل رایگان تبدیل کرد!",
+      "angle_fa": "تحلیل فنی به زبان ساده برای مخاطبان علاقه‌مند به شبکه و امنیت بدون غرق شدن در واژه‌های نامفهوم.",
+      "outline_fa": [
+       "توضیح ماجرای گاد مد (God Mode) در کنترل مرزها",
+       "بررسی آسیب‌پذیری‌های کشف شده در کشورهای مختلف",
+       "ماجرای لو رفتن اسناد سیاستمداران و سلبریتی‌ها",
+       "چگونگی رفع آسیب‌پذیری از طریق افشای مسئولانه"
+      ],
+      "visual_tip_fa": "تصاویر اسلایدهای ارائه‌شده در بلک‌هت ۲۰۲۶ همراه با آمار کشورهای آسیب‌دیده روی نقشه جهان."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#هک",
+     "#سم_آلتمن",
+     "#بیل_گیتس",
+     "#بلک_هت",
+     "#CyberSecurity",
+     "#BlackHat",
+     "#SamAltman"
+    ],
+    "caution_fa": "پژوهشگر اعلام کرده تمام باگ‌ها برطرف شده و این یک افشای مسئولانه بوده است؛ تاکید شود هیچ تهدید فعالی وجود ندارد."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "e264b91ffb"
+  },
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "OpenAI",
+   "published": "2026-12-11T00:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/5q4VOt40pfrhHPZH1rJqGD/6aeaf059327df5697f8c0118b2256412/Intuit-NightFalcon-art-card.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/17XC18jG1Vt9dEIify6yzP/6a655e923838191e798befc500b97b97/GoDaddy-Art-Card-1080x1080.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/7mfDJaGQCldY0Jgf79EXQK/7b6185f4288b3428e6540950c59f1857/ifood-customer-story-card.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "mozilla-firefox-gpt6-cyber-bugs",
+   "topic_key": "gpt-6-cyber",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "شکار ۱۴۶ باگ فایرفاکس توسط مدل جدید GPT-6 Cyber موزیلا!",
+   "one_liner_fa": "موزیلا (Mozilla) اعلام کرد با استفاده از مدل تخصصی GPT-6 Cyber متعلق به اوپن‌ای‌آی (OpenAI) توانسته طی سه هفته ۱۴۶ باگ را در فایرفاکس شناسایی کند.",
+   "deep": {
+    "id": "e9e709dd79",
+    "title_fa": "شکار ۱۴۶ باگ فایرفاکس توسط مدل جدید GPT-6 Cyber موزیلا!",
+    "summary_fa": "موزیلا (Mozilla) با همکاری اوپن‌ای‌آی و با استفاده از مدل تخصصی GPT-6 Cyber، یک پایپ‌لاین ایجنتی خودکار طراحی کرد که توانست تنها در عرض سه هفته، ۱۴۶ باگ امنیتی جدید در مرورگر فایرفاکس پیدا کند. نکته شوکه‌کننده این است که ۱۷ مورد از این باگ‌ها دارای درجه اهمیت بالا بودند؛ آن هم در کدهایی که دهه‌ها توسط مهندسان بررسی شده بود. این هوش مصنوعی علاوه بر پیدا کردن باگ و بازتولید کرش نرم‌افزاری، کد وصله امنیتی (Patch) را هم آماده می‌کند. این سیستم آمار باگ‌یابی و رفع باگ‌های موزیلا را نسبت به سال گذشته ۸ برابر کرده و مانع موفقیت هکرها در رویداد معروف Pwn2Own 2026 شده است.",
+    "key_points_fa": [
+     "استفاده از مدل تخصصی امنیتی GPT-6 Cyber محصول اوپن‌ای‌آی (OpenAI)",
+     "شناسایی ۱۴۶ آسیب‌پذیری در کدهای فایرفاکس ظرف ۳ هفته تست زنده شامل ۱۷ باگ با درجه خطر بالا",
+     "طراحی معماری ایجنتی با پایتون روی Codex SDK در کنار ابزارهای فازینگ داخلی موزیلا",
+     "سیستم دو مرحله‌ای برای تایید صحت باگ‌ها و کاهش شدید خطای کاذب (False Positives)",
+     "افزایش ۸ برابری تعداد باگ‌های کشف‌شده و اصلاح‌شده در سال ۲۰۲۶ در مقایسه با ۲۰۲۵",
+     "مقاومت کامل فایرفاکس در مسابقه معتبر هک Pwn2Own 2026 به لطف رفع باگ‌های زودهنگام توسط هوش مصنوعی"
+    ],
+    "why_it_matters_fa": "هوش مصنوعی از یک دستیار ساده کدنویسی به یک مهندس امنیت نخبه ارتقا یافته که می‌تواند پیش از سوءاستفاده هکرها، امنیت اینترنت و مرورگرهای روزمره ما را تضمین کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وقتی GPT-6 کدهای فایرفاکس رو شخم می‌زنه!",
+      "hook_fa": "فکر می‌کردید مرورگرتون کاملاً امنه؟ هوش مصنوعی جدید اوپن‌ای‌آی ۱۴۶ تا باگ تو فایرفاکس پیدا کرد اونم فقط تو ۳ هفته!",
+      "angle_fa": "نمایش سرعت سرسام‌آور هوش مصنوعی در تست امنیت نرم‌افزارها و مقایسه آن با انسان.",
+      "outline_fa": [
+       "معرفی دستاورد جدید مدل اختصاصی GPT-6 Cyber",
+       "چطور ۱۴۶ باگ توی ۳ هفته پیدا شد؟ (۱۷ باگ خیلی خطرناک)",
+       "توضیح فرایند جالب: هوش مصنوعی خودش باگ پیدا می‌کنه و خودش هم کد اصلاحی میده!",
+       "تاثیر روی امنیت کاربرای نهایی فایرفاکس"
+      ],
+      "visual_tip_fa": "لوگوی فایرفاکس و اوپن‌ای‌آی در یک انیمیشن جذاب، نمایش اسکرین‌شات گزارش رسمی اوپن‌ای‌آی و کدهای برنامه‌نویسی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "انقلاب امنیت سایبری: GPT-6 Cyber چطور کار می‌کند؟",
+      "hook_fa": "آینده امنیت نرم‌افزار اینجاست: پایپ‌لاین هوش مصنوعی موزیلا که ۸ برابر سریع‌تر از انسان باگ‌ها رو برطرف کرد!",
+      "angle_fa": "کالبدشکافی فنی و آموزنده فرایند کاری ایجنت‌های موزیلا برای توسعه‌دهندگان و مهندسان نرم‌افزار.",
+      "outline_fa": [
+       "اسلاید ۱: آمار خیره‌کننده کشف ۱۴۶ باگ در ۳ هفته",
+       "اسلاید ۲: معماری سیستم؛ از Codex SDK تا ابزارهای Fuzzing",
+       "اسلاید ۳: چطور نرخ خطای کاذب رو تقریباً به صفر رسوندن؟ (سیستم ایجنت دوگانه)",
+       "اسلاید ۴: هوش مصنوعی چطور برای باگ‌ها پچ مینویسه و مهندس ارشد تایید میکنه؟",
+       "اسلاید ۵: نتیجه مسابقات Pwn2Own و چشم‌انداز آینده تست امنیت با هوش مصنوعی"
+      ],
+      "visual_tip_fa": "دیاگرام‌های معماری پایپ‌لاین موزیلا برگرفته از تصاویر رسمی مقاله اوپن‌ای‌آی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#اوپن_ای_ای",
+     "#فایرفاکس",
+     "#امنیت",
+     "#برنامه_نویسی",
+     "#OpenAI",
+     "#Firefox",
+     "#GPT6"
+    ],
+    "caution_fa": "این گزارش توسط بخش بیزینس اوپن‌ای‌آی (Customer Story) منتشر شده و جنبه نمایش توانمندی‌های مدل جدید آن‌ها را دارد."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "e9e709dd79"
+  },
+  {
+   "title": "Artex: AI autonomous penetration testing system",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "source": "github.com",
+   "published": "2026-12-11T00:31:36+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 186 امتیاز، 73 کامنت",
+   "signal_value": 186,
+   "discussion_url": "https://news.ycombinator.com/item?id=50846892",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://opengraph.githubassets.com/6cc7fdf6a40276fde12612a727fe681e374ba2670127af8ce1a97c0233812871/BaaRai/ARTEX",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/c7b1f26da9a83871b9ed8cfc30e978a88b040cd6c8d130baf8ad7a5f57af49da/68747470733a2f2f62616467656e2e6e65742f6769746875622f72656c656173652f4261615261692f41525445583f6c6162656c3d72656c6561736526636f6c6f723d366233346462",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/016dec0c25199546388deb6f6b7f01b43fa55293d9d88fbde80f7c9bbd45148a/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6c6963656e73652f4261615261692f41525445583f636f6c6f723d366233346462",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/99768f587a1c793754378be733c752505e27ca4c97016da4d76ed566be6acf20/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f676f2d6d6f642f676f2d76657273696f6e2f4261615261692f41525445583f636f6c6f723d366233346462",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/7c74bced27e0893e2141ad4ac875b1edd5344edc707897e67bd852cbf3f6ab48/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446973636f72642d6a6f696e2532307468652532307365727665722d3538363546323f6c6f676f3d646973636f7264266c6f676f436f6c6f723d7768697465",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/f879e84458d18753ad465c3c94d2c8af8c1a227956ad9986e5277630ede62533/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a4f494e25323055532532304f4e2d444953434f52442d3538363546323f7374796c653d666f722d7468652d6261646765266c6f676f3d646973636f7264266c6f676f436f6c6f723d7768697465",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://github.com/BaaRai/ARTEX/raw/main/screenshots/tasks.png",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "tools_for_creators",
+   "story_key": "artex-autonomous-ai-pentesting",
+   "topic_key": "ai-cybersecurity-tools",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "پروژه ARTEX؛ سیستم تست نفوذ کاملاً خودکار و متن‌باز با هوش مصنوعی",
+   "one_liner_fa": "پروژه متن‌باز Artex با استفاده از ایجنت‌های هوشمند قادر است به صورت کاملاً خودکار فرایند تست نفوذ و یافتن رخنه‌ها را انجام دهد.",
+   "deep": {
+    "id": "315b1944e6",
+    "title_fa": "پروژه ARTEX؛ سیستم تست نفوذ کاملاً خودکار و متن‌باز با هوش مصنوعی",
+    "summary_fa": "یک پروژه متن‌باز به نام ARTEX در گیت‌هاب ترند شده که یک سیستم خودکار تست نفوذ مبتنی بر هوش مصنوعی را در اختیار کاربران قرار می‌دهد. این ابزار به مدل هوش مصنوعی خاصی وابسته نیست و می‌توان آن را روی سرور شخصی نصب کرد تا باگ‌ها و منافذ نفوذ را به همراه مدارک و شواهد فنی دقیق کشف کند. پروژه آرتکس که ادامه‌دهنده یک پروژه قدیمی‌تر تحت لایسنس AGPL-3.0 است، با استقبال گسترده جامعه امنیت روبه‌رو شده و نزدیک به ۳۸ هزار ستاره در گیت‌هاب به دست آورده است.",
+    "key_points_fa": [
+     "سیستم خودکار تست نفوذ مبتنی بر هوش مصنوعی (AI Autonomous Penetration Testing)",
+     "کسب بیش از ۳۷٫۸ هزار ستاره در گیت‌هاب (GitHub)",
+     "قابلیت نصب روی سرور اختصاصی و سیستم‌های محلی (Self-hosted)",
+     "عدم وابستگی به یک مدل زبانی خاص (Model-agnostic) و امکان اتصال به LLMهای مختلف",
+     "ارائه نتایج مستند همراه با مدارک قابل بازتولید از آسیب‌پذیری‌ها",
+     "توسعه تحت لایسنس متن‌باز AGPL-3.0 به عنوان ادامه پروژه Autumn-27/ARTEX"
+    ],
+    "why_it_matters_fa": "دموکراتیزه شدن ابزارهای تست نفوذ به تیم‌های کوچک و توسعه‌دهندگان انفرادی امکان می‌دهد بدون استخدام تیم‌های گران‌قیمت امنیتی، کدهای خود را با هوش مصنوعی آزمایش کنند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "معرفی ابزار: هکر کلاه‌سفید اختصاصی روی سرور خودت!",
+      "hook_fa": "این ابزار هوش مصنوعی متن‌باز گیت‌هاب رو منفجر کرده؛ تست نفوذ کاملاً خودکار روی سایت و اپلیکیشن شما!",
+      "angle_fa": "معرفی ابزار کاربردی و نحوه استفاده مهندسان نرم‌افزار برای تست امنیت پروژه‌های خود.",
+      "outline_fa": [
+       "معرفی کوتاه ARTEX و محبوبیت ۳۸ هزار ستاره‌ای آن در گیت‌هاب",
+       "ویژگی کلیدی: خودکار بودن، سلف‌هاستد بودن و عدم وابستگی به یک مدل خاص",
+       "چطور با ارائه شواهد ثابت می‌کنه سیستم شما کجاش باگ داره؟",
+       "لینک و نحوه دسترسی در گیت‌هاب برای تست شخصی"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از ریپازیتوری گیت‌هاب، لوگوی پروژه، و نمای ترمینال اجرای دستورات تست نفوذ."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "جعبه‌ابزار کاربردی: ARTEX چیست؟",
+      "hook_fa": "برنامه‌نویس‌ها و متخصین وب این ریپازیتوری خفن رو حتماً سیو کنید!",
+      "angle_fa": "تیزر سریع ابزارهای رایگان و اوپن‌سورس کاربردی در استوری.",
+      "outline_fa": [
+       "نمایش محیط گیت‌هاب با ۳۸ هزار ستاره",
+       "توضیح در یک جمله: هوش مصنوعی که سیستم شما رو هک می‌کنه تا عیب‌هاش رو نشون بده",
+       "لینک مستقیم گیت‌هاب در استیکر لینک"
+      ],
+      "visual_tip_fa": "عکس صفحه گیت‌هاب با هایلایت کردن دکمه Star و بخش Features."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#گیت_هاب",
+     "#تست_نفوذ",
+     "#متن_باز",
+     "#هک_قانونمند",
+     "#GitHub",
+     "#PenTesting",
+     "#OpenSource"
+    ],
+    "caution_fa": "ابزارهای تست نفوذ خودکار جنبه کاربرد دوگانه دارند و نباید برای اهداف غیرقانونی یا اسکن تارگت‌های بدون اجازه استفاده شوند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "315b1944e6"
+  }
+ ],
+ "others": [
+  {
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "source": "openface.co",
+   "published": "2026-12-11T08:57:01+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 593 امتیاز، 126 کامنت",
+   "signal_value": 593,
+   "discussion_url": "https://news.ycombinator.com/item?id=50850418",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "open_source",
+   "story_key": "openface-permanent-archive",
+   "topic_key": "open-source-preservation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "رونمایی از OpenFace: آرشیو دائمی و ضدسانسور برای مدل‌های متن‌باز هوش مصنوعی",
+   "one_liner_fa": "پروژه جدید OpenFace راه‌اندازی شد تا مدل‌های متن‌باز را به صورت دائمی آرشیو کرده و مانع از حذف یا سانسور آن‌ها شود.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9a4edaca56"
+  },
+  {
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "source": "blog.cryptographyengineering.com",
+   "published": "2026-12-11T15:49:40+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 545 امتیاز، 170 کامنت",
+   "signal_value": 545,
+   "discussion_url": "https://news.ycombinator.com/item?id=50854703",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "policy_regulation",
+   "story_key": "stop-csam-act-cryptography-warning",
+   "topic_key": "encryption-policy",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "هشدار متخصصان رمزنگاری علیه لایحه STOP CSAM: تیر خلاصی به حریم خصوصی کاربران",
+   "one_liner_fa": "پژوهشگران امنیت سایبری هشدار دادند که لایحه جدید کنگره آمریکا می‌تواند پایه‌های رمزنگاری سرتاسری و امنیت ارتباطات را تخریب کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d7a4ae83f4"
+  },
+  {
+   "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "source": "zyphra.com",
+   "published": "2026-12-10T19:39:30+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 167 امتیاز، 20 کامنت",
+   "signal_value": 167,
+   "discussion_url": "https://news.ycombinator.com/item?id=50843159",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "model_release",
+   "story_key": "zaya-diffusion-code-model",
+   "topic_key": "ai-coding-models",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "انتشار مدل ZAYA1.5؛ جهش بزرگ در تولید کد با معماری دیفیوژن و سرعت دوبرابری",
+   "one_liner_fa": "مدل متن‌باز ZAYA1.5 با بهره‌گیری از معماری دیفیوژن و سرعت دو برابر در تولید توکن، امتیاز ۶۱.۱ درصد را در بنچمارک SWE-bench ثبت کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6355dfab6c"
+  },
+  {
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "source": "TechCrunch",
+   "published": "2026-12-11T16:10:27+00:00",
+   "origin": "TechCrunch",
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "karman-cooling-data-centers-funding",
+   "topic_key": "ai-datacenter-infrastructure",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "جذب سرمایه ۳۲۰ میلیون دلاری استارتاپ Karman برای خنک‌سازی دیتاسنترهای هوش مصنوعی",
+   "one_liner_fa": "استارتاپ Karman با الهام از فناوری‌های اسپیس‌ایکس، ۳۲۰ میلیون دلار برای ساخت پمپ‌های حرارتی غول‌پیکر جهت خنک‌سازی مراکز داده جذب کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5263ad0c38"
+  }
+ ],
+ "scored": [
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "OpenAI",
+   "published": "2026-12-11T00:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/5q4VOt40pfrhHPZH1rJqGD/6aeaf059327df5697f8c0118b2256412/Intuit-NightFalcon-art-card.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/17XC18jG1Vt9dEIify6yzP/6a655e923838191e798befc500b97b97/GoDaddy-Art-Card-1080x1080.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/7mfDJaGQCldY0Jgf79EXQK/7b6185f4288b3428e6540950c59f1857/ifood-customer-story-card.png?w=3840&q=90&fm=webp",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "mozilla-firefox-gpt6-cyber-bugs",
+   "topic_key": "gpt-6-cyber",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "شکار ۱۴۶ باگ فایرفاکس توسط مدل جدید GPT-6 Cyber موزیلا!",
+   "one_liner_fa": "موزیلا (Mozilla) اعلام کرد با استفاده از مدل تخصصی GPT-6 Cyber متعلق به اوپن‌ای‌آی (OpenAI) توانسته طی سه هفته ۱۴۶ باگ را در فایرفاکس شناسایی کند.",
+   "deep": {
+    "id": "e9e709dd79",
+    "title_fa": "شکار ۱۴۶ باگ فایرفاکس توسط مدل جدید GPT-6 Cyber موزیلا!",
+    "summary_fa": "موزیلا (Mozilla) با همکاری اوپن‌ای‌آی و با استفاده از مدل تخصصی GPT-6 Cyber، یک پایپ‌لاین ایجنتی خودکار طراحی کرد که توانست تنها در عرض سه هفته، ۱۴۶ باگ امنیتی جدید در مرورگر فایرفاکس پیدا کند. نکته شوکه‌کننده این است که ۱۷ مورد از این باگ‌ها دارای درجه اهمیت بالا بودند؛ آن هم در کدهایی که دهه‌ها توسط مهندسان بررسی شده بود. این هوش مصنوعی علاوه بر پیدا کردن باگ و بازتولید کرش نرم‌افزاری، کد وصله امنیتی (Patch) را هم آماده می‌کند. این سیستم آمار باگ‌یابی و رفع باگ‌های موزیلا را نسبت به سال گذشته ۸ برابر کرده و مانع موفقیت هکرها در رویداد معروف Pwn2Own 2026 شده است.",
+    "key_points_fa": [
+     "استفاده از مدل تخصصی امنیتی GPT-6 Cyber محصول اوپن‌ای‌آی (OpenAI)",
+     "شناسایی ۱۴۶ آسیب‌پذیری در کدهای فایرفاکس ظرف ۳ هفته تست زنده شامل ۱۷ باگ با درجه خطر بالا",
+     "طراحی معماری ایجنتی با پایتون روی Codex SDK در کنار ابزارهای فازینگ داخلی موزیلا",
+     "سیستم دو مرحله‌ای برای تایید صحت باگ‌ها و کاهش شدید خطای کاذب (False Positives)",
+     "افزایش ۸ برابری تعداد باگ‌های کشف‌شده و اصلاح‌شده در سال ۲۰۲۶ در مقایسه با ۲۰۲۵",
+     "مقاومت کامل فایرفاکس در مسابقه معتبر هک Pwn2Own 2026 به لطف رفع باگ‌های زودهنگام توسط هوش مصنوعی"
+    ],
+    "why_it_matters_fa": "هوش مصنوعی از یک دستیار ساده کدنویسی به یک مهندس امنیت نخبه ارتقا یافته که می‌تواند پیش از سوءاستفاده هکرها، امنیت اینترنت و مرورگرهای روزمره ما را تضمین کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "وقتی GPT-6 کدهای فایرفاکس رو شخم می‌زنه!",
+      "hook_fa": "فکر می‌کردید مرورگرتون کاملاً امنه؟ هوش مصنوعی جدید اوپن‌ای‌آی ۱۴۶ تا باگ تو فایرفاکس پیدا کرد اونم فقط تو ۳ هفته!",
+      "angle_fa": "نمایش سرعت سرسام‌آور هوش مصنوعی در تست امنیت نرم‌افزارها و مقایسه آن با انسان.",
+      "outline_fa": [
+       "معرفی دستاورد جدید مدل اختصاصی GPT-6 Cyber",
+       "چطور ۱۴۶ باگ توی ۳ هفته پیدا شد؟ (۱۷ باگ خیلی خطرناک)",
+       "توضیح فرایند جالب: هوش مصنوعی خودش باگ پیدا می‌کنه و خودش هم کد اصلاحی میده!",
+       "تاثیر روی امنیت کاربرای نهایی فایرفاکس"
+      ],
+      "visual_tip_fa": "لوگوی فایرفاکس و اوپن‌ای‌آی در یک انیمیشن جذاب، نمایش اسکرین‌شات گزارش رسمی اوپن‌ای‌آی و کدهای برنامه‌نویسی."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "انقلاب امنیت سایبری: GPT-6 Cyber چطور کار می‌کند؟",
+      "hook_fa": "آینده امنیت نرم‌افزار اینجاست: پایپ‌لاین هوش مصنوعی موزیلا که ۸ برابر سریع‌تر از انسان باگ‌ها رو برطرف کرد!",
+      "angle_fa": "کالبدشکافی فنی و آموزنده فرایند کاری ایجنت‌های موزیلا برای توسعه‌دهندگان و مهندسان نرم‌افزار.",
+      "outline_fa": [
+       "اسلاید ۱: آمار خیره‌کننده کشف ۱۴۶ باگ در ۳ هفته",
+       "اسلاید ۲: معماری سیستم؛ از Codex SDK تا ابزارهای Fuzzing",
+       "اسلاید ۳: چطور نرخ خطای کاذب رو تقریباً به صفر رسوندن؟ (سیستم ایجنت دوگانه)",
+       "اسلاید ۴: هوش مصنوعی چطور برای باگ‌ها پچ مینویسه و مهندس ارشد تایید میکنه؟",
+       "اسلاید ۵: نتیجه مسابقات Pwn2Own و چشم‌انداز آینده تست امنیت با هوش مصنوعی"
+      ],
+      "visual_tip_fa": "دیاگرام‌های معماری پایپ‌لاین موزیلا برگرفته از تصاویر رسمی مقاله اوپن‌ای‌آی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#اوپن_ای_ای",
+     "#فایرفاکس",
+     "#امنیت",
+     "#برنامه_نویسی",
+     "#OpenAI",
+     "#Firefox",
+     "#GPT6"
+    ],
+    "caution_fa": "این گزارش توسط بخش بیزینس اوپن‌ای‌آی (Customer Story) منتشر شده و جنبه نمایش توانمندی‌های مدل جدید آن‌ها را دارد."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "e9e709dd79"
+  },
+  {
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "Google DeepMind",
+   "published": "2026-12-11T14:59:34+00:00",
+   "origin": "Google DeepMind",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "deepmind-power-grid-canos",
+   "topic_key": "deepmind-infrastructure",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "dd771960aa"
+  },
+  {
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "source": "Hugging Face Blog",
+   "published": "2026-12-11T00:00:00+00:00",
+   "origin": "Hugging Face Blog",
+   "summary": "",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "huggingface-agent-swarms-analysis",
+   "topic_key": "ai-agents-research",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "51f2b3cffc"
+  },
+  {
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "source": "TechCrunch",
+   "published": "2026-12-11T16:10:27+00:00",
+   "origin": "TechCrunch",
+   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "business_funding",
+   "story_key": "karman-cooling-data-centers-funding",
+   "topic_key": "ai-datacenter-infrastructure",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "جذب سرمایه ۳۲۰ میلیون دلاری استارتاپ Karman برای خنک‌سازی دیتاسنترهای هوش مصنوعی",
+   "one_liner_fa": "استارتاپ Karman با الهام از فناوری‌های اسپیس‌ایکس، ۳۲۰ میلیون دلار برای ساخت پمپ‌های حرارتی غول‌پیکر جهت خنک‌سازی مراکز داده جذب کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5263ad0c38"
+  },
+  {
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "source": "TechCrunch",
+   "published": "2026-12-11T16:05:06+00:00",
+   "origin": "TechCrunch",
+   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=654",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "policy_regulation",
+   "story_key": "us-ai-nationalization-clearance-hurdles",
+   "topic_key": "us-ai-policy",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "دردسر ملی‌سازی هوش مصنوعی؛ سبک زندگی عجیب محققان سیلیکون‌ولی!",
+   "one_liner_fa": "برنامه دولت آمریکا برای کنترل امنیتی هوش مصنوعی، به‌دلیل شهروندی غیرآمریکایی و سبک زندگی خاص محققان نخبه هوش مصنوعی دچار چالش شده است.",
+   "deep": {
+    "id": "fd1350157a",
+    "title_fa": "دردسر ملی‌سازی هوش مصنوعی؛ سبک زندگی عجیب محققان سیلیکون‌ولی!",
+    "summary_fa": "مقامات آمریکایی و شرکت‌های پیشروی هوش مصنوعی در حال مذاکره درباره ملی‌سازی هوش مصنوعی یا طبقه‌بندی آن به عنوان اسرار امنیت ملی هستند، اما با یک سد بزرگ مواجه شده‌اند: پژوهشگران برتر واجد شرایط دریافت مجوز امنیتی نیستند! بسیاری از نخبگان این حوزه که دستمزدهای صدها میلیون دلاری می‌گیرند، شهروند غیرآمریکایی (عمدتاً متولد چین) هستند و نمی‌توانند تاییدیه امنیتی بگیرند. علاوه بر این، سبک زندگی آزاد، روابط چندگانه و مصرف مواد مخدر در میان فعالان سیلیکون‌ولی، احتمال باج‌گیری اطلاعاتی از آن‌ها را به شدت بالا برده و کنترل آن‌ها را برای سازمان‌های امنیتی دشوار کرده است.",
+    "key_points_fa": [
+     "بررسی ایده «ملی‌سازی نرم هوش مصنوعی» توسط دولت آمریکا شامل استقرار ماموران امنیتی داخل شرکت‌ها",
+     "احتمال الزام شرکت‌ها به اخذ تاییدیه دولتی پیش از انتشار پیشرفته‌ترین مدل‌ها",
+     "ناتوانی محققان رده‌بالا در دریافت مجوز امنیتی به دلیل ملیت غیرآمریکایی و تولد در چین",
+     "دستمزدهای نجومی صدها میلیون دلاری محققان برتر هوش مصنوعی",
+     "ریسک‌های امنیتی ناشی از مصرف مواد و سبک زندگی آزاد در سیلیکون‌ولی و احتمال باج‌گیری جاسوسی",
+     "تاثیر حواشی امنیتی اخیر جن‌سون هوانگ (Jensen Huang) مدیرعامل انویدیا (Nvidia) بر تسریع این نظارت‌ها"
+    ],
+    "why_it_matters_fa": "دولت‌ها متوجه شده‌اند مدل‌های پیشرفته بعدی فراتر از یک ابزار تجاری، یک سلاح استراتژیک هستند؛ این تصمیمات می‌تواند سرعت عرضه عمومی ابزارهای هوش مصنوعی را به شدت کند کند.",
+    "content_ideas": [
+     {
+      "format": "کاروسل",
+      "title_fa": "چرا دولت آمریکا می‌خواهد هوش مصنوعی را مصادره کند؟",
+      "hook_fa": "پشت پرده تصاحب هوش مصنوعی توسط ارتش آمریکا؛ ماجرای محققان میلیاردی با سبک زندگی جنجالی!",
+      "angle_fa": "بررسی تضاد میان فرهنگ باز و ساختارشکن دره سیلیکون با استانداردهای خشک ارتش و امنیت ملی آمریکا.",
+      "outline_fa": [
+       "اسلاید ۱: ایده محرمانه کردن پژوهش‌های هوش مصنوعی مثل بمب اتم",
+       "اسلاید ۲: حقوق‌های چندصد میلیون دلاری و نخبگان چینی که مغز متفکر هوش مصنوعی هستند",
+       "اسلاید ۳: ماجرای لایف‌استایل خاص سیلیکون‌ولی و ترس سازمان‌های اطلاعاتی از باج‌گیری",
+       "اسلاید ۴: حواشی مدیرعامل انویدیا و استقرار ماموران دولتی در شرکت‌ها",
+       "اسلاید ۵: نتیجه برای کاربران عادی: پایان هوش مصنوعی آزاد؟"
+      ],
+      "visual_tip_fa": "ترکیب عکس‌های مدرن آزمایشگاه‌های هوش مصنوعی با نمادهای طبقه‌بندی محرمانه دولتی و عکس جن‌سون هوانگ."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "وقتی هوش مصنوعی تبدیل به راز محرمانه ارتش می‌شود!",
+      "hook_fa": "باورتون میشه دولت آمریکا می‌خواد دسترسی به قوی‌ترین هوش مصنوعی‌ها رو ممنوع و محرمانه کنه؟",
+      "angle_fa": "روایت دراماتیک از برخورد فرهنگ مهندسان سیلیکون‌ولی و افسران اطلاعاتی پنتاگون.",
+      "outline_fa": [
+       "بیان شوک اولیه از طرح ملی‌سازی نرم هوش مصنوعی",
+       "چرا نابغه‌های هوش مصنوعی رد صلاحیت امنیتی می‌شوند؟ (تابعیت و سبک زندگی)",
+       "ماجرای نظارت فدرال قبل از انتشار هر مدل هوشمند جدید",
+       "نتیجه‌گیری درباره رقابت جنگ سرد هوش مصنوعی بین آمریکا و چین"
+      ],
+      "visual_tip_fa": "استفاده از تصاویر پرچم چین و آمریکا، گرافیک‌های سایبری و تصاویری از دیتاسنترها و جلسات کنگره."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#امنیت_ملی",
+     "#سیلیکون_ولی",
+     "#انویدیا",
+     "#Nvidia",
+     "#TechNews",
+     "#JensenHuang"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "fd1350157a"
+  },
+  {
+   "title": "Jensen Huang had another bad day in Congress",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "source": "TechCrunch",
+   "published": "2026-12-11T15:59:27+00:00",
+   "origin": "TechCrunch",
+   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "big_tech",
+   "story_key": "jensen-huang-congress-hearing",
+   "topic_key": "nvidia-chip-diversion",
+   "already_reported": true,
+   "viral": 7,
+   "title_fa": "روز سخت جنسن هوانگ در کنگره؛ اتهام سهل‌انگاری و اقدامات مجرمانه به انویدیا",
+   "one_liner_fa": "نمایندگان کنگره آمریکا در جریان بازجویی از مدیرعامل انویدیا (Nvidia)، قاچاق چیپ‌ها به چین را سهل‌انگاری بزرگ یا حتی فعالیتی مجرمانه نامیدند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "06709e64f5"
+  },
+  {
+   "title": "Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data",
+   "url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
+   "source": "Engadget",
+   "published": "2026-12-11T16:56:07+00:00",
+   "origin": "Engadget",
+   "summary": "The company also says it'll ask before training its AI systems on videos of your home.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/l-intro-1797008054.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "chamberlain-privacy-backtrack-ai-training",
+   "topic_key": "smart-home-privacy",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7e68467c38"
+  },
+  {
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "source": "impidev.substack.com",
+   "published": "2026-12-11T12:28:05+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 1430 امتیاز، 672 کامنت",
+   "signal_value": 1430,
+   "discussion_url": "https://news.ycombinator.com/item?id=50852005",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "policy_regulation",
+   "story_key": "trace-act-amodei-open-source-controversy",
+   "topic_key": "open-source-ai-regulation",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "آیا مدیرعامل آنتروپیک به دنبال نابودی مدل‌های هوش مصنوعی متن‌باز است؟",
+   "one_liner_fa": "جامعه هوش مصنوعی داریو آمودی، مدیرعامل آنتروپیک (Anthropic)، را متهم کرده که برای حذف رقبای متن‌باز پشت لایحه جنجالی TRACE لابی می‌کند.",
+   "deep": {
+    "id": "c1f0658109",
+    "title_fa": "آیا مدیرعامل آنتروپیک به دنبال نابودی مدل‌های هوش مصنوعی متن‌باز است؟",
+    "summary_fa": "موجی از بحث و انتقاد پیرامون داریو آمودی (Dario Amodei)، مدیرعامل شرکت آنتروپیک (Anthropic)، بر سر قانونی موسوم به لایحه TRACE به راه افتاده است. این بحث‌ها حاکی از آن است که فشارهای قانونی و لابی‌های این‌چنینی ممکن است توسعه مدل‌های زبانی بزرگ متن‌باز (Open LLMs) را محدود یا فلج کند. هرچند متن کامل این ادعا در منبع ارائه نشده، بازتاب بسیار سنگین آن در پلتفرم‌هایی چون هکرنیوز نشان‌دهنده نگرانی عمیق جامعه متن‌باز از محدودسازی هوش مصنوعی توسط غول‌های انحصاری است.",
+    "key_points_fa": [
+     "مطرح شدن نام داریو آمودی مدیرعامل آنتروپیک در ارتباط با لایحه جنجالی TRACE Act",
+     "نگرانی از احتمال نابودی یا ایجاد موانع سنگین برای مدل‌های هوش مصنوعی متن‌باز (Open LLMs)",
+     "تعامل و بازتاب فوق‌العاده بالا با بیش از ۱۴۰۰ امتیاز و حدود ۷۰۰ نظر در جامعه توسعه‌دهندگان",
+     "تداوم اختلاف میان حامیان مدل‌های بسته شرکتی و جامعه متن‌باز پیرامون مسائل ایمنی و انحصار"
+    ],
+    "why_it_matters_fa": "مدل‌های متن‌باز ستون فقرات استارتاپ‌ها و توسعه‌دهندگان مستقل هستند؛ اگر شرکت‌های بزرگ بتوانند از طریق قانون‌گذاری دسترسی به آن‌ها را مسدود کنند، آینده هوش مصنوعی کاملاً انحصاری خواهد شد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "خیانت بزرگ به هوش مصنوعی رایگان و متن‌باز؟",
+      "hook_fa": "پشت درهای بسته دارن نقشه‌ای می‌کشن که کل مدل‌های هوش مصنوعی اوپن‌سورس نابود بشن!",
+      "angle_fa": "بررسی انحصارطلبی شرکت‌های بزرگ هوش مصنوعی و ترس آن‌ها از مدل‌های رایگان تحت لوای امنیت.",
+      "outline_fa": [
+       "طرح سوال: چرا غول‌های هوش مصنوعی مثل آنتروپیک از متن‌بازها می‌ترسند؟",
+       "معرفی ماجرای TRACE Act و حواشی پشت داریو آمودی",
+       "خطری که پروژه‌های رایگان مثل لاما و میسترال را تهدید می‌کند",
+       "دعوت به کامنت: طرفدار مدل‌های بسته‌ای یا اوپن‌سورس؟"
+      ],
+      "visual_tip_fa": "تصویر چهره داریو آمودی در کنار لوگوهای متن‌باز با افکت‌های تیره و نمادهای قفل و زنجیر."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت‌پرده قانون جدید ضد اوپن‌سورس",
+      "hook_fa": "بچه‌ها ماجرای جدید دار و دسته کلاد و داریو آمودی رو شنیدید؟",
+      "angle_fa": "اطلاع‌رسانی سریع درباره مناقشات جامعه متن‌باز و درخواست نظر از دنبال‌کنندگان.",
+      "outline_fa": [
+       "اسکرین‌شات از بحث داغ هکرنیوز",
+       "توضیح کوتاه درباره خطر ایجاد مانع برای مدل‌های متن‌باز",
+       "طرح نظرسنجی تعاملی (Poll) درباره آینده هوش مصنوعی رایگان"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از ترند هکرنیوز همراه با استیکر نظرسنجی و هایلایت متن‌های کلیدی."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#آنتروپیک",
+     "#متن_باز",
+     "#اوپن_سورس",
+     "#Anthropic",
+     "#OpenSourceAI",
+     "#Claude"
+    ],
+    "caution_fa": "هشدار: متن اصلی این گزارش خالی بوده و موضوع بر اساس تیتر و بازتاب گسترده در ردیت و هکرنیوز است؛ جزئیات دقیق لایحه نیازمند راستی‌آزمایی با متن رسمی قانون است."
+   },
+   "alert": {},
+   "alerted": true,
+   "id": "c1f0658109"
+  },
+  {
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "source": "openface.co",
+   "published": "2026-12-11T08:57:01+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 593 امتیاز، 126 کامنت",
+   "signal_value": 593,
+   "discussion_url": "https://news.ycombinator.com/item?id=50850418",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "open_source",
+   "story_key": "openface-permanent-archive",
+   "topic_key": "open-source-preservation",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "رونمایی از OpenFace: آرشیو دائمی و ضدسانسور برای مدل‌های متن‌باز هوش مصنوعی",
+   "one_liner_fa": "پروژه جدید OpenFace راه‌اندازی شد تا مدل‌های متن‌باز را به صورت دائمی آرشیو کرده و مانع از حذف یا سانسور آن‌ها شود.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "9a4edaca56"
+  },
+  {
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "source": "blog.cryptographyengineering.com",
+   "published": "2026-12-11T15:49:40+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 545 امتیاز، 170 کامنت",
+   "signal_value": 545,
+   "discussion_url": "https://news.ycombinator.com/item?id=50854703",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 5,
+   "category": "policy_regulation",
+   "story_key": "stop-csam-act-cryptography-warning",
+   "topic_key": "encryption-policy",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "هشدار متخصصان رمزنگاری علیه لایحه STOP CSAM: تیر خلاصی به حریم خصوصی کاربران",
+   "one_liner_fa": "پژوهشگران امنیت سایبری هشدار دادند که لایحه جدید کنگره آمریکا می‌تواند پایه‌های رمزنگاری سرتاسری و امنیت ارتباطات را تخریب کند.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "d7a4ae83f4"
+  },
+  {
+   "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "source": "matduggan.com",
+   "published": "2026-12-11T12:16:48+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 373 امتیاز، 152 کامنت",
+   "signal_value": 373,
+   "discussion_url": "https://news.ycombinator.com/item?id=50851912",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "other_tech",
+   "story_key": "microsoft-cloud-reliance-criticism",
+   "topic_key": "cloud-infrastructure-reliability",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "644516ca3d"
+  },
+  {
+   "title": "Compromising Global Passport, Visa and Immigration Systems",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "source": "eaton-works.com",
+   "published": "2026-12-11T08:17:03+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 363 امتیاز، 133 کامنت",
+   "signal_value": 363,
+   "discussion_url": "https://news.ycombinator.com/item?id=50850084",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/promo_gfx/god-mode-at-the-border.png",
+     "origin": "og"
+    },
+    {
+     "kind": "embed",
+     "url": "https://www.youtube.com/watch?v=uqXQn6SpbKA",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/0e3684cf-8875-470e-b739-c5356af2bf00/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/854b2327-5781-48b6-bafe-85f209965d00/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/5c345f8c-7881-455f-3bd8-4bb4875f5000/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/a0eca8f0-7672-4e8d-67a7-0561f5b01e00/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/ddcdb0b1-b0da-4e61-2c7a-dc1369f9a300/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://eaton-works.com/cdn-cgi/imagedelivery/VwwCqBIYNXeyNQwEQ8uyVQ/0cc71e14-d07f-4a87-47ae-df93e3676700/full",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://img.youtube.com/vi/uqXQn6SpbKA/maxresdefault.jpg",
+     "origin": "youtube"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "global-passport-visa-systems-exploit",
+   "topic_key": "cybersecurity-vulnerabilities",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "هک گذرنامه‌های جهان؛ وقتی اطلاعات سم آلتمن و بیل گیتس لو رفت!",
+   "one_liner_fa": "محققان امنیتی موفق به کشف رخنه خطرناکی در زیرساخت‌های نرم‌افزاری صدور ویزا و پاسپورت چندین کشور جهان شدند.",
+   "deep": {
+    "id": "e264b91ffb",
+    "title_fa": "هک گذرنامه‌های جهان؛ وقتی اطلاعات سم آلتمن و بیل گیتس لو رفت!",
+    "summary_fa": "یک متخصص امنیت سایبری در کنفرانس بلک‌هت اروپا ۲۰۲۶ فاش کرد که به دلیل باگ‌های ساده در APIهای دولتی، به سامانه‌های مرزی و گذرنامه‌ای چندین کشور در سراسر دنیا نفوذ کرده و کنترل کامل آن‌ها را به دست آورده بود. این دسترسی شامل بیش از ۳ میلیون پرونده پاسپورت و ویزا در نیجریه، ۱.۳ میلیون ویزای الکترونیکی اتیوپی و سامانه‌های کشورهایی چون فیجی، زامبیا و غنا بود. در این رخنه اطلاعات پاسپورت چهره‌های معروفی مثل سم آلتمن (مدیرعامل OpenAI)، بیل گیتس و شاهزاده هری کاملاً در دسترس قرار گرفت. تمامی این آسیب‌پذیری‌ها پس از گزارش پژوهشگر رفع شده و خطری فعال نیست.",
+    "key_points_fa": [
+     "ارائه در کنفرانس بلک‌هت اروپا ۲۰۲۶ (Black Hat Europe) توسط پژوهشگر امنیت",
+     "دسترسی کامل به سامانه گذرنامه نیجریه شامل ۸۳۰ هزار پاسپورت بین‌المللی و ۲.۴۷ میلیون پرونده داخلی با امکان تایید و رد درخواست‌ها",
+     "هک پرتال ویزای الکترونیکی اتیوپی با ۱.۳ میلیون درخواست و امکان تغییر نرخ ویزا",
+     "افشای مدارک هویتی افراد سرشناس از جمله سم آلتمن، بیل گیتس، شاهزاده هری و مقامات امنیتی بریتانیا",
+     "کشف آسیب‌پذیری‌های مشابه در کشورهای فیجی، سریلانکا، زامبیا و غنا",
+     "شروع ماجرا صرفاً با یک جستجوی ساده عبارت «backoffice admin login» در موتور جستجوی بینگ (Bing)",
+     "برطرف شدن کامل تمامی باگ‌ها پیش از انتشار عمومی پژوهش"
+    ],
+    "why_it_matters_fa": "این اتفاق به وضوح نشان داد چطور خطاهای فاحش برنامه‌نویسی در زیرساخت‌های دولتی می‌تواند حریم خصوصی و امنیت تردد شهروندان عادی و حتی مشهورترین افراد جهان را بر باد دهد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "هک پاسپورت سم آلتمن و بیل گیتس با یه سرچ ساده!",
+      "hook_fa": "فکر می‌کردید اطلاعات پاسپورت بیل گیتس و سم آلتمن در امن‌ترین گاوصندوق دنیاست؟ کاملاً در اشتباهید!",
+      "angle_fa": "تعریف داستان باورنکردنی یک هکر که با یک سرچ ساده بینگ به مرزهای چند کشور نفوذ کرد.",
+      "outline_fa": [
+       "شروع با نام بردن از افراد معروفی که پاسپورتشان لو رفت",
+       "نحوه پیدا شدن باگ با یک سرچ ساده ادمین در بینگ!",
+       "ابعاد دسترسی: کنترل تایید ویزای میلیون‌ها نفر در نیجریه و اتیوپی",
+       "پیام اخلاقی و فنی: امنیت در دنیای واقعی چقدر آسیب‌پذیره!"
+      ],
+      "visual_tip_fa": "نمایش اسکرین‌شات‌های مات‌شده پاسپورت‌ها، ویدیوی تدوین‌شده از کنفرانس بلک‌هت و گرافیک‌های جذاب مرزی."
+     },
+     {
+      "format": "پست",
+      "title_fa": "چگونه کل سیستم مهاجرتی جهان هک شد؟",
+      "hook_fa": "یک اشتباه برنامه‌نویسی ساده به نام BOLA، مرزهای بین‌المللی را به یک پنل رایگان تبدیل کرد!",
+      "angle_fa": "تحلیل فنی به زبان ساده برای مخاطبان علاقه‌مند به شبکه و امنیت بدون غرق شدن در واژه‌های نامفهوم.",
+      "outline_fa": [
+       "توضیح ماجرای گاد مد (God Mode) در کنترل مرزها",
+       "بررسی آسیب‌پذیری‌های کشف شده در کشورهای مختلف",
+       "ماجرای لو رفتن اسناد سیاستمداران و سلبریتی‌ها",
+       "چگونگی رفع آسیب‌پذیری از طریق افشای مسئولانه"
+      ],
+      "visual_tip_fa": "تصاویر اسلایدهای ارائه‌شده در بلک‌هت ۲۰۲۶ همراه با آمار کشورهای آسیب‌دیده روی نقشه جهان."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#هک",
+     "#سم_آلتمن",
+     "#بیل_گیتس",
+     "#بلک_هت",
+     "#CyberSecurity",
+     "#BlackHat",
+     "#SamAltman"
+    ],
+    "caution_fa": "پژوهشگر اعلام کرده تمام باگ‌ها برطرف شده و این یک افشای مسئولانه بوده است؛ تاکید شود هیچ تهدید فعالی وجود ندارد."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "e264b91ffb"
+  },
+  {
+   "title": "How to Make Real Pixel Art Games with AI",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "source": "mopan.ai",
+   "published": "2026-12-11T06:19:26+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 232 امتیاز، 143 کامنت",
+   "signal_value": 232,
+   "discussion_url": "https://news.ycombinator.com/item?id=50849320",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 7,
+   "category": "tools_for_creators",
+   "story_key": "ai-pixel-art-game-development",
+   "topic_key": "ai-game-development",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "abb26cd631"
+  },
+  {
+   "title": "HashiCorp hasn't updated about the breach since 44 hours",
+   "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+   "source": "twitter.com",
+   "published": "2026-12-11T13:44:03+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 230 امتیاز، 81 کامنت",
+   "signal_value": 230,
+   "discussion_url": "https://news.ycombinator.com/item?id=50852885",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "safety_ethics",
+   "story_key": "hashicorp-terraform-cloud-breach",
+   "topic_key": "hashicorp-breach",
+   "already_reported": true,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "cf4d9ca11d"
+  },
+  {
+   "title": "Artex: AI autonomous penetration testing system",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "source": "github.com",
+   "published": "2026-12-11T00:31:36+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 186 امتیاز، 73 کامنت",
+   "signal_value": 186,
+   "discussion_url": "https://news.ycombinator.com/item?id=50846892",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://opengraph.githubassets.com/6cc7fdf6a40276fde12612a727fe681e374ba2670127af8ce1a97c0233812871/BaaRai/ARTEX",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/c7b1f26da9a83871b9ed8cfc30e978a88b040cd6c8d130baf8ad7a5f57af49da/68747470733a2f2f62616467656e2e6e65742f6769746875622f72656c656173652f4261615261692f41525445583f6c6162656c3d72656c6561736526636f6c6f723d366233346462",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/016dec0c25199546388deb6f6b7f01b43fa55293d9d88fbde80f7c9bbd45148a/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6c6963656e73652f4261615261692f41525445583f636f6c6f723d366233346462",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/99768f587a1c793754378be733c752505e27ca4c97016da4d76ed566be6acf20/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f676f2d6d6f642f676f2d76657273696f6e2f4261615261692f41525445583f636f6c6f723d366233346462",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/7c74bced27e0893e2141ad4ac875b1edd5344edc707897e67bd852cbf3f6ab48/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446973636f72642d6a6f696e2532307468652532307365727665722d3538363546323f6c6f676f3d646973636f7264266c6f676f436f6c6f723d7768697465",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://camo.githubusercontent.com/f879e84458d18753ad465c3c94d2c8af8c1a227956ad9986e5277630ede62533/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a4f494e25323055532532304f4e2d444953434f52442d3538363546323f7374796c653d666f722d7468652d6261646765266c6f676f3d646973636f7264266c6f676f436f6c6f723d7768697465",
+     "origin": "article"
+    },
+    {
+     "kind": "image",
+     "url": "https://github.com/BaaRai/ARTEX/raw/main/screenshots/tasks.png",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "tools_for_creators",
+   "story_key": "artex-autonomous-ai-pentesting",
+   "topic_key": "ai-cybersecurity-tools",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "پروژه ARTEX؛ سیستم تست نفوذ کاملاً خودکار و متن‌باز با هوش مصنوعی",
+   "one_liner_fa": "پروژه متن‌باز Artex با استفاده از ایجنت‌های هوشمند قادر است به صورت کاملاً خودکار فرایند تست نفوذ و یافتن رخنه‌ها را انجام دهد.",
+   "deep": {
+    "id": "315b1944e6",
+    "title_fa": "پروژه ARTEX؛ سیستم تست نفوذ کاملاً خودکار و متن‌باز با هوش مصنوعی",
+    "summary_fa": "یک پروژه متن‌باز به نام ARTEX در گیت‌هاب ترند شده که یک سیستم خودکار تست نفوذ مبتنی بر هوش مصنوعی را در اختیار کاربران قرار می‌دهد. این ابزار به مدل هوش مصنوعی خاصی وابسته نیست و می‌توان آن را روی سرور شخصی نصب کرد تا باگ‌ها و منافذ نفوذ را به همراه مدارک و شواهد فنی دقیق کشف کند. پروژه آرتکس که ادامه‌دهنده یک پروژه قدیمی‌تر تحت لایسنس AGPL-3.0 است، با استقبال گسترده جامعه امنیت روبه‌رو شده و نزدیک به ۳۸ هزار ستاره در گیت‌هاب به دست آورده است.",
+    "key_points_fa": [
+     "سیستم خودکار تست نفوذ مبتنی بر هوش مصنوعی (AI Autonomous Penetration Testing)",
+     "کسب بیش از ۳۷٫۸ هزار ستاره در گیت‌هاب (GitHub)",
+     "قابلیت نصب روی سرور اختصاصی و سیستم‌های محلی (Self-hosted)",
+     "عدم وابستگی به یک مدل زبانی خاص (Model-agnostic) و امکان اتصال به LLMهای مختلف",
+     "ارائه نتایج مستند همراه با مدارک قابل بازتولید از آسیب‌پذیری‌ها",
+     "توسعه تحت لایسنس متن‌باز AGPL-3.0 به عنوان ادامه پروژه Autumn-27/ARTEX"
+    ],
+    "why_it_matters_fa": "دموکراتیزه شدن ابزارهای تست نفوذ به تیم‌های کوچک و توسعه‌دهندگان انفرادی امکان می‌دهد بدون استخدام تیم‌های گران‌قیمت امنیتی، کدهای خود را با هوش مصنوعی آزمایش کنند.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "معرفی ابزار: هکر کلاه‌سفید اختصاصی روی سرور خودت!",
+      "hook_fa": "این ابزار هوش مصنوعی متن‌باز گیت‌هاب رو منفجر کرده؛ تست نفوذ کاملاً خودکار روی سایت و اپلیکیشن شما!",
+      "angle_fa": "معرفی ابزار کاربردی و نحوه استفاده مهندسان نرم‌افزار برای تست امنیت پروژه‌های خود.",
+      "outline_fa": [
+       "معرفی کوتاه ARTEX و محبوبیت ۳۸ هزار ستاره‌ای آن در گیت‌هاب",
+       "ویژگی کلیدی: خودکار بودن، سلف‌هاستد بودن و عدم وابستگی به یک مدل خاص",
+       "چطور با ارائه شواهد ثابت می‌کنه سیستم شما کجاش باگ داره؟",
+       "لینک و نحوه دسترسی در گیت‌هاب برای تست شخصی"
+      ],
+      "visual_tip_fa": "اسکرین‌شات از ریپازیتوری گیت‌هاب، لوگوی پروژه، و نمای ترمینال اجرای دستورات تست نفوذ."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "جعبه‌ابزار کاربردی: ARTEX چیست؟",
+      "hook_fa": "برنامه‌نویس‌ها و متخصین وب این ریپازیتوری خفن رو حتماً سیو کنید!",
+      "angle_fa": "تیزر سریع ابزارهای رایگان و اوپن‌سورس کاربردی در استوری.",
+      "outline_fa": [
+       "نمایش محیط گیت‌هاب با ۳۸ هزار ستاره",
+       "توضیح در یک جمله: هوش مصنوعی که سیستم شما رو هک می‌کنه تا عیب‌هاش رو نشون بده",
+       "لینک مستقیم گیت‌هاب در استیکر لینک"
+      ],
+      "visual_tip_fa": "عکس صفحه گیت‌هاب با هایلایت کردن دکمه Star و بخش Features."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#گیت_هاب",
+     "#تست_نفوذ",
+     "#متن_باز",
+     "#هک_قانونمند",
+     "#GitHub",
+     "#PenTesting",
+     "#OpenSource"
+    ],
+    "caution_fa": "ابزارهای تست نفوذ خودکار جنبه کاربرد دوگانه دارند و نباید برای اهداف غیرقانونی یا اسکن تارگت‌های بدون اجازه استفاده شوند."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "315b1944e6"
+  },
+  {
+   "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "source": "zyphra.com",
+   "published": "2026-12-10T19:39:30+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 167 امتیاز، 20 کامنت",
+   "signal_value": 167,
+   "discussion_url": "https://news.ycombinator.com/item?id=50843159",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "model_release",
+   "story_key": "zaya-diffusion-code-model",
+   "topic_key": "ai-coding-models",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "انتشار مدل ZAYA1.5؛ جهش بزرگ در تولید کد با معماری دیفیوژن و سرعت دوبرابری",
+   "one_liner_fa": "مدل متن‌باز ZAYA1.5 با بهره‌گیری از معماری دیفیوژن و سرعت دو برابر در تولید توکن، امتیاز ۶۱.۱ درصد را در بنچمارک SWE-bench ثبت کرد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6355dfab6c"
+  },
+  {
+   "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "source": "twitter.com",
+   "published": "2026-12-11T16:36:22+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 164 امتیاز، 122 کامنت",
+   "signal_value": 164,
+   "discussion_url": "https://news.ycombinator.com/item?id=50855390",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "claude-shutdown-drm-refusal",
+   "topic_key": "claude-alignment-issues",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "ecd947f27e"
+  },
+  {
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai",
+   "source": "cryptography-letter.ai",
+   "published": "2026-12-11T13:13:34+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 151 امتیاز، 27 کامنت",
+   "signal_value": 151,
+   "discussion_url": "https://news.ycombinator.com/item?id=50852427",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "policy_regulation",
+   "story_key": "cryptography-researchers-joint-statement",
+   "topic_key": "encryption-policy",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "63e9e78e86"
+  },
+  {
+   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+   "url": "https://huggingface.co/papers/2612.16918",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-09T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant tran",
+   "lang": "en",
+   "signal": "Hugging Face: 35 رأی",
+   "signal_value": 35,
+   "discussion_url": "https://github.com/Weiyu0726/MiDiVLA",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16918.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "midivla-robotics-video-learning",
+   "topic_key": "robotics-ai",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1715c39d24"
+  },
+  {
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "url": "https://huggingface.co/papers/2612.17346",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-09T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as",
+   "lang": "en",
+   "signal": "Hugging Face: 29 رأی",
+   "signal_value": 29,
+   "discussion_url": "https://github.com/Hongyang-Du/code_as_pixels",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17346.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "research",
+   "story_key": "code-as-pixels-layout-diffusion",
+   "topic_key": "image-generation-research",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "5972ad294a"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
