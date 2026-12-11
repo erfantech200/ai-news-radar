@@ -1171,7 +1171,31 @@
   "https://wassimulator.com/blog/programming-vehicles-in-games": "2026-12-11",
   "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models": "2026-12-11",
   "https://flit.bike/stolen-ebike-recovery-the-flit-way": "2026-12-11",
-  "https://robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot": "2026-12-11"
+  "https://robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot": "2026-12-11",
+  "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games": "2026-12-11",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": "2026-12-11",
+  "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal": "2026-12-11",
+  "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": "2026-12-11",
+  "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days": "2026-12-11",
+  "https://twitter.com/franzbruckhoff/status/2130839147124519241": "2026-12-11",
+  "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": "2026-12-11",
+  "https://reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10": "2026-12-11",
+  "https://twitter.com/echinaceous/status/2130878499208724658": "2026-12-11",
+  "https://alignment.anthropic.com/2026/pretraining-misalignment": "2026-12-11",
+  "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html": "2026-12-11",
+  "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9": "2026-12-11",
+  "https://huggingface.co/papers/2612.17246": "2026-12-11",
+  "https://huggingface.co/papers/2612.14777": "2026-12-11",
+  "https://huggingface.co/papers/2612.17181": "2026-12-11",
+  "https://huggingface.co/papers/2612.17172": "2026-12-11",
+  "https://huggingface.co/papers/2612.15016": "2026-12-11",
+  "https://huggingface.co/papers/2612.15631": "2026-12-11",
+  "https://huggingface.co/papers/2612.16321": "2026-12-11",
+  "https://huggingface.co/papers/2612.16851": "2026-12-11",
+  "https://huggingface.co/papers/2612.14377": "2026-12-11",
+  "https://huggingface.co/papers/2612.15230": "2026-12-11",
+  "https://huggingface.co/papers/2612.17335": "2026-12-11",
+  "https://huggingface.co/papers/2612.16984": "2026-12-11"
  },
  "reported": [
   {
@@ -1737,6 +1761,24 @@
    "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
    "title_fa": "حمله سایبری گسترده به زیرساخت‌های آمریکا؛ سامانه‌های بیمه بیکاری در ۱۷ ایالت از کار افتادند",
    "url": "https://engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "title_fa": "رمزگشایی از زبان رمزی کلود؛ آیا هوش مصنوعی در حال مخفی کردن افکارش است؟",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Pretraining data can play a large role in misalignment",
+   "title_fa": "پژوهش مهم انتروپیک: رفتارهای خطرناک و مخفیانه هوش مصنوعی ریشه در پیش‌آموزش دارد",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "title_fa": "کشف آسیب‌پذیری بحرانی و حل‌نشده در اورجیسون (orjson)؛ کتابخانه محبوب پایتون در خطر نفوذ",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson"
   }
  ],
  "telegram_chat_id": "925911315"
