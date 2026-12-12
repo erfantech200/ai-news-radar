@@ -1,0 +1,284 @@
+{
+ "content": [
+  {
+   "title": "Drones that land on live power lines and recharge from the magnetic field",
+   "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+   "source": "blog.adafruit.com",
+   "published": "2026-12-11T15:26:35+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 161 امتیاز، 81 کامنت",
+   "signal_value": 161,
+   "discussion_url": "https://news.ycombinator.com/item?id=50854365",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "other_tech",
+   "story_key": "drones-recharging-power-lines",
+   "topic_key": "drone-tech-energy-harvesting",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "پهپادهایی که روی کابل‌های فعال برق می‌نشینند و با میدان مغناطیسی شارژ می‌شوند!",
+   "one_liner_fa": "محققان سازوکاری توسعه دادند که پهپادها با نشستن روی خطوط انتقال برق، مستقیماً از طریق میدان مغناطیسی شارژ می‌شوند و به مأموریت خود ادامه می‌دهند.",
+   "deep": {
+    "id": "1653bb127c",
+    "title_fa": "پهپادهایی که روی کابل‌های فعال برق می‌نشینند و با میدان مغناطیسی شارژ می‌شوند!",
+    "summary_fa": "یکی از چالش‌های اصلی استفاده از پهپادها در مأموریت‌های پایش، محدودیت ظرفیت باتری و نیاز به فرود مداوم برای شارژ مجدد است. اخیراً راهکاری نوآورانه مورد توجه قرار گرفته که در آن پهپادها می‌توانند مستقیماً روی خطوط انتقال برق برق‌دار فرود بیایند. این پهپادها با استفاده از القای ناشی از میدان مغناطیسی اطراف کابل‌ها، باتری خود را بدون نیاز به بازگشت به پایگاه شارژ می‌کنند.",
+    "key_points_fa": [
+     "فرود مستقیم روی کابل‌های فشار قوی یا خطوط انتقال برق فعال بدون نیاز به قطع جریان برق",
+     "شارژ بی‌سیم از طریق مهار میدان مغناطیسی (Magnetic Field Harvesting) اطراف سیم‌های حامل جریان",
+     "حل معضل محدودیت برد پروازی و مدت‌زمان مأموریت پهپادها در بازرسی خطوط انتقال",
+     "امکان حضور نامحدود و مداوم پهپادها در مناطق دورافتاده جهت پایش خودکار شبکه‌های برق",
+     "جلب توجه گسترده جامعه مهندسی و توسعه‌دهندگان در پلتفرم‌هایی مانند هکر نیوز (Hacker News)"
+    ],
+    "why_it_matters_fa": "این فناوری پاشنه آشیل صنعت پهپادی یعنی «مدت زمان پرواز محدود» را حذف می‌کند و امکان بازرسی خودکار و مداوم شبکه‌های توزیع نیرو را بدون دخالت انسان فراهم می‌سازد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پرنده‌هایی که انرژی نامحدود دارند!",
+      "hook_fa": "فکر کن یه پهپاد هیچ‌وقت نیاز به بازگشت برای شارژ نداشته باشه!",
+      "angle_fa": "بررسی مفهوم پرواز نامحدود و نحوه مکش انرژی توسط پهپاد از هوا و خطوط برق درست مثل پرنده‌های روی سیم.",
+      "outline_fa": [
+       "طرح معضل تمام شدن باتری پهپادها بعد از ۲۰ دقیقه پرواز",
+       "معرفی ایده نشستن روی کابل‌های برق مثل پرنده‌ها",
+       "توضیح ساده شارژ از طریق میدان مغناطیسی اطراف کابل فعال",
+       "آینده این تکنولوژی در بازرسی خودکار خطوط برق بدون دخالت انسان"
+      ],
+      "visual_tip_fa": "از انیمیشن یا ویدیوی نحوه نشستن پهپاد روی کابل برق و نمودار گرافیکی میدان مغناطیسی اطراف سیم جریان بالا استفاده شود."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "شارژ بی‌نهایت؛ ایده نبوغ‌آمیز در دنیای پهپادها",
+      "hook_fa": "چطور سیم‌های فشار قوی به ایستگاه شارژ رایگان پهپادها تبدیل شدند؟",
+      "angle_fa": "توضیح فنی و کاربردی نحوه القای الکترومغناطیسی و تحولی که در پایش هوایی زیرساخت‌ها ایجاد می‌شود.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی ایده فرود روی خطوط زنده برق",
+       "اسلاید ۲: چالش اصلی: چرا باتری پهپادها همیشه زود تموم میشه؟",
+       "اسلاید ۳: علم پشت ماجرا: برداشت انرژی از میدان مغناطیسی (Harvester)",
+       "اسلاید ۴: کاربردها: از نظارت بر جنگل‌ها تا مانیتورینگ بلایای طبیعی و کابل‌ها",
+       "اسلاید ۵: جمع‌بندی و سؤال تعاملی از مخاطب درباره خطرات یا آینده این طرح"
+      ],
+      "visual_tip_fa": "اسلایدهای تیره با تصویرسازی مکانیزم گیره پهپاد و نمایش درخشش میدان الکترومغناطیسی."
+     }
+    ],
+    "hashtags": [
+     "#تکنولوژی",
+     "#پهپاد",
+     "#فناوری_جدید",
+     "#رباتیک",
+     "#مهندسی",
+     "#Drone",
+     "#Robotics",
+     "#TechNews"
+    ],
+    "caution_fa": "جزئیات فنی مربوط به بازدهی شارژ و ایمنی تجاری کامل این سیستم هنوز در دست آزمایش‌های عملیاتی تکمیلی است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1653bb127c"
+  }
+ ],
+ "others": [],
+ "scored": [
+  {
+   "title": "Detecting unreported random number generation in scientific papers",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "source": "moreisdifferent.blog",
+   "published": "2026-12-11T21:40:53+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 331 امتیاز، 69 کامنت",
+   "signal_value": 331,
+   "discussion_url": "https://news.ycombinator.com/item?id=50859662",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 3,
+   "category": "research",
+   "story_key": "detecting-unreported-rng-in-papers",
+   "topic_key": "scientific-integrity",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "6d7f393f59"
+  },
+  {
+   "title": "Cosmopolitan v5.0",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "source": "github.com",
+   "published": "2026-12-11T23:10:41+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 297 امتیاز، 69 کامنت",
+   "signal_value": 297,
+   "discussion_url": "https://news.ycombinator.com/item?id=50860580",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "cosmopolitan-libc-v5",
+   "topic_key": "cosmopolitan-libc",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "8d786372dc"
+  },
+  {
+   "title": "PostHog got attacked and what we're doing about it",
+   "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+   "source": "posthog.com",
+   "published": "2026-12-11T22:46:00+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 166 امتیاز، 95 کامنت",
+   "signal_value": 166,
+   "discussion_url": "https://news.ycombinator.com/item?id=50860362",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "other_tech",
+   "story_key": "posthog-cyberattack",
+   "topic_key": "posthog-cyberattack",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "1205aa897c"
+  },
+  {
+   "title": "Drones that land on live power lines and recharge from the magnetic field",
+   "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+   "source": "blog.adafruit.com",
+   "published": "2026-12-11T15:26:35+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 161 امتیاز، 81 کامنت",
+   "signal_value": 161,
+   "discussion_url": "https://news.ycombinator.com/item?id=50854365",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 8,
+   "category": "other_tech",
+   "story_key": "drones-recharging-power-lines",
+   "topic_key": "drone-tech-energy-harvesting",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "پهپادهایی که روی کابل‌های فعال برق می‌نشینند و با میدان مغناطیسی شارژ می‌شوند!",
+   "one_liner_fa": "محققان سازوکاری توسعه دادند که پهپادها با نشستن روی خطوط انتقال برق، مستقیماً از طریق میدان مغناطیسی شارژ می‌شوند و به مأموریت خود ادامه می‌دهند.",
+   "deep": {
+    "id": "1653bb127c",
+    "title_fa": "پهپادهایی که روی کابل‌های فعال برق می‌نشینند و با میدان مغناطیسی شارژ می‌شوند!",
+    "summary_fa": "یکی از چالش‌های اصلی استفاده از پهپادها در مأموریت‌های پایش، محدودیت ظرفیت باتری و نیاز به فرود مداوم برای شارژ مجدد است. اخیراً راهکاری نوآورانه مورد توجه قرار گرفته که در آن پهپادها می‌توانند مستقیماً روی خطوط انتقال برق برق‌دار فرود بیایند. این پهپادها با استفاده از القای ناشی از میدان مغناطیسی اطراف کابل‌ها، باتری خود را بدون نیاز به بازگشت به پایگاه شارژ می‌کنند.",
+    "key_points_fa": [
+     "فرود مستقیم روی کابل‌های فشار قوی یا خطوط انتقال برق فعال بدون نیاز به قطع جریان برق",
+     "شارژ بی‌سیم از طریق مهار میدان مغناطیسی (Magnetic Field Harvesting) اطراف سیم‌های حامل جریان",
+     "حل معضل محدودیت برد پروازی و مدت‌زمان مأموریت پهپادها در بازرسی خطوط انتقال",
+     "امکان حضور نامحدود و مداوم پهپادها در مناطق دورافتاده جهت پایش خودکار شبکه‌های برق",
+     "جلب توجه گسترده جامعه مهندسی و توسعه‌دهندگان در پلتفرم‌هایی مانند هکر نیوز (Hacker News)"
+    ],
+    "why_it_matters_fa": "این فناوری پاشنه آشیل صنعت پهپادی یعنی «مدت زمان پرواز محدود» را حذف می‌کند و امکان بازرسی خودکار و مداوم شبکه‌های توزیع نیرو را بدون دخالت انسان فراهم می‌سازد.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "پرنده‌هایی که انرژی نامحدود دارند!",
+      "hook_fa": "فکر کن یه پهپاد هیچ‌وقت نیاز به بازگشت برای شارژ نداشته باشه!",
+      "angle_fa": "بررسی مفهوم پرواز نامحدود و نحوه مکش انرژی توسط پهپاد از هوا و خطوط برق درست مثل پرنده‌های روی سیم.",
+      "outline_fa": [
+       "طرح معضل تمام شدن باتری پهپادها بعد از ۲۰ دقیقه پرواز",
+       "معرفی ایده نشستن روی کابل‌های برق مثل پرنده‌ها",
+       "توضیح ساده شارژ از طریق میدان مغناطیسی اطراف کابل فعال",
+       "آینده این تکنولوژی در بازرسی خودکار خطوط برق بدون دخالت انسان"
+      ],
+      "visual_tip_fa": "از انیمیشن یا ویدیوی نحوه نشستن پهپاد روی کابل برق و نمودار گرافیکی میدان مغناطیسی اطراف سیم جریان بالا استفاده شود."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "شارژ بی‌نهایت؛ ایده نبوغ‌آمیز در دنیای پهپادها",
+      "hook_fa": "چطور سیم‌های فشار قوی به ایستگاه شارژ رایگان پهپادها تبدیل شدند؟",
+      "angle_fa": "توضیح فنی و کاربردی نحوه القای الکترومغناطیسی و تحولی که در پایش هوایی زیرساخت‌ها ایجاد می‌شود.",
+      "outline_fa": [
+       "اسلاید ۱: معرفی ایده فرود روی خطوط زنده برق",
+       "اسلاید ۲: چالش اصلی: چرا باتری پهپادها همیشه زود تموم میشه؟",
+       "اسلاید ۳: علم پشت ماجرا: برداشت انرژی از میدان مغناطیسی (Harvester)",
+       "اسلاید ۴: کاربردها: از نظارت بر جنگل‌ها تا مانیتورینگ بلایای طبیعی و کابل‌ها",
+       "اسلاید ۵: جمع‌بندی و سؤال تعاملی از مخاطب درباره خطرات یا آینده این طرح"
+      ],
+      "visual_tip_fa": "اسلایدهای تیره با تصویرسازی مکانیزم گیره پهپاد و نمایش درخشش میدان الکترومغناطیسی."
+     }
+    ],
+    "hashtags": [
+     "#تکنولوژی",
+     "#پهپاد",
+     "#فناوری_جدید",
+     "#رباتیک",
+     "#مهندسی",
+     "#Drone",
+     "#Robotics",
+     "#TechNews"
+    ],
+    "caution_fa": "جزئیات فنی مربوط به بازدهی شارژ و ایمنی تجاری کامل این سیستم هنوز در دست آزمایش‌های عملیاتی تکمیلی است."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "1653bb127c"
+  },
+  {
+   "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+   "url": "https://huggingface.co/papers/2612.16310",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-09T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present Semi-Continuous Diffusion Language Model (SC-dLLM), the first low-data conversion of pretrained autoregressive (AR) LLMs to blockwise continuous-state generation. Joint endpoint reconstruction and interior denoising adapt the same predictor to MASK inputs, continuous states, and clean-token context. SC-dLLM starts each block from discrete masks, refines unresolved predictions through stochastic continuous states, and commits confident predictions to discrete tokens. This semi-continuous process lets unresolved positions retain and revise partial denoising states while completed tokens provide context for further generation. The 7B conversion uses approximately 1.1B additional training tokens",
+   "lang": "en",
+   "signal": "Hugging Face: 20 رأی",
+   "signal_value": 20,
+   "discussion_url": "https://github.com/xyangzhou/SC-dLLM",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16310.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "sc-dllm-diffusion-language-models",
+   "topic_key": "diffusion-language-models",
+   "already_reported": false,
+   "viral": 3,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "c36d9e96d0"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}

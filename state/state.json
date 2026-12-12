@@ -1206,7 +1206,16 @@
   "https://arxiv.org/abs/2509.24372": "2026-12-12",
   "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny": "2026-12-12",
   "https://huggingface.co/papers/2612.16694": "2026-12-12",
-  "https://huggingface.co/papers/2612.17336": "2026-12-12"
+  "https://huggingface.co/papers/2612.17336": "2026-12-12",
+  "https://moreisdifferent.blog/p/detecting-random-number-generator": "2026-12-12",
+  "https://github.com/jart/cosmopolitan/releases/tag/5.0.0": "2026-12-12",
+  "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa": "2026-12-12",
+  "https://asteriskmag.com/issues/15/how-diplomats-see-the-world": "2026-12-12",
+  "https://news.ycombinator.com/item?id=50854831": "2026-12-12",
+  "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do": "2026-12-12",
+  "https://posthog.com/blog/posthog-attack-dec-2026": "2026-12-12",
+  "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field": "2026-12-12",
+  "https://huggingface.co/papers/2612.16310": "2026-12-12"
  },
  "reported": [
   {
@@ -1826,6 +1835,12 @@
    "title": "UK police are using phone-extraction technology against activists",
    "title_fa": "زنگ خطر برای حریم خصوصی: استفاده پلیس بریتانیا از فناوری استخراج اطلاعات موبایل علیه فعالان مدنی",
    "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Drones that land on live power lines and recharge from the magnetic field",
+   "title_fa": "پهپادهایی که روی کابل‌های فعال برق می‌نشینند و با میدان مغناطیسی شارژ می‌شوند!",
+   "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field"
   }
  ],
  "telegram_chat_id": "925911315"
