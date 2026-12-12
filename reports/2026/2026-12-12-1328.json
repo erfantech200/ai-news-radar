@@ -1,0 +1,1247 @@
+{
+ "content": [
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "published": "2026-12-11T19:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "lang": "en",
+   "signal": "Hacker News: 1143 امتیاز، 657 کامنت",
+   "signal_value": 1143,
+   "discussion_url": "https://news.ycombinator.com/item?id=50857431",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/aa1b62eb-52d1-49a4-b9d2-b2fff24cc72c.586f05b4.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [
+    "artificialanalysis.ai",
+    "Simon Willison"
+   ],
+   "importance": 10,
+   "worthiness": 9,
+   "category": "model_release",
+   "story_key": "openai-gpt-6-3-astra-launch",
+   "topic_key": "gpt-6-series",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "معرفی غول جدید اوپن‌ای‌آی: مدل قدرتمند GPT-6.3 Astra با درک مستقیم صوت و ویدیو",
+   "one_liner_fa": "اوپن‌ای‌آی از مدل پرچمدار و نسل جدید خود با نام GPT-6.3 Astra رونمایی کرد که برای حل سنگین‌ترین و پیچیده‌ترین پروژه‌ها طراحی شده است.",
+   "deep": {
+    "id": "a0beaac744",
+    "title_fa": "معرفی غول جدید اوپن‌ای‌آی: مدل قدرتمند GPT-6.3 Astra با درک مستقیم صوت و ویدیو",
+    "summary_fa": "شرکت اوپن‌ای‌آی (OpenAI) از پرچم‌دار جدید خود با نام GPT-6.3 Astra رونمایی کرد که جهش بزرگی در زمینه کدنویسی، طراحی بصری و مهندسی تخصصی محسوب می‌شود. این مدل به طور مستقیم حرکت و صدا را پردازش می‌کند و دیگر متکی به ابزارهای جانبی تبدیل متن به گفتار یا استخراج فریم نیست. در بنچمارک‌های مختلف، از جمله Terminal-Bench 4.1، این مدل عملکردی بالاتر از Gemini 4 Neon و Claude Fable 5.2 ثبت کرده است. همچنین ظرفیت استفاده از آن برای کاربران پلن‌های پولی ChatGPT تا ۳ برابر افزایش یافته و سرعت آن در API نیز ۲۵ درصد بیشتر شده است.",
+    "key_points_fa": [
+     "شکست رقبای اصلی از جمله جمینای (Gemini 4 Neon) و کلود (Claude Fable 5.2) در بنچمارک Terminal-Bench 4.1 با یک‌دهم هزینه به ازای هر تسک نسبت به Fable",
+     "درک مستقیم حرکت و صوت به صورت توکن و بازسازی سه‌بعدی حرکات از روی ویدیو",
+     "افزایش ۳ برابری محدودیت استفاده برای کاربران ChatGPT Plus، Pro و Business در مقایسه با نسخه GPT-6.2 Astra",
+     "افزایش ۲۵ درصدی سرعت سرویس‌دهی API در هر دو حالت استاندارد و سریع",
+     "ثبت رکورد ۸۹.۶ درصد در بنچمارک Vals AI Code Migration برای بازنویسی کدها به زبان‌های دیگر"
+    ],
+    "why_it_matters_fa": "این مدل فاصله هوش مصنوعی تا ساخت کامل محصولات نهایی را به شدت کم کرده و با درک همزمان تصویر و صوت، نحوه ساخت بازی، نرم‌افزار و طراحی مهندسی را دگرگون می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "شاهکار جدید OpenAI: آیا GPT-6.3 رسماً برنامه‌نویس‌ها رو بیکار می‌کنه؟",
+      "hook_fa": "دیگه متن ننویس! این هوش مصنوعی جدید حتی صدای توپ تنیس رو توی ویدیو می‌شنوه و مسیرش رو سه‌بعدی می‌کشه!",
+      "angle_fa": "بررسی ویژگی‌های باورنکردنی درک مستقیم صدا و ویدیو و توانایی تبدیل کدها و ساخت پروژه‌های صفر تا صد.",
+      "outline_fa": [
+       "معرفی مدل GPT-6.3 Astra و قابلیت جدید پردازش مستقیم صوت و حرکت",
+       "نمایش مقایسه بنچمارک با کلود و جمینای به همراه اشاره به هزینه فوق‌العاده پایین‌تر آن",
+       "توضیح ارتقای ظرفیت استفاده در ChatGPT Plus به اندازه ۳ برابر",
+       "کال تو اکشن: نظر مخاطب درباره سرعت ترسناک پیشرفت هوش مصنوعی"
+      ],
+      "visual_tip_fa": "تصاویر رسمی اعلامیه اوپن‌ای‌آی و اسکرین‌شات بنچمارک‌ها همراه با افکت‌های ویدیویی پویا و تیزر مفهومی منتشر شده."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "هر آنچه باید درباره GPT-6.3 Astra بدانی",
+      "hook_fa": "اوپن‌ای‌آی دوباره قواعد بازی رو عوض کرد؛ نسخه آسترا دقیقاً چه قابلیت‌هایی داره؟",
+      "angle_fa": "راهنمای اسلایدی گام‌به‌گام برای کاربران عادی و فنی جهت شناخت تغییرات، دسترسی و قیمت مدل جدید.",
+      "outline_fa": [
+       "اسلاید ۱: بنچمارک‌ها و شکست سنگین کلود و جمینای",
+       "اسلاید ۲: پردازش مستقیم صوت و ویدیو بدون نیاز به تبدیل به متن",
+       "اسلاید ۳: مهندسی پیشرفته، فرانت‌اند و مهاجرت کدها (تست‌های AMD و مزدا)",
+       "اسلاید ۴: سهمیه‌های جدید برای کاربران پلاس و پرو و افزایش سرعت API",
+       "اسلاید ۵: جمع‌بندی و نتیجه‌گیری برای استفاده روزمره"
+      ],
+      "visual_tip_fa": "استفاده از اسلایدهای تیره با لوگوی درخشان، نمودارهای مقایسه‌ای بنچمارک‌ها و بخش‌های هایلایت‌شده از عملکرد مدل."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#OpenAI",
+     "#GPT6",
+     "#چت_جی_پی_تی",
+     "#برنامه_نویسی",
+     "#تکنولوژی_روز",
+     "#ArtificialIntelligence"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "a0beaac744"
+  },
+  {
+   "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
+   "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+   "source": "Engadget",
+   "published": "2026-12-11T21:50:15+00:00",
+   "origin": "Engadget",
+   "summary": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/l-intro-1797025640.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/intro-1797025640.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "meta-oversight-board-smart-glasses-harassment",
+   "topic_key": "smart-glasses-privacy",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "بحران حریم خصوصی عینک‌های هوشمند: ورود هیئت نظارت متا به پرونده آزار خیابانی",
+   "one_liner_fa": "هیئت نظارت متا پس از حاشیه‌های ایجادشده توسط تولیدکننده‌ای که با عینک هوشمند مردم را آزار می‌داد، بازنگری قوانین حریم خصوصی این گجت را آغاز کرد.",
+   "deep": {
+    "id": "b614a8197f",
+    "title_fa": "بحران حریم خصوصی عینک‌های هوشمند: ورود هیئت نظارت متا به پرونده آزار خیابانی",
+    "summary_fa": "هیئت نظارت شرکت متا (Meta Oversight Board) بررسی دو پرونده جنجالی مربوط به فیلم‌برداری بدون اجازه توسط عینک‌های هوشمند را آغاز کرد. در این پرونده‌ها، یک تولیدکننده محتوا در بریتانیا با عینک هوشمند از آزار و تعقیب مردم در خیابان فیلم گرفته و بیش از یک میلیون بازدید کسب کرده است. علی‌رغم دریافت بیش از ۱۵۰ گزارش تخلف، این ویدیوها تا زمان ورود هیئت نظارت حذف نشده بودند. متا اخیراً قوانین جدیدی علیه شوخی‌های آزاردهنده وضع کرده و در تلاش است با دستکاری چراغ ال‌ای‌دی عینک‌ها مقابله کند.",
+    "key_points_fa": [
+     "بررسی سیاست‌های متا در زمینه آزار و فیلم‌برداری مخفیانه توسط هیئت نظارت این شرکت",
+     "بیش از یک میلیون بازدید برای ویدیوهای ضبط‌شده از تعقیب و توهین به شهروندان در بریتانیا",
+     "باقی ماندن ویدیوها روی پلتفرم علی‌رغم ارسال بیش از ۱۵۰ گزارش تخلف از سوی کاربران",
+     "اضافه شدن بند ممنوعیت «شوخی‌های همراه با آزار» (Harassing pranks) به قوانین متا در ماه سپتامبر",
+     "به‌روزرسانی نرم‌افزاری عینک‌ها برای غیرفعال کردن دوربین در صورت دستکاری چراغ ضبط"
+    ],
+    "why_it_matters_fa": "این موضوع زنگ خطر بزرگی برای آینده ابزارهای پوشیدنی است و نشان می‌دهد مرز میان محتوای وایرال و نقض امنیت و حریم خصوصی در مکان‌های عمومی تا چه حد باریک شده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "عینک‌های جاسوسی متا دردسرساز شدند!",
+      "hook_fa": "فکر کن داری توی خیابون راه می‌ری و یکی با عینکش داره مخفیانه ازت فیلم می‌گیره تا ویو بگیره!",
+      "angle_fa": "بررسی خطرات عینک‌های هوشمند، پرونده جنجالی جدید در بریتانیا و واکنش دیرهنگام متا.",
+      "outline_fa": [
+       "شرح ماجرای ضبط ویدیوهای آزار خیابانی توسط بلاگر انگلیسی با عینک متا",
+       "اشاره به بازدید میلیونی و بی‌توجهی متا به بیش از ۱۵۰ گزارش",
+       "اقدامات متا مثل چراغ ضبط و قانون جدید ضد شوخی‌های خیابانی",
+       "طرح سوال از مخاطب: آیا شما با حضور این عینک‌ها در مکان عمومی احساس امنیت می‌کنید؟"
+      ],
+      "visual_tip_fa": "نمایش تصاویر عینک‌های هوشمند متا، کلیپ‌های مفهومی از عملکرد چراغ ضبط و واکنش‌های اعتراضی کاربران."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت پرده جنجال عینک‌های هوشمند متا",
+      "hook_fa": "عینک‌های هوشمند به پایان راه رسیدن یا تازه اول ماجراست؟",
+      "angle_fa": "نظرسنجی تعاملی درباره حریم خصوصی و اقدامات امنیتی ابزارهای پوشیدنی.",
+      "outline_fa": [
+       "اسلاید اول: خلاصه پرونده آزار خیابانی و ویوی میلیونی",
+       "اسلاید دوم: ورود هیئت نظارت به ماجرا بعد از ۱۵۰ بار ریپورت شدن",
+       "اسلاید سوم: استیکر نظرسنجی؛ آیا باید فیلم‌برداری با عینک هوشمند در اماکن عمومی ممنوع بشه؟"
+      ],
+      "visual_tip_fa": "تصویر عینک هوشمند با فوکوس روی لنز و علامت اخطار یا برچسب حریم خصوصی."
+     }
+    ],
+    "hashtags": [
+     "#متا",
+     "#عینک_هوشمند",
+     "#حریم_خصوصی",
+     "#Meta",
+     "#تکنولوژی",
+     "#SmartGlasses"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "b614a8197f"
+  },
+  {
+   "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+   "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+   "source": "techdirt.com",
+   "published": "2026-12-11T15:58:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 235 امتیاز، 95 کامنت",
+   "signal_value": 235,
+   "discussion_url": "https://news.ycombinator.com/item?id=50854844",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.techdirt.com/wp-content/themes/techdirt/assets/images/td-rect-logo-white.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.techdirt.com/wp-content/themes/techdirt/assets/images/techdirt-white-square.png",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "starlink-alleged-military-use-middle-east",
+   "topic_key": "starlink-geopolitics",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "جنجال جدید استارلینک: گزارش رسانه‌ها از استفاده نیروهای نظامی ایران از اینترنت ماهواره‌ای",
+   "one_liner_fa": "انتشار گزارش‌هایی درباره سوءاستفاده‌های نظامی احتمالی از ترمینال‌های استارلینک (Starlink)، توجه نهادهای نظارتی را به ریسک‌های امنیتی اینترنت ماهواره‌ای جلب کرد.",
+   "deep": {
+    "id": "d85f9f9bc7",
+    "title_fa": "جنجال جدید استارلینک: گزارش رسانه‌ها از استفاده نیروهای نظامی ایران از اینترنت ماهواره‌ای",
+    "summary_fa": "به گزارش رسانه تک‌دیرت (Techdirt) و بر اساس اسناد و تصاویر منتشر شده توسط فرانس ۲۴ (France24) و واشنگتن‌پست، گزارش‌هایی مبنی بر استفاده نیروهای سپاه پاسداران از پایانه‌های اینترنت ماهواره‌ای استارلینک (Starlink) مطرح شده است. این گزارش‌ها مدعی هستند که از این اتصالات در عملیات هدف‌گیری علیه نیروهای آمریکایی استفاده شده است. این ماجرا موج جدیدی از انتقادات را متوجه ایلان ماسک (Elon Musk) و نحوه نظارت شرکت اسپیس‌ایکس بر دسترسی کاربران به این شبکه کرده است و انتظار می‌رود در کنگره آمریکا نیز پیگیری شود.",
+    "key_points_fa": [
+     "انتشار عکس‌هایی توسط فرانس ۲۴ که ادعا می‌شود استفاده نیروهای ایرانی از ترمینال‌های استارلینک را نشان می‌دهد",
+     "گزارش قبلی واشنگتن‌پست پیرامون بحث‌های داخلی در پنتاگون در این رابطه",
+     "ارسال حدود ۷۰۰۰ پایانه استارلینک به ایران در گذشته بر اساس گزارش وال‌استریت ژورنال",
+     "احتمال برگزاری جلسات بازخواست و تحقیق توسط کنگره آمریکا از مدیران اسپیس‌ایکس"
+    ],
+    "why_it_matters_fa": "این اتفاق نشان می‌دهد ابزارهای غیرنظامی اینترنت ماهواره‌ای چگونه به چالش‌های پیچیده امنیتی تبدیل شده‌اند و ممکن است به محدودیت‌های نظارتی سنگین‌تر روی استارلینک منجر شود.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "استارلینک در کانون تنش‌های نظامی جدید",
+      "hook_fa": "ترمینال‌های استارلینک در ایران دوباره خبرساز شدند؛ این بار در یک ماجرای جنجالی نظامی!",
+      "angle_fa": "بررسی گزارش‌های بین‌المللی درباره ردپای تجهیزات اسپیس‌ایکس و چالش‌های ایلان ماسک با نهادهای آمریکایی.",
+      "outline_fa": [
+       "طرح ادعای جدید رسانه‌ها مثل فرانس ۲۴ و واشنگتن‌پست",
+       "سوابق ورود ترمینال‌ها به ایران و ناتوانی در ردیابی و کنترل دسترسی‌ها",
+       "واکنش‌های احتمالی در کنگره آمریکا و آینده اینترنت ماهواره‌ای",
+       "کال تو اکشن برای دریافت دیدگاه مخاطبان در کامنت‌ها"
+      ],
+      "visual_tip_fa": "استفاده از اینفوگرافیک پوشش شبکه استارلینک همراه با تصاویر ترمینال‌های ماهواره‌ای و پرتره ایلان ماسک."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "حواشی تازه برای استارلینک و ایلان ماسک",
+      "hook_fa": "ماجرای ادعای جدید رسانه‌ها درباره استفاده نظامی از استارلینک چیه؟",
+      "angle_fa": "مرور کوتاه و بی‌طرفانه خبرهای مطرح شده در واشنگتن‌پست و فرانس ۲۴.",
+      "outline_fa": [
+       "اسلاید اول: تیتر گزارش فرانس ۲۴ درباره کشف پایانه‌های استارلینک",
+       "اسلاید دوم: فشار جدید کنگره بر ایلان ماسک و اسپیس‌ایکس",
+       "اسلاید سوم: باکس سوال: به نظرتون کنترل ترمینال‌ها اصلاً برای اسپیس‌ایکس ممکنه؟"
+      ],
+      "visual_tip_fa": "تصاویر ماهواره‌ای و موکاپ خبری تیترهای معتبر با لی‌اوت مدرن استوری."
+     }
+    ],
+    "hashtags": [
+     "#استارلینک",
+     "#ایلان_ماسک",
+     "#Starlink",
+     "#اینترنت_ماهواره_ای",
+     "#اسپیس_ایکس",
+     "#فناوری"
+    ],
+    "caution_fa": "این گزارش بر اساس ادعاها و عکس‌های مطبوعاتی تنظیم شده و جزئیات حقوقی و سیاسی آن مناقشه‌برانگیز است؛ بهتر است موضوع بدون جانبداری و صرفاً به عنوان گزارش رسانه‌ها مطرح شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "d85f9f9bc7"
+  },
+  {
+   "title": "What insurance claims say about Waymo safety",
+   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "source": "swissre.com",
+   "published": "2026-12-11T18:51:46+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 184 امتیاز، 179 کامنت",
+   "signal_value": 184,
+   "discussion_url": "https://news.ycombinator.com/item?id=50857341",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.swissre.com/dam/jcr:88c58014-ffde-4044-840d-63a44c12ed75/city-digital-lines-waymo.bcea0e85682c7ac27b3388630cf14745.jpg?12122026030042",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.swissre.com/.imaging/focalarea/6x4/dam/jcr:bf28b2f9-e587-4873-b547-42852e042c8a/glp1-drugs-metabolic-health-food.2025-09-17-07-19-00.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "swiss-re-waymo-safety-insurance-study",
+   "topic_key": "autonomous-vehicles-safety",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ایمنی تاکسی‌های خودران در بوته آزمایش: بررسی خسارت‌های بیمه شرکت ویمو",
+   "one_liner_fa": "تحلیل آماری ادعاهای خسارت توسط غول بیمه‌ای سوئیس ری نشان داد خودروهای بدون راننده ویمو (Waymo) بسیار کمتر از رانندگان عادی دچار حادثه می‌شوند.",
+   "deep": {
+    "id": "314bb84539",
+    "title_fa": "ایمنی تاکسی‌های خودران در بوته آزمایش: بررسی خسارت‌های بیمه شرکت ویمو",
+    "summary_fa": "گزارش جدید موسسه سوئیس ری (Swiss Re) به بررسی داده‌های واقعی پرونده‌های بیمه و ادعاهای خسارت در رابطه با ایمنی تاکسی‌های خودران ویمو (Waymo) پرداخته است. این گزارش نشان می‌دهد مقایسه آمار تصادفات و ادعاهای خسارت اتومبیل‌های خودران با رانندگان انسانی، تصویر دقیق‌تری از میزان قابل‌اعتماد بودن سیستم‌های خودران در محیط‌های واقعی شهری به دست می‌دهد.",
+    "key_points_fa": [
+     "تحلیل مستقل بر اساس داده‌های شرکت بیمه اتکایی سوئیس ری (Swiss Re)",
+     "ارزیابی دقیق‌تر ریسک تصادفات ویمو در مقایسه با وسایل نقلیه هدایت‌شده توسط انسان",
+     "تمرکز داده‌ها روی پرونده‌های ثبت‌شده خسارت واقعی نه صرفاً گزارش‌های خودروساز"
+    ],
+    "why_it_matters_fa": "برای اولین بار شرکت‌های بزرگ بیمه با داده‌های واقعی خود میزان امنیت خودروهای بدون راننده را مشخص می‌کنند که گامی کلیدی برای همه‌گیر شدن تاکسی‌های رباتیک است.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "ماشین‌های خودران امن‌ترن یا راننده‌های معمولی؟",
+      "hook_fa": "شرکت‌های بیمه بالاخره آمار واقعی تصادفات ویمو رو لو دادن!",
+      "angle_fa": "بررسی شفاف آمار شرکت بیمه درباره ایمنی واقعی اتومبیل‌های خودران.",
+      "outline_fa": [
+       "اسلاید اول: مقایسه تعداد تصادفات تاکسی‌های خودران با راننده‌های عادی",
+       "اسلاید دوم: گزارش سوئیس ری درباره هزینه‌های خسارت بیمه",
+       "اسلاید سوم: نظرسنجی: حاضرید بدون راننده سوار تاکسی بشید؟"
+      ],
+      "visual_tip_fa": "نمای خودروهای سنسوردار ویمو در خیابان در کنار المان‌های گرافیکی تیک سبز ایمنی."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "نتیجه بررسی بزرگ‌ترین شرکت بیمه روی هوش مصنوعی ویمو",
+      "hook_fa": "اگه ماشین خودران تصادف کنه خسارتش رو کی می‌ده؟",
+      "angle_fa": "تحلیل نحوه ورود صنعت بیمه به دنیای رانندگی خودکار و مقایسه آن با آمار تصادفات انسانی.",
+      "outline_fa": [
+       "توضیح گزارش معتبر Swiss Re درباره آمار پرونده‌های خسارت ویمو",
+       "مقایسه میزان خطای هوش مصنوعی در برابر خطای راننده انسانی",
+       "نتیجه‌گیری درباره آینده تاکسی‌های اینترنتی بدون راننده"
+      ],
+      "visual_tip_fa": "ویدیوهای ضبط‌شده از داخل کابین خلوت تاکسی‌های ویمو در حال دور زدن خودکار."
+     }
+    ],
+    "hashtags": [
+     "#ویمو",
+     "#خودرو_خودران",
+     "#Waymo",
+     "#تکنولوژی",
+     "#ماشین_خودران"
+    ],
+    "caution_fa": "متن منبع بسیار کوتاه بوده و داده‌های تفصیلی را پوشش نداده است؛ از ارائه‌ی درصدها یا نتیجه‌گیری‌های قطعی غیرمستند خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "314bb84539"
+  },
+  {
+   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "source": "blog.projectnightcrawler.dev",
+   "published": "2026-12-11T18:09:45+00:00",
+   "origin": "Hacker News",
+   "summary": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-...",
+   "lang": "en",
+   "signal": "Hacker News: 488 امتیاز، 269 کامنت",
+   "signal_value": 488,
+   "discussion_url": "https://news.ycombinator.com/item?id=50856761",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "msnightmare-security-researcher-death",
+   "topic_key": "cybersecurity-community",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "مرگ غم‌انگیز پژوهشگر برجسته امنیت سایبری و کاشف روزنه‌های ویندوز",
+   "one_liner_fa": "جامعه امنیت سایبری در شوک درگذشت MSNightmare فرو رفت؛ محققی که ۱۴ آسیب‌پذیری بحرانی و خطرناک در سیستم‌عامل ویندوز را فاش کرده بود.",
+   "deep": {
+    "id": "671670422a",
+    "title_fa": "مرگ غم‌انگیز پژوهشگر برجسته امنیت سایبری و کاشف روزنه‌های ویندوز",
+    "summary_fa": "گزارش‌ها حاکی از درگذشت پژوهشگر امنیتی با نام مستعار MSNightmare است؛ متخصصی که سابقه شناسایی و افشای ۱۴ آسیب‌پذیری روز-صفر (Zero-Day) حیاتی را در سیستم‌عامل ویندوز مایکروسافت در کارنامه خود داشت. فعالان حوزه امنیت سایبری در شبکه‌های اجتماعی و جامعه هکرهای کلاه‌سفید نسبت به این ضایعه ابراز تاسف کرده‌اند.",
+    "key_points_fa": [
+     "درگذشت پژوهشگر شناخته‌شده ملقب به MSNightmare",
+     "سابقه درخشان در کشف و افشای ۱۴ باگ روز-صفر حیاتی در سیستم‌عامل ویندوز",
+     "واکنش گسترده و ابراز همدردی متخصصان مطرح امنیت سایبری در پلتفرم X"
+    ],
+    "why_it_matters_fa": "کاشفان باگ‌های روز-صفر نقشی کلیدی در امنیت روزمره میلیاردها کاربر اینترنت دارند و فقدان چهره‌های برجسته این حوزه برای کل جامعه فناوری محسوس است.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "خداحافظی با شکارچی باگ‌های ویندوز",
+      "hook_fa": "دنیای امنیت سایبری یکی از نابغه‌های خودش رو از دست داد...",
+      "angle_fa": "ادای احترام و مرور اهمیت کارهای این محقق امنیتی برای حفظ امنیت کاربران عادی.",
+      "outline_fa": [
+       "اسلاید اول: معرفی MSNightmare و کشف ۱۴ آسیب‌پذیری بزرگ ویندوز",
+       "اسلاید دوم: توضیح ساده اینکه باگ روز-صفر چیه و چطور این افراد از هک شدنمون جلوگیری می‌کنن",
+       "اسلاید سوم: پیام تسلیت جامعه هکرهای اخلاقی"
+      ],
+      "visual_tip_fa": "طراحی گرافیکی سیاه و سفید با تایپوگرافی تمیز و فونت ترمینال متناسب با فضای امنیت و شبکه."
+     },
+     {
+      "format": "پست",
+      "title_fa": "قهرمانان گمنام امنیت: پرونده پژوهشگر جوانی که ویندوز را نجات می‌داد",
+      "hook_fa": "چرا کشف باگ‌های زیرودی تا این حد ارزشمند و خطرناکه؟",
+      "angle_fa": "آشنایی با مفهوم هکرهای کلاه‌سفید از طریق روایت داستان تاثیر پژوهشگرانی مثل MSNightmare.",
+      "outline_fa": [
+       "خبر درگذشت محقق امنیتی MSNightmare",
+       "توضیح ۱۴ زیرودی ویندوز و خطراتی که دفع شدند",
+       "سختی‌ها و فشارهای کاری هکرهای اخلاقی در محافظت از حریم دیجیتال"
+      ],
+      "visual_tip_fa": "ترکیب والپیپر ویندوز با المان‌های کدنویسی و تم هکری شیک."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#ویندوز",
+     "#هک",
+     "#مایکروسافت",
+     "#تکنولوژی"
+    ],
+    "caution_fa": "جزییات علت درگذشت در منبع مشخص نشده و صرفاً بر اساس لینک‌ها و یادداشت‌های همکاران گزارش شده است؛ از پرداختن به حواشی نامعتبر خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "671670422a"
+  }
+ ],
+ "others": [
+  {
+   "title": "UK police are using phone-extraction technology against activists",
+   "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+   "source": "statewatch.org",
+   "published": "2026-12-11T17:16:55+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 372 امتیاز، 262 کامنت",
+   "signal_value": 372,
+   "discussion_url": "https://news.ycombinator.com/item?id=50856029",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "uk-police-phone-extraction-activists",
+   "topic_key": "digital-surveillance",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "زنگ خطر برای حریم خصوصی: استفاده پلیس بریتانیا از فناوری استخراج اطلاعات موبایل علیه فعالان مدنی",
+   "one_liner_fa": "گزارش‌های جدید افشا کردند پلیس انگلستان با ابزارهای پیشرفته تخلیه اطلاعات گوشی‌های هوشمند، فعالان اجتماعی و مدنی را هدف نظارت گسترده قرار داده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "410471cfbe"
+  }
+ ],
+ "scored": [
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "published": "2026-12-11T19:00:00+00:00",
+   "origin": "OpenAI",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "lang": "en",
+   "signal": "Hacker News: 1143 امتیاز، 657 کامنت",
+   "signal_value": 1143,
+   "discussion_url": "https://news.ycombinator.com/item?id=50857431",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/aa1b62eb-52d1-49a4-b9d2-b2fff24cc72c.586f05b4.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [
+    "artificialanalysis.ai",
+    "Simon Willison"
+   ],
+   "importance": 10,
+   "worthiness": 9,
+   "category": "model_release",
+   "story_key": "openai-gpt-6-3-astra-launch",
+   "topic_key": "gpt-6-series",
+   "already_reported": false,
+   "viral": 9,
+   "title_fa": "معرفی غول جدید اوپن‌ای‌آی: مدل قدرتمند GPT-6.3 Astra با درک مستقیم صوت و ویدیو",
+   "one_liner_fa": "اوپن‌ای‌آی از مدل پرچمدار و نسل جدید خود با نام GPT-6.3 Astra رونمایی کرد که برای حل سنگین‌ترین و پیچیده‌ترین پروژه‌ها طراحی شده است.",
+   "deep": {
+    "id": "a0beaac744",
+    "title_fa": "معرفی غول جدید اوپن‌ای‌آی: مدل قدرتمند GPT-6.3 Astra با درک مستقیم صوت و ویدیو",
+    "summary_fa": "شرکت اوپن‌ای‌آی (OpenAI) از پرچم‌دار جدید خود با نام GPT-6.3 Astra رونمایی کرد که جهش بزرگی در زمینه کدنویسی، طراحی بصری و مهندسی تخصصی محسوب می‌شود. این مدل به طور مستقیم حرکت و صدا را پردازش می‌کند و دیگر متکی به ابزارهای جانبی تبدیل متن به گفتار یا استخراج فریم نیست. در بنچمارک‌های مختلف، از جمله Terminal-Bench 4.1، این مدل عملکردی بالاتر از Gemini 4 Neon و Claude Fable 5.2 ثبت کرده است. همچنین ظرفیت استفاده از آن برای کاربران پلن‌های پولی ChatGPT تا ۳ برابر افزایش یافته و سرعت آن در API نیز ۲۵ درصد بیشتر شده است.",
+    "key_points_fa": [
+     "شکست رقبای اصلی از جمله جمینای (Gemini 4 Neon) و کلود (Claude Fable 5.2) در بنچمارک Terminal-Bench 4.1 با یک‌دهم هزینه به ازای هر تسک نسبت به Fable",
+     "درک مستقیم حرکت و صوت به صورت توکن و بازسازی سه‌بعدی حرکات از روی ویدیو",
+     "افزایش ۳ برابری محدودیت استفاده برای کاربران ChatGPT Plus، Pro و Business در مقایسه با نسخه GPT-6.2 Astra",
+     "افزایش ۲۵ درصدی سرعت سرویس‌دهی API در هر دو حالت استاندارد و سریع",
+     "ثبت رکورد ۸۹.۶ درصد در بنچمارک Vals AI Code Migration برای بازنویسی کدها به زبان‌های دیگر"
+    ],
+    "why_it_matters_fa": "این مدل فاصله هوش مصنوعی تا ساخت کامل محصولات نهایی را به شدت کم کرده و با درک همزمان تصویر و صوت، نحوه ساخت بازی، نرم‌افزار و طراحی مهندسی را دگرگون می‌کند.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "شاهکار جدید OpenAI: آیا GPT-6.3 رسماً برنامه‌نویس‌ها رو بیکار می‌کنه؟",
+      "hook_fa": "دیگه متن ننویس! این هوش مصنوعی جدید حتی صدای توپ تنیس رو توی ویدیو می‌شنوه و مسیرش رو سه‌بعدی می‌کشه!",
+      "angle_fa": "بررسی ویژگی‌های باورنکردنی درک مستقیم صدا و ویدیو و توانایی تبدیل کدها و ساخت پروژه‌های صفر تا صد.",
+      "outline_fa": [
+       "معرفی مدل GPT-6.3 Astra و قابلیت جدید پردازش مستقیم صوت و حرکت",
+       "نمایش مقایسه بنچمارک با کلود و جمینای به همراه اشاره به هزینه فوق‌العاده پایین‌تر آن",
+       "توضیح ارتقای ظرفیت استفاده در ChatGPT Plus به اندازه ۳ برابر",
+       "کال تو اکشن: نظر مخاطب درباره سرعت ترسناک پیشرفت هوش مصنوعی"
+      ],
+      "visual_tip_fa": "تصاویر رسمی اعلامیه اوپن‌ای‌آی و اسکرین‌شات بنچمارک‌ها همراه با افکت‌های ویدیویی پویا و تیزر مفهومی منتشر شده."
+     },
+     {
+      "format": "کاروسل",
+      "title_fa": "هر آنچه باید درباره GPT-6.3 Astra بدانی",
+      "hook_fa": "اوپن‌ای‌آی دوباره قواعد بازی رو عوض کرد؛ نسخه آسترا دقیقاً چه قابلیت‌هایی داره؟",
+      "angle_fa": "راهنمای اسلایدی گام‌به‌گام برای کاربران عادی و فنی جهت شناخت تغییرات، دسترسی و قیمت مدل جدید.",
+      "outline_fa": [
+       "اسلاید ۱: بنچمارک‌ها و شکست سنگین کلود و جمینای",
+       "اسلاید ۲: پردازش مستقیم صوت و ویدیو بدون نیاز به تبدیل به متن",
+       "اسلاید ۳: مهندسی پیشرفته، فرانت‌اند و مهاجرت کدها (تست‌های AMD و مزدا)",
+       "اسلاید ۴: سهمیه‌های جدید برای کاربران پلاس و پرو و افزایش سرعت API",
+       "اسلاید ۵: جمع‌بندی و نتیجه‌گیری برای استفاده روزمره"
+      ],
+      "visual_tip_fa": "استفاده از اسلایدهای تیره با لوگوی درخشان، نمودارهای مقایسه‌ای بنچمارک‌ها و بخش‌های هایلایت‌شده از عملکرد مدل."
+     }
+    ],
+    "hashtags": [
+     "#هوش_مصنوعی",
+     "#OpenAI",
+     "#GPT6",
+     "#چت_جی_پی_تی",
+     "#برنامه_نویسی",
+     "#تکنولوژی_روز",
+     "#ArtificialIntelligence"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "a0beaac744"
+  },
+  {
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "source": "TechCrunch",
+   "published": "2026-12-12T00:11:21+00:00",
+   "origin": "TechCrunch",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "product_launch",
+   "story_key": "hyprlabs-shape-shifting-delivery-robot",
+   "topic_key": "autonomous-delivery-robotics",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "f94172acd1"
+  },
+  {
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "source": "TechCrunch",
+   "published": "2026-12-11T20:57:05+00:00",
+   "origin": "TechCrunch",
+   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 6,
+   "category": "hardware_chips",
+   "story_key": "spacex-colossus-datacenter-wall",
+   "topic_key": "ai-datacenter-infrastructure",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3e6302f57c"
+  },
+  {
+   "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
+   "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+   "source": "Engadget",
+   "published": "2026-12-11T21:50:15+00:00",
+   "origin": "Engadget",
+   "summary": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/l-intro-1797025640.jpg",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/intro-1797025640.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "safety_ethics",
+   "story_key": "meta-oversight-board-smart-glasses-harassment",
+   "topic_key": "smart-glasses-privacy",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "بحران حریم خصوصی عینک‌های هوشمند: ورود هیئت نظارت متا به پرونده آزار خیابانی",
+   "one_liner_fa": "هیئت نظارت متا پس از حاشیه‌های ایجادشده توسط تولیدکننده‌ای که با عینک هوشمند مردم را آزار می‌داد، بازنگری قوانین حریم خصوصی این گجت را آغاز کرد.",
+   "deep": {
+    "id": "b614a8197f",
+    "title_fa": "بحران حریم خصوصی عینک‌های هوشمند: ورود هیئت نظارت متا به پرونده آزار خیابانی",
+    "summary_fa": "هیئت نظارت شرکت متا (Meta Oversight Board) بررسی دو پرونده جنجالی مربوط به فیلم‌برداری بدون اجازه توسط عینک‌های هوشمند را آغاز کرد. در این پرونده‌ها، یک تولیدکننده محتوا در بریتانیا با عینک هوشمند از آزار و تعقیب مردم در خیابان فیلم گرفته و بیش از یک میلیون بازدید کسب کرده است. علی‌رغم دریافت بیش از ۱۵۰ گزارش تخلف، این ویدیوها تا زمان ورود هیئت نظارت حذف نشده بودند. متا اخیراً قوانین جدیدی علیه شوخی‌های آزاردهنده وضع کرده و در تلاش است با دستکاری چراغ ال‌ای‌دی عینک‌ها مقابله کند.",
+    "key_points_fa": [
+     "بررسی سیاست‌های متا در زمینه آزار و فیلم‌برداری مخفیانه توسط هیئت نظارت این شرکت",
+     "بیش از یک میلیون بازدید برای ویدیوهای ضبط‌شده از تعقیب و توهین به شهروندان در بریتانیا",
+     "باقی ماندن ویدیوها روی پلتفرم علی‌رغم ارسال بیش از ۱۵۰ گزارش تخلف از سوی کاربران",
+     "اضافه شدن بند ممنوعیت «شوخی‌های همراه با آزار» (Harassing pranks) به قوانین متا در ماه سپتامبر",
+     "به‌روزرسانی نرم‌افزاری عینک‌ها برای غیرفعال کردن دوربین در صورت دستکاری چراغ ضبط"
+    ],
+    "why_it_matters_fa": "این موضوع زنگ خطر بزرگی برای آینده ابزارهای پوشیدنی است و نشان می‌دهد مرز میان محتوای وایرال و نقض امنیت و حریم خصوصی در مکان‌های عمومی تا چه حد باریک شده است.",
+    "content_ideas": [
+     {
+      "format": "ریلز",
+      "title_fa": "عینک‌های جاسوسی متا دردسرساز شدند!",
+      "hook_fa": "فکر کن داری توی خیابون راه می‌ری و یکی با عینکش داره مخفیانه ازت فیلم می‌گیره تا ویو بگیره!",
+      "angle_fa": "بررسی خطرات عینک‌های هوشمند، پرونده جنجالی جدید در بریتانیا و واکنش دیرهنگام متا.",
+      "outline_fa": [
+       "شرح ماجرای ضبط ویدیوهای آزار خیابانی توسط بلاگر انگلیسی با عینک متا",
+       "اشاره به بازدید میلیونی و بی‌توجهی متا به بیش از ۱۵۰ گزارش",
+       "اقدامات متا مثل چراغ ضبط و قانون جدید ضد شوخی‌های خیابانی",
+       "طرح سوال از مخاطب: آیا شما با حضور این عینک‌ها در مکان عمومی احساس امنیت می‌کنید؟"
+      ],
+      "visual_tip_fa": "نمایش تصاویر عینک‌های هوشمند متا، کلیپ‌های مفهومی از عملکرد چراغ ضبط و واکنش‌های اعتراضی کاربران."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "پشت پرده جنجال عینک‌های هوشمند متا",
+      "hook_fa": "عینک‌های هوشمند به پایان راه رسیدن یا تازه اول ماجراست؟",
+      "angle_fa": "نظرسنجی تعاملی درباره حریم خصوصی و اقدامات امنیتی ابزارهای پوشیدنی.",
+      "outline_fa": [
+       "اسلاید اول: خلاصه پرونده آزار خیابانی و ویوی میلیونی",
+       "اسلاید دوم: ورود هیئت نظارت به ماجرا بعد از ۱۵۰ بار ریپورت شدن",
+       "اسلاید سوم: استیکر نظرسنجی؛ آیا باید فیلم‌برداری با عینک هوشمند در اماکن عمومی ممنوع بشه؟"
+      ],
+      "visual_tip_fa": "تصویر عینک هوشمند با فوکوس روی لنز و علامت اخطار یا برچسب حریم خصوصی."
+     }
+    ],
+    "hashtags": [
+     "#متا",
+     "#عینک_هوشمند",
+     "#حریم_خصوصی",
+     "#Meta",
+     "#تکنولوژی",
+     "#SmartGlasses"
+    ],
+    "caution_fa": ""
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "b614a8197f"
+  },
+  {
+   "title": "Netflix will stream the next two FIFA World Cups in the US",
+   "url": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
+   "source": "Engadget",
+   "published": "2026-12-11T18:42:21+00:00",
+   "origin": "Engadget",
+   "summary": "The platform scooped the contract away from Fox Sports.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/l-intro-1797014504.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "big_tech",
+   "story_key": "netflix-fifa-world-cup-rights",
+   "topic_key": "streaming-wars",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "91c55fb59f"
+  },
+  {
+   "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
+   "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
+   "source": "Engadget",
+   "published": "2026-12-11T18:25:15+00:00",
+   "origin": "Engadget",
+   "summary": "A researcher claimed to have accessed millions of passport and visa applications in vulnerable immigration systems.",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg",
+     "origin": "rss"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 7,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "global-passport-visa-breach",
+   "topic_key": "global-passport-visa-breach",
+   "already_reported": true,
+   "viral": 6,
+   "title_fa": "افشای مدارک محرمانه سفر رهبران جهان و چهره‌های سرشناس سیلیکون‌ولی",
+   "one_liner_fa": "رخنه امنیتی در سامانه‌های مهاجرتی منجر به دسترسی هکرها به درخواست‌های روادید و گذرنامه‌های مقامات برجسته بین‌المللی شد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "8311261b46"
+  },
+  {
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "source": "Simon Willison",
+   "published": "2026-12-11T22:30:41+00:00",
+   "origin": "Simon Willison",
+   "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notabl",
+   "lang": "en",
+   "signal": "",
+   "signal_value": 0,
+   "discussion_url": "",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 9,
+   "worthiness": 8,
+   "category": "model_release",
+   "story_key": "openai-gpt-6-3-astra-launch",
+   "topic_key": "gpt-6-series",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "شکست کلود و جمینای با یک‌دهم قیمت؛ بررسی بنچمارک‌های خیره‌کننده GPT-6.3 Astra",
+   "one_liner_fa": "نتایج بنچمارک‌های تخصصی نشان می‌دهد مدل GPT-6.3 Astra علاوه بر سبقت گرفتن از رقبای اصلی، هزینه‌های پردازش را به شدت کاهش داده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "65d9fa7370"
+  },
+  {
+   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "source": "blog.projectnightcrawler.dev",
+   "published": "2026-12-11T18:09:45+00:00",
+   "origin": "Hacker News",
+   "summary": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-...",
+   "lang": "en",
+   "signal": "Hacker News: 488 امتیاز، 269 کامنت",
+   "signal_value": 488,
+   "discussion_url": "https://news.ycombinator.com/item?id=50856761",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "safety_ethics",
+   "story_key": "msnightmare-security-researcher-death",
+   "topic_key": "cybersecurity-community",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "مرگ غم‌انگیز پژوهشگر برجسته امنیت سایبری و کاشف روزنه‌های ویندوز",
+   "one_liner_fa": "جامعه امنیت سایبری در شوک درگذشت MSNightmare فرو رفت؛ محققی که ۱۴ آسیب‌پذیری بحرانی و خطرناک در سیستم‌عامل ویندوز را فاش کرده بود.",
+   "deep": {
+    "id": "671670422a",
+    "title_fa": "مرگ غم‌انگیز پژوهشگر برجسته امنیت سایبری و کاشف روزنه‌های ویندوز",
+    "summary_fa": "گزارش‌ها حاکی از درگذشت پژوهشگر امنیتی با نام مستعار MSNightmare است؛ متخصصی که سابقه شناسایی و افشای ۱۴ آسیب‌پذیری روز-صفر (Zero-Day) حیاتی را در سیستم‌عامل ویندوز مایکروسافت در کارنامه خود داشت. فعالان حوزه امنیت سایبری در شبکه‌های اجتماعی و جامعه هکرهای کلاه‌سفید نسبت به این ضایعه ابراز تاسف کرده‌اند.",
+    "key_points_fa": [
+     "درگذشت پژوهشگر شناخته‌شده ملقب به MSNightmare",
+     "سابقه درخشان در کشف و افشای ۱۴ باگ روز-صفر حیاتی در سیستم‌عامل ویندوز",
+     "واکنش گسترده و ابراز همدردی متخصصان مطرح امنیت سایبری در پلتفرم X"
+    ],
+    "why_it_matters_fa": "کاشفان باگ‌های روز-صفر نقشی کلیدی در امنیت روزمره میلیاردها کاربر اینترنت دارند و فقدان چهره‌های برجسته این حوزه برای کل جامعه فناوری محسوس است.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "خداحافظی با شکارچی باگ‌های ویندوز",
+      "hook_fa": "دنیای امنیت سایبری یکی از نابغه‌های خودش رو از دست داد...",
+      "angle_fa": "ادای احترام و مرور اهمیت کارهای این محقق امنیتی برای حفظ امنیت کاربران عادی.",
+      "outline_fa": [
+       "اسلاید اول: معرفی MSNightmare و کشف ۱۴ آسیب‌پذیری بزرگ ویندوز",
+       "اسلاید دوم: توضیح ساده اینکه باگ روز-صفر چیه و چطور این افراد از هک شدنمون جلوگیری می‌کنن",
+       "اسلاید سوم: پیام تسلیت جامعه هکرهای اخلاقی"
+      ],
+      "visual_tip_fa": "طراحی گرافیکی سیاه و سفید با تایپوگرافی تمیز و فونت ترمینال متناسب با فضای امنیت و شبکه."
+     },
+     {
+      "format": "پست",
+      "title_fa": "قهرمانان گمنام امنیت: پرونده پژوهشگر جوانی که ویندوز را نجات می‌داد",
+      "hook_fa": "چرا کشف باگ‌های زیرودی تا این حد ارزشمند و خطرناکه؟",
+      "angle_fa": "آشنایی با مفهوم هکرهای کلاه‌سفید از طریق روایت داستان تاثیر پژوهشگرانی مثل MSNightmare.",
+      "outline_fa": [
+       "خبر درگذشت محقق امنیتی MSNightmare",
+       "توضیح ۱۴ زیرودی ویندوز و خطراتی که دفع شدند",
+       "سختی‌ها و فشارهای کاری هکرهای اخلاقی در محافظت از حریم دیجیتال"
+      ],
+      "visual_tip_fa": "ترکیب والپیپر ویندوز با المان‌های کدنویسی و تم هکری شیک."
+     }
+    ],
+    "hashtags": [
+     "#امنیت_سایبری",
+     "#ویندوز",
+     "#هک",
+     "#مایکروسافت",
+     "#تکنولوژی"
+    ],
+    "caution_fa": "جزییات علت درگذشت در منبع مشخص نشده و صرفاً بر اساس لینک‌ها و یادداشت‌های همکاران گزارش شده است؛ از پرداختن به حواشی نامعتبر خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "671670422a"
+  },
+  {
+   "title": "UK police are using phone-extraction technology against activists",
+   "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+   "source": "statewatch.org",
+   "published": "2026-12-11T17:16:55+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 372 امتیاز، 262 کامنت",
+   "signal_value": 372,
+   "discussion_url": "https://news.ycombinator.com/item?id=50856029",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "uk-police-phone-extraction-activists",
+   "topic_key": "digital-surveillance",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "زنگ خطر برای حریم خصوصی: استفاده پلیس بریتانیا از فناوری استخراج اطلاعات موبایل علیه فعالان مدنی",
+   "one_liner_fa": "گزارش‌های جدید افشا کردند پلیس انگلستان با ابزارهای پیشرفته تخلیه اطلاعات گوشی‌های هوشمند، فعالان اجتماعی و مدنی را هدف نظارت گسترده قرار داده است.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "410471cfbe"
+  },
+  {
+   "title": "IBM banning communications about HashiCorp incident",
+   "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+   "source": "twitter.com",
+   "published": "2026-12-11T20:17:24+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 320 امتیاز، 85 کامنت",
+   "signal_value": 320,
+   "discussion_url": "https://news.ycombinator.com/item?id=50858627",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 5,
+   "category": "safety_ethics",
+   "story_key": "hashicorp-cloud-breach-gag-order",
+   "topic_key": "hashicorp-cloud-breach",
+   "already_reported": false,
+   "viral": 5,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "3a2ab550d3"
+  },
+  {
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "source": "artificialanalysis.ai",
+   "published": "2026-12-11T21:12:51+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 252 امتیاز، 101 کامنت",
+   "signal_value": 252,
+   "discussion_url": "https://news.ycombinator.com/item?id=50859326",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 8,
+   "worthiness": 8,
+   "category": "model_release",
+   "story_key": "openai-gpt-6-3-astra-launch",
+   "topic_key": "gpt-6-series",
+   "already_reported": false,
+   "viral": 7,
+   "title_fa": "تست‌های مستقل مدل GPT-6.3 Astra: کیفیتی هم‌رده با کلود، ولی با یک‌چهارم قیمت!",
+   "one_liner_fa": "ارزیابی‌های پلتفرم مستقل Artificial Analysis تایید کرد پرچمدار تازه اوپن‌ای‌آی قدرتی نزدیک به رقیب اصلی خود با هزینه‌ای حدود ۴ برابر کمتر ارائه می‌دهد.",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "8176e92ea4"
+  },
+  {
+   "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+   "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+   "source": "techdirt.com",
+   "published": "2026-12-11T15:58:02+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 235 امتیاز، 95 کامنت",
+   "signal_value": 235,
+   "discussion_url": "https://news.ycombinator.com/item?id=50854844",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.techdirt.com/wp-content/themes/techdirt/assets/images/td-rect-logo-white.png",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.techdirt.com/wp-content/themes/techdirt/assets/images/techdirt-white-square.png",
+     "origin": "og"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 6,
+   "category": "policy_regulation",
+   "story_key": "starlink-alleged-military-use-middle-east",
+   "topic_key": "starlink-geopolitics",
+   "already_reported": false,
+   "viral": 8,
+   "title_fa": "جنجال جدید استارلینک: گزارش رسانه‌ها از استفاده نیروهای نظامی ایران از اینترنت ماهواره‌ای",
+   "one_liner_fa": "انتشار گزارش‌هایی درباره سوءاستفاده‌های نظامی احتمالی از ترمینال‌های استارلینک (Starlink)، توجه نهادهای نظارتی را به ریسک‌های امنیتی اینترنت ماهواره‌ای جلب کرد.",
+   "deep": {
+    "id": "d85f9f9bc7",
+    "title_fa": "جنجال جدید استارلینک: گزارش رسانه‌ها از استفاده نیروهای نظامی ایران از اینترنت ماهواره‌ای",
+    "summary_fa": "به گزارش رسانه تک‌دیرت (Techdirt) و بر اساس اسناد و تصاویر منتشر شده توسط فرانس ۲۴ (France24) و واشنگتن‌پست، گزارش‌هایی مبنی بر استفاده نیروهای سپاه پاسداران از پایانه‌های اینترنت ماهواره‌ای استارلینک (Starlink) مطرح شده است. این گزارش‌ها مدعی هستند که از این اتصالات در عملیات هدف‌گیری علیه نیروهای آمریکایی استفاده شده است. این ماجرا موج جدیدی از انتقادات را متوجه ایلان ماسک (Elon Musk) و نحوه نظارت شرکت اسپیس‌ایکس بر دسترسی کاربران به این شبکه کرده است و انتظار می‌رود در کنگره آمریکا نیز پیگیری شود.",
+    "key_points_fa": [
+     "انتشار عکس‌هایی توسط فرانس ۲۴ که ادعا می‌شود استفاده نیروهای ایرانی از ترمینال‌های استارلینک را نشان می‌دهد",
+     "گزارش قبلی واشنگتن‌پست پیرامون بحث‌های داخلی در پنتاگون در این رابطه",
+     "ارسال حدود ۷۰۰۰ پایانه استارلینک به ایران در گذشته بر اساس گزارش وال‌استریت ژورنال",
+     "احتمال برگزاری جلسات بازخواست و تحقیق توسط کنگره آمریکا از مدیران اسپیس‌ایکس"
+    ],
+    "why_it_matters_fa": "این اتفاق نشان می‌دهد ابزارهای غیرنظامی اینترنت ماهواره‌ای چگونه به چالش‌های پیچیده امنیتی تبدیل شده‌اند و ممکن است به محدودیت‌های نظارتی سنگین‌تر روی استارلینک منجر شود.",
+    "content_ideas": [
+     {
+      "format": "پست",
+      "title_fa": "استارلینک در کانون تنش‌های نظامی جدید",
+      "hook_fa": "ترمینال‌های استارلینک در ایران دوباره خبرساز شدند؛ این بار در یک ماجرای جنجالی نظامی!",
+      "angle_fa": "بررسی گزارش‌های بین‌المللی درباره ردپای تجهیزات اسپیس‌ایکس و چالش‌های ایلان ماسک با نهادهای آمریکایی.",
+      "outline_fa": [
+       "طرح ادعای جدید رسانه‌ها مثل فرانس ۲۴ و واشنگتن‌پست",
+       "سوابق ورود ترمینال‌ها به ایران و ناتوانی در ردیابی و کنترل دسترسی‌ها",
+       "واکنش‌های احتمالی در کنگره آمریکا و آینده اینترنت ماهواره‌ای",
+       "کال تو اکشن برای دریافت دیدگاه مخاطبان در کامنت‌ها"
+      ],
+      "visual_tip_fa": "استفاده از اینفوگرافیک پوشش شبکه استارلینک همراه با تصاویر ترمینال‌های ماهواره‌ای و پرتره ایلان ماسک."
+     },
+     {
+      "format": "استوری",
+      "title_fa": "حواشی تازه برای استارلینک و ایلان ماسک",
+      "hook_fa": "ماجرای ادعای جدید رسانه‌ها درباره استفاده نظامی از استارلینک چیه؟",
+      "angle_fa": "مرور کوتاه و بی‌طرفانه خبرهای مطرح شده در واشنگتن‌پست و فرانس ۲۴.",
+      "outline_fa": [
+       "اسلاید اول: تیتر گزارش فرانس ۲۴ درباره کشف پایانه‌های استارلینک",
+       "اسلاید دوم: فشار جدید کنگره بر ایلان ماسک و اسپیس‌ایکس",
+       "اسلاید سوم: باکس سوال: به نظرتون کنترل ترمینال‌ها اصلاً برای اسپیس‌ایکس ممکنه؟"
+      ],
+      "visual_tip_fa": "تصاویر ماهواره‌ای و موکاپ خبری تیترهای معتبر با لی‌اوت مدرن استوری."
+     }
+    ],
+    "hashtags": [
+     "#استارلینک",
+     "#ایلان_ماسک",
+     "#Starlink",
+     "#اینترنت_ماهواره_ای",
+     "#اسپیس_ایکس",
+     "#فناوری"
+    ],
+    "caution_fa": "این گزارش بر اساس ادعاها و عکس‌های مطبوعاتی تنظیم شده و جزئیات حقوقی و سیاسی آن مناقشه‌برانگیز است؛ بهتر است موضوع بدون جانبداری و صرفاً به عنوان گزارش رسانه‌ها مطرح شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "d85f9f9bc7"
+  },
+  {
+   "title": "Portable Markdown – A PDF Alternative",
+   "url": "https://portablemarkdown.com",
+   "source": "portablemarkdown.com",
+   "published": "2026-12-11T21:32:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 216 امتیاز، 113 کامنت",
+   "signal_value": 216,
+   "discussion_url": "https://news.ycombinator.com/item?id=50859578",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "open_source",
+   "story_key": "portable-markdown-pdf-alternative",
+   "topic_key": "document-formats",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "da950b84f5"
+  },
+  {
+   "title": "What insurance claims say about Waymo safety",
+   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "source": "swissre.com",
+   "published": "2026-12-11T18:51:46+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 184 امتیاز، 179 کامنت",
+   "signal_value": 184,
+   "discussion_url": "https://news.ycombinator.com/item?id=50857341",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://www.swissre.com/dam/jcr:88c58014-ffde-4044-840d-63a44c12ed75/city-digital-lines-waymo.bcea0e85682c7ac27b3388630cf14745.jpg?12122026030042",
+     "origin": "og"
+    },
+    {
+     "kind": "image",
+     "url": "https://www.swissre.com/.imaging/focalarea/6x4/dam/jcr:bf28b2f9-e587-4873-b547-42852e042c8a/glp1-drugs-metabolic-health-food.2025-09-17-07-19-00.jpg",
+     "origin": "article"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 6,
+   "worthiness": 7,
+   "category": "research",
+   "story_key": "swiss-re-waymo-safety-insurance-study",
+   "topic_key": "autonomous-vehicles-safety",
+   "already_reported": false,
+   "viral": 6,
+   "title_fa": "ایمنی تاکسی‌های خودران در بوته آزمایش: بررسی خسارت‌های بیمه شرکت ویمو",
+   "one_liner_fa": "تحلیل آماری ادعاهای خسارت توسط غول بیمه‌ای سوئیس ری نشان داد خودروهای بدون راننده ویمو (Waymo) بسیار کمتر از رانندگان عادی دچار حادثه می‌شوند.",
+   "deep": {
+    "id": "314bb84539",
+    "title_fa": "ایمنی تاکسی‌های خودران در بوته آزمایش: بررسی خسارت‌های بیمه شرکت ویمو",
+    "summary_fa": "گزارش جدید موسسه سوئیس ری (Swiss Re) به بررسی داده‌های واقعی پرونده‌های بیمه و ادعاهای خسارت در رابطه با ایمنی تاکسی‌های خودران ویمو (Waymo) پرداخته است. این گزارش نشان می‌دهد مقایسه آمار تصادفات و ادعاهای خسارت اتومبیل‌های خودران با رانندگان انسانی، تصویر دقیق‌تری از میزان قابل‌اعتماد بودن سیستم‌های خودران در محیط‌های واقعی شهری به دست می‌دهد.",
+    "key_points_fa": [
+     "تحلیل مستقل بر اساس داده‌های شرکت بیمه اتکایی سوئیس ری (Swiss Re)",
+     "ارزیابی دقیق‌تر ریسک تصادفات ویمو در مقایسه با وسایل نقلیه هدایت‌شده توسط انسان",
+     "تمرکز داده‌ها روی پرونده‌های ثبت‌شده خسارت واقعی نه صرفاً گزارش‌های خودروساز"
+    ],
+    "why_it_matters_fa": "برای اولین بار شرکت‌های بزرگ بیمه با داده‌های واقعی خود میزان امنیت خودروهای بدون راننده را مشخص می‌کنند که گامی کلیدی برای همه‌گیر شدن تاکسی‌های رباتیک است.",
+    "content_ideas": [
+     {
+      "format": "استوری",
+      "title_fa": "ماشین‌های خودران امن‌ترن یا راننده‌های معمولی؟",
+      "hook_fa": "شرکت‌های بیمه بالاخره آمار واقعی تصادفات ویمو رو لو دادن!",
+      "angle_fa": "بررسی شفاف آمار شرکت بیمه درباره ایمنی واقعی اتومبیل‌های خودران.",
+      "outline_fa": [
+       "اسلاید اول: مقایسه تعداد تصادفات تاکسی‌های خودران با راننده‌های عادی",
+       "اسلاید دوم: گزارش سوئیس ری درباره هزینه‌های خسارت بیمه",
+       "اسلاید سوم: نظرسنجی: حاضرید بدون راننده سوار تاکسی بشید؟"
+      ],
+      "visual_tip_fa": "نمای خودروهای سنسوردار ویمو در خیابان در کنار المان‌های گرافیکی تیک سبز ایمنی."
+     },
+     {
+      "format": "ریلز",
+      "title_fa": "نتیجه بررسی بزرگ‌ترین شرکت بیمه روی هوش مصنوعی ویمو",
+      "hook_fa": "اگه ماشین خودران تصادف کنه خسارتش رو کی می‌ده؟",
+      "angle_fa": "تحلیل نحوه ورود صنعت بیمه به دنیای رانندگی خودکار و مقایسه آن با آمار تصادفات انسانی.",
+      "outline_fa": [
+       "توضیح گزارش معتبر Swiss Re درباره آمار پرونده‌های خسارت ویمو",
+       "مقایسه میزان خطای هوش مصنوعی در برابر خطای راننده انسانی",
+       "نتیجه‌گیری درباره آینده تاکسی‌های اینترنتی بدون راننده"
+      ],
+      "visual_tip_fa": "ویدیوهای ضبط‌شده از داخل کابین خلوت تاکسی‌های ویمو در حال دور زدن خودکار."
+     }
+    ],
+    "hashtags": [
+     "#ویمو",
+     "#خودرو_خودران",
+     "#Waymo",
+     "#تکنولوژی",
+     "#ماشین_خودران"
+    ],
+    "caution_fa": "متن منبع بسیار کوتاه بوده و داده‌های تفصیلی را پوشش نداده است؛ از ارائه‌ی درصدها یا نتیجه‌گیری‌های قطعی غیرمستند خودداری شود."
+   },
+   "alert": {},
+   "alerted": false,
+   "id": "314bb84539"
+  },
+  {
+   "title": "Crush v1.0",
+   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "source": "github.com",
+   "published": "2026-12-11T18:05:42+00:00",
+   "origin": "Hacker News",
+   "summary": "https://github.com/charmbracelet/crush",
+   "lang": "en",
+   "signal": "Hacker News: 184 امتیاز، 119 کامنت",
+   "signal_value": 184,
+   "discussion_url": "https://news.ycombinator.com/item?id=50856699",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 4,
+   "category": "open_source",
+   "story_key": "charmbracelet-crush-v1-release",
+   "topic_key": "cli-developer-tools",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "ae19a88457"
+  },
+  {
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "source": "arxiv.org",
+   "published": "2026-12-11T17:12:56+00:00",
+   "origin": "Hacker News",
+   "summary": "",
+   "lang": "en",
+   "signal": "Hacker News: 182 امتیاز، 39 کامنت",
+   "signal_value": 182,
+   "discussion_url": "https://news.ycombinator.com/item?id=50855968",
+   "media": [],
+   "also_covered_by": [],
+   "importance": 5,
+   "worthiness": 4,
+   "category": "research",
+   "story_key": "evolution-strategies-llm-finetuning",
+   "topic_key": "llm-training-methods",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "33cb3a08de"
+  },
+  {
+   "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+   "url": "https://huggingface.co/papers/2612.16694",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-09T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the predicted velocity with the velocity that would exactly reconstruct the source image, then discounting differences that would occur without an edit or are not spatially consistent. Since running the editor only on these tokens makes the predictions drift from those of the full editor, SLICE inserts occasional dense evaluations of all image tokens and treats each of them as a measurement of this drift. SLICE reuses the measured drift as a correction for the following sparse steps, a",
+   "lang": "en",
+   "signal": "Hugging Face: 23 رأی",
+   "signal_value": 23,
+   "discussion_url": "https://carpedkm.github.io/projects/slice/index.html",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16694.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "slice-sparse-inference-visual-editing",
+   "topic_key": "efficient-ai-inference",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "7d8aa1efed"
+  },
+  {
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "url": "https://huggingface.co/papers/2612.17336",
+   "source": "Hugging Face Papers",
+   "published": "2026-12-09T19:00:00+00:00",
+   "origin": "Hugging Face Papers",
+   "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent revie",
+   "lang": "en",
+   "signal": "Hugging Face: 23 رأی",
+   "signal_value": 23,
+   "discussion_url": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17336.png",
+     "origin": "hf"
+    }
+   ],
+   "also_covered_by": [],
+   "importance": 4,
+   "worthiness": 5,
+   "category": "research",
+   "story_key": "agentic-video-motion-editing",
+   "topic_key": "ai-video-generation",
+   "already_reported": false,
+   "viral": 4,
+   "title_fa": "",
+   "one_liner_fa": "",
+   "deep": {},
+   "alert": {},
+   "alerted": false,
+   "id": "13059ad958"
+  }
+ ],
+ "failed_sources": [],
+ "models": [
+  "gemini-3.8-flash",
+  "gemini-3.8-flash"
+ ]
+}
